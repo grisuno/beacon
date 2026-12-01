@@ -26,6 +26,12 @@ Intended for ethical hacking, penetration testing, and academic research, this t
 
 you can use [BlackObsidianC2](https://github.com/grisuno/BlackObsidianC2) or LazyC2 from [LazyOwn](https://github.com/grisuno/LazyOwn)
 
+## Additional documentation
+
+- [Desktop capture and RFB VNC BOF](docs/DESKTOP_VNC.md)
+- [Implant staging and runtime configuration](docs/STAGING.md)
+- [Recent changes](docs/RECENT_CHANGES.md)
+
 ## For RedTeamers
 ```bash
 ./gen_beacon.sh \
@@ -273,6 +279,8 @@ bof:http://localhost:8080/mybof.x64.o "Hello World"
 - **loadvnc.c**:  inject a vncserver dll into a process to execute a vnc server.
 - **sock5.c**:  One Shot Sock5 proxy, it's experimental and under develop.
 - **upload.c**:  Upload a file to a LazyOwn RedTeam Framework C2 ssl/aes.
+- **desktop_vnc.c**: Screen capture and view-only RFB VNC server (see [docs/DESKTOP_VNC.md](docs/DESKTOP_VNC.md)).
+- **probofs**: Windows BOF suite staged through the LazyOwn BOF catalog (token manipulation, reflective loaders and shellcode runner).
   
 <img width="1682" height="699" alt="image" src="https://github.com/user-attachments/assets/781cddd4-e3f6-4f3b-b032-dda2b82962a5" />
 <img width="877" height="762" alt="image" src="https://github.com/user-attachments/assets/f1e3259d-8695-4885-96f8-e005aadce6ee" />
@@ -403,6 +411,16 @@ The static table approach (powered by generate_hashes.py) is faster, smaller, an
 This script is the bridge between your high-level BOF code and the low-level Windows loader. It’s a small piece of Python, but it’s responsible for the stability of your entire operation.
 
 Treat it with respect. Update it religiously. And never, ever, calculate a DJB2 hash by hand again.
+
+## Recent changes
+
+The current line adds Basic authentication to the lazy configuration
+fetch, host:port parsing in BOF download URLs, probofs-style `extern
+__imp_*` handling, the desktop capture BOF, QEMU guest compatibility for
+the WinBox lab, and staging through the C2 `/s/` endpoint with
+`STAGE_PORT`. See [docs/RECENT_CHANGES.md](docs/RECENT_CHANGES.md) for the
+commit-level list and [docs/STAGING.md](docs/STAGING.md) for build and
+credential handling.
 
 ## Educational Purpose
 This project is intended to:
