@@ -5,6 +5,16 @@ Dependency bumps and generated knowledge-base rebuilds are omitted.
 
 ## Unreleased / current main
 
+- `433560a` feat(stub): anti-analysis knobs configurable from payload.json.
+  `gen_beacon.sh` exports `AA_SKIP_DEBUGGER`/`AA_SKIP_BIOS`/
+  `AA_SKIP_UPTIME`/`AA_SKIP_RAM`/`AA_JITTER_SLEEP` and `AA_BIOS_TOKENS_C`
+  from `payload.json` `anti_analysis` (caller env wins); each check also
+  honours the same-named env var at runtime so single runs can isolate
+  which check misfires.
+- `87fc55e` fix(stub): WinHttp fetch + `LZ_ALLOW_VM` escape. The stub used
+  WinInet, which is unsupported in session 0 (WinRM/WMI delivery silently
+  failed); the BIOS vendor check had no escape hatch and killed every run
+  on VirtualBox hosts (`INNOTEK` OEM string now in the token list).
 - `f335f2f` fix(beacon): Basic-auth header on the lazy configuration
   fetch and probofs-style BOF extern handling.
 - `437a30d` fix(beacon): ported BOF plumbing and URL host:port parsing

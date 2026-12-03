@@ -53,6 +53,34 @@ you can use [BlackObsidianC2](https://github.com/grisuno/BlackObsidianC2) or Laz
 <img width="1438" height="921" alt="image" src="https://github.com/user-attachments/assets/3a724561-230f-462a-bcc4-50bf7da76012" />
 
 
+## Anti-analysis knobs
+
+Every anti-analysis check compiled into the stub is runtime-configurable,
+no rebuild needed:
+
+```cmd
+:: Skip only one check per run (env var set to 1 wins over the build default)
+set AA_SKIP_BIOS=1&& stub.exe
+:: Other knobs: AA_SKIP_DEBUGGER, AA_SKIP_UPTIME, AA_SKIP_RAM
+
+:: Escape every check at once (lab escape hatch):
+set LZ_ALLOW_VM=1&& stub.exe
+```
+
+Build-time defaults come from the LazyOwn `payload.json` `anti_analysis`
+section (`skip_debugger`, `skip_bios`, `skip_uptime`, `skip_ram`,
+`pre_stage_jitter_sec`, `bios_blacklist`): `gen_beacon.sh` reads
+`../../../payload.json` and exports `AA_SKIP_*` / `AA_JITTER_SLEEP` /
+`AA_BIOS_TOKENS_C` before rendering the stub; explicit environment
+variables from the caller win over the payload. The BIOS vendor token
+list defaults to `VMWARE,VBOX,XEN,QEMU,INNOTEK` and is extensible.
+`pre_stage_jitter_sec` defaults to `0` (a sleeping stub before the stage
+fetch is a free kill window for endpoint engines).
+
+The Windows stub fetches the stage over **WinHttp**, not WinInet:
+WinInet is unsupported in session 0, so WinRM/WMI (job-object) delivery
+silently fails with a WinInet-based stub.
+
 ## For BlueTeamers
 
 ```yara

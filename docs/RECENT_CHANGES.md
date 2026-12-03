@@ -5,6 +5,8 @@ Dependency bumps and generated knowledge-base rebuilds are omitted.
 
 | Commit | Change |
 |--------|--------|
+| `433560a` | Anti-analysis knobs configurable from `payload.json` (`anti_analysis`): build-time `AA_SKIP_*`/`AA_JITTER_SLEEP`/`AA_BIOS_TOKENS_C` exports plus per-run env overrides, so one run can isolate which check misfires. |
+| `87fc55e` | Stub stage fetch ported from WinInet to WinHttp (WinInet is unsupported in session 0 — WinRM/WMI delivery silently failed) and `LZ_ALLOW_VM=1` escape hatch added to the BIOS vendor check. |
 | `f335f2f` | Basic-auth header on the lazy configuration fetch; probofs-style `extern __imp_*` handling for BOF objects; desktop BOF argument fixes. |
 | `437a30d` | Ported the BOF plumbing and URL host:port parsing into the `gen_beacon.sh` template. |
 | `ae508e5` | Parse host and port in `DownloadToBuffer` instead of hardcoding port 443. Reverted by `28a5a84`; the template port source is `437a30d`. |
