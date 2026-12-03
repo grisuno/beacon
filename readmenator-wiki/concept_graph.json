@@ -3,8 +3,10 @@
     {
       "name": "bof",
       "files": [
+        "beacon.c",
         "bof/calc/beacon.h",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/beacon.h",
         "bof/etw/etw.c",
         "bof/test/Test.c",
@@ -28,7 +30,7 @@
         "bof/whoami/whoami.c",
         "generate_hashs.py"
       ],
-      "mentions": 29,
+      "mentions": 37,
       "confidence": "EXTRACTED"
     },
     {
@@ -38,6 +40,7 @@
         "aes.c",
         "beacon.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
         "bof/test/amsibypass.c",
         "bof/test/cmdwhoami.c",
@@ -55,7 +58,7 @@
         "cJSON.c",
         "stub.c"
       ],
-      "mentions": 98,
+      "mentions": 102,
       "confidence": "EXTRACTED"
     },
     {
@@ -63,6 +66,7 @@
       "files": [
         "COFFLoader3.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
         "bof/test/amsibypass.c",
         "bof/test/cmdwhoami.c",
@@ -80,7 +84,7 @@
         "bof/test/winver.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 286,
+      "mentions": 307,
       "confidence": "EXTRACTED"
     },
     {
@@ -88,6 +92,7 @@
       "files": [
         "COFFLoader3.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
         "bof/test/amsibypass.c",
         "bof/test/cmdwhoami.c",
@@ -102,7 +107,7 @@
         "bof/whoami/whoami.c",
         "cJSON.c"
       ],
-      "mentions": 15,
+      "mentions": 16,
       "confidence": "EXTRACTED"
     },
     {
@@ -111,6 +116,7 @@
         "COFFLoader3.c",
         "beacon.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/amsibypass.c",
         "bof/test/cmdwhoami.c",
         "bof/test/disablelog.c",
@@ -131,6 +137,7 @@
       "files": [
         "COFFLoader3.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
         "bof/test/amsibypass.c",
         "bof/test/cmdwhoami.c",
@@ -144,7 +151,28 @@
         "bof/test/vncrelay.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 14,
+      "mentions": 16,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "library",
+      "files": [
+        "COFFLoader3.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/amsibypass.c",
+        "bof/test/cmdwhoami.c",
+        "bof/test/disablelog.c",
+        "bof/test/loadvnc.c",
+        "bof/test/persistsvc.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/uacbypass.c",
+        "bof/test/upload.c",
+        "bof/test/vncrelay.c",
+        "bof/whoami/whoami.c"
+      ],
+      "mentions": 16,
       "confidence": "EXTRACTED"
     },
     {
@@ -168,31 +196,12 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "library",
-      "files": [
-        "COFFLoader3.c",
-        "bof/calc/calc.c",
-        "bof/test/amsibypass.c",
-        "bof/test/cmdwhoami.c",
-        "bof/test/disablelog.c",
-        "bof/test/loadvnc.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/uacbypass.c",
-        "bof/test/upload.c",
-        "bof/test/vncrelay.c",
-        "bof/whoami/whoami.c"
-      ],
-      "mentions": 15,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "handle",
       "files": [
         "COFFLoader3.c",
         "beacon.c",
         "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
         "bof/test/cmdwhoami.c",
         "bof/test/disablelog.c",
@@ -203,7 +212,7 @@
         "bof/test/vncrelay.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 26,
+      "mentions": 29,
       "confidence": "EXTRACTED"
     },
     {
@@ -214,6 +223,7 @@
         "beacon.c",
         "beacon.h",
         "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/beacon.h",
         "bof/etw/etw.c",
         "bof/test/beacon.h",
@@ -221,16 +231,34 @@
         "bof/whoami/beacon.h",
         "gen_beacon.sh"
       ],
-      "mentions": 39,
+      "mentions": 41,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "close",
+      "files": [
+        "COFFLoader3.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/cmdwhoami.c",
+        "bof/test/disablelog.c",
+        "bof/test/loadvnc.c",
+        "bof/test/persist.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/uacbypass.c",
+        "bof/test/vncrelay.c"
+      ],
+      "mentions": 18,
       "confidence": "EXTRACTED"
     },
     {
       "name": "output",
       "files": [
         "COFFLoader3.c",
-        "beacon.c",
         "beacon.h",
         "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/beacon.h",
         "bof/test/beacon.h",
         "bof/test/sock5.c",
@@ -242,20 +270,37 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "close",
+      "name": "key",
       "files": [
         "COFFLoader3.c",
-        "bof/calc/calc.c",
-        "bof/test/cmdwhoami.c",
-        "bof/test/disablelog.c",
-        "bof/test/loadvnc.c",
+        "aes.c",
+        "aes.h",
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/persist.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/uacbypass.c",
-        "bof/test/vncrelay.c"
+        "bof/test/upload.c",
+        "gen_key.sh",
+        "gen_module.sh",
+        "stub.c"
       ],
-      "mentions": 16,
+      "mentions": 27,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "error",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "beacon.h",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
+        "bof/test/sock5.c",
+        "bof/whoami/beacon.h",
+        "cJSON.c"
+      ],
+      "mentions": 15,
       "confidence": "EXTRACTED"
     },
     {
@@ -276,38 +321,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "key",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/persist.c",
-        "bof/test/upload.c",
-        "gen_key.sh",
-        "gen_module.sh",
-        "stub.c"
-      ],
-      "mentions": 26,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "error",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h",
-        "cJSON.c"
-      ],
-      "mentions": 14,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "direct",
       "files": [
         "bof/calc/calc.c",
@@ -321,6 +334,36 @@
         "bof/whoami/whoami.c"
       ],
       "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "module",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/etw.c",
+        "bof/test/disablelog.c",
+        "bof/whoami/whoami.c",
+        "gen_module.sh"
+      ],
+      "mentions": 22,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "virtual",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/etw.c",
+        "bof/test/amsibypass.c",
+        "bof/test/shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/vncrelay.c"
+      ],
+      "mentions": 17,
       "confidence": "EXTRACTED"
     },
     {
@@ -366,17 +409,17 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "module",
+      "name": "name",
       "files": [
         "COFFLoader3.c",
         "beacon.c",
         "bof/calc/calc.c",
-        "bof/etw/etw.c",
-        "bof/test/disablelog.c",
-        "bof/whoami/whoami.c",
-        "gen_module.sh"
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "bof/whoami/whoami.c"
       ],
-      "mentions": 20,
+      "mentions": 19,
       "confidence": "EXTRACTED"
     },
     {
@@ -394,17 +437,59 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "virtual",
+      "name": "callback",
       "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/etw/etw.c",
-        "bof/test/amsibypass.c",
-        "bof/test/shellcode.c",
+        "beacon.h",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
         "bof/test/sock5.c",
-        "bof/test/vncrelay.c"
+        "bof/whoami/beacon.h"
       ],
       "mentions": 15,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "lean",
+      "files": [
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/disablelog.c",
+        "bof/test/persistsvc.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "mean",
+      "files": [
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/disablelog.c",
+        "bof/test/persistsvc.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "win32",
+      "files": [
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/disablelog.c",
+        "bof/test/persistsvc.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c"
+      ],
+      "mentions": 8,
       "confidence": "EXTRACTED"
     },
     {
@@ -447,16 +532,16 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "name",
+      "name": "free",
       "files": [
         "COFFLoader3.c",
-        "beacon.c",
-        "bof/calc/calc.c",
+        "app.py",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "bof/whoami/whoami.c"
+        "bof/test/vncrelay.c",
+        "cJSON.c"
       ],
-      "mentions": 18,
+      "mentions": 20,
       "confidence": "EXTRACTED"
     },
     {
@@ -470,19 +555,6 @@
         "stub.c"
       ],
       "mentions": 17,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "callback",
-      "files": [
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h"
-      ],
-      "mentions": 13,
       "confidence": "EXTRACTED"
     },
     {
@@ -525,32 +597,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "lean",
-      "files": [
-        "beacon.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 7,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "mean",
-      "files": [
-        "beacon.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 7,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "table",
       "files": [
         "COFFLoader3.c",
@@ -564,16 +610,15 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "win32",
+      "name": "create",
       "files": [
+        "COFFLoader3.c",
         "beacon.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
+        "cJSON.c"
       ],
-      "mentions": 7,
+      "mentions": 25,
       "confidence": "EXTRACTED"
     },
     {
@@ -585,7 +630,7 @@
         "bof/test/scan_shellcode.c",
         "cJSON.c"
       ],
-      "mentions": 23,
+      "mentions": 22,
       "confidence": "EXTRACTED"
     },
     {
@@ -601,18 +646,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "free",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "bof/test/sock5.c",
-        "bof/test/vncrelay.c",
-        "cJSON.c"
-      ],
-      "mentions": 19,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "data",
       "files": [
         "COFFLoader3.c",
@@ -621,7 +654,7 @@
         "bof/test/upload.c",
         "stub.c"
       ],
-      "mentions": 17,
+      "mentions": 18,
       "confidence": "EXTRACTED"
     },
     {
@@ -649,6 +682,42 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "port",
+      "files": [
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "stub.c"
+      ],
+      "mentions": 12,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "alloc",
+      "files": [
+        "COFFLoader3.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/vncrelay.c"
+      ],
+      "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "max",
+      "files": [
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "stub.c"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "command",
       "files": [
         "COFFLoader3.c",
@@ -657,7 +726,7 @@
         "bof/test/uacbypass.c",
         "gen_module.sh"
       ],
-      "mentions": 9,
+      "mentions": 8,
       "confidence": "EXTRACTED"
     },
     {
@@ -685,6 +754,18 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "default",
+      "files": [
+        "bof/desktop_vnc/desktop_vnc.c",
+        "cJSON.c",
+        "gen_dll_rev.sh",
+        "gen_dll_ss.sh",
+        "gen_key.sh"
+      ],
+      "mentions": 6,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "datap",
       "files": [
         "beacon.h",
@@ -694,63 +775,6 @@
         "bof/whoami/beacon.h"
       ],
       "mentions": 5,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "helper",
-      "files": [
-        "bof/test/loadvnc.c",
-        "bof/test/persistsvc.c",
-        "bof/test/uacbypass.c",
-        "bof/test/upload.c",
-        "cJSON.c"
-      ],
-      "mentions": 5,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "run",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/loadvnc.c",
-        "bof/test/uacbypass.c",
-        "gen_module.sh"
-      ],
-      "mentions": 5,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "aes",
-      "files": [
-        "aes.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 42,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "create",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/scan_shellcode.c",
-        "cJSON.c"
-      ],
-      "mentions": 24,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "char",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "cJSON.c"
-      ],
-      "mentions": 22,
       "confidence": "EXTRACTED"
     }
   ],
@@ -762,6 +786,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -770,8 +795,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -781,6 +805,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -789,8 +814,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -800,6 +824,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -808,8 +833,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -819,6 +843,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -827,8 +852,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -838,6 +862,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -846,8 +871,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -857,6 +881,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -865,8 +890,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -876,6 +900,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -884,8 +909,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -895,6 +919,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -903,8 +928,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -914,6 +938,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -922,8 +947,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -933,6 +957,7 @@
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
+        "beacon.c->beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -941,15 +966,14 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "imp",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -968,7 +992,7 @@
       "source": "imp",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -987,7 +1011,7 @@
       "source": "imp",
       "target": "callback",
       "verb": "consumes",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1006,7 +1030,7 @@
       "source": "imp",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1025,7 +1049,7 @@
       "source": "imp",
       "target": "datap",
       "verb": "consumes",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1044,7 +1068,7 @@
       "source": "imp",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1063,7 +1087,7 @@
       "source": "imp",
       "target": "error",
       "verb": "consumes",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1082,7 +1106,7 @@
       "source": "imp",
       "target": "error",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1101,7 +1125,7 @@
       "source": "imp",
       "target": "output",
       "verb": "consumes",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1120,7 +1144,7 @@
       "source": "imp",
       "target": "output",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.95,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1139,7 +1163,7 @@
       "source": "get",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1158,7 +1182,7 @@
       "source": "get",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1177,7 +1201,7 @@
       "source": "get",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1196,7 +1220,7 @@
       "source": "get",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1215,7 +1239,7 @@
       "source": "get",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1234,7 +1258,7 @@
       "source": "get",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1253,7 +1277,7 @@
       "source": "get",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1272,7 +1296,7 @@
       "source": "get",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1291,7 +1315,7 @@
       "source": "get",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1310,7 +1334,7 @@
       "source": "get",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1329,7 +1353,7 @@
       "source": "imp",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.94,
+      "strength": 0.89,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -1348,7 +1372,7 @@
       "source": "get",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.83,
+      "strength": 0.79,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -1367,7 +1391,7 @@
       "source": "address",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1386,7 +1410,7 @@
       "source": "address",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1405,7 +1429,7 @@
       "source": "address",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1424,7 +1448,7 @@
       "source": "address",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1443,7 +1467,7 @@
       "source": "address",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1462,7 +1486,7 @@
       "source": "address",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1481,7 +1505,7 @@
       "source": "address",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1500,7 +1524,7 @@
       "source": "address",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1519,7 +1543,7 @@
       "source": "address",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1538,7 +1562,7 @@
       "source": "address",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1557,7 +1581,7 @@
       "source": "load",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1576,7 +1600,7 @@
       "source": "load",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1595,7 +1619,7 @@
       "source": "load",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1614,7 +1638,7 @@
       "source": "load",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1633,7 +1657,7 @@
       "source": "load",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1652,7 +1676,7 @@
       "source": "load",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1671,7 +1695,7 @@
       "source": "load",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1690,7 +1714,7 @@
       "source": "load",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1709,7 +1733,7 @@
       "source": "load",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1728,7 +1752,7 @@
       "source": "load",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1747,7 +1771,7 @@
       "source": "proc",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1766,7 +1790,7 @@
       "source": "proc",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1785,7 +1809,7 @@
       "source": "proc",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1804,7 +1828,7 @@
       "source": "proc",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1823,7 +1847,7 @@
       "source": "proc",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1842,7 +1866,7 @@
       "source": "proc",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1861,7 +1885,7 @@
       "source": "proc",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1880,7 +1904,7 @@
       "source": "proc",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1899,7 +1923,7 @@
       "source": "proc",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1918,7 +1942,7 @@
       "source": "proc",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.78,
+      "strength": 0.74,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1937,7 +1961,7 @@
       "source": "address",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -1956,7 +1980,7 @@
       "source": "library",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1975,7 +1999,7 @@
       "source": "library",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -1994,7 +2018,7 @@
       "source": "library",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2013,7 +2037,7 @@
       "source": "library",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2032,7 +2056,7 @@
       "source": "library",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2051,7 +2075,7 @@
       "source": "library",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2070,7 +2094,7 @@
       "source": "library",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2089,7 +2113,7 @@
       "source": "library",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2108,7 +2132,7 @@
       "source": "library",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2127,7 +2151,7 @@
       "source": "library",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2146,7 +2170,7 @@
       "source": "proc",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.72,
+      "strength": 0.68,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -2165,7 +2189,7 @@
       "source": "handle",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2184,7 +2208,7 @@
       "source": "handle",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2203,7 +2227,7 @@
       "source": "handle",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2222,7 +2246,7 @@
       "source": "handle",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2241,7 +2265,7 @@
       "source": "handle",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2260,7 +2284,7 @@
       "source": "handle",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2279,7 +2303,7 @@
       "source": "handle",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2298,7 +2322,7 @@
       "source": "handle",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2317,7 +2341,7 @@
       "source": "handle",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2336,7 +2360,7 @@
       "source": "handle",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2355,7 +2379,7 @@
       "source": "library",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -2374,7 +2398,7 @@
       "source": "load",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.67,
+      "strength": 0.63,
       "confidence": "INFERRED",
       "evidence": [
         "bof/calc/calc.c->bof/calc/beacon.h",
@@ -2393,7 +2417,7 @@
       "source": "close",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2412,7 +2436,7 @@
       "source": "close",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2431,7 +2455,7 @@
       "source": "close",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2450,7 +2474,7 @@
       "source": "close",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2469,7 +2493,7 @@
       "source": "close",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2488,7 +2512,7 @@
       "source": "close",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2507,7 +2531,7 @@
       "source": "close",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2526,7 +2550,7 @@
       "source": "close",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2545,7 +2569,7 @@
       "source": "close",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2564,7 +2588,7 @@
       "source": "close",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2583,7 +2607,7 @@
       "source": "function",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2602,7 +2626,7 @@
       "source": "function",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2621,7 +2645,7 @@
       "source": "function",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2640,7 +2664,7 @@
       "source": "function",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.56,
+      "strength": 0.53,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2657,15 +2681,15 @@
     }
   ],
   "dialectic": [
-    "Thesis: `address` centralizes 15 files; Antithesis: `bof` pulls 24 files with 13 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `close` pulls 10 files with 9 shared (Jaccard 0.56); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.60); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `function` pulls 13 files with 10 shared (Jaccard 0.56); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `get` pulls 20 files with 15 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `handle` pulls 12 files with 11 shared (Jaccard 0.69); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `helper` pulls 5 files with 5 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `imp` pulls 18 files with 14 shared (Jaccard 0.74); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.56); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 15 files; Antithesis: `lean` pulls 6 files with 5 shared (Jaccard 0.31); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+    "Thesis: `address` centralizes 16 files; Antithesis: `bof` pulls 26 files with 14 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.59); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.56); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `function` pulls 13 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `get` pulls 21 files with 16 shared (Jaccard 0.76); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `handle` pulls 13 files with 12 shared (Jaccard 0.71); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `imp` pulls 19 files with 15 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `lean` pulls 7 files with 6 shared (Jaccard 0.35); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 16 files; Antithesis: `library` pulls 14 files with 14 shared (Jaccard 0.88); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
   ]
 }

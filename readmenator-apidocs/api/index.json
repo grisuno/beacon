@@ -2,21 +2,21 @@
  "schema_version": 1,
  "format": "jsonl",
  "meta": {
-  "modules": 24,
-  "entities": 683,
+  "modules": 25,
+  "entities": 733,
   "languages": {
-   "c": 8,
+   "c": 9,
    "h": 7,
    "py": 2,
    "sh": 7
   },
   "kinds": {
-   "function": 216,
-   "macro": 148,
-   "module": 24,
-   "struct": 34,
+   "function": 222,
+   "macro": 168,
+   "module": 25,
+   "struct": 36,
    "type_alias": 16,
-   "variable": 245
+   "variable": 266
   },
   "truncated": false,
   "skipped_files": 17,
@@ -24,30 +24,30 @@
  },
  "coverage": {
   "overall": {
-   "documented": 103,
-   "total": 438,
-   "percent": 23.5
+   "documented": 104,
+   "total": 467,
+   "percent": 22.3
   },
   "by_kind": {
    "function": {
-    "documented": 66,
-    "total": 216,
-    "percent": 30.6
+    "documented": 65,
+    "total": 222,
+    "percent": 29.3
    },
    "macro": {
-    "documented": 18,
-    "total": 148,
-    "percent": 12.2
+    "documented": 20,
+    "total": 168,
+    "percent": 11.9
    },
    "module": {
     "documented": 10,
-    "total": 24,
-    "percent": 41.7
+    "total": 25,
+    "percent": 40.0
    },
    "struct": {
     "documented": 3,
-    "total": 34,
-    "percent": 8.8
+    "total": 36,
+    "percent": 8.3
    },
    "type_alias": {
     "documented": 6,
@@ -82,9 +82,9 @@
     "percent": 100.0
    },
    "beacon.c": {
-    "documented": 49,
-    "total": 177,
-    "percent": 27.7
+    "documented": 50,
+    "total": 178,
+    "percent": 28.1
    },
    "beacon.h": {
     "documented": 0,
@@ -100,6 +100,11 @@
     "documented": 1,
     "total": 2,
     "percent": 50.0
+   },
+   "bof/desktop_vnc/desktop_vnc.c": {
+    "documented": 0,
+    "total": 18,
+    "percent": 0.0
    },
    "bof/etw/beacon.h": {
     "documented": 0,
@@ -173,8 +178,8 @@
    },
    "stub.c": {
     "documented": 7,
-    "total": 20,
-    "percent": 35.0
+    "total": 30,
+    "percent": 23.3
    }
   }
  },
@@ -207,7 +212,7 @@
   {
    "uid": "beacon.c",
    "path": "modules/beacon.c.jsonl",
-   "entities": 177
+   "entities": 178
   },
   {
    "uid": "beacon.h",
@@ -223,6 +228,11 @@
    "uid": "bof/calc/calc.c",
    "path": "modules/bof.calc.calc.c.jsonl",
    "entities": 7
+  },
+  {
+   "uid": "bof/desktop_vnc/desktop_vnc.c",
+   "path": "modules/bof.desktop_vnc.desktop_vnc.c.jsonl",
+   "entities": 39
   },
   {
    "uid": "bof/etw/beacon.h",
@@ -297,12 +307,12 @@
   {
    "uid": "stub.c",
    "path": "modules/stub.c.jsonl",
-   "entities": 20
+   "entities": 30
   }
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 335
+  "total": 363
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

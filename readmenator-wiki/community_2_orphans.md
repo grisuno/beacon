@@ -1,16 +1,17 @@
 # orphans
 
-*Community 2 | 11 files | cohesion 0.00*
+*Community 2 | 12 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 11 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `C2_URL`, `Copyright`, `CryptStringToBinaryA`, `GetNtdllBase`, `InMemoryOrderLinks`, `Length`, `MAX_PAYLOAD_SIZE`, `Reserved1`. Core file: `stub.c` (19 symbols). Documented purpose: This file is part of Black Basalt Beacon.  Black Basalt Beacon is free software: you can redistribute it and/or modify it under the terms of the GNU General Pub.
+This community groups 12 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `AA_JITTER_SLEEP`, `AA_SKIP_BIOS`, `AA_SKIP_DEBUGGER`, `AA_SKIP_RAM`, `AA_SKIP_UPTIME`, `BeaconPrintf`, `C2_HOST_A`, `C2_PATH`. Core file: `bof/desktop_vnc/desktop_vnc.c` (67 symbols). Documented purpose: This file is part of Black Basalt Beacon.  Black Basalt Beacon is free software: you can redistribute it and/or modify it under the terms of the GNU General Pub.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | `app.py` | py | utility | 0 | yes |
+| `bof/desktop_vnc/desktop_vnc.c` | c | utility | 67 | no |
 | `bof/test/make_table.c` | c | testing | 2 | no |
 | `gen_beacon.sh` | sh | utility | 3 | yes |
 | `gen_dll.sh` | sh | utility | 0 | yes |
@@ -20,40 +21,40 @@ This community groups 11 file(s) rooted at `root` with dominant language sh (coh
 | `gen_module.sh` | sh | utility | 2 | yes |
 | `generate_hashs.py` | py | utility | 4 | yes |
 | `install.sh` | sh | utility | 0 | no |
-| `stub.c` | c | testing | 19 | yes |
+| `stub.c` | c | testing | 31 | yes |
 
 ## Key Symbols
 
-- `Copyright` (function, `bof/test/make_table.c:17`) `Copyright (c) LazyOwn RedTeam 2025. All rights reserved. */  #include <stdint.h>`
-- `main` (function, `bof/test/make_table.c:34`) `void main()`
-- `show_help` (function, `gen_beacon.sh:46`) - === FUNCIONES ===
-- `xor_string` (function, `gen_beacon.sh:194`) - === XOR STRING TO BYTES ===
-- `crc32` (function, `gen_beacon.sh:5977`)
-- `usage` (function, `gen_dll_rev.sh:12`) - === USAGE ===
-- `usage` (function, `gen_dll_ss.sh:10`) - === USAGE ===
-- `usage` (function, `gen_key.sh:10`) - === USAGE ===
-- `show_help` (function, `gen_module.sh:18`) - === FUNCTIONS ===
-- `xor_obfuscate` (function, `gen_module.sh:35`) - Function to obfuscate binary with XOR and convert to \x..
-- `djb2` (function, `generate_hashs.py:23`) `def djb2(s)`
-- `generate_coff_loader` (function, `generate_hashs.py:223`) `def generate_coff_loader()`
-- `generate_bof_test` (function, `generate_hashs.py:491`) `def generate_bof_test()`
-- `main` (function, `generate_hashs.py:553`) `def main()`
-- `C2_URL` (macro, `stub.c:11`) `#define C2_URL`
-- `XOR_KEY` (macro, `stub.c:12`) `#define XOR_KEY`
-- `MAX_PAYLOAD_SIZE` (macro, `stub.c:13`) `#define MAX_PAYLOAD_SIZE`
-- `_UNICODE_STRING` (struct, `stub.c:16`) - === STRUCTURES AND HELLGATE (for analysis evasion only) ===
-- `Length` (type_alias, `stub.c:16`) `typedef struct _UNICODE_STRING { USHORT Length;` - === STRUCTURES AND HELLGATE (for analysis evasion only) ===
-- `InMemoryOrderLinks` (type_alias, `stub.c:21`) `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;`
-- `_LDR_DATA_TABLE_ENTRY` (struct, `stub.c:22`)
-- `Length` (type_alias, `stub.c:31`) `typedef struct _PEB_LDR_DATA { DWORD Length;`
-- `_PEB_LDR_DATA` (struct, `stub.c:32`)
-- `Reserved1` (type_alias, `stub.c:40`) `typedef struct _PEB { BYTE Reserved1[2];`
-- `_PEB` (struct, `stub.c:41`)
-- `selfDestruct` (function, `stub.c:51`) `void selfDestruct()`
-- `GetNtdllBase` (function, `stub.c:107`) `HMODULE GetNtdllBase()`
-- `anti_analysis` (function, `stub.c:142`) `BOOL anti_analysis()` - === ANTI-ANALYSIS ===
-- `xor_data` (function, `stub.c:168`) `void xor_data(unsigned char* data, size_t len)` - === XOR + BASE64 ===
-- `base64_decode` (function, `stub.c:174`) `BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_l`
+- `desktop` (function, `bof/desktop_vnc/desktop_vnc.c:13`) `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mou`
+- `WIN32_LEAN_AND_MEAN` (macro, `bof/desktop_vnc/desktop_vnc.c:29`) `#define WIN32_LEAN_AND_MEAN`
+- `CALLBACK_OUTPUT` (macro, `bof/desktop_vnc/desktop_vnc.c:33`) `#define CALLBACK_OUTPUT`
+- `CALLBACK_ERROR` (macro, `bof/desktop_vnc/desktop_vnc.c:34`) `#define CALLBACK_ERROR`
+- `DVNC_MAX_B64` (macro, `bof/desktop_vnc/desktop_vnc.c:36`) `#define DVNC_MAX_B64`
+- `DVNC_CHUNK` (macro, `bof/desktop_vnc/desktop_vnc.c:37`) `#define DVNC_CHUNK`
+- `DVNC_EVENT_NAME` (macro, `bof/desktop_vnc/desktop_vnc.c:38`) `#define DVNC_EVENT_NAME`
+- `DVNC_DEFAULT_PORT` (macro, `bof/desktop_vnc/desktop_vnc.c:39`) `#define DVNC_DEFAULT_PORT`
+- `DVNC_DEFAULT_SCALE` (macro, `bof/desktop_vnc/desktop_vnc.c:40`) `#define DVNC_DEFAULT_SCALE`
+- `DVNC_POLL_MS` (macro, `bof/desktop_vnc/desktop_vnc.c:41`) `#define DVNC_POLL_MS`
+- `FIONBIO_IOCTL` (macro, `bof/desktop_vnc/desktop_vnc.c:42`) `#define FIONBIO_IOCTL`
+- `BeaconPrintf` (function, `bof/desktop_vnc/desktop_vnc.c:45`) `extern void BeaconPrintf(int type, const char *fmt, ...);`
+- `__imp_WSAStartup` (variable, `bof/desktop_vnc/desktop_vnc.c:47`) `extern void *__imp_WSAStartup;`
+- `__imp_WSASocketA` (variable, `bof/desktop_vnc/desktop_vnc.c:48`) `extern void *__imp_WSASocketA;`
+- `__imp_bind` (variable, `bof/desktop_vnc/desktop_vnc.c:49`) `extern void *__imp_bind;`
+- `__imp_listen` (variable, `bof/desktop_vnc/desktop_vnc.c:50`) `extern void *__imp_listen;`
+- `__imp_accept` (variable, `bof/desktop_vnc/desktop_vnc.c:51`) `extern void *__imp_accept;`
+- `__imp_send` (variable, `bof/desktop_vnc/desktop_vnc.c:52`) `extern void *__imp_send;`
+- `__imp_recv` (variable, `bof/desktop_vnc/desktop_vnc.c:53`) `extern void *__imp_recv;`
+- `__imp_closesocket` (variable, `bof/desktop_vnc/desktop_vnc.c:54`) `extern void *__imp_closesocket;`
+- `__imp_htons` (variable, `bof/desktop_vnc/desktop_vnc.c:55`) `extern void *__imp_htons;`
+- `__imp_htonl` (variable, `bof/desktop_vnc/desktop_vnc.c:56`) `extern void *__imp_htonl;`
+- `__imp_select` (variable, `bof/desktop_vnc/desktop_vnc.c:57`) `extern void *__imp_select;`
+- `__imp_ioctlsocket` (variable, `bof/desktop_vnc/desktop_vnc.c:58`) `extern void *__imp_ioctlsocket;`
+- `__imp_LoadLibraryA` (variable, `bof/desktop_vnc/desktop_vnc.c:59`) `extern void *__imp_LoadLibraryA;`
+- `__imp_GetModuleHandleA` (variable, `bof/desktop_vnc/desktop_vnc.c:60`) `extern void *__imp_GetModuleHandleA;`
+- `__imp_GetProcAddress` (variable, `bof/desktop_vnc/desktop_vnc.c:61`) `extern void *__imp_GetProcAddress;`
+- `__imp_VirtualAlloc` (variable, `bof/desktop_vnc/desktop_vnc.c:62`) `extern void *__imp_VirtualAlloc;`
+- `__imp_VirtualFree` (variable, `bof/desktop_vnc/desktop_vnc.c:63`) `extern void *__imp_VirtualFree;`
+- `__imp_CreateThread` (variable, `bof/desktop_vnc/desktop_vnc.c:64`) `extern void *__imp_CreateThread;`
 
 ## Internal vs External Edges
 
@@ -66,22 +67,25 @@ This community groups 11 file(s) rooted at `root` with dominant language sh (coh
 
 ## Risks
 
-- [dataflow DEAD_STORE] `gen_beacon.sh:4116` `xor_string` `maliciousCmd`: `maliciousCmd` assigned at line 4116 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:1859` `xor_string` `sc`: Result of allocator stored in `sc` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:4167` `xor_string` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2284` `xor_string` `reply`: Result of allocator stored in `reply` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2342` `xor_string` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2522` `xor_string` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:847` `serve_client` `do_ioctl`: `do_ioctl` assigned at line 847 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:200` `show_help` `aa`: Result of allocator stored in `aa` is never checked against NULL.
+- [dataflow DEAD_STORE] `gen_beacon.sh:4314` `xor_string` `maliciousCmd`: `maliciousCmd` assigned at line 4314 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2057` `xor_string` `sc`: Result of allocator stored in `sc` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:4365` `xor_string` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2482` `xor_string` `reply`: Result of allocator stored in `reply` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2540` `xor_string` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2720` `xor_string` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. `bof/test/make_table.c`)? What purpose do they serve?
+- Why do 3 file(s) lack file-level docs (e.g. `bof/desktop_vnc/desktop_vnc.c`)? What purpose do they serve?
 - What would break if the most connected file in orphans changed?
 - Should orphans be split, given cohesion 0.00?
 
 ## Sources
 
 - `app.py`
+- `bof/desktop_vnc/desktop_vnc.c`
 - `bof/test/make_table.c`
 - `gen_beacon.sh`
 - `gen_dll.sh`

@@ -33,8 +33,11 @@ flowchart LR
     n_COFFLoader3_c__handle_relocation(["handle_relocation"])
     n_COFFLoader3_c__IMAGE_REL_AMD64_ABSOLUTE(["IMAGE_REL_AMD64_ABSOLUTE"])
     n_COFFLoader3_c__RunCOFF(["RunCOFF"])
+    n_bof_desktop_vnc_desktop_vnc_c__BeaconPrintf["desktop_vnc.BeaconPrintf"]
     n_COFFLoader3_c__handle_relocation --> n_COFFLoader3_c__IMAGE_REL_AMD64_ABSOLUTE
     n_COFFLoader3_c__RunCOFF --> n_COFFLoader3_c__handle_relocation
+    n_COFFLoader3_c__handle_relocation -.-> n_bof_desktop_vnc_desktop_vnc_c__BeaconPrintf
+    n_COFFLoader3_c__RunCOFF -.-> n_bof_desktop_vnc_desktop_vnc_c__BeaconPrintf
 ```
 
 ## Structs
@@ -134,7 +137,7 @@ BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, void
 
 **Returns:** `BOOL`
 
-*Calls:* [`IMAGE_REL_AMD64_ABSOLUTE`](#image_rel_amd64_absolute)
+*Calls:* [`IMAGE_REL_AMD64_ABSOLUTE`](#image_rel_amd64_absolute), [`BeaconPrintf`](bof.desktop_vnc.desktop_vnc.c.md#beaconprintf)
 
 *Called by:* [`RunCOFF`](#runcoff)
 
@@ -182,7 +185,7 @@ int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesiz
 
 **Returns:** `int`
 
-*Calls:* [`handle_relocation`](#handle_relocation)
+*Calls:* [`handle_relocation`](#handle_relocation), [`BeaconPrintf`](bof.desktop_vnc.desktop_vnc.c.md#beaconprintf)
 
 ---
 

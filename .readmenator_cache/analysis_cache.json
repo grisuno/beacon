@@ -15,7 +15,7 @@
       ],
       [
         "beacon.c",
-        25.900000000000002
+        26.5
       ],
       [
         "cJSON.c",
@@ -34,12 +34,12 @@
         7.7
       ],
       [
-        "aes.c",
-        6.3
+        "bof/desktop_vnc/desktop_vnc.c",
+        6.7
       ],
       [
-        "aes.h",
-        6.1
+        "aes.c",
+        6.3
       ]
     ],
     "communities": [
@@ -47,30 +47,30 @@
         "id": 0,
         "label": "bof/test",
         "file_ids": [
-          "bof/test/Test.c",
-          "bof/calc/beacon.h",
-          "bof/test/getenv.c",
-          "bof/test/amsibypass.c",
-          "bof/test/disablelog.c",
           "bof/test/winver.c",
-          "bof/test/shellcode.c",
-          "COFFLoader3.c",
-          "bof/whoami/whoami.c",
+          "bof/test/upload.c",
+          "bof/test/getenv.c",
           "bof/test/beacon.h",
-          "bof/etw/etw.c",
-          "bof/etw/beacon.h",
-          "bof/test/cmdwhoami.c",
-          "bof/test/persistsvc.c",
-          "bof/calc/calc.c",
           "beacon.h",
+          "bof/test/amsibypass.c",
           "bof/test/loadvnc.c",
+          "bof/test/uacbypass.c",
+          "bof/test/disablelog.c",
           "bof/test/sock5.c",
           "bof/test/vncrelay.c",
-          "bof/test/uacbypass.c",
-          "bof/test/persist.c",
+          "bof/test/persistsvc.c",
           "bof/whoami/beacon.h",
+          "bof/calc/beacon.h",
+          "bof/etw/etw.c",
+          "bof/calc/calc.c",
+          "COFFLoader3.c",
+          "bof/test/Test.c",
+          "bof/etw/beacon.h",
+          "bof/whoami/whoami.c",
+          "bof/test/shellcode.c",
+          "bof/test/cmdwhoami.c",
           "bof/test/scan_shellcode.c",
-          "bof/test/upload.c"
+          "bof/test/persist.c"
         ],
         "cohesion": 0.9736842105263158,
         "size": 24
@@ -79,12 +79,12 @@
         "id": 1,
         "label": "root",
         "file_ids": [
-          "beacon.c",
-          "aes.h",
-          "aes.c",
           "cJSON.c",
+          "cJSON.h",
+          "beacon.c",
           "COFFLoader.h",
-          "cJSON.h"
+          "aes.h",
+          "aes.c"
         ],
         "cohesion": 0.8333333333333334,
         "size": 6
@@ -140,6 +140,7 @@
     "beacon.h": "utility",
     "bof/calc/beacon.h": "utility",
     "bof/calc/calc.c": "utility",
+    "bof/desktop_vnc/desktop_vnc.c": "utility",
     "bof/etw/beacon.h": "utility",
     "bof/etw/etw.c": "utility",
     "bof/test/Test.c": "testing",

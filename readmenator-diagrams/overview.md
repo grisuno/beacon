@@ -9,7 +9,7 @@ graph LR
 
 ## Details
 
-Static architecture map of 41 files (c, h, py, sh) in 2 components: bof/test, root. Structure is extracted statically without LLM calls; component prose may be enriched locally.
+Static architecture map of 42 files (c, h, py, sh) in 2 components: bof/test, root. Structure is extracted statically without LLM calls; component prose may be enriched locally.
 
 ### bof/test (1)
 

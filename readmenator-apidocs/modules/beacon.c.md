@@ -1,13 +1,13 @@
 # `beacon.c`
 
-> Source: [beacon.c:1](../../beacon.c#L1) | language `c` | coverage 27.7% | [API index](../index.md)
+> Source: [beacon.c:1](../../beacon.c#L1) | language `c` | coverage 28.1% | [API index](../index.md)
 
 ## Contents
 
 - **Structs:** [`_UNICODE_STRING`](#_unicode_string), [`_OBJECT_ATTRIBUTES`](#_object_attributes), [`_IO_STATUS_BLOCK`](#_io_status_block), [`_PROCESS_BASIC_INFORMATION`](#_process_basic_information), [`ProxySession`](#proxysession), [`ProxyThreadData`](#proxythreaddata), [`ReverseArgs`](#reverseargs), [`PortScannerArgs`](#portscannerargs), [`LazyDataType`](#lazydatatype), [`ProxyListener`](#proxylistener), [`_LDR_DATA_TABLE_ENTRY`](#_ldr_data_table_entry), [`_PEB_LDR_DATA`](#_peb_ldr_data), [`_PEB`](#_peb), [`PacketEncryptionContext`](#packetencryptioncontext), [`PortResult`](#portresult)
 - **Type Aliases:** [`NTSTATUS`](#ntstatus), [`NTSTATUS`](#ntstatus), [`Length`](#length), [`Length`](#length), [`Status`](#status), [`ExitStatus`](#exitstatus), [`InMemoryOrderLinks`](#inmemoryorderlinks), [`Length`](#length), [`Reserved1`](#reserved1), [`NTSTATUS`](#ntstatus), [`NTSTATUS`](#ntstatus)
 - **Functions:** [`UTF8ToWide`](#utf8towide), [`RVAtoRawOffset`](#rvatorawoffset), [`GetSyscallStub`](#getsyscallstub), [`InitializeUnhookedSyscalls`](#initializeunhookedsyscalls), [`CreateFileA_Unhooked`](#createfilea_unhooked), [`WriteProcessMemory_Unhooked`](#writeprocessmemory_unhooked), [`get_shell_cmd`](#get_shell_cmd), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`__declspec`](#__declspec), [`MapDllNameToModule`](#mapdllnametomodule), [`GetSyscallNumber`](#getsyscallnumber), [`HellsGate`](#hellsgate), [`__attribute__`](#__attribute__), [`GetProcessIdByName`](#getprocessidbyname), [`ExecuteTLSCallbacks`](#executetlscallbacks), [`MapModuleToMemory`](#mapmoduletomemory), [`ExecuteModule`](#executemodule), [`LoadModuleFromURL`](#loadmodulefromurl), [`xor_string`](#xor_string), [`anti_analysis`](#anti_analysis), [`load_lazyconf`](#load_lazyconf), [`GetNtdllBase`](#getntdllbase), [`isVMByMAC`](#isvmbymac), [`extract_shellcode`](#extract_shellcode), [`hex_char_to_byte`](#hex_char_to_byte), [`hex_to_bytes`](#hex_to_bytes), [`executeLoader`](#executeloader), [`ReverseShell`](#reverseshell), [`ReadFromProcess`](#readfromprocess), [`GetJitteredSleep`](#getjitteredsleep), [`GetUsefulSoftware`](#getusefulsoftware), [`base64_encode`](#base64_encode), [`base64_decode`](#base64_decode), [`discoverLocalHosts`](#discoverlocalhosts), [`initProxy`](#initproxy), [`relay_thread`](#relay_thread), [`proxy_thread`](#proxy_thread), [`proxy_accept_thread`](#proxy_accept_thread), [`startProxy`](#startproxy), [`stopProxy`](#stopproxy), [`cleanupProxy`](#cleanupproxy), [`compressDirectory`](#compressdirectory), [`getNetworkConfig`](#getnetworkconfig), [`UploadFileToC2`](#uploadfiletoc2), [`handleUpload`](#handleupload), [`FileExistsA`](#fileexistsa), [`selfDestruct`](#selfdestruct), [`stristr`](#stristr), [`isSensitiveFile`](#issensitivefile), [`searchCredentials`](#searchcredentials), [`obfuscateFileTimestamp`](#obfuscatefiletimestamp), [`obfuscateFileTimestamps`](#obfuscatefiletimestamps), [`simulateLegitimateTraffic`](#simulatelegitimatetraffic), [`restartClient`](#restartclient), [`checkDebuggers`](#checkdebuggers), [`MapPEToMemory`](#mappetomemory), [`downloadAndExecute`](#downloadandexecute), [`DecryptPacket`](#decryptpacket), [`GetIPs`](#getips), [`GetHostname`](#gethostname), [`GetUsername`](#getusername), [`patchAMSI`](#patchamsi), [`get_nt_headers`](#get_nt_headers), [`is_64bit`](#is_64bit), [`get_image_size`](#get_image_size), [`get_entry_point_rva`](#get_entry_point_rva), [`pe_buffer_to_virtual_image`](#pe_buffer_to_virtual_image), [`create_suspended_process`](#create_suspended_process), [`get_remote_image_base`](#get_remote_image_base), [`update_remote_entry_point`](#update_remote_entry_point), [`overWrite`](#overwrite), [`cleanSystemLogs`](#cleansystemlogs), [`ensurePersistence`](#ensurepersistence), [`isSandboxEnvironment`](#issandboxenvironment), [`tryPrivilegeEscalation`](#tryprivilegeescalation), [`executeUACBypass`](#executeuacbypass), [`scanPort`](#scanport), [`PortScanner`](#portscanner), [`PortScannerWrapper`](#portscannerwrapper), [`EarlyBirdInject`](#earlybirdinject), [`init_aes_context`](#init_aes_context), [`retry_http_request`](#retry_http_request), [`exec_cmd`](#exec_cmd), [`GetC2Command`](#getc2command), [`DownloadToBuffer`](#downloadtobuffer), [`DownloadFromURL`](#downloadfromurl), [`encrypt_data`](#encrypt_data), [`isValidUUID`](#isvaliduuid), [`deleteFilesDelay`](#deletefilesdelay), [`executeCommand`](#executecommand), [`handleAtomic`](#handleatomic), [`handleDownload`](#handledownload), [`SerializeBeaconString`](#serializebeaconstring), [`BeaconDataSerializeString`](#beacondataserializestring), [`go`](#go), [`hooked`](#hooked), [`handleAdversary`](#handleadversary), [`main`](#main)
-- **Macros:** [`PSAPI_VERSION`](#psapi_version), [`WIN32_LEAN_AND_MEAN`](#win32_lean_and_mean), [`NT_SUCCESS`](#nt_success), [`OBJ_CASE_INSENSITIVE`](#obj_case_insensitive), [`FILE_SYNCHRONOUS_IO_NONALERT`](#file_synchronous_io_nonalert), [`FILE_NON_DIRECTORY_FILE`](#file_non_directory_file), [`FILE_DIRECTORY_FILE`](#file_directory_file), [`XOR_KEY`](#xor_key), [`DEBUG`](#debug), [`TIMEOUT`](#timeout), [`MAX_RESPONSE_SIZE`](#max_response_size), [`C2_URL`](#c2_url), [`MALEABLE`](#maleable), [`CLIENT_ID`](#client_id), [`SLEEP_BASE`](#sleep_base), [`MIN_JITTER`](#min_jitter), [`MAX_JITTER`](#max_jitter), [`MAX_RETRIES`](#max_retries), [`C2_HOST`](#c2_host), [`LC2_HOST`](#lc2_host), [`C2_USER`](#c2_user), [`C2_PASS`](#c2_pass), [`C2_PORT`](#c2_port), [`CONFIG_PATH`](#config_path), [`C2_PATH`](#c2_path), [`LC2_PATH`](#lc2_path), [`min`](#min), [`SECURITY_FLAG_IGNORE_REVOCATION`](#security_flag_ignore_revocation), [`INVALID_SOCKET`](#invalid_socket), [`USER_AGENT`](#user_agent), [`USER_AGENT_A`](#user_agent_a), [`IMAGE_DOS_SIGNATURE`](#image_dos_signature), [`IMAGE_NT_SIGNATURE`](#image_nt_signature), [`IMAGE_NT_OPTIONAL_HDR32_MAGIC`](#image_nt_optional_hdr32_magic), [`IMAGE_NT_OPTIONAL_HDR64_MAGIC`](#image_nt_optional_hdr64_magic), [`SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`](#security_flag_ignore_cert_wrong_usage), [`SECURITY_FLAG_IGNORE_INVALID_POLICY`](#security_flag_ignore_invalid_policy), [`_SECURITY_PACKAGE_DEFINITION_`](#_security_package_definition_), [`_PROCESS_BASIC_INFORMATION_`](#_process_basic_information_), [`ProcessBasicInformation`](#processbasicinformation), [`CHECK_ERROR`](#check_error), [`SYSCALL_STUB_SIZE`](#syscall_stub_size), [`NUM_USER_AGENTS`](#num_user_agents), [`NUM_URLS`](#num_urls), [`NUM_UAS`](#num_uas), [`NT_SUCCESS`](#nt_success)
+- **Macros:** [`PSAPI_VERSION`](#psapi_version), [`WIN32_LEAN_AND_MEAN`](#win32_lean_and_mean), [`BOF_CAPTURE_MAX`](#bof_capture_max), [`NT_SUCCESS`](#nt_success), [`OBJ_CASE_INSENSITIVE`](#obj_case_insensitive), [`FILE_SYNCHRONOUS_IO_NONALERT`](#file_synchronous_io_nonalert), [`FILE_NON_DIRECTORY_FILE`](#file_non_directory_file), [`FILE_DIRECTORY_FILE`](#file_directory_file), [`XOR_KEY`](#xor_key), [`DEBUG`](#debug), [`TIMEOUT`](#timeout), [`MAX_RESPONSE_SIZE`](#max_response_size), [`C2_URL`](#c2_url), [`MALEABLE`](#maleable), [`CLIENT_ID`](#client_id), [`SLEEP_BASE`](#sleep_base), [`MIN_JITTER`](#min_jitter), [`MAX_JITTER`](#max_jitter), [`MAX_RETRIES`](#max_retries), [`C2_HOST`](#c2_host), [`LC2_HOST`](#lc2_host), [`C2_USER`](#c2_user), [`C2_PASS`](#c2_pass), [`C2_PORT`](#c2_port), [`CONFIG_PATH`](#config_path), [`C2_PATH`](#c2_path), [`LC2_PATH`](#lc2_path), [`min`](#min), [`SECURITY_FLAG_IGNORE_REVOCATION`](#security_flag_ignore_revocation), [`INVALID_SOCKET`](#invalid_socket), [`USER_AGENT`](#user_agent), [`USER_AGENT_A`](#user_agent_a), [`IMAGE_DOS_SIGNATURE`](#image_dos_signature), [`IMAGE_NT_SIGNATURE`](#image_nt_signature), [`IMAGE_NT_OPTIONAL_HDR32_MAGIC`](#image_nt_optional_hdr32_magic), [`IMAGE_NT_OPTIONAL_HDR64_MAGIC`](#image_nt_optional_hdr64_magic), [`SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`](#security_flag_ignore_cert_wrong_usage), [`SECURITY_FLAG_IGNORE_INVALID_POLICY`](#security_flag_ignore_invalid_policy), [`_SECURITY_PACKAGE_DEFINITION_`](#_security_package_definition_), [`_PROCESS_BASIC_INFORMATION_`](#_process_basic_information_), [`ProcessBasicInformation`](#processbasicinformation), [`CHECK_ERROR`](#check_error), [`SYSCALL_STUB_SIZE`](#syscall_stub_size), [`NUM_USER_AGENTS`](#num_user_agents), [`NUM_URLS`](#num_urls), [`NUM_UAS`](#num_uas), [`NT_SUCCESS`](#nt_success)
 
 ## Type Diagram
 
@@ -77,14 +77,14 @@ flowchart LR
     n_beacon_c__NT_SUCCESS(["NT_SUCCESS"])
     n_beacon_c__UTF8ToWide(["UTF8ToWide"])
     n_beacon_c__WriteProcessMemory_Unhooked(["WriteProcessMemory_Unhooked"])
-    n_beacon_c____declspec_841(["__declspec"])
+    n_beacon_c____declspec_955(["__declspec"])
     n_beacon_c____declspec(["__declspec"])
-    n_beacon_c____declspec_849(["__declspec"])
-    n_beacon_c____declspec_854(["__declspec"])
-    n_beacon_c____declspec_859(["__declspec"])
-    n_beacon_c____declspec_864(["__declspec"])
-    n_beacon_c____declspec_874(["__declspec"])
-    n_beacon_c____declspec_922(["__declspec"])
+    n_beacon_c____declspec_963(["__declspec"])
+    n_beacon_c____declspec_968(["__declspec"])
+    n_beacon_c____declspec_973(["__declspec"])
+    n_beacon_c____declspec_978(["__declspec"])
+    n_beacon_c____declspec_988(["__declspec"])
+    n_beacon_c____declspec_1040(["__declspec"])
     n_beacon_c__retry_http_request(["retry_http_request"])
     n_beacon_c__MapModuleToMemory(["MapModuleToMemory"])
     n_beacon_c__MapDllNameToModule(["MapDllNameToModule"])
@@ -93,35 +93,35 @@ flowchart LR
     n_beacon_c__LoadModuleFromURL(["LoadModuleFromURL"])
     n_beacon_c__DownloadToBuffer(["DownloadToBuffer"])
     n_beacon_c__load_lazyconf(["load_lazyconf"])
+    n_beacon_c__base64_encode(["base64_encode"])
     n_beacon_c__hex_to_bytes(["hex_to_bytes"])
     n_beacon_c__hex_char_to_byte(["hex_char_to_byte"])
     n_beacon_c__executeLoader(["executeLoader"])
     n_beacon_c__EarlyBirdInject(["EarlyBirdInject"])
-    n_beacon_c__extract_shellcode(["extract_shellcode"])
     n_beacon_c__GetSyscallStub --> n_beacon_c__RVAtoRawOffset
     n_beacon_c__InitializeUnhookedSyscalls --> n_beacon_c__GetSyscallStub
     n_beacon_c__InitializeUnhookedSyscalls --> n_beacon_c__RVAtoRawOffset
     n_beacon_c__CreateFileA_Unhooked --> n_beacon_c__NT_SUCCESS
     n_beacon_c__CreateFileA_Unhooked --> n_beacon_c__UTF8ToWide
     n_beacon_c__WriteProcessMemory_Unhooked --> n_beacon_c__NT_SUCCESS
-    n_beacon_c____declspec_841 --> n_beacon_c____declspec
-    n_beacon_c____declspec_849 --> n_beacon_c____declspec
-    n_beacon_c____declspec_854 --> n_beacon_c____declspec
-    n_beacon_c____declspec_859 --> n_beacon_c____declspec
-    n_beacon_c____declspec_864 --> n_beacon_c____declspec
-    n_beacon_c____declspec_874 --> n_beacon_c____declspec
-    n_beacon_c____declspec_922 --> n_beacon_c____declspec
-    n_beacon_c____declspec_922 --> n_beacon_c__retry_http_request
+    n_beacon_c____declspec_955 --> n_beacon_c____declspec
+    n_beacon_c____declspec_963 --> n_beacon_c____declspec
+    n_beacon_c____declspec_968 --> n_beacon_c____declspec
+    n_beacon_c____declspec_973 --> n_beacon_c____declspec
+    n_beacon_c____declspec_978 --> n_beacon_c____declspec
+    n_beacon_c____declspec_988 --> n_beacon_c____declspec
+    n_beacon_c____declspec_1040 --> n_beacon_c____declspec
+    n_beacon_c____declspec_1040 --> n_beacon_c__retry_http_request
     n_beacon_c__MapModuleToMemory --> n_beacon_c__MapDllNameToModule
     n_beacon_c__ExecuteModule --> n_beacon_c__ExecuteTLSCallbacks
     n_beacon_c__LoadModuleFromURL --> n_beacon_c__DownloadToBuffer
     n_beacon_c__LoadModuleFromURL --> n_beacon_c__ExecuteModule
     n_beacon_c__LoadModuleFromURL --> n_beacon_c__MapModuleToMemory
     n_beacon_c__load_lazyconf --> n_beacon_c__UTF8ToWide
+    n_beacon_c__load_lazyconf --> n_beacon_c__base64_encode
     n_beacon_c__hex_to_bytes --> n_beacon_c__hex_char_to_byte
     n_beacon_c__executeLoader --> n_beacon_c__DownloadToBuffer
     n_beacon_c__executeLoader --> n_beacon_c__EarlyBirdInject
-    n_beacon_c__executeLoader --> n_beacon_c__extract_shellcode
 ```
 
 ## Structs
@@ -130,7 +130,7 @@ flowchart LR
 
 ### `_UNICODE_STRING`
 
-`struct` | [beacon.c:54](../../beacon.c#L54)
+`struct` | [beacon.c:168](../../beacon.c#L168)
 
 ```c
 typedef struct _UNICODE_STRING
@@ -142,7 +142,7 @@ typedef struct _UNICODE_STRING
 
 ### `_OBJECT_ATTRIBUTES`
 
-`struct` | [beacon.c:60](../../beacon.c#L60)
+`struct` | [beacon.c:174](../../beacon.c#L174)
 
 ```c
 typedef struct _OBJECT_ATTRIBUTES
@@ -154,7 +154,7 @@ typedef struct _OBJECT_ATTRIBUTES
 
 ### `_IO_STATUS_BLOCK`
 
-`struct` | [beacon.c:69](../../beacon.c#L69)
+`struct` | [beacon.c:183](../../beacon.c#L183)
 
 ```c
 typedef struct _IO_STATUS_BLOCK
@@ -166,7 +166,7 @@ typedef struct _IO_STATUS_BLOCK
 
 ### `_PROCESS_BASIC_INFORMATION`
 
-`struct` | [beacon.c:183](../../beacon.c#L183)
+`struct` | [beacon.c:297](../../beacon.c#L297)
 
 ```c
 typedef struct _PROCESS_BASIC_INFORMATION
@@ -178,7 +178,7 @@ typedef struct _PROCESS_BASIC_INFORMATION
 
 ### `ProxySession`
 
-`struct` | [beacon.c:193](../../beacon.c#L193)
+`struct` | [beacon.c:307](../../beacon.c#L307)
 
 ```c
 typedef struct
@@ -190,7 +190,7 @@ typedef struct
 
 ### `ProxyThreadData`
 
-`struct` | [beacon.c:201](../../beacon.c#L201)
+`struct` | [beacon.c:315](../../beacon.c#L315)
 
 ```c
 typedef struct
@@ -202,7 +202,7 @@ typedef struct
 
 ### `ReverseArgs`
 
-`struct` | [beacon.c:210](../../beacon.c#L210)
+`struct` | [beacon.c:324](../../beacon.c#L324)
 
 ```c
 typedef struct
@@ -214,7 +214,7 @@ typedef struct
 
 ### `PortScannerArgs`
 
-`struct` | [beacon.c:215](../../beacon.c#L215)
+`struct` | [beacon.c:329](../../beacon.c#L329)
 
 ```c
 typedef struct
@@ -226,7 +226,7 @@ typedef struct
 
 ### `LazyDataType`
 
-`struct` | [beacon.c:222](../../beacon.c#L222)
+`struct` | [beacon.c:336](../../beacon.c#L336)
 
 ```c
 typedef struct
@@ -238,7 +238,7 @@ typedef struct
 
 ### `ProxyListener`
 
-`struct` | [beacon.c:230](../../beacon.c#L230)
+`struct` | [beacon.c:344](../../beacon.c#L344)
 
 ```c
 typedef struct
@@ -250,7 +250,7 @@ typedef struct
 
 ### `_LDR_DATA_TABLE_ENTRY`
 
-`struct` | [beacon.c:676](../../beacon.c#L676)
+`struct` | [beacon.c:790](../../beacon.c#L790)
 
 ```c
 typedef struct _LDR_DATA_TABLE_ENTRY
@@ -262,7 +262,7 @@ typedef struct _LDR_DATA_TABLE_ENTRY
 
 ### `_PEB_LDR_DATA`
 
-`struct` | [beacon.c:686](../../beacon.c#L686)
+`struct` | [beacon.c:800](../../beacon.c#L800)
 
 ```c
 typedef struct _PEB_LDR_DATA
@@ -274,7 +274,7 @@ typedef struct _PEB_LDR_DATA
 
 ### `_PEB`
 
-`struct` | [beacon.c:695](../../beacon.c#L695)
+`struct` | [beacon.c:809](../../beacon.c#L809)
 
 ```c
 typedef struct _PEB
@@ -286,7 +286,7 @@ typedef struct _PEB
 
 ### `PacketEncryptionContext`
 
-`struct` | [beacon.c:737](../../beacon.c#L737)
+`struct` | [beacon.c:851](../../beacon.c#L851)
 
 ```c
 typedef struct
@@ -298,7 +298,7 @@ typedef struct
 
 ### `PortResult`
 
-`struct` | [beacon.c:751](../../beacon.c#L751)
+`struct` | [beacon.c:865](../../beacon.c#L865)
 
 ```c
 typedef struct
@@ -312,7 +312,7 @@ typedef struct
 
 ### `NTSTATUS`
 
-`type_alias` | [beacon.c:36](../../beacon.c#L36)
+`type_alias` | [beacon.c:150](../../beacon.c#L150)
 
 ```c
 typedef LONG NTSTATUS;
@@ -326,7 +326,7 @@ typedef LONG NTSTATUS;
 
 ### `NTSTATUS`
 
-`type_alias` | [beacon.c:42](../../beacon.c#L42)
+`type_alias` | [beacon.c:156](../../beacon.c#L156)
 
 ```c
 typedef LONG NTSTATUS;
@@ -340,7 +340,7 @@ ifndef _NTSTATUS_DEFINED define _NTSTATUS_DEFINED
 
 ### `Length`
 
-`type_alias` | [beacon.c:53](../../beacon.c#L53)
+`type_alias` | [beacon.c:167](../../beacon.c#L167)
 
 ```c
 typedef struct _UNICODE_STRING { USHORT Length;
@@ -352,7 +352,7 @@ typedef struct _UNICODE_STRING { USHORT Length;
 
 ### `Length`
 
-`type_alias` | [beacon.c:59](../../beacon.c#L59)
+`type_alias` | [beacon.c:173](../../beacon.c#L173)
 
 ```c
 typedef struct _OBJECT_ATTRIBUTES { ULONG Length;
@@ -364,7 +364,7 @@ typedef struct _OBJECT_ATTRIBUTES { ULONG Length;
 
 ### `Status`
 
-`type_alias` | [beacon.c:68](../../beacon.c#L68)
+`type_alias` | [beacon.c:182](../../beacon.c#L182)
 
 ```c
 typedef struct _IO_STATUS_BLOCK { union { NTSTATUS Status;
@@ -376,7 +376,7 @@ typedef struct _IO_STATUS_BLOCK { union { NTSTATUS Status;
 
 ### `ExitStatus`
 
-`type_alias` | [beacon.c:181](../../beacon.c#L181)
+`type_alias` | [beacon.c:295](../../beacon.c#L295)
 
 ```c
 typedef struct _PROCESS_BASIC_INFORMATION { LONG ExitStatus;
@@ -390,13 +390,13 @@ define CHECK_ERROR(cond, msg)     do {         if (!(cond)) {             printf
 
 ### `InMemoryOrderLinks`
 
-`type_alias` | [beacon.c:674](../../beacon.c#L674)
+`type_alias` | [beacon.c:788](../../beacon.c#L788)
 
 ```c
 typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;
 ```
 
-=== REQUIRED STRUCTURES (MinGW-safe) ===
+=== ESTRUCTURAS NECESARIAS (MinGW-safe) ===
 
 ---
 
@@ -404,7 +404,7 @@ typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;
 
 ### `Length`
 
-`type_alias` | [beacon.c:685](../../beacon.c#L685)
+`type_alias` | [beacon.c:799](../../beacon.c#L799)
 
 ```c
 typedef struct _PEB_LDR_DATA { DWORD Length;
@@ -416,7 +416,7 @@ typedef struct _PEB_LDR_DATA { DWORD Length;
 
 ### `Reserved1`
 
-`type_alias` | [beacon.c:694](../../beacon.c#L694)
+`type_alias` | [beacon.c:808](../../beacon.c#L808)
 
 ```c
 typedef struct _PEB { BYTE Reserved1[2];
@@ -428,7 +428,7 @@ typedef struct _PEB { BYTE Reserved1[2];
 
 ### `NTSTATUS`
 
-`type_alias` | [beacon.c:704](../../beacon.c#L704)
+`type_alias` | [beacon.c:818](../../beacon.c#L818)
 
 ```c
 typedef LONG NTSTATUS;
@@ -442,7 +442,7 @@ ifndef NTSTATUS
 
 ### `NTSTATUS`
 
-`type_alias` | [beacon.c:712](../../beacon.c#L712)
+`type_alias` | [beacon.c:826](../../beacon.c#L826)
 
 ```c
 typedef LONG NTSTATUS;
@@ -456,13 +456,13 @@ typedef LONG NTSTATUS;
 
 ### `UTF8ToWide`
 
-`function` | [beacon.c:94](../../beacon.c#L94)
+`function` | [beacon.c:208](../../beacon.c#L208)
 
 ```c
 WCHAR* UTF8ToWide(const char* utf8)
 ```
 
-Converts UTF-8 to wide string
+Convierte UTF-8 a wide string
 
 **Parameters**
 
@@ -480,13 +480,13 @@ Converts UTF-8 to wide string
 
 ### `RVAtoRawOffset`
 
-`function` | [beacon.c:334](../../beacon.c#L334)
+`function` | [beacon.c:448](../../beacon.c#L448)
 
 ```c
 PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)
 ```
 
-Converts RVA to file offset
+Convierte RVA a offset en archivo
 
 **Parameters**
 
@@ -505,13 +505,13 @@ Converts RVA to file offset
 
 ### `GetSyscallStub`
 
-`function` | [beacon.c:340](../../beacon.c#L340)
+`function` | [beacon.c:454](../../beacon.c#L454)
 
 ```c
 BOOL GetSyscallStub( LPCSTR functionName, PIMAGE_EXPORT_DIRECTORY exportDirectory, LPVOID fileData, PIMAGE_SECTION_HEADER textSection, PIMAGE_SECTION_HEADER rdataSection, LPVOID syscallStub )
 ```
 
-Finds and copies the syscall stub
+Encuentra y copia el stub de la syscall
 
 **Parameters**
 
@@ -536,13 +536,13 @@ Finds and copies the syscall stub
 
 ### `InitializeUnhookedSyscalls`
 
-`function` | [beacon.c:375](../../beacon.c#L375)
+`function` | [beacon.c:489](../../beacon.c#L489)
 
 ```c
 BOOL InitializeUnhookedSyscalls()
 ```
 
-Initializes unhooked stubs from disk
+Inicializa los stubs unhooked desde disco
 
 **Returns:** `BOOL`
 
@@ -554,13 +554,13 @@ Initializes unhooked stubs from disk
 
 ### `CreateFileA_Unhooked`
 
-`function` | [beacon.c:557](../../beacon.c#L557)
+`function` | [beacon.c:671](../../beacon.c#L671)
 
 ```c
 HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURITY_ATTRIBUTES lpSecurityAttributes, DWORD dwCreationDisposition, DWORD dwFlagsAndAttributes, HANDLE hTemplateFile)
 ```
 
-Wrapper to replace CreateFileA with unhooked NtCreateFile
+Wrapper para reemplazar CreateFileA con NtCreateFile unhooked
 
 **Parameters**
 
@@ -586,7 +586,7 @@ Wrapper to replace CreateFileA with unhooked NtCreateFile
 
 ### `WriteProcessMemory_Unhooked`
 
-`function` | [beacon.c:609](../../beacon.c#L609)
+`function` | [beacon.c:723](../../beacon.c#L723)
 
 ```c
 BOOL WriteProcessMemory_Unhooked( HANDLE hProcess, LPVOID lpBaseAddress, LPCVOID lpBuffer, SIZE_T nSize, SIZE_T* lpNumberOfBytesWritten )
@@ -616,7 +616,7 @@ Wrapper para reemplazar WriteProcessMemory con NtWriteVirtualMemory unhooked
 
 ### `get_shell_cmd`
 
-`function` `const` | [beacon.c:743](../../beacon.c#L743)
+`function` `const` | [beacon.c:857](../../beacon.c#L857)
 
 ```c
 const char* get_shell_cmd()
@@ -630,7 +630,7 @@ const char* get_shell_cmd()
 
 ### `__declspec`
 
-`function` | [beacon.c:824](../../beacon.c#L824)
+`function` | [beacon.c:938](../../beacon.c#L938)
 
 ```c
 __declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size)
@@ -644,7 +644,7 @@ __declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size
 
 ### `__declspec`
 
-`function` | [beacon.c:841](../../beacon.c#L841)
+`function` | [beacon.c:955](../../beacon.c#L955)
 
 ```c
 __declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)
@@ -658,7 +658,7 @@ __declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)
 
 ### `__declspec`
 
-`function` | [beacon.c:849](../../beacon.c#L849)
+`function` | [beacon.c:963](../../beacon.c#L963)
 
 ```c
 __declspec(dllexport) int BeaconDataInt(datap * parser)
@@ -672,7 +672,7 @@ __declspec(dllexport) int BeaconDataInt(datap * parser)
 
 ### `__declspec`
 
-`function` | [beacon.c:854](../../beacon.c#L854)
+`function` | [beacon.c:968](../../beacon.c#L968)
 
 ```c
 __declspec(dllexport) short BeaconDataShort(datap * parser)
@@ -686,7 +686,7 @@ __declspec(dllexport) short BeaconDataShort(datap * parser)
 
 ### `__declspec`
 
-`function` | [beacon.c:859](../../beacon.c#L859)
+`function` | [beacon.c:973](../../beacon.c#L973)
 
 ```c
 __declspec(dllexport) int BeaconDataLength(datap * parser)
@@ -700,7 +700,7 @@ __declspec(dllexport) int BeaconDataLength(datap * parser)
 
 ### `__declspec`
 
-`function` | [beacon.c:864](../../beacon.c#L864)
+`function` | [beacon.c:978](../../beacon.c#L978)
 
 ```c
 __declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)
@@ -714,13 +714,13 @@ __declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)
 
 ### `__declspec`
 
-`function` | [beacon.c:874](../../beacon.c#L874)
+`function` | [beacon.c:988](../../beacon.c#L988)
 
 ```c
 __declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)
 ```
 
-*Calls:* [`__declspec`](#__declspec)
+*Calls:* [`__declspec`](#__declspec), [`BeaconPrintf`](bof.desktop_vnc.desktop_vnc.c.md#beaconprintf)
 
 ---
 
@@ -728,7 +728,7 @@ __declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)
 
 ### `__declspec`
 
-`function` | [beacon.c:922](../../beacon.c#L922)
+`function` | [beacon.c:1040](../../beacon.c#L1040)
 
 ```c
 __declspec(dllexport) void BeaconOutput(int type, const char * data, int len)
@@ -742,7 +742,7 @@ __declspec(dllexport) void BeaconOutput(int type, const char * data, int len)
 
 ### `MapDllNameToModule`
 
-`function` | [beacon.c:939](../../beacon.c#L939)
+`function` | [beacon.c:1066](../../beacon.c#L1066)
 
 ```c
 HMODULE MapDllNameToModule(char* dllName)
@@ -766,7 +766,7 @@ HMODULE MapDllNameToModule(char* dllName)
 
 ### `GetSyscallNumber`
 
-`function` | [beacon.c:967](../../beacon.c#L967)
+`function` | [beacon.c:1094](../../beacon.c#L1094)
 
 ```c
 DWORD GetSyscallNumber(PVOID func_addr)
@@ -788,7 +788,7 @@ DWORD GetSyscallNumber(PVOID func_addr)
 
 ### `HellsGate`
 
-`function` | [beacon.c:979](../../beacon.c#L979)
+`function` | [beacon.c:1106](../../beacon.c#L1106)
 
 ```c
 DWORD HellsGate(DWORD ssn)
@@ -810,7 +810,7 @@ DWORD HellsGate(DWORD ssn)
 
 ### `__attribute__`
 
-`function` | [beacon.c:984](../../beacon.c#L984)
+`function` | [beacon.c:1111](../../beacon.c#L1111)
 
 ```c
 __attribute__((naked)) NTSTATUS HellDescent( DWORD64 arg1, DWORD64 arg2, DWORD64 arg3, DW...
@@ -828,7 +828,7 @@ __attribute__((naked)) NTSTATUS HellDescent( DWORD64 arg1, DWORD64 arg2, DWORD64
 
 ### `GetProcessIdByName`
 
-`function` | [beacon.c:1000](../../beacon.c#L1000)
+`function` | [beacon.c:1127](../../beacon.c#L1127)
 
 ```c
 DWORD GetProcessIdByName(const char* processName)
@@ -848,13 +848,13 @@ DWORD GetProcessIdByName(const char* processName)
 
 ### `ExecuteTLSCallbacks`
 
-`function` | [beacon.c:1018](../../beacon.c#L1018)
+`function` | [beacon.c:1145](../../beacon.c#L1145)
 
 ```c
 void ExecuteTLSCallbacks(PVOID moduleBase)
 ```
 
-=== EXECUTE TLS CALLBACKS ===
+=== EJECUTAR TLS CALLBACKS ===
 
 **Parameters**
 
@@ -870,13 +870,13 @@ void ExecuteTLSCallbacks(PVOID moduleBase)
 
 ### `MapModuleToMemory`
 
-`function` | [beacon.c:1035](../../beacon.c#L1035)
+`function` | [beacon.c:1162](../../beacon.c#L1162)
 
 ```c
 PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)
 ```
 
-=== Load a module into memory ===
+=== Loads a module into memory ===
 
 **Parameters**
 
@@ -897,7 +897,7 @@ PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)
 
 ### `ExecuteModule`
 
-`function` | [beacon.c:1124](../../beacon.c#L1124)
+`function` | [beacon.c:1251](../../beacon.c#L1251)
 
 ```c
 BOOL ExecuteModule(PVOID moduleBase)
@@ -923,13 +923,13 @@ BOOL ExecuteModule(PVOID moduleBase)
 
 ### `LoadModuleFromURL`
 
-`function` | [beacon.c:1169](../../beacon.c#L1169)
+`function` | [beacon.c:1296](../../beacon.c#L1296)
 
 ```c
 BOOL LoadModuleFromURL(const char* url)
 ```
 
-=== Load and run a module from URL ===
+=== Loads and runs a module from a URL ===
 
 **Parameters**
 
@@ -947,7 +947,7 @@ BOOL LoadModuleFromURL(const char* url)
 
 ### `xor_string`
 
-`function` | [beacon.c:1213](../../beacon.c#L1213)
+`function` | [beacon.c:1340](../../beacon.c#L1340)
 
 ```c
 void xor_string(char* data, size_t len, char key)
@@ -969,7 +969,7 @@ void xor_string(char* data, size_t len, char key)
 
 ### `anti_analysis`
 
-`function` | [beacon.c:1220](../../beacon.c#L1220)
+`function` | [beacon.c:1347](../../beacon.c#L1347)
 
 ```c
 BOOL anti_analysis()
@@ -987,7 +987,7 @@ BOOL anti_analysis()
 
 ### `load_lazyconf`
 
-`function` | [beacon.c:1244](../../beacon.c#L1244)
+`function` | [beacon.c:1371](../../beacon.c#L1371)
 
 ```c
 BOOL load_lazyconf()
@@ -995,7 +995,7 @@ BOOL load_lazyconf()
 
 **Returns:** `BOOL`
 
-*Calls:* [`UTF8ToWide`](#utf8towide)
+*Calls:* [`UTF8ToWide`](#utf8towide), [`base64_encode`](#base64_encode)
 
 ---
 
@@ -1003,7 +1003,7 @@ BOOL load_lazyconf()
 
 ### `GetNtdllBase`
 
-`function` | [beacon.c:1482](../../beacon.c#L1482)
+`function` | [beacon.c:1643](../../beacon.c#L1643)
 
 ```c
 HMODULE GetNtdllBase()
@@ -1019,7 +1019,7 @@ HMODULE GetNtdllBase()
 
 ### `isVMByMAC`
 
-`function` | [beacon.c:1530](../../beacon.c#L1530)
+`function` | [beacon.c:1691](../../beacon.c#L1691)
 
 ```c
 BOOL isVMByMAC()
@@ -1033,13 +1033,13 @@ BOOL isVMByMAC()
 
 ### `extract_shellcode`
 
-`function` | [beacon.c:1601](../../beacon.c#L1601)
+`function` | [beacon.c:1762](../../beacon.c#L1762)
 
 ```c
 int extract_shellcode(const char* input, size_t len, unsigned char** out)
 ```
 
-=== EXTRACT SHELLCODE ===
+=== EXTRAER SHELLCODE ===
 
 **Parameters**
 
@@ -1059,7 +1059,7 @@ int extract_shellcode(const char* input, size_t len, unsigned char** out)
 
 ### `hex_char_to_byte`
 
-`function` | [beacon.c:1632](../../beacon.c#L1632)
+`function` | [beacon.c:1793](../../beacon.c#L1793)
 
 ```c
 BYTE hex_char_to_byte(char c)
@@ -1083,7 +1083,7 @@ Function to convert hex to bytes
 
 ### `hex_to_bytes`
 
-`function` | [beacon.c:1639](../../beacon.c#L1639)
+`function` | [beacon.c:1800](../../beacon.c#L1800)
 
 ```c
 void hex_to_bytes(const char* hex, BYTE* output, size_t len)
@@ -1105,7 +1105,7 @@ void hex_to_bytes(const char* hex, BYTE* output, size_t len)
 
 ### `executeLoader`
 
-`function` | [beacon.c:1646](../../beacon.c#L1646)
+`function` | [beacon.c:1807](../../beacon.c#L1807)
 
 ```c
 void executeLoader(void *arg)
@@ -1127,7 +1127,7 @@ void executeLoader(void *arg)
 
 ### `ReverseShell`
 
-`function` | [beacon.c:1702](../../beacon.c#L1702)
+`function` | [beacon.c:1863](../../beacon.c#L1863)
 
 ```c
 void __cdecl ReverseShell(void* arg)
@@ -1149,13 +1149,13 @@ SHELL INJECTION FUNCTION
 
 ### `ReadFromProcess`
 
-`function` | [beacon.c:1811](../../beacon.c#L1811)
+`function` | [beacon.c:1972](../../beacon.c#L1972)
 
 ```c
 DWORD WINAPI ReadFromProcess(LPVOID lpParam)
 ```
 
-=== Thread to read process output (as in the working example) ===
+=== Hilo para leer salida del proceso (como en el ejemplo que funciona) ===
 
 **Parameters**
 
@@ -1171,7 +1171,7 @@ DWORD WINAPI ReadFromProcess(LPVOID lpParam)
 
 ### `GetJitteredSleep`
 
-`function` | [beacon.c:1885](../../beacon.c#L1885)
+`function` | [beacon.c:2046](../../beacon.c#L2046)
 
 ```c
 DWORD GetJitteredSleep(DWORD base_ms)
@@ -1193,7 +1193,7 @@ DWORD GetJitteredSleep(DWORD base_ms)
 
 ### `GetUsefulSoftware`
 
-`function` | [beacon.c:1890](../../beacon.c#L1890)
+`function` | [beacon.c:2051](../../beacon.c#L2051)
 
 ```c
 char* GetUsefulSoftware()
@@ -1207,7 +1207,7 @@ char* GetUsefulSoftware()
 
 ### `base64_encode`
 
-`function` | [beacon.c:1925](../../beacon.c#L1925)
+`function` | [beacon.c:2086](../../beacon.c#L2086)
 
 ```c
 char* base64_encode(const unsigned char* data, size_t inputLen)
@@ -1222,13 +1222,15 @@ char* base64_encode(const unsigned char* data, size_t inputLen)
 
 **Returns:** `char*`
 
+*Called by:* [`load_lazyconf`](#load_lazyconf)
+
 ---
 
 <a id="base64_decode"></a>
 
 ### `base64_decode`
 
-`function` | [beacon.c:1961](../../beacon.c#L1961)
+`function` | [beacon.c:2122](../../beacon.c#L2122)
 
 ```c
 char* base64_decode(const char* input, size_t* out_len)
@@ -1251,7 +1253,7 @@ char* base64_decode(const char* input, size_t* out_len)
 
 ### `discoverLocalHosts`
 
-`function` | [beacon.c:1994](../../beacon.c#L1994)
+`function` | [beacon.c:2155](../../beacon.c#L2155)
 
 ```c
 void discoverLocalHosts()
@@ -1265,7 +1267,7 @@ void discoverLocalHosts()
 
 ### `initProxy`
 
-`function` | [beacon.c:2051](../../beacon.c#L2051)
+`function` | [beacon.c:2212](../../beacon.c#L2212)
 
 ```c
 void initProxy()
@@ -1279,7 +1281,7 @@ void initProxy()
 
 ### `relay_thread`
 
-`function` | [beacon.c:2061](../../beacon.c#L2061)
+`function` | [beacon.c:2222](../../beacon.c#L2222)
 
 ```c
 void WINAPI relay_thread(void* param)
@@ -1301,7 +1303,7 @@ Function to relay data between sockets
 
 ### `proxy_thread`
 
-`function` | [beacon.c:2082](../../beacon.c#L2082)
+`function` | [beacon.c:2243](../../beacon.c#L2243)
 
 ```c
 void WINAPI proxy_thread(void* param)
@@ -1323,13 +1325,13 @@ Your proxy_thread function using your exact structures
 
 ### `proxy_accept_thread`
 
-`function` | [beacon.c:2153](../../beacon.c#L2153)
+`function` | [beacon.c:2314](../../beacon.c#L2314)
 
 ```c
 void WINAPI proxy_accept_thread(void* param)
 ```
 
-Thread to accept connections
+Thread para aceptar conexiones
 
 **Parameters**
 
@@ -1345,7 +1347,7 @@ Thread to accept connections
 
 ### `startProxy`
 
-`function` | [beacon.c:2221](../../beacon.c#L2221)
+`function` | [beacon.c:2382](../../beacon.c#L2382)
 
 ```c
 BOOL startProxy(const char* listenAddr, const char* targetAddr)
@@ -1368,7 +1370,7 @@ BOOL startProxy(const char* listenAddr, const char* targetAddr)
 
 ### `stopProxy`
 
-`function` | [beacon.c:2308](../../beacon.c#L2308)
+`function` | [beacon.c:2469](../../beacon.c#L2469)
 
 ```c
 BOOL stopProxy(const char* listenAddr)
@@ -1390,7 +1392,7 @@ BOOL stopProxy(const char* listenAddr)
 
 ### `cleanupProxy`
 
-`function` | [beacon.c:2360](../../beacon.c#L2360)
+`function` | [beacon.c:2521](../../beacon.c#L2521)
 
 ```c
 void cleanupProxy()
@@ -1404,7 +1406,7 @@ void cleanupProxy()
 
 ### `compressDirectory`
 
-`function` | [beacon.c:2392](../../beacon.c#L2392)
+`function` | [beacon.c:2553](../../beacon.c#L2553)
 
 ```c
 BOOL compressDirectory(const char* dirPath)
@@ -1426,13 +1428,13 @@ Simplified function for directory compression
 
 ### `getNetworkConfig`
 
-`function` | [beacon.c:2402](../../beacon.c#L2402)
+`function` | [beacon.c:2563](../../beacon.c#L2563)
 
 ```c
 char* getNetworkConfig()
 ```
 
-For netconfig
+Para netconfig
 
 **Returns:** `char*`
 
@@ -1444,7 +1446,7 @@ For netconfig
 
 ### `UploadFileToC2`
 
-`function` | [beacon.c:2406](../../beacon.c#L2406)
+`function` | [beacon.c:2567](../../beacon.c#L2567)
 
 ```c
 BOOL UploadFileToC2(const char* url, const char* filePath)
@@ -1469,13 +1471,13 @@ BOOL UploadFileToC2(const char* url, const char* filePath)
 
 ### `handleUpload`
 
-`function` | [beacon.c:2578](../../beacon.c#L2578)
+`function` | [beacon.c:2739](../../beacon.c#L2739)
 
 ```c
 BOOL handleUpload(const char* command)
 ```
 
-=== handleUpload: sends from beacon to C2 ===
+=== handleUpload: sends from the beacon to the C2 ===
 
 **Parameters**
 
@@ -1493,7 +1495,7 @@ BOOL handleUpload(const char* command)
 
 ### `FileExistsA`
 
-`function` | [beacon.c:2599](../../beacon.c#L2599)
+`function` | [beacon.c:2760](../../beacon.c#L2760)
 
 ```c
 BOOL FileExistsA(const char* filePath)
@@ -1517,7 +1519,7 @@ Function to check whether a file exists
 
 ### `selfDestruct`
 
-`function` | [beacon.c:2604](../../beacon.c#L2604)
+`function` | [beacon.c:2765](../../beacon.c#L2765)
 
 ```c
 void selfDestruct()
@@ -1531,7 +1533,7 @@ selfdestruct.c
 
 ### `stristr`
 
-`function` | [beacon.c:2660](../../beacon.c#L2660)
+`function` | [beacon.c:2821](../../beacon.c#L2821)
 
 ```c
 char* stristr(const char* str, const char* pattern)
@@ -1554,7 +1556,7 @@ char* stristr(const char* str, const char* pattern)
 
 ### `isSensitiveFile`
 
-`function` | [beacon.c:2676](../../beacon.c#L2676)
+`function` | [beacon.c:2837](../../beacon.c#L2837)
 
 ```c
 int isSensitiveFile(const char* filename)
@@ -1576,7 +1578,7 @@ int isSensitiveFile(const char* filename)
 
 ### `searchCredentials`
 
-`function` | [beacon.c:2723](../../beacon.c#L2723)
+`function` | [beacon.c:2884](../../beacon.c#L2884)
 
 ```c
 char* searchCredentials(const char* basePath)
@@ -1598,13 +1600,13 @@ char* searchCredentials(const char* basePath)
 
 ### `obfuscateFileTimestamp`
 
-`function` | [beacon.c:2852](../../beacon.c#L2852)
+`function` | [beacon.c:3013](../../beacon.c#L3013)
 
 ```c
 BOOL obfuscateFileTimestamp(const char* filepath)
 ```
 
-Obfuscates a file's timestamps
+Ofusca los timestamps de un archivo
 
 **Parameters**
 
@@ -1622,13 +1624,13 @@ Obfuscates a file's timestamps
 
 ### `obfuscateFileTimestamps`
 
-`function` | [beacon.c:2882](../../beacon.c#L2882)
+`function` | [beacon.c:3043](../../beacon.c#L3043)
 
 ```c
 void obfuscateFileTimestamps(const char* basePath, int depth)
 ```
 
-Walk directories searching for sensitive files
+Recorre directorios buscando archivos sensibles
 
 **Parameters**
 
@@ -1645,7 +1647,7 @@ Walk directories searching for sensitive files
 
 ### `simulateLegitimateTraffic`
 
-`function` | [beacon.c:2946](../../beacon.c#L2946)
+`function` | [beacon.c:3107](../../beacon.c#L3107)
 
 ```c
 void simulateLegitimateTraffic(void* param)
@@ -1667,7 +1669,7 @@ traffic.c
 
 ### `restartClient`
 
-`function` | [beacon.c:3025](../../beacon.c#L3025)
+`function` | [beacon.c:3186](../../beacon.c#L3186)
 
 ```c
 void restartClient()
@@ -1679,7 +1681,7 @@ void restartClient()
 
 ### `checkDebuggers`
 
-`function` | [beacon.c:3066](../../beacon.c#L3066)
+`function` | [beacon.c:3227](../../beacon.c#L3227)
 
 ```c
 BOOL checkDebuggers()
@@ -1693,7 +1695,7 @@ BOOL checkDebuggers()
 
 ### `MapPEToMemory`
 
-`function` | [beacon.c:3128](../../beacon.c#L3128)
+`function` | [beacon.c:3289](../../beacon.c#L3289)
 
 ```c
 unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)
@@ -1715,7 +1717,7 @@ unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedS
 
 ### `downloadAndExecute`
 
-`function` | [beacon.c:3151](../../beacon.c#L3151)
+`function` | [beacon.c:3312](../../beacon.c#L3312)
 
 ```c
 BOOL downloadAndExecute(const char* url, const char* targetProcess)
@@ -1738,7 +1740,7 @@ BOOL downloadAndExecute(const char* url, const char* targetProcess)
 
 ### `DecryptPacket`
 
-`function` | [beacon.c:3201](../../beacon.c#L3201)
+`function` | [beacon.c:3362](../../beacon.c#L3362)
 
 ```c
 BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)
@@ -1761,7 +1763,7 @@ BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)
 
 ### `GetIPs`
 
-`function` | [beacon.c:3297](../../beacon.c#L3297)
+`function` | [beacon.c:3458](../../beacon.c#L3458)
 
 ```c
 char* GetIPs()
@@ -1777,7 +1779,7 @@ char* GetIPs()
 
 ### `GetHostname`
 
-`function` | [beacon.c:3331](../../beacon.c#L3331)
+`function` | [beacon.c:3492](../../beacon.c#L3492)
 
 ```c
 char* GetHostname()
@@ -1791,7 +1793,7 @@ char* GetHostname()
 
 ### `GetUsername`
 
-`function` | [beacon.c:3347](../../beacon.c#L3347)
+`function` | [beacon.c:3508](../../beacon.c#L3508)
 
 ```c
 char* GetUsername()
@@ -1805,7 +1807,7 @@ char* GetUsername()
 
 ### `patchAMSI`
 
-`function` | [beacon.c:3364](../../beacon.c#L3364)
+`function` | [beacon.c:3525](../../beacon.c#L3525)
 
 ```c
 BOOL patchAMSI(void)
@@ -1821,13 +1823,13 @@ BOOL patchAMSI(void)
 
 ### `get_nt_headers`
 
-`function` | [beacon.c:3382](../../beacon.c#L3382)
+`function` | [beacon.c:3543](../../beacon.c#L3543)
 
 ```c
 PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)
 ```
 
-PE HELPERS (using winnt.h)
+PE HELPERS (usando winnt.h)
 
 **Parameters**
 
@@ -1845,7 +1847,7 @@ PE HELPERS (using winnt.h)
 
 ### `is_64bit`
 
-`function` | [beacon.c:3391](../../beacon.c#L3391)
+`function` | [beacon.c:3552](../../beacon.c#L3552)
 
 ```c
 BOOL is_64bit(BYTE* buffer)
@@ -1869,7 +1871,7 @@ BOOL is_64bit(BYTE* buffer)
 
 ### `get_image_size`
 
-`function` | [beacon.c:3397](../../beacon.c#L3397)
+`function` | [beacon.c:3558](../../beacon.c#L3558)
 
 ```c
 DWORD get_image_size(BYTE* buffer)
@@ -1891,7 +1893,7 @@ DWORD get_image_size(BYTE* buffer)
 
 ### `get_entry_point_rva`
 
-`function` | [beacon.c:3403](../../beacon.c#L3403)
+`function` | [beacon.c:3564](../../beacon.c#L3564)
 
 ```c
 DWORD get_entry_point_rva(BYTE* buffer)
@@ -1915,7 +1917,7 @@ DWORD get_entry_point_rva(BYTE* buffer)
 
 ### `pe_buffer_to_virtual_image`
 
-`function` | [beacon.c:3409](../../beacon.c#L3409)
+`function` | [beacon.c:3570](../../beacon.c#L3570)
 
 ```c
 BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)
@@ -1940,7 +1942,7 @@ BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)
 
 ### `create_suspended_process`
 
-`function` | [beacon.c:3439](../../beacon.c#L3439)
+`function` | [beacon.c:3600](../../beacon.c#L3600)
 
 ```c
 BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)
@@ -1963,7 +1965,7 @@ BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)
 
 ### `get_remote_image_base`
 
-`function` | [beacon.c:3446](../../beacon.c#L3446)
+`function` | [beacon.c:3607](../../beacon.c#L3607)
 
 ```c
 ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)
@@ -1986,7 +1988,7 @@ ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)
 
 ### `update_remote_entry_point`
 
-`function` | [beacon.c:3540](../../beacon.c#L3540)
+`function` | [beacon.c:3701](../../beacon.c#L3701)
 
 ```c
 BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)
@@ -2010,7 +2012,7 @@ BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va
 
 ### `overWrite`
 
-`function` | [beacon.c:3567](../../beacon.c#L3567)
+`function` | [beacon.c:3728](../../beacon.c#L3728)
 
 ```c
 void overWrite(const char* targetPath, const char* payloadPath)
@@ -2035,13 +2037,13 @@ MAIN FUNCTION: overWrite
 
 ### `cleanSystemLogs`
 
-`function` | [beacon.c:3674](../../beacon.c#L3674)
+`function` | [beacon.c:3835](../../beacon.c#L3835)
 
 ```c
 void cleanSystemLogs()
 ```
 
-Clears the current console's command history
+Limpia el historial de comandos de la consola actual
 
 *Calls:* [`CreateFileA_Unhooked`](#createfilea_unhooked)
 
@@ -2051,7 +2053,7 @@ Clears the current console's command history
 
 ### `ensurePersistence`
 
-`function` | [beacon.c:3711](../../beacon.c#L3711)
+`function` | [beacon.c:3872](../../beacon.c#L3872)
 
 ```c
 BOOL ensurePersistence()
@@ -2067,7 +2069,7 @@ ensurePersistence.c
 
 ### `isSandboxEnvironment`
 
-`function` | [beacon.c:3772](../../beacon.c#L3772)
+`function` | [beacon.c:3933](../../beacon.c#L3933)
 
 ```c
 BOOL isSandboxEnvironment()
@@ -2085,7 +2087,7 @@ isSandboxEnvironment.c
 
 ### `tryPrivilegeEscalation`
 
-`function` | [beacon.c:3842](../../beacon.c#L3842)
+`function` | [beacon.c:4003](../../beacon.c#L4003)
 
 ```c
 void tryPrivilegeEscalation()
@@ -2097,7 +2099,7 @@ void tryPrivilegeEscalation()
 
 ### `executeUACBypass`
 
-`function` | [beacon.c:3847](../../beacon.c#L3847)
+`function` | [beacon.c:4008](../../beacon.c#L4008)
 
 ```c
 BOOL executeUACBypass(const char* payloadPath)
@@ -2117,7 +2119,7 @@ BOOL executeUACBypass(const char* payloadPath)
 
 ### `scanPort`
 
-`function` | [beacon.c:3900](../../beacon.c#L3900)
+`function` | [beacon.c:4061](../../beacon.c#L4061)
 
 ```c
 void scanPort(void* arg)
@@ -2135,7 +2137,7 @@ void scanPort(void* arg)
 
 ### `PortScanner`
 
-`function` | [beacon.c:3951](../../beacon.c#L3951)
+`function` | [beacon.c:4112](../../beacon.c#L4112)
 
 ```c
 void PortScanner(char* targetIP, int* ports, int numPorts)
@@ -2159,7 +2161,7 @@ PortScanner.c
 
 ### `PortScannerWrapper`
 
-`function` | [beacon.c:3996](../../beacon.c#L3996)
+`function` | [beacon.c:4157](../../beacon.c#L4157)
 
 ```c
 void PortScannerWrapper(void* arg)
@@ -2179,13 +2181,13 @@ void PortScannerWrapper(void* arg)
 
 ### `EarlyBirdInject`
 
-`function` | [beacon.c:4019](../../beacon.c#L4019)
+`function` | [beacon.c:4180](../../beacon.c#L4180)
 
 ```c
 BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)
 ```
 
-=== EARLY BIRD INJECTION + SYSCALL ===
+=== EARLY BIRD + SYSCALL INJECTION ===
 
 **Parameters**
 
@@ -2206,7 +2208,7 @@ BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)
 
 ### `init_aes_context`
 
-`function` | [beacon.c:4228](../../beacon.c#L4228)
+`function` | [beacon.c:4389](../../beacon.c#L4389)
 
 ```c
 PacketEncryptionContext* init_aes_context(const char* key_hex)
@@ -2226,7 +2228,7 @@ PacketEncryptionContext* init_aes_context(const char* key_hex)
 
 ### `retry_http_request`
 
-`function` | [beacon.c:4246](../../beacon.c#L4246)
+`function` | [beacon.c:4407](../../beacon.c#L4407)
 
 ```c
 char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)
@@ -2255,7 +2257,7 @@ retry_http_request.c
 
 ### `exec_cmd`
 
-`function` | [beacon.c:4500](../../beacon.c#L4500)
+`function` | [beacon.c:4661](../../beacon.c#L4661)
 
 ```c
 char* exec_cmd(const char* cmd)
@@ -2279,7 +2281,7 @@ exec_cmd.c
 
 ### `GetC2Command`
 
-`function` | [beacon.c:4528](../../beacon.c#L4528)
+`function` | [beacon.c:4689](../../beacon.c#L4689)
 
 ```c
 char* GetC2Command(const char* host, const char* path)
@@ -2302,7 +2304,7 @@ c2.c (replaces the current function)
 
 ### `DownloadToBuffer`
 
-`function` | [beacon.c:4675](../../beacon.c#L4675)
+`function` | [beacon.c:4836](../../beacon.c#L4836)
 
 ```c
 unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)
@@ -2325,7 +2327,7 @@ unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)
 
 ### `DownloadFromURL`
 
-`function` | [beacon.c:4751](../../beacon.c#L4751)
+`function` | [beacon.c:4930](../../beacon.c#L4930)
 
 ```c
 BOOL DownloadFromURL(const char* url, const char* filepath)
@@ -2346,7 +2348,7 @@ BOOL DownloadFromURL(const char* url, const char* filepath)
 
 ### `encrypt_data`
 
-`function` | [beacon.c:4782](../../beacon.c#L4782)
+`function` | [beacon.c:4961](../../beacon.c#L4961)
 
 ```c
 char* encrypt_data(const char* data)
@@ -2366,7 +2368,7 @@ char* encrypt_data(const char* data)
 
 ### `isValidUUID`
 
-`function` | [beacon.c:4840](../../beacon.c#L4840)
+`function` | [beacon.c:5019](../../beacon.c#L5019)
 
 ```c
 BOOL isValidUUID(const char* uuid)
@@ -2386,7 +2388,7 @@ BOOL isValidUUID(const char* uuid)
 
 ### `deleteFilesDelay`
 
-`function` | [beacon.c:4865](../../beacon.c#L4865)
+`function` | [beacon.c:5044](../../beacon.c#L5044)
 
 ```c
 void deleteFilesDelay(void* arg)
@@ -2404,7 +2406,7 @@ void deleteFilesDelay(void* arg)
 
 ### `executeCommand`
 
-`function` | [beacon.c:4879](../../beacon.c#L4879)
+`function` | [beacon.c:5058](../../beacon.c#L5058)
 
 ```c
 void executeCommand(void* cmdPtr)
@@ -2422,7 +2424,7 @@ void executeCommand(void* cmdPtr)
 
 ### `handleAtomic`
 
-`function` | [beacon.c:4888](../../beacon.c#L4888)
+`function` | [beacon.c:5067](../../beacon.c#L5067)
 
 ```c
 void handleAtomic(char* command)
@@ -2440,13 +2442,13 @@ void handleAtomic(char* command)
 
 ### `handleDownload`
 
-`function` | [beacon.c:5011](../../beacon.c#L5011)
+`function` | [beacon.c:5190](../../beacon.c#L5190)
 
 ```c
 BOOL handleDownload(const char* command)
 ```
 
-=== handleDownload: downloads from C2 to beacon ===
+=== handleDownload: descarga del C2 al beacon ===
 
 **Parameters**
 
@@ -2462,7 +2464,7 @@ BOOL handleDownload(const char* command)
 
 ### `SerializeBeaconString`
 
-`function` | [beacon.c:5031](../../beacon.c#L5031)
+`function` | [beacon.c:5210](../../beacon.c#L5210)
 
 ```c
 void SerializeBeaconString(char* buffer, int* offset, const char* str)
@@ -2482,7 +2484,7 @@ void SerializeBeaconString(char* buffer, int* offset, const char* str)
 
 ### `BeaconDataSerializeString`
 
-`function` | [beacon.c:5040](../../beacon.c#L5040)
+`function` | [beacon.c:5219](../../beacon.c#L5219)
 
 ```c
 void BeaconDataSerializeString(char* buffer, int* offset, const char* str)
@@ -2502,7 +2504,7 @@ void BeaconDataSerializeString(char* buffer, int* offset, const char* str)
 
 ### `go`
 
-`function` | [beacon.c:5048](../../beacon.c#L5048)
+`function` | [beacon.c:5227](../../beacon.c#L5227)
 
 ```c
 void go(unsigned char * bof_data, int bof_size, char * args, int args_len)
@@ -2523,7 +2525,7 @@ void go(unsigned char * bof_data, int bof_size, char * args, int args_len)
 
 ### `hooked`
 
-`function` | [beacon.c:5065](../../beacon.c#L5065)
+`function` | [beacon.c:5250](../../beacon.c#L5250)
 
 ```c
 int hooked()
@@ -2537,7 +2539,7 @@ int hooked()
 
 ### `handleAdversary`
 
-`function` | [beacon.c:5132](../../beacon.c#L5132)
+`function` | [beacon.c:5317](../../beacon.c#L5317)
 
 ```c
 void handleAdversary(char* command)
@@ -2557,7 +2559,7 @@ Main command handling function
 
 ### `main`
 
-`function` | [beacon.c:5633](../../beacon.c#L5633)
+`function` | [beacon.c:5842](../../beacon.c#L5842)
 
 ```c
 int main()
@@ -2595,11 +2597,25 @@ main.c
 
 ---
 
+<a id="bof_capture_max"></a>
+
+### `BOF_CAPTURE_MAX`
+
+`macro` | [beacon.c:38](../../beacon.c#L38)
+
+```c
+#define BOF_CAPTURE_MAX
+```
+
+BOF OUTPUT CAPTURE (desktop BOF plumbing) While a BOF runs, its BeaconPrintf/BeaconOutput calls stream into a heap buffer the bof: command handler copies into the tasking response, so BOF results reach the operator over the encrypted channel.
+
+---
+
 <a id="nt_success"></a>
 
 ### `NT_SUCCESS`
 
-`macro` | [beacon.c:46](../../beacon.c#L46)
+`macro` | [beacon.c:160](../../beacon.c#L160)
 
 ```c
 #define NT_SUCCESS(Status)
@@ -2613,7 +2629,7 @@ main.c
 
 ### `OBJ_CASE_INSENSITIVE`
 
-`macro` | [beacon.c:77](../../beacon.c#L77)
+`macro` | [beacon.c:191](../../beacon.c#L191)
 
 ```c
 #define OBJ_CASE_INSENSITIVE
@@ -2625,7 +2641,7 @@ main.c
 
 ### `FILE_SYNCHRONOUS_IO_NONALERT`
 
-`macro` | [beacon.c:79](../../beacon.c#L79)
+`macro` | [beacon.c:193](../../beacon.c#L193)
 
 ```c
 #define FILE_SYNCHRONOUS_IO_NONALERT
@@ -2637,7 +2653,7 @@ main.c
 
 ### `FILE_NON_DIRECTORY_FILE`
 
-`macro` | [beacon.c:81](../../beacon.c#L81)
+`macro` | [beacon.c:195](../../beacon.c#L195)
 
 ```c
 #define FILE_NON_DIRECTORY_FILE
@@ -2649,7 +2665,7 @@ main.c
 
 ### `FILE_DIRECTORY_FILE`
 
-`macro` | [beacon.c:82](../../beacon.c#L82)
+`macro` | [beacon.c:196](../../beacon.c#L196)
 
 ```c
 #define FILE_DIRECTORY_FILE
@@ -2661,7 +2677,7 @@ main.c
 
 ### `XOR_KEY`
 
-`macro` | [beacon.c:125](../../beacon.c#L125)
+`macro` | [beacon.c:239](../../beacon.c#L239)
 
 ```c
 #define XOR_KEY
@@ -2675,7 +2691,7 @@ main.c
 
 ### `DEBUG`
 
-`macro` | [beacon.c:126](../../beacon.c#L126)
+`macro` | [beacon.c:240](../../beacon.c#L240)
 
 ```c
 #define DEBUG
@@ -2687,7 +2703,7 @@ main.c
 
 ### `TIMEOUT`
 
-`macro` | [beacon.c:127](../../beacon.c#L127)
+`macro` | [beacon.c:241](../../beacon.c#L241)
 
 ```c
 #define TIMEOUT
@@ -2699,7 +2715,7 @@ main.c
 
 ### `MAX_RESPONSE_SIZE`
 
-`macro` | [beacon.c:128](../../beacon.c#L128)
+`macro` | [beacon.c:242](../../beacon.c#L242)
 
 ```c
 #define MAX_RESPONSE_SIZE
@@ -2711,7 +2727,7 @@ main.c
 
 ### `C2_URL`
 
-`macro` | [beacon.c:129](../../beacon.c#L129)
+`macro` | [beacon.c:243](../../beacon.c#L243)
 
 ```c
 #define C2_URL
@@ -2723,7 +2739,7 @@ main.c
 
 ### `MALEABLE`
 
-`macro` | [beacon.c:130](../../beacon.c#L130)
+`macro` | [beacon.c:244](../../beacon.c#L244)
 
 ```c
 #define MALEABLE
@@ -2735,7 +2751,7 @@ main.c
 
 ### `CLIENT_ID`
 
-`macro` | [beacon.c:131](../../beacon.c#L131)
+`macro` | [beacon.c:245](../../beacon.c#L245)
 
 ```c
 #define CLIENT_ID
@@ -2747,7 +2763,7 @@ main.c
 
 ### `SLEEP_BASE`
 
-`macro` | [beacon.c:132](../../beacon.c#L132)
+`macro` | [beacon.c:246](../../beacon.c#L246)
 
 ```c
 #define SLEEP_BASE
@@ -2759,7 +2775,7 @@ main.c
 
 ### `MIN_JITTER`
 
-`macro` | [beacon.c:133](../../beacon.c#L133)
+`macro` | [beacon.c:247](../../beacon.c#L247)
 
 ```c
 #define MIN_JITTER
@@ -2771,7 +2787,7 @@ main.c
 
 ### `MAX_JITTER`
 
-`macro` | [beacon.c:134](../../beacon.c#L134)
+`macro` | [beacon.c:248](../../beacon.c#L248)
 
 ```c
 #define MAX_JITTER
@@ -2783,7 +2799,7 @@ main.c
 
 ### `MAX_RETRIES`
 
-`macro` | [beacon.c:135](../../beacon.c#L135)
+`macro` | [beacon.c:249](../../beacon.c#L249)
 
 ```c
 #define MAX_RETRIES
@@ -2795,7 +2811,7 @@ main.c
 
 ### `C2_HOST`
 
-`macro` | [beacon.c:136](../../beacon.c#L136)
+`macro` | [beacon.c:250](../../beacon.c#L250)
 
 ```c
 #define C2_HOST
@@ -2807,7 +2823,7 @@ main.c
 
 ### `LC2_HOST`
 
-`macro` | [beacon.c:137](../../beacon.c#L137)
+`macro` | [beacon.c:251](../../beacon.c#L251)
 
 ```c
 #define LC2_HOST
@@ -2819,7 +2835,7 @@ main.c
 
 ### `C2_USER`
 
-`macro` | [beacon.c:138](../../beacon.c#L138)
+`macro` | [beacon.c:252](../../beacon.c#L252)
 
 ```c
 #define C2_USER
@@ -2831,7 +2847,7 @@ main.c
 
 ### `C2_PASS`
 
-`macro` | [beacon.c:139](../../beacon.c#L139)
+`macro` | [beacon.c:253](../../beacon.c#L253)
 
 ```c
 #define C2_PASS
@@ -2843,7 +2859,7 @@ main.c
 
 ### `C2_PORT`
 
-`macro` | [beacon.c:140](../../beacon.c#L140)
+`macro` | [beacon.c:254](../../beacon.c#L254)
 
 ```c
 #define C2_PORT
@@ -2855,7 +2871,7 @@ main.c
 
 ### `CONFIG_PATH`
 
-`macro` | [beacon.c:141](../../beacon.c#L141)
+`macro` | [beacon.c:255](../../beacon.c#L255)
 
 ```c
 #define CONFIG_PATH
@@ -2867,7 +2883,7 @@ main.c
 
 ### `C2_PATH`
 
-`macro` | [beacon.c:142](../../beacon.c#L142)
+`macro` | [beacon.c:256](../../beacon.c#L256)
 
 ```c
 #define C2_PATH
@@ -2879,7 +2895,7 @@ main.c
 
 ### `LC2_PATH`
 
-`macro` | [beacon.c:143](../../beacon.c#L143)
+`macro` | [beacon.c:257](../../beacon.c#L257)
 
 ```c
 #define LC2_PATH
@@ -2891,7 +2907,7 @@ main.c
 
 ### `min`
 
-`macro` | [beacon.c:145](../../beacon.c#L145)
+`macro` | [beacon.c:259](../../beacon.c#L259)
 
 ```c
 #define min(a,b)
@@ -2903,7 +2919,7 @@ main.c
 
 ### `SECURITY_FLAG_IGNORE_REVOCATION`
 
-`macro` | [beacon.c:148](../../beacon.c#L148)
+`macro` | [beacon.c:262](../../beacon.c#L262)
 
 ```c
 #define SECURITY_FLAG_IGNORE_REVOCATION
@@ -2915,7 +2931,7 @@ main.c
 
 ### `INVALID_SOCKET`
 
-`macro` | [beacon.c:151](../../beacon.c#L151)
+`macro` | [beacon.c:265](../../beacon.c#L265)
 
 ```c
 #define INVALID_SOCKET
@@ -2927,7 +2943,7 @@ main.c
 
 ### `USER_AGENT`
 
-`macro` | [beacon.c:153](../../beacon.c#L153)
+`macro` | [beacon.c:267](../../beacon.c#L267)
 
 ```c
 #define USER_AGENT
@@ -2939,7 +2955,7 @@ main.c
 
 ### `USER_AGENT_A`
 
-`macro` | [beacon.c:154](../../beacon.c#L154)
+`macro` | [beacon.c:268](../../beacon.c#L268)
 
 ```c
 #define USER_AGENT_A
@@ -2951,7 +2967,7 @@ main.c
 
 ### `IMAGE_DOS_SIGNATURE`
 
-`macro` | [beacon.c:155](../../beacon.c#L155)
+`macro` | [beacon.c:269](../../beacon.c#L269)
 
 ```c
 #define IMAGE_DOS_SIGNATURE
@@ -2963,7 +2979,7 @@ main.c
 
 ### `IMAGE_NT_SIGNATURE`
 
-`macro` | [beacon.c:156](../../beacon.c#L156)
+`macro` | [beacon.c:270](../../beacon.c#L270)
 
 ```c
 #define IMAGE_NT_SIGNATURE
@@ -2975,7 +2991,7 @@ main.c
 
 ### `IMAGE_NT_OPTIONAL_HDR32_MAGIC`
 
-`macro` | [beacon.c:157](../../beacon.c#L157)
+`macro` | [beacon.c:271](../../beacon.c#L271)
 
 ```c
 #define IMAGE_NT_OPTIONAL_HDR32_MAGIC
@@ -2987,7 +3003,7 @@ main.c
 
 ### `IMAGE_NT_OPTIONAL_HDR64_MAGIC`
 
-`macro` | [beacon.c:158](../../beacon.c#L158)
+`macro` | [beacon.c:272](../../beacon.c#L272)
 
 ```c
 #define IMAGE_NT_OPTIONAL_HDR64_MAGIC
@@ -2999,7 +3015,7 @@ main.c
 
 ### `SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`
 
-`macro` | [beacon.c:160](../../beacon.c#L160)
+`macro` | [beacon.c:274](../../beacon.c#L274)
 
 ```c
 #define SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE
@@ -3011,7 +3027,7 @@ main.c
 
 ### `SECURITY_FLAG_IGNORE_INVALID_POLICY`
 
-`macro` | [beacon.c:163](../../beacon.c#L163)
+`macro` | [beacon.c:277](../../beacon.c#L277)
 
 ```c
 #define SECURITY_FLAG_IGNORE_INVALID_POLICY
@@ -3023,7 +3039,7 @@ main.c
 
 ### `_SECURITY_PACKAGE_DEFINITION_`
 
-`macro` | [beacon.c:166](../../beacon.c#L166)
+`macro` | [beacon.c:280](../../beacon.c#L280)
 
 ```c
 #define _SECURITY_PACKAGE_DEFINITION_
@@ -3035,7 +3051,7 @@ main.c
 
 ### `_PROCESS_BASIC_INFORMATION_`
 
-`macro` | [beacon.c:169](../../beacon.c#L169)
+`macro` | [beacon.c:283](../../beacon.c#L283)
 
 ```c
 #define _PROCESS_BASIC_INFORMATION_
@@ -3047,7 +3063,7 @@ main.c
 
 ### `ProcessBasicInformation`
 
-`macro` | [beacon.c:177](../../beacon.c#L177)
+`macro` | [beacon.c:291](../../beacon.c#L291)
 
 ```c
 #define ProcessBasicInformation
@@ -3059,7 +3075,7 @@ main.c
 
 ### `CHECK_ERROR`
 
-`macro` | [beacon.c:180](../../beacon.c#L180)
+`macro` | [beacon.c:294](../../beacon.c#L294)
 
 ```c
 #define CHECK_ERROR(cond, msg)
@@ -3071,7 +3087,7 @@ main.c
 
 ### `SYSCALL_STUB_SIZE`
 
-`macro` | [beacon.c:280](../../beacon.c#L280)
+`macro` | [beacon.c:394](../../beacon.c#L394)
 
 ```c
 #define SYSCALL_STUB_SIZE
@@ -3085,7 +3101,7 @@ UNHOOKED SYSCALL STUBS
 
 ### `NUM_USER_AGENTS`
 
-`macro` | [beacon.c:643](../../beacon.c#L643)
+`macro` | [beacon.c:757](../../beacon.c#L757)
 
 ```c
 #define NUM_USER_AGENTS
@@ -3097,7 +3113,7 @@ UNHOOKED SYSCALL STUBS
 
 ### `NUM_URLS`
 
-`macro` | [beacon.c:652](../../beacon.c#L652)
+`macro` | [beacon.c:766](../../beacon.c#L766)
 
 ```c
 #define NUM_URLS
@@ -3109,7 +3125,7 @@ UNHOOKED SYSCALL STUBS
 
 ### `NUM_UAS`
 
-`macro` | [beacon.c:659](../../beacon.c#L659)
+`macro` | [beacon.c:773](../../beacon.c#L773)
 
 ```c
 #define NUM_UAS
@@ -3121,7 +3137,7 @@ UNHOOKED SYSCALL STUBS
 
 ### `NT_SUCCESS`
 
-`macro` | [beacon.c:708](../../beacon.c#L708)
+`macro` | [beacon.c:822](../../beacon.c#L822)
 
 ```c
 #define NT_SUCCESS(Status)

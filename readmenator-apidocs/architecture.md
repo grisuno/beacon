@@ -4,7 +4,7 @@
 
 ## Architecture Overview
 
-3 components stacked in 2 dependency tiers (weighted Eades-Lin-Smyth ordering: arrows point from dependent to dependency, top to bottom). Labels are import counts, thick arrows the top quartile; 0 transitively implied edges are omitted. Dashed red arrows are upward dependencies: the smallest set of imports that closes every cycle and breaks the layering. Cyan components hold entry points. Interactive version: `readmenator-apidocs/index.html#/flows`.
+4 components stacked in 2 dependency tiers (weighted Eades-Lin-Smyth ordering: arrows point from dependent to dependency, top to bottom). Labels are import counts, thick arrows the top quartile; 0 transitively implied edges are omitted. Dashed red arrows are upward dependencies: the smallest set of imports that closes every cycle and breaks the layering. Cyan components hold entry points. Interactive version: `readmenator-apidocs/index.html#/flows`.
 
 ```mermaid
 flowchart TB
@@ -12,15 +12,16 @@ flowchart TB
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
     subgraph lane_0["Tier 1 - entry / orchestration"]
         direction LR
+        n_d_bof["bof<br/>1 files, 67 symbols<br/>Core / utility"]:::default
         n_d__root_["(root)<br/>9 files, 12 symbols<br/>Core / utility"]:::entry
-        n_c1["root<br/>6 files, 406 symbols<br/>Core / utility"]:::default
+        n_c1["root<br/>6 files, 412 symbols<br/>Core / utility"]:::default
     end
     subgraph lane_1["Tier 2 - foundation"]
         direction LR
         n_c0["bof/test<br/>8 files, 291 symbols<br/>Core / utility"]:::default
     end
     n_c1 -->|"1"| n_c0
-    n_d__root_ ~~~ n_c0
+    n_d_bof ~~~ n_c0
 ```
 
 ---
@@ -45,7 +46,7 @@ flowchart LR
 
 ### `stub.main`
 
-`stub.c:228`, score 11: `main` in a compiled-language file; entry-style name `main`.
+`stub.c:321`, score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -53,16 +54,19 @@ Call tree:
 flowchart LR
     classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
-    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:228"]:::entry
-    n_stub_c__anti_analysis["stub.anti_analysis<br/>=== ANTI-ANALYSIS ===<br/>stub.c:142"]:::default
-    n_stub_c__download_payload["stub.download_payload<br/>=== DOWNLOAD ===<br/>stub.c:182"]:::default
-    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:174"]:::default
-    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:178"]:::default
-    n_stub_c__xor_data["stub.xor_data<br/>=== XOR + BASE64 ===<br/>stub.c:168"]:::default
-    n_stub_c__selfDestruct["stub.selfDestruct<br/>stub.c:51"]:::default
+    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:321"]:::entry
+    n_stub_c__anti_analysis["stub.anti_analysis<br/>stub.c:161"]:::default
+    n_stub_c__aa_flag["stub.aa_flag<br/>stub.c:151"]:::default
+    n_stub_c__download_payload["stub.download_payload<br/>=== DESCARGA === WinHttp (not WinInet): WinIn...<br/>stub.c:237"]:::default
+    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:227"]:::default
+    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:231"]:::default
+    n_stub_c__xor_data["stub.xor_data<br/>=== XOR + BASE64 ===<br/>stub.c:197"]:::default
+    n_stub_c__verify_stage_sha256["stub.verify_stage_sha256<br/>stub.c:203"]:::default
+    n_stub_c__selfDestruct["stub.selfDestruct<br/>stub.c:56"]:::default
     n_stub_c__main -.->|"recursion"| n_stub_c__main
     n_stub_c__main -->|"1"| n_stub_c__anti_analysis
     n_stub_c__anti_analysis -.->|"recursion"| n_stub_c__anti_analysis
+    n_stub_c__anti_analysis -->|"1"| n_stub_c__aa_flag
     n_stub_c__main -->|"2"| n_stub_c__download_payload
     n_stub_c__download_payload -.->|"recursion"| n_stub_c__download_payload
     n_stub_c__main -->|"3"| n_stub_c__base64_decode
@@ -71,9 +75,10 @@ flowchart LR
     n_stub_c__CryptStringToBinaryA -.->|"recursion"| n_stub_c__CryptStringToBinaryA
     n_stub_c__main -->|"4"| n_stub_c__xor_data
     n_stub_c__xor_data -.->|"recursion"| n_stub_c__xor_data
-    n_stub_c__main -->|"5"| n_stub_c__selfDestruct
+    n_stub_c__main -->|"5"| n_stub_c__verify_stage_sha256
+    n_stub_c__main -->|"6"| n_stub_c__selfDestruct
     n_stub_c__selfDestruct -.->|"recursion"| n_stub_c__selfDestruct
-    linkStyle 0,2,4,6,8,10,12 stroke:#f87171,stroke-width:2px;
+    linkStyle 0,2,5,7,9,11,14 stroke:#f87171,stroke-width:2px;
 ```
 
 ### `generate_hashs (__main__)`

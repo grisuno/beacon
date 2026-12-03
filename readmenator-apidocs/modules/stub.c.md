@@ -1,13 +1,13 @@
 # `stub.c`
 
-> Source: [stub.c:1](../../stub.c#L1) | language `c` | coverage 35.0% | [API index](../index.md)
+> Source: [stub.c:1](../../stub.c#L1) | language `c` | coverage 23.3% | [API index](../index.md)
 
 ## Contents
 
 - **Structs:** [`_UNICODE_STRING`](#_unicode_string), [`_LDR_DATA_TABLE_ENTRY`](#_ldr_data_table_entry), [`_PEB_LDR_DATA`](#_peb_ldr_data), [`_PEB`](#_peb)
 - **Type Aliases:** [`Length`](#length), [`InMemoryOrderLinks`](#inmemoryorderlinks), [`Length`](#length), [`Reserved1`](#reserved1)
-- **Functions:** [`selfDestruct`](#selfdestruct), [`GetNtdllBase`](#getntdllbase), [`anti_analysis`](#anti_analysis), [`xor_data`](#xor_data), [`base64_decode`](#base64_decode), [`CryptStringToBinaryA`](#cryptstringtobinarya), [`download_payload`](#download_payload), [`main`](#main)
-- **Macros:** [`C2_URL`](#c2_url), [`XOR_KEY`](#xor_key), [`MAX_PAYLOAD_SIZE`](#max_payload_size)
+- **Functions:** [`selfDestruct`](#selfdestruct), [`GetNtdllBase`](#getntdllbase), [`anti_analysis`](#anti_analysis), [`xor_data`](#xor_data), [`CryptHashData`](#crypthashdata), [`base64_decode`](#base64_decode), [`CryptStringToBinaryA`](#cryptstringtobinarya), [`download_payload`](#download_payload), [`main`](#main)
+- **Macros:** [`C2_URL`](#c2_url), [`C2_HOST_A`](#c2_host_a), [`C2_PORT`](#c2_port), [`C2_PATH`](#c2_path), [`XOR_KEY`](#xor_key), [`MAX_PAYLOAD_SIZE`](#max_payload_size), [`STAGE_SHA256`](#stage_sha256), [`AA_SKIP_DEBUGGER`](#aa_skip_debugger), [`AA_SKIP_BIOS`](#aa_skip_bios), [`AA_SKIP_UPTIME`](#aa_skip_uptime), [`AA_SKIP_RAM`](#aa_skip_ram), [`AA_JITTER_SLEEP`](#aa_jitter_sleep)
 
 ## Type Diagram
 
@@ -59,7 +59,7 @@ flowchart LR
 
 ### `_UNICODE_STRING`
 
-`struct` | [stub.c:16](../../stub.c#L16)
+`struct` | [stub.c:21](../../stub.c#L21)
 
 ```c
 typedef struct _UNICODE_STRING
@@ -73,7 +73,7 @@ typedef struct _UNICODE_STRING
 
 ### `_LDR_DATA_TABLE_ENTRY`
 
-`struct` | [stub.c:22](../../stub.c#L22)
+`struct` | [stub.c:27](../../stub.c#L27)
 
 ```c
 typedef struct _LDR_DATA_TABLE_ENTRY
@@ -85,7 +85,7 @@ typedef struct _LDR_DATA_TABLE_ENTRY
 
 ### `_PEB_LDR_DATA`
 
-`struct` | [stub.c:32](../../stub.c#L32)
+`struct` | [stub.c:37](../../stub.c#L37)
 
 ```c
 typedef struct _PEB_LDR_DATA
@@ -97,7 +97,7 @@ typedef struct _PEB_LDR_DATA
 
 ### `_PEB`
 
-`struct` | [stub.c:41](../../stub.c#L41)
+`struct` | [stub.c:46](../../stub.c#L46)
 
 ```c
 typedef struct _PEB
@@ -111,7 +111,7 @@ typedef struct _PEB
 
 ### `Length`
 
-`type_alias` | [stub.c:16](../../stub.c#L16)
+`type_alias` | [stub.c:21](../../stub.c#L21)
 
 ```c
 typedef struct _UNICODE_STRING { USHORT Length;
@@ -125,7 +125,7 @@ typedef struct _UNICODE_STRING { USHORT Length;
 
 ### `InMemoryOrderLinks`
 
-`type_alias` | [stub.c:21](../../stub.c#L21)
+`type_alias` | [stub.c:26](../../stub.c#L26)
 
 ```c
 typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;
@@ -137,7 +137,7 @@ typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;
 
 ### `Length`
 
-`type_alias` | [stub.c:31](../../stub.c#L31)
+`type_alias` | [stub.c:36](../../stub.c#L36)
 
 ```c
 typedef struct _PEB_LDR_DATA { DWORD Length;
@@ -149,7 +149,7 @@ typedef struct _PEB_LDR_DATA { DWORD Length;
 
 ### `Reserved1`
 
-`type_alias` | [stub.c:40](../../stub.c#L40)
+`type_alias` | [stub.c:45](../../stub.c#L45)
 
 ```c
 typedef struct _PEB { BYTE Reserved1[2];
@@ -163,7 +163,7 @@ typedef struct _PEB { BYTE Reserved1[2];
 
 ### `selfDestruct`
 
-`function` | [stub.c:51](../../stub.c#L51)
+`function` | [stub.c:56](../../stub.c#L56)
 
 ```c
 void selfDestruct()
@@ -177,7 +177,7 @@ void selfDestruct()
 
 ### `GetNtdllBase`
 
-`function` | [stub.c:107](../../stub.c#L107)
+`function` | [stub.c:105](../../stub.c#L105)
 
 ```c
 HMODULE GetNtdllBase()
@@ -191,13 +191,11 @@ HMODULE GetNtdllBase()
 
 ### `anti_analysis`
 
-`function` | [stub.c:142](../../stub.c#L142)
+`function` | [stub.c:161](../../stub.c#L161)
 
 ```c
 BOOL anti_analysis()
 ```
-
-=== ANTI-ANALYSIS ===
 
 **Returns:** `BOOL`
 
@@ -209,7 +207,7 @@ BOOL anti_analysis()
 
 ### `xor_data`
 
-`function` | [stub.c:168](../../stub.c#L168)
+`function` | [stub.c:197](../../stub.c#L197)
 
 ```c
 void xor_data(unsigned char* data, size_t len)
@@ -228,11 +226,32 @@ void xor_data(unsigned char* data, size_t len)
 
 ---
 
+<a id="crypthashdata"></a>
+
+### `CryptHashData`
+
+`function` | [stub.c:210](../../stub.c#L210)
+
+```c
+&& CryptHashData(hHash, data, (DWORD)len, 0) && CryptGetHashParam(hHash, HP_HASHVAL, digest, &digest_len, 0);
+```
+
+**Parameters**
+
+| Name | Type | Default | Description |
+|---|---|---|---|
+| `len` | `(DWORD)` |  |  |
+| `0` |  |  |  |
+
+**Returns:** `&&`
+
+---
+
 <a id="base64_decode"></a>
 
 ### `base64_decode`
 
-`function` | [stub.c:174](../../stub.c#L174)
+`function` | [stub.c:227](../../stub.c#L227)
 
 ```c
 BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)
@@ -259,7 +278,7 @@ BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_l
 
 ### `CryptStringToBinaryA`
 
-`function` | [stub.c:178](../../stub.c#L178)
+`function` | [stub.c:231](../../stub.c#L231)
 
 ```c
 return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);
@@ -281,13 +300,15 @@ return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *o
 
 ### `download_payload`
 
-`function` | [stub.c:182](../../stub.c#L182)
+`function` | [stub.c:237](../../stub.c#L237)
 
 ```c
 HGLOBAL download_payload()
 ```
 
-=== DOWNLOAD ===
+=== DESCARGA === WinHttp (not WinInet): WinInet is unsupported in session 0 services (WinRM, scheduled tasks) and silently fails there.
+
+Session 0 safe.
 
 **Returns:** `HGLOBAL`
 
@@ -299,7 +320,7 @@ HGLOBAL download_payload()
 
 ### `main`
 
-`function` | [stub.c:228](../../stub.c#L228)
+`function` | [stub.c:321](../../stub.c#L321)
 
 ```c
 int main()
@@ -319,7 +340,7 @@ int main()
 
 ### `C2_URL`
 
-`macro` | [stub.c:11](../../stub.c#L11)
+`macro` | [stub.c:12](../../stub.c#L12)
 
 ```c
 #define C2_URL
@@ -329,11 +350,47 @@ int main()
 
 ---
 
+<a id="c2_host_a"></a>
+
+### `C2_HOST_A`
+
+`macro` | [stub.c:13](../../stub.c#L13)
+
+```c
+#define C2_HOST_A
+```
+
+---
+
+<a id="c2_port"></a>
+
+### `C2_PORT`
+
+`macro` | [stub.c:14](../../stub.c#L14)
+
+```c
+#define C2_PORT
+```
+
+---
+
+<a id="c2_path"></a>
+
+### `C2_PATH`
+
+`macro` | [stub.c:15](../../stub.c#L15)
+
+```c
+#define C2_PATH
+```
+
+---
+
 <a id="xor_key"></a>
 
 ### `XOR_KEY`
 
-`macro` | [stub.c:12](../../stub.c#L12)
+`macro` | [stub.c:16](../../stub.c#L16)
 
 ```c
 #define XOR_KEY
@@ -345,10 +402,86 @@ int main()
 
 ### `MAX_PAYLOAD_SIZE`
 
-`macro` | [stub.c:13](../../stub.c#L13)
+`macro` | [stub.c:17](../../stub.c#L17)
 
 ```c
 #define MAX_PAYLOAD_SIZE
+```
+
+---
+
+<a id="stage_sha256"></a>
+
+### `STAGE_SHA256`
+
+`macro` | [stub.c:18](../../stub.c#L18)
+
+```c
+#define STAGE_SHA256
+```
+
+---
+
+<a id="aa_skip_debugger"></a>
+
+### `AA_SKIP_DEBUGGER`
+
+`macro` | [stub.c:144](../../stub.c#L144)
+
+```c
+#define AA_SKIP_DEBUGGER
+```
+
+=== ANTI-ANALYSIS (runtime-configurable) === Compile-time defaults come from the build (AA_* env at gen_beacon time, sourced from payload.json anti_analysis); each check can be toggled at runtime per-run with the same-named environment variable set to 1.
+
+Example: set AA_SKIP_BIOS=1&& stub.exe  (skips only the BIOS vendor check)
+
+---
+
+<a id="aa_skip_bios"></a>
+
+### `AA_SKIP_BIOS`
+
+`macro` | [stub.c:145](../../stub.c#L145)
+
+```c
+#define AA_SKIP_BIOS
+```
+
+---
+
+<a id="aa_skip_uptime"></a>
+
+### `AA_SKIP_UPTIME`
+
+`macro` | [stub.c:146](../../stub.c#L146)
+
+```c
+#define AA_SKIP_UPTIME
+```
+
+---
+
+<a id="aa_skip_ram"></a>
+
+### `AA_SKIP_RAM`
+
+`macro` | [stub.c:147](../../stub.c#L147)
+
+```c
+#define AA_SKIP_RAM
+```
+
+---
+
+<a id="aa_jitter_sleep"></a>
+
+### `AA_JITTER_SLEEP`
+
+`macro` | [stub.c:148](../../stub.c#L148)
+
+```c
+#define AA_JITTER_SLEEP
 ```
 
 ---

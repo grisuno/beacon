@@ -39,6 +39,7 @@
 - `beacon.h` -> windows.h
 - `bof/calc/beacon.h` -> windows.h
 - `bof/calc/calc.c` -> windows.h
+- `bof/desktop_vnc/desktop_vnc.c` -> windows.h, winsock2.h
 - `bof/etw/beacon.h` -> windows.h
 - `bof/etw/etw.c` -> windows.h
 - `bof/test/amsibypass.c` -> windows.h
@@ -62,4 +63,4 @@
 - `cJSON.c` -> ctype.h, float.h, limits.h, locale.h, math.h, stdio.h, stdlib.h, string.h
 - `cJSON.h` -> stddef.h
 - `generate_hashs.py` -> argparse, pygments, pygments.formatters, pygments.lexers, re, sys
-- `stub.c` -> process.h, stdio.h, wincrypt.h, windows.h, wininet.h
+- `stub.c` -> process.h, stdio.h, stdlib.h, wincrypt.h, windows.h, winhttp.h

@@ -1,0 +1,73 @@
+# Subsystem: misc
+
+## bof/desktop_vnc/desktop_vnc.c
+- Layer: utility
+- Language: c
+- Symbols:
+  - `api_t` (struct, line 103)
+  - `vnc_ctx_t` (struct, line 126)
+  - `heap_get` (function, line 141) `static void *heap_get(SIZE_T size)`
+  - `heap_drop` (function, line 147) `static void heap_drop(void *ptr)`
+  - `memzero` (function, line 153) `static void memzero(void *dst, SIZE_T len)`
+  - `close_handle` (function, line 160) `static void close_handle(HANDLE handle)`
+  - `rows_differ` (function, line 166) `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
+  - `load_module` (function, line 176) `static void *load_module(const char *name)`
+  - `proc_addr` (function, line 181) `static void *proc_addr(void *module, const char *name)`
+  - `fill_api` (function, line 188) `static void fill_api(api_t *api)`
+  - `b64_encode` (function, line 215) `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
+  - `emit_b64` (function, line 246) `static void emit_b64(const unsigned char *data, int len, const char *header)`
+  - `rle_gray` (function, line 277) `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
+  - `append_str` (function, line 294) `static void append_str(char **cursor, const char *text)`
+  - `append_int` (function, line 300) `static void append_int(char **cursor, int value)`
+  - `parse_tokens` (function, line 318) `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
+  - `token_int` (function, line 337) `static int token_int(const char *token, int fallback)`
+  - `go_snap` (function, line 354) `static void go_snap(const char *args)`
+  - `rgb565_capture` (function, line 502) `static void rgb565_capture(vnc_ctx_t *ctx)`
+  - `sock_send_all` (function, line 559) `static int sock_send_all(SOCKET sock, const char *data, int len)`
+  - `sock_recv_fill` (function, line 572) `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
+  - `put_u16` (function, line 585) `static void put_u16(char *dst, int value)`
+  - `put_u32` (function, line 591) `static void put_u32(char *dst, int value)`
+  - `rfb_handshake` (function, line 599) `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
+  - `send_framebuffer_update` (function, line 647) `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
+  - `rfb_pointer_event` (function, line 710) `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
+  - `rfb_key_event` (function, line 740) `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
+  - `serve_client` (function, line 839) `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
+  - `vnc_server_thread` (function, line 932) `static DWORD WINAPI vnc_server_thread(void *arg)`
+  - `go_serve` (function, line 979) `static void go_serve(const char *args)`
+  - `go_stop` (function, line 1111) `static void go_stop(void)`
+  - `go` (function, line 1132) `void go(char *args, int alen)`
+  - `desktop` (function, line 13) `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mouse + keyboard * injection, a...`
+  - `BeaconPrintf` (function, line 45) `extern void BeaconPrintf(int type, const char *fmt, ...);`
+  - `short` (function, line 77) `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
+  - `long` (function, line 78) `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
+  - `__imp_WSAStartup` (variable, line 47) `extern void *__imp_WSAStartup;`
+  - `__imp_WSASocketA` (variable, line 48) `extern void *__imp_WSASocketA;`
+  - `__imp_bind` (variable, line 49) `extern void *__imp_bind;`
+  - `__imp_listen` (variable, line 50) `extern void *__imp_listen;`
+  - `__imp_accept` (variable, line 51) `extern void *__imp_accept;`
+  - `__imp_send` (variable, line 52) `extern void *__imp_send;`
+  - `__imp_recv` (variable, line 53) `extern void *__imp_recv;`
+  - `__imp_closesocket` (variable, line 54) `extern void *__imp_closesocket;`
+  - `__imp_htons` (variable, line 55) `extern void *__imp_htons;`
+  - `__imp_htonl` (variable, line 56) `extern void *__imp_htonl;`
+  - `__imp_select` (variable, line 57) `extern void *__imp_select;`
+  - `__imp_ioctlsocket` (variable, line 58) `extern void *__imp_ioctlsocket;`
+  - `__imp_LoadLibraryA` (variable, line 59) `extern void *__imp_LoadLibraryA;`
+  - `__imp_GetModuleHandleA` (variable, line 60) `extern void *__imp_GetModuleHandleA;`
+  - `__imp_GetProcAddress` (variable, line 61) `extern void *__imp_GetProcAddress;`
+  - `__imp_VirtualAlloc` (variable, line 62) `extern void *__imp_VirtualAlloc;`
+  - `__imp_VirtualFree` (variable, line 63) `extern void *__imp_VirtualFree;`
+  - `__imp_CreateThread` (variable, line 64) `extern void *__imp_CreateThread;`
+  - `__imp_Sleep` (variable, line 65) `extern void *__imp_Sleep;`
+  - `__imp_CloseHandle` (variable, line 66) `extern void *__imp_CloseHandle;`
+  - `__imp_GetTickCount64` (variable, line 67) `extern void *__imp_GetTickCount64;`
+  - `WIN32_LEAN_AND_MEAN` (macro, line 29) `#define WIN32_LEAN_AND_MEAN`
+  - `CALLBACK_OUTPUT` (macro, line 33) `#define CALLBACK_OUTPUT`
+  - `CALLBACK_ERROR` (macro, line 34) `#define CALLBACK_ERROR`
+  - `DVNC_MAX_B64` (macro, line 36) `#define DVNC_MAX_B64`
+  - `DVNC_CHUNK` (macro, line 37) `#define DVNC_CHUNK`
+  - `DVNC_EVENT_NAME` (macro, line 38) `#define DVNC_EVENT_NAME`
+  - `DVNC_DEFAULT_PORT` (macro, line 39) `#define DVNC_DEFAULT_PORT`
+  - `DVNC_DEFAULT_SCALE` (macro, line 40) `#define DVNC_DEFAULT_SCALE`
+  - `DVNC_POLL_MS` (macro, line 41) `#define DVNC_POLL_MS`
+  - `FIONBIO_IOCTL` (macro, line 42) `#define FIONBIO_IOCTL`

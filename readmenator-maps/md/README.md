@@ -26,6 +26,12 @@ Intended for ethical hacking, penetration testing, and academic research, this t
 
 you can use [BlackObsidianC2](https://github.com/grisuno/BlackObsidianC2) or LazyC2 from [LazyOwn](https://github.com/grisuno/LazyOwn)
 
+## Additional documentation
+
+- [Desktop capture and RFB VNC BOF](docs/DESKTOP_VNC.md)
+- [Implant staging and runtime configuration](docs/STAGING.md)
+- [Recent changes](docs/RECENT_CHANGES.md)
+
 ## For RedTeamers
 ```bash
 ./gen_beacon.sh \
@@ -46,6 +52,34 @@ you can use [BlackObsidianC2](https://github.com/grisuno/BlackObsidianC2) or Laz
 ```
 <img width="1438" height="921" alt="image" src="https://github.com/user-attachments/assets/3a724561-230f-462a-bcc4-50bf7da76012" />
 
+
+## Anti-analysis knobs
+
+Every anti-analysis check compiled into the stub is runtime-configurable,
+no rebuild needed:
+
+```cmd
+:: Skip only one check per run (env var set to 1 wins over the build default)
+set AA_SKIP_BIOS=1&& stub.exe
+:: Other knobs: AA_SKIP_DEBUGGER, AA_SKIP_UPTIME, AA_SKIP_RAM
+
+:: Escape every check at once (lab escape hatch):
+set LZ_ALLOW_VM=1&& stub.exe
+```
+
+Build-time defaults come from the LazyOwn `payload.json` `anti_analysis`
+section (`skip_debugger`, `skip_bios`, `skip_uptime`, `skip_ram`,
+`pre_stage_jitter_sec`, `bios_blacklist`): `gen_beacon.sh` reads
+`../../../payload.json` and exports `AA_SKIP_*` / `AA_JITTER_SLEEP` /
+`AA_BIOS_TOKENS_C` before rendering the stub; explicit environment
+variables from the caller win over the payload. The BIOS vendor token
+list defaults to `VMWARE,VBOX,XEN,QEMU,INNOTEK` and is extensible.
+`pre_stage_jitter_sec` defaults to `0` (a sleeping stub before the stage
+fetch is a free kill window for endpoint engines).
+
+The Windows stub fetches the stage over **WinHttp**, not WinInet:
+WinInet is unsupported in session 0, so WinRM/WMI (job-object) delivery
+silently fails with a WinInet-based stub.
 
 ## For BlueTeamers
 
@@ -273,6 +307,8 @@ bof:http://localhost:8080/mybof.x64.o "Hello World"
 - **loadvnc.c**:  inject a vncserver dll into a process to execute a vnc server.
 - **sock5.c**:  One Shot Sock5 proxy, it's experimental and under develop.
 - **upload.c**:  Upload a file to a LazyOwn RedTeam Framework C2 ssl/aes.
+- **desktop_vnc.c**: Screen capture and view-only RFB VNC server (see [docs/DESKTOP_VNC.md](docs/DESKTOP_VNC.md)).
+- **probofs**: Windows BOF suite staged through the LazyOwn BOF catalog (token manipulation, reflective loaders and shellcode runner).
   
 <img width="1682" height="699" alt="image" src="https://github.com/user-attachments/assets/781cddd4-e3f6-4f3b-b032-dda2b82962a5" />
 <img width="877" height="762" alt="image" src="https://github.com/user-attachments/assets/f1e3259d-8695-4885-96f8-e005aadce6ee" />
@@ -404,6 +440,16 @@ This script is the bridge between your high-level BOF code and the low-level Win
 
 Treat it with respect. Update it religiously. And never, ever, calculate a DJB2 hash by hand again.
 
+## Recent changes
+
+The current line adds Basic authentication to the lazy configuration
+fetch, host:port parsing in BOF download URLs, probofs-style `extern
+__imp_*` handling, the desktop capture BOF, QEMU guest compatibility for
+the WinBox lab, and staging through the C2 `/s/` endpoint with
+`STAGE_PORT`. See [docs/RECENT_CHANGES.md](docs/RECENT_CHANGES.md) for the
+commit-level list and [docs/STAGING.md](docs/STAGING.md) for build and
+credential handling.
+
 ## Educational Purpose
 This project is intended to:
 
@@ -508,3 +554,10 @@ AI agents: Read `readmenator-wiki/index.md` first for the big picture, then `rea
 Developers: Read `KNOWLEDGE_BASE.md` for full architecture reference, open `readmenator-maps/index.html` for the visual gallery.
 <!-- /readmenator-kb-link -->
 
+<!-- deploynator-footer -->
+
+---
+
+Deployed with [deploynator](https://github.com/grisuno/deploynator)
+
+<!-- /deploynator-footer -->

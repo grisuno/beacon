@@ -1,10 +1,10 @@
 # beacon API Reference
 
-> Generated offline by readmenator: 24 modules, 683 documented entities, documentation coverage 23.5% (103/438 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
+> Generated offline by readmenator: 25 modules, 733 documented entities, documentation coverage 22.3% (104/467 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
 
 Navigate: [Interactive architecture and flows](flows.html) | [Architecture and flows (Mermaid)](architecture.md) | [Class hierarchy](classes.md) | [General index](genindex.md) | [Coverage and warnings](COVERAGE.md) | [`api/index.json`](api/index.json) | [HTML browser](index.html)
 
-Languages: c (8), h (7), py (2), sh (7)
+Languages: c (9), h (7), py (2), sh (7)
 
 ## Modules
 
@@ -17,7 +17,7 @@ Languages: c (8), h (7), py (2), sh (7)
 | [`aes.c`](modules/aes.c.md) | aes.c - tiny-AES-c (https://github.com/kokke/tiny-AES-c) | 0 | 23 | 33.3% |
 | [`aes.h`](modules/aes.h.md) | #define the macros below to 1/0 to enable/disable the mode of operation. | 1 | 19 | 23.8% |
 | [`app`](modules/app.py.md) | app.py | 0 | 0 | 100.0% |
-| [`beacon.c`](modules/beacon.c.md) |  | 26 | 150 | 27.7% |
+| [`beacon.c`](modules/beacon.c.md) |  | 26 | 151 | 28.1% |
 | [`beacon.h`](modules/beacon.h.md) |  | 1 | 2 | 0.0% |
 | [`cJSON.c`](modules/cJSON.c.md) |  | 4 | 84 | 6.7% |
 | [`cJSON.h`](modules/cJSON.h.md) |  | 3 | 33 | 21.6% |
@@ -29,7 +29,7 @@ Languages: c (8), h (7), py (2), sh (7)
 | [`gen_module.sh`](modules/gen_module.sh.md) | === gen_cmd_dll.sh v1.0 === Generates DLL and obfuscated shellcode to run a command Usage: ./gen_cmd_dll.sh --cmd "powershell..." [--key 0x33] [--output... | 0 | 2 | 100.0% |
 | [`generate_hashs`](modules/generate_hashs.py.md) | BOF Bindings Generator for Cobalt Strike Author: Gris Iscomeback Email: grisiscomeback@gmail.com Creation Date: 13/08/2024 License: AGPL v3 | 0 | 4 | 20.0% |
 | [`install.sh`](modules/install.sh.md) |  | 0 | 0 | 0.0% |
-| [`stub.c`](modules/stub.c.md) |  | 8 | 11 | 35.0% |
+| [`stub.c`](modules/stub.c.md) |  | 8 | 21 | 23.3% |
 
 ### `bof/calc`
 
@@ -37,6 +37,12 @@ Languages: c (8), h (7), py (2), sh (7)
 |---|---|---|---|---|
 | [`bof/calc/beacon.h`](modules/bof.calc.beacon.h.md) |  | 1 | 2 | 0.0% |
 | [`bof/calc/calc.c`](modules/bof.calc.calc.c.md) |  | 0 | 1 | 50.0% |
+
+### `bof/desktop_vnc`
+
+| Module | Summary | Types | Callables | Coverage |
+|---|---|---|---|---|
+| [`bof/desktop_vnc/desktop_vnc.c`](modules/bof.desktop_vnc.desktop_vnc.c.md) |  | 2 | 15 | 0.0% |
 
 ### `bof/etw`
 

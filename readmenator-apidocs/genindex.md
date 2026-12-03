@@ -2,12 +2,17 @@
 
 [Back to index](index.md)
 
-[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [W](#w) | [X](#x)
+[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x)
 
 <a id="a"></a>
 
 ## A
 
+- [`AA_JITTER_SLEEP`](modules/stub.c.md#aa_jitter_sleep) macro in `stub.c`
+- [`AA_SKIP_BIOS`](modules/stub.c.md#aa_skip_bios) macro in `stub.c`
+- [`AA_SKIP_DEBUGGER`](modules/stub.c.md#aa_skip_debugger) macro in `stub.c`
+- [`AA_SKIP_RAM`](modules/stub.c.md#aa_skip_ram) macro in `stub.c`
+- [`AA_SKIP_UPTIME`](modules/stub.c.md#aa_skip_uptime) macro in `stub.c`
 - [`AES256`](modules/aes.h.md#aes256) macro in `aes.h`
 - [`AES_BLOCKLEN`](modules/aes.h.md#aes_blocklen) macro in `aes.h`
 - [`AES_CBC_decrypt_buffer`](modules/aes.c.md#aes_cbc_decrypt_buffer) function in `aes.c`
@@ -35,6 +40,7 @@
 - [`AES_KEYLEN`](modules/aes.h.md#aes_keylen) macro in `aes.h`
 - [`anti_analysis`](modules/beacon.c.md#anti_analysis) function in `beacon.c`
 - [`anti_analysis`](modules/stub.c.md#anti_analysis) function in `stub.c`
+- [`api_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#api_t) struct in `bof/desktop_vnc/desktop_vnc.c`
 - [`__attribute__`](modules/COFFLoader3.c.md#__attribute__) function in `COFFLoader3.c`
 - [`__attribute__`](modules/beacon.c.md#__attribute__) function in `beacon.c`
 
@@ -46,7 +52,9 @@
 - [`base64_decode`](modules/stub.c.md#base64_decode) function in `stub.c`
 - [`base64_encode`](modules/beacon.c.md#base64_encode) function in `beacon.c`
 - [`BeaconDataSerializeString`](modules/beacon.c.md#beacondataserializestring) function in `beacon.c`
+- [`BeaconPrintf`](modules/bof.desktop_vnc.desktop_vnc.c.md#beaconprintf) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`BLOCKLEN`](modules/aes.c.md#blocklen) macro in `aes.c`
+- [`BOF_CAPTURE_MAX`](modules/beacon.c.md#bof_capture_max) macro in `beacon.c`
 - [`buffer_at_offset`](modules/cJSON.c.md#buffer_at_offset) macro in `cJSON.c`
 
 <a id="c"></a>
@@ -54,18 +62,23 @@
 ## C
 
 - [`C2_HOST`](modules/beacon.c.md#c2_host) macro in `beacon.c`
+- [`C2_HOST_A`](modules/stub.c.md#c2_host_a) macro in `stub.c`
 - [`C2_PASS`](modules/beacon.c.md#c2_pass) macro in `beacon.c`
 - [`C2_PATH`](modules/beacon.c.md#c2_path) macro in `beacon.c`
+- [`C2_PATH`](modules/stub.c.md#c2_path) macro in `stub.c`
 - [`C2_PORT`](modules/beacon.c.md#c2_port) macro in `beacon.c`
+- [`C2_PORT`](modules/stub.c.md#c2_port) macro in `stub.c`
 - [`C2_URL`](modules/beacon.c.md#c2_url) macro in `beacon.c`
 - [`C2_URL`](modules/stub.c.md#c2_url) macro in `stub.c`
 - [`C2_USER`](modules/beacon.c.md#c2_user) macro in `beacon.c`
 - [`CALLBACK_ERROR`](modules/beacon.h.md#callback_error) macro in `beacon.h`
 - [`CALLBACK_ERROR`](modules/bof.calc.beacon.h.md#callback_error) macro in `bof/calc/beacon.h`
+- [`CALLBACK_ERROR`](modules/bof.desktop_vnc.desktop_vnc.c.md#callback_error) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`CALLBACK_ERROR`](modules/bof.etw.beacon.h.md#callback_error) macro in `bof/etw/beacon.h`
 - [`CALLBACK_ERROR`](modules/bof.whoami.beacon.h.md#callback_error) macro in `bof/whoami/beacon.h`
 - [`CALLBACK_OUTPUT`](modules/beacon.h.md#callback_output) macro in `beacon.h`
 - [`CALLBACK_OUTPUT`](modules/bof.calc.beacon.h.md#callback_output) macro in `bof/calc/beacon.h`
+- [`CALLBACK_OUTPUT`](modules/bof.desktop_vnc.desktop_vnc.c.md#callback_output) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`CALLBACK_OUTPUT`](modules/bof.etw.beacon.h.md#callback_output) macro in `bof/etw/beacon.h`
 - [`CALLBACK_OUTPUT`](modules/bof.whoami.beacon.h.md#callback_output) macro in `bof/whoami/beacon.h`
 - [`can_access_at_index`](modules/cJSON.c.md#can_access_at_index) macro in `cJSON.c`
@@ -190,6 +203,7 @@
 - [`create_suspended_process`](modules/beacon.c.md#create_suspended_process) function in `beacon.c`
 - [`CreateFileA_Unhooked`](modules/beacon.c.md#createfilea_unhooked) function in `beacon.c`
 - [`_CRT_SECURE_NO_DEPRECATE`](modules/cJSON.c.md#_crt_secure_no_deprecate) macro in `cJSON.c`
+- [`CryptHashData`](modules/stub.c.md#crypthashdata) function in `stub.c`
 - [`CryptStringToBinaryA`](modules/stub.c.md#cryptstringtobinarya) function in `stub.c`
 - [`CTR`](modules/aes.h.md#ctr) macro in `aes.h`
 
@@ -212,12 +226,19 @@
 - [`__declspec`](modules/beacon.c.md#__declspec) function in `beacon.c`
 - [`DecryptPacket`](modules/beacon.c.md#decryptpacket) function in `beacon.c`
 - [`deleteFilesDelay`](modules/beacon.c.md#deletefilesdelay) function in `beacon.c`
+- [`desktop`](modules/bof.desktop_vnc.desktop_vnc.c.md#desktop) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`discoverLocalHosts`](modules/beacon.c.md#discoverlocalhosts) function in `beacon.c`
 - [`djb2`](modules/generate_hashs.py.md#djb2) function in `generate_hashs`
 - [`download_payload`](modules/stub.c.md#download_payload) function in `stub.c`
 - [`downloadAndExecute`](modules/beacon.c.md#downloadandexecute) function in `beacon.c`
 - [`DownloadFromURL`](modules/beacon.c.md#downloadfromurl) function in `beacon.c`
 - [`DownloadToBuffer`](modules/beacon.c.md#downloadtobuffer) function in `beacon.c`
+- [`DVNC_CHUNK`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_chunk) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`DVNC_DEFAULT_PORT`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_default_port) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`DVNC_DEFAULT_SCALE`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_default_scale) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`DVNC_EVENT_NAME`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_event_name) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`DVNC_MAX_B64`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_max_b64) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`DVNC_POLL_MS`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_poll_ms) macro in `bof/desktop_vnc/desktop_vnc.c`
 
 <a id="e"></a>
 
@@ -246,6 +267,7 @@
 - [`FILE_NON_DIRECTORY_FILE`](modules/beacon.c.md#file_non_directory_file) macro in `beacon.c`
 - [`FILE_SYNCHRONOUS_IO_NONALERT`](modules/beacon.c.md#file_synchronous_io_nonalert) macro in `beacon.c`
 - [`FileExistsA`](modules/beacon.c.md#fileexistsa) function in `beacon.c`
+- [`FIONBIO_IOCTL`](modules/bof.desktop_vnc.desktop_vnc.c.md#fionbio_ioctl) macro in `bof/desktop_vnc/desktop_vnc.c`
 
 <a id="g"></a>
 
@@ -279,6 +301,7 @@
 - [`GetUsername`](modules/beacon.c.md#getusername) function in `beacon.c`
 - [`go`](modules/beacon.c.md#go) function in `beacon.c`
 - [`go`](modules/bof.calc.calc.c.md#go) function in `bof/calc/calc.c`
+- [`go`](modules/bof.desktop_vnc.desktop_vnc.c.md#go) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`go`](modules/bof.etw.etw.c.md#go) function in `bof/etw/etw.c`
 - [`go`](modules/bof.whoami.whoami.c.md#go) function in `bof/whoami/whoami.c`
 
@@ -323,6 +346,7 @@
 - [`IMAGE_REL_AMD64_TOKEN`](modules/COFFLoader3.c.md#image_rel_amd64_token) macro in `COFFLoader3.c`
 - [`__imp__stricmp`](modules/COFFLoader3.c.md#__imp__stricmp) variable in `COFFLoader3.c`
 - [`__imp_accept`](modules/COFFLoader3.c.md#__imp_accept) variable in `COFFLoader3.c`
+- [`__imp_accept`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_accept) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_AdjustTokenPrivileges`](modules/COFFLoader3.c.md#__imp_adjusttokenprivileges) variable in `COFFLoader3.c`
 - [`__imp_AllocConsole`](modules/COFFLoader3.c.md#__imp_allocconsole) variable in `COFFLoader3.c`
 - [`__imp_AttachConsole`](modules/COFFLoader3.c.md#__imp_attachconsole) variable in `COFFLoader3.c`
@@ -333,10 +357,13 @@
 - [`__imp_BeaconOutput`](modules/COFFLoader3.c.md#__imp_beaconoutput) variable in `COFFLoader3.c`
 - [`__imp_BeaconPrintf`](modules/COFFLoader3.c.md#__imp_beaconprintf) variable in `COFFLoader3.c`
 - [`__imp_bind`](modules/COFFLoader3.c.md#__imp_bind) variable in `COFFLoader3.c`
+- [`__imp_bind`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_bind) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_CheckRemoteDebuggerPresent`](modules/COFFLoader3.c.md#__imp_checkremotedebuggerpresent) variable in `COFFLoader3.c`
 - [`__imp_CloseHandle`](modules/COFFLoader3.c.md#__imp_closehandle) variable in `COFFLoader3.c`
 - [`__imp_CloseHandle`](modules/bof.calc.calc.c.md#__imp_closehandle) variable in `bof/calc/calc.c`
+- [`__imp_CloseHandle`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_closehandle) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_closesocket`](modules/COFFLoader3.c.md#__imp_closesocket) variable in `COFFLoader3.c`
+- [`__imp_closesocket`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_closesocket) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_CoCreateInstance`](modules/COFFLoader3.c.md#__imp_cocreateinstance) variable in `COFFLoader3.c`
 - [`__imp_CoInitializeEx`](modules/COFFLoader3.c.md#__imp_coinitializeex) variable in `COFFLoader3.c`
 - [`__imp_connect`](modules/COFFLoader3.c.md#__imp_connect) variable in `COFFLoader3.c`
@@ -353,6 +380,7 @@
 - [`__imp_CreateProcessAsUserW`](modules/COFFLoader3.c.md#__imp_createprocessasuserw) variable in `COFFLoader3.c`
 - [`__imp_CreateProcessW`](modules/COFFLoader3.c.md#__imp_createprocessw) variable in `COFFLoader3.c`
 - [`__imp_CreateThread`](modules/COFFLoader3.c.md#__imp_createthread) variable in `COFFLoader3.c`
+- [`__imp_CreateThread`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_createthread) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_CreateToolhelp32Snapshot`](modules/COFFLoader3.c.md#__imp_createtoolhelp32snapshot) variable in `COFFLoader3.c`
 - [`__imp_CryptAcquireContextA`](modules/COFFLoader3.c.md#__imp_cryptacquirecontexta) variable in `COFFLoader3.c`
 - [`__imp_CryptAcquireContextW`](modules/COFFLoader3.c.md#__imp_cryptacquirecontextw) variable in `COFFLoader3.c`
@@ -416,6 +444,7 @@
 - [`__imp_GetModuleFileNameW`](modules/COFFLoader3.c.md#__imp_getmodulefilenamew) variable in `COFFLoader3.c`
 - [`__imp_GetModuleHandleA`](modules/COFFLoader3.c.md#__imp_getmodulehandlea) variable in `COFFLoader3.c`
 - [`__imp_GetModuleHandleA`](modules/bof.calc.calc.c.md#__imp_getmodulehandlea) variable in `bof/calc/calc.c`
+- [`__imp_GetModuleHandleA`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_getmodulehandlea) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_GetModuleHandleA`](modules/bof.etw.etw.c.md#__imp_getmodulehandlea) variable in `bof/etw/etw.c`
 - [`__imp_GetModuleHandleA`](modules/bof.whoami.whoami.c.md#__imp_getmodulehandlea) variable in `bof/whoami/whoami.c`
 - [`__imp_GetModuleHandleW`](modules/COFFLoader3.c.md#__imp_getmodulehandlew) variable in `COFFLoader3.c`
@@ -423,6 +452,7 @@
 - [`__imp_GetNativeSystemInfo`](modules/COFFLoader3.c.md#__imp_getnativesysteminfo) variable in `COFFLoader3.c`
 - [`__imp_GetProcAddress`](modules/COFFLoader3.c.md#__imp_getprocaddress) variable in `COFFLoader3.c`
 - [`__imp_GetProcAddress`](modules/bof.calc.calc.c.md#__imp_getprocaddress) variable in `bof/calc/calc.c`
+- [`__imp_GetProcAddress`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_getprocaddress) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_GetProcAddress`](modules/bof.etw.etw.c.md#__imp_getprocaddress) variable in `bof/etw/etw.c`
 - [`__imp_GetProcAddress`](modules/bof.whoami.whoami.c.md#__imp_getprocaddress) variable in `bof/whoami/whoami.c`
 - [`__imp_GetShellWindow`](modules/COFFLoader3.c.md#__imp_getshellwindow) variable in `COFFLoader3.c`
@@ -434,6 +464,7 @@
 - [`__imp_GetTempPathW`](modules/COFFLoader3.c.md#__imp_gettemppathw) variable in `COFFLoader3.c`
 - [`__imp_GetTickCount`](modules/COFFLoader3.c.md#__imp_gettickcount) variable in `COFFLoader3.c`
 - [`__imp_GetTickCount64`](modules/COFFLoader3.c.md#__imp_gettickcount64) variable in `COFFLoader3.c`
+- [`__imp_GetTickCount64`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_gettickcount64) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_GetUserNameA`](modules/COFFLoader3.c.md#__imp_getusernamea) variable in `COFFLoader3.c`
 - [`__imp_GetUserNameW`](modules/COFFLoader3.c.md#__imp_getusernamew) variable in `COFFLoader3.c`
 - [`__imp_GetVersionExA`](modules/COFFLoader3.c.md#__imp_getversionexa) variable in `COFFLoader3.c`
@@ -447,15 +478,20 @@
 - [`__imp_HeapAlloc`](modules/COFFLoader3.c.md#__imp_heapalloc) variable in `COFFLoader3.c`
 - [`__imp_HeapFree`](modules/COFFLoader3.c.md#__imp_heapfree) variable in `COFFLoader3.c`
 - [`__imp_htonl`](modules/COFFLoader3.c.md#__imp_htonl) variable in `COFFLoader3.c`
+- [`__imp_htonl`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_htonl) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_htons`](modules/COFFLoader3.c.md#__imp_htons) variable in `COFFLoader3.c`
+- [`__imp_htons`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_htons) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_IIDFromString`](modules/COFFLoader3.c.md#__imp_iidfromstring) variable in `COFFLoader3.c`
 - [`__imp_ImpersonateLoggedOnUser`](modules/COFFLoader3.c.md#__imp_impersonateloggedonuser) variable in `COFFLoader3.c`
 - [`__imp_ioctlsocket`](modules/COFFLoader3.c.md#__imp_ioctlsocket) variable in `COFFLoader3.c`
+- [`__imp_ioctlsocket`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_ioctlsocket) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_IsDebuggerPresent`](modules/COFFLoader3.c.md#__imp_isdebuggerpresent) variable in `COFFLoader3.c`
 - [`__imp_IsWow64Process`](modules/COFFLoader3.c.md#__imp_iswow64process) variable in `COFFLoader3.c`
 - [`__imp_listen`](modules/COFFLoader3.c.md#__imp_listen) variable in `COFFLoader3.c`
+- [`__imp_listen`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_listen) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_LoadLibraryA`](modules/COFFLoader3.c.md#__imp_loadlibrarya) variable in `COFFLoader3.c`
 - [`__imp_LoadLibraryA`](modules/bof.calc.calc.c.md#__imp_loadlibrarya) variable in `bof/calc/calc.c`
+- [`__imp_LoadLibraryA`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_loadlibrarya) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_LoadLibraryA`](modules/bof.whoami.whoami.c.md#__imp_loadlibrarya) variable in `bof/whoami/whoami.c`
 - [`__imp_LoadLibraryW`](modules/COFFLoader3.c.md#__imp_loadlibraryw) variable in `COFFLoader3.c`
 - [`__imp_LocalAlloc`](modules/COFFLoader3.c.md#__imp_localalloc) variable in `COFFLoader3.c`
@@ -497,6 +533,7 @@
 - [`__imp_Process32Next`](modules/COFFLoader3.c.md#__imp_process32next) variable in `COFFLoader3.c`
 - [`__imp_ReadFile`](modules/COFFLoader3.c.md#__imp_readfile) variable in `COFFLoader3.c`
 - [`__imp_recv`](modules/COFFLoader3.c.md#__imp_recv) variable in `COFFLoader3.c`
+- [`__imp_recv`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_recv) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_RegCloseKey`](modules/COFFLoader3.c.md#__imp_regclosekey) variable in `COFFLoader3.c`
 - [`__imp_RegCreateKeyExA`](modules/COFFLoader3.c.md#__imp_regcreatekeyexa) variable in `COFFLoader3.c`
 - [`__imp_RegCreateKeyExW`](modules/COFFLoader3.c.md#__imp_regcreatekeyexw) variable in `COFFLoader3.c`
@@ -521,7 +558,9 @@
 - [`__imp_RtlMoveMemory`](modules/COFFLoader3.c.md#__imp_rtlmovememory) variable in `COFFLoader3.c`
 - [`__imp_RtlZeroMemory`](modules/COFFLoader3.c.md#__imp_rtlzeromemory) variable in `COFFLoader3.c`
 - [`__imp_select`](modules/COFFLoader3.c.md#__imp_select) variable in `COFFLoader3.c`
+- [`__imp_select`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_select) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_send`](modules/COFFLoader3.c.md#__imp_send) variable in `COFFLoader3.c`
+- [`__imp_send`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_send) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_SendMessageA`](modules/COFFLoader3.c.md#__imp_sendmessagea) variable in `COFFLoader3.c`
 - [`__imp_SendMessageW`](modules/COFFLoader3.c.md#__imp_sendmessagew) variable in `COFFLoader3.c`
 - [`__imp_SetEndOfFile`](modules/COFFLoader3.c.md#__imp_setendoffile) variable in `COFFLoader3.c`
@@ -534,6 +573,7 @@
 - [`__imp_SHGetFolderPathW`](modules/COFFLoader3.c.md#__imp_shgetfolderpathw) variable in `COFFLoader3.c`
 - [`__imp_SHGetKnownFolderPath`](modules/COFFLoader3.c.md#__imp_shgetknownfolderpath) variable in `COFFLoader3.c`
 - [`__imp_Sleep`](modules/COFFLoader3.c.md#__imp_sleep) variable in `COFFLoader3.c`
+- [`__imp_Sleep`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_sleep) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_StringFromGUID2`](modules/COFFLoader3.c.md#__imp_stringfromguid2) variable in `COFFLoader3.c`
 - [`__imp_SuspendThread`](modules/COFFLoader3.c.md#__imp_suspendthread) variable in `COFFLoader3.c`
 - [`__imp_SysAllocString`](modules/COFFLoader3.c.md#__imp_sysallocstring) variable in `COFFLoader3.c`
@@ -545,7 +585,9 @@
 - [`__imp_VariantClear`](modules/COFFLoader3.c.md#__imp_variantclear) variable in `COFFLoader3.c`
 - [`__imp_VariantInit`](modules/COFFLoader3.c.md#__imp_variantinit) variable in `COFFLoader3.c`
 - [`__imp_VirtualAlloc`](modules/COFFLoader3.c.md#__imp_virtualalloc) variable in `COFFLoader3.c`
+- [`__imp_VirtualAlloc`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_virtualalloc) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_VirtualFree`](modules/COFFLoader3.c.md#__imp_virtualfree) variable in `COFFLoader3.c`
+- [`__imp_VirtualFree`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_virtualfree) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_VirtualProtect`](modules/COFFLoader3.c.md#__imp_virtualprotect) variable in `COFFLoader3.c`
 - [`__imp_VirtualProtect`](modules/bof.etw.etw.c.md#__imp_virtualprotect) variable in `bof/etw/etw.c`
 - [`__imp_VirtualQuery`](modules/COFFLoader3.c.md#__imp_virtualquery) variable in `COFFLoader3.c`
@@ -558,8 +600,10 @@
 - [`__imp_WriteFile`](modules/COFFLoader3.c.md#__imp_writefile) variable in `COFFLoader3.c`
 - [`__imp_WSACleanup`](modules/COFFLoader3.c.md#__imp_wsacleanup) variable in `COFFLoader3.c`
 - [`__imp_WSASocketA`](modules/COFFLoader3.c.md#__imp_wsasocketa) variable in `COFFLoader3.c`
+- [`__imp_WSASocketA`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_wsasocketa) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_WSASocketW`](modules/COFFLoader3.c.md#__imp_wsasocketw) variable in `COFFLoader3.c`
 - [`__imp_WSAStartup`](modules/COFFLoader3.c.md#__imp_wsastartup) variable in `COFFLoader3.c`
+- [`__imp_WSAStartup`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_wsastartup) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`init_aes_context`](modules/beacon.c.md#init_aes_context) function in `beacon.c`
 - [`InitializeUnhookedSyscalls`](modules/beacon.c.md#initializeunhookedsyscalls) function in `beacon.c`
 - [`initProxy`](modules/beacon.c.md#initproxy) function in `beacon.c`
@@ -601,6 +645,7 @@
 - [`Length`](modules/stub.c.md#length) type_alias in `stub.c`
 - [`load_lazyconf`](modules/beacon.c.md#load_lazyconf) function in `beacon.c`
 - [`LoadModuleFromURL`](modules/beacon.c.md#loadmodulefromurl) function in `beacon.c`
+- [`long`](modules/bof.desktop_vnc.desktop_vnc.c.md#long) function in `bof/desktop_vnc/desktop_vnc.c`
 
 <a id="m"></a>
 
@@ -714,10 +759,12 @@
 - [`selfDestruct`](modules/stub.c.md#selfdestruct) function in `stub.c`
 - [`sensitive`](modules/cJSON.h.md#sensitive) function in `cJSON.h`
 - [`SerializeBeaconString`](modules/beacon.c.md#serializebeaconstring) function in `beacon.c`
+- [`short`](modules/bof.desktop_vnc.desktop_vnc.c.md#short) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`show_help`](modules/gen_beacon.sh.md#show_help) function in `gen_beacon.sh`
 - [`show_help`](modules/gen_module.sh.md#show_help) function in `gen_module.sh`
 - [`simulateLegitimateTraffic`](modules/beacon.c.md#simulatelegitimatetraffic) function in `beacon.c`
 - [`SLEEP_BASE`](modules/beacon.c.md#sleep_base) macro in `beacon.c`
+- [`STAGE_SHA256`](modules/stub.c.md#stage_sha256) macro in `stub.c`
 - [`startProxy`](modules/beacon.c.md#startproxy) function in `beacon.c`
 - [`static_strlen`](modules/cJSON.c.md#static_strlen) macro in `cJSON.c`
 - [`Status`](modules/beacon.c.md#status) type_alias in `beacon.c`
@@ -749,11 +796,18 @@
 - [`USER_AGENT_A`](modules/beacon.c.md#user_agent_a) macro in `beacon.c`
 - [`UTF8ToWide`](modules/beacon.c.md#utf8towide) function in `beacon.c`
 
+<a id="v"></a>
+
+## V
+
+- [`vnc_ctx_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#vnc_ctx_t) struct in `bof/desktop_vnc/desktop_vnc.c`
+
 <a id="w"></a>
 
 ## W
 
 - [`WIN32_LEAN_AND_MEAN`](modules/beacon.c.md#win32_lean_and_mean) macro in `beacon.c`
+- [`WIN32_LEAN_AND_MEAN`](modules/bof.desktop_vnc.desktop_vnc.c.md#win32_lean_and_mean) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`__WINDOWS__`](modules/cJSON.h.md#__windows__) macro in `cJSON.h`
 - [`WriteProcessMemory_Unhooked`](modules/beacon.c.md#writeprocessmemory_unhooked) function in `beacon.c`
 

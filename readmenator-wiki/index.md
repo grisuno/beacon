@@ -1,30 +1,30 @@
 # Second Brain
 
-*Last synthesized: 2026-11-22 | 41 files | 3 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-03 | 42 files | 3 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `beacon.h`, `bof/test/beacon.h`, `COFFLoader3.c`. Architecturally it is 2 layers, dominant utility (23 files) across 3 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `beacon.h`, `bof/test/beacon.h`, `COFFLoader3.c`. Architecturally it is 2 layers, dominant utility (24 files) across 3 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Surprising tissue lives between bof/test, root, orphans: 1 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
-Open work clusters around documentation (32% file coverage), 0 security findings, 0 taint paths, and 5 suggested exploration questions in `queries.md`.
+Open work clusters around documentation (31% file coverage), 0 security findings, 0 taint paths, and 5 suggested exploration questions in `queries.md`.
 
 ## Stats
 
 | Metric | Value |
 |--------|-------|
-| Files | 41 |
-| Symbols | 889 |
+| Files | 42 |
+| Symbols | 974 |
 | Resolved imports | 25 |
 | Languages | c, h, py, sh |
 | Communities | 3 |
-| Doc coverage | 32% (13/41 files) |
+| Doc coverage | 31% (13/42 files) |
 | Security findings | 0 |
-| Estimated read cost | ~9031 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~9388 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -41,7 +41,7 @@ readmenator query "<question>" --target beacon
 
 - [bof/test (24 files, cohesion 0.97)](./community_0_bof_test.md)
 - [root (6 files, cohesion 0.83)](./community_1_root.md)
-- [orphans (11 files, cohesion 0.00)](./community_2_orphans.md)
+- [orphans (12 files, cohesion 0.00)](./community_2_orphans.md)
 
 ## God Nodes
 
@@ -50,7 +50,7 @@ readmenator query "<question>" --target beacon
 | `beacon.h` | 40.4 |
 | `bof/test/beacon.h` | 30.4 |
 | `COFFLoader3.c` | 27.9 |
-| `beacon.c` | 25.9 |
+| `beacon.c` | 26.5 |
 | `cJSON.c` | 14.5 |
 
 ## Strongest Connections

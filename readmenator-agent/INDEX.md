@@ -7,10 +7,11 @@
 | `aes.c` | tiny-AES-c (https://github.com/kokke/tiny-AES-c) | root | 43 | 0 |
 | `aes.h` | #define the macros below to 1/0 to enable/disable the mode of operation. | root | 21 | 2 |
 | `app.py` | This file is part of Black Basalt Beacon. | root | 0 | 0 |
-| `beacon.c` | UTF8ToWide: Converts UTF-8 to wide string | root | 179 | 0 |
+| `beacon.c` | bof_base64_decode: The C2 /bof/ endpoint serves base64(obj) + CRLF (the upstream wire format... | root | 185 | 0 |
 | `beacon.h` | - | root | 4 | 2 |
 | `bof/calc/beacon.h` | - | calc | 4 | 1 |
 | `bof/calc/calc.c` | - | calc | 6 | 0 |
+| `bof/desktop_vnc/desktop_vnc.c` | - | misc | 67 | 0 |
 | `bof/etw/beacon.h` | - | etw | 4 | 1 |
 | `bof/etw/etw.c` | __imp_GetModuleHandleA: include <windows.h> include "beacon.h" | etw | 5 | 0 |
 | `bof/test/Test.c` | - | test | 1 | 0 |
@@ -42,4 +43,4 @@
 | `gen_module.sh` | === gen_cmd_dll.sh v1.0 === Generates DLL and obfuscated shellcode to run a command Usage... | root | 2 | 0 |
 | `generate_hashs.py` | BOF Bindings Generator for Cobalt Strike Author: Gris Iscomeback Email: grisiscomeback@gmail.com... | root | 4 | 0 |
 | `install.sh` | - | root | 0 | 0 |
-| `stub.c` | === CONFIGURATION ===  === STRUCTURES AND HELLGATE (for analysis evasion only) === | root | 19 | 0 |
+| `stub.c` | === CONFIGURATION ===  === STRUCTURES AND HELLGATE (for analysis evasion only) === | root | 31 | 0 |

