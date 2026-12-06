@@ -177,7 +177,7 @@ void selfDestruct()
 
 ### `GetNtdllBase`
 
-`function` | [stub.c:105](../../stub.c#L105)
+`function` | [stub.c:112](../../stub.c#L112)
 
 ```c
 HMODULE GetNtdllBase()
@@ -191,7 +191,7 @@ HMODULE GetNtdllBase()
 
 ### `anti_analysis`
 
-`function` | [stub.c:161](../../stub.c#L161)
+`function` | [stub.c:168](../../stub.c#L168)
 
 ```c
 BOOL anti_analysis()
@@ -207,7 +207,7 @@ BOOL anti_analysis()
 
 ### `xor_data`
 
-`function` | [stub.c:197](../../stub.c#L197)
+`function` | [stub.c:204](../../stub.c#L204)
 
 ```c
 void xor_data(unsigned char* data, size_t len)
@@ -230,7 +230,7 @@ void xor_data(unsigned char* data, size_t len)
 
 ### `CryptHashData`
 
-`function` | [stub.c:210](../../stub.c#L210)
+`function` | [stub.c:217](../../stub.c#L217)
 
 ```c
 && CryptHashData(hHash, data, (DWORD)len, 0) && CryptGetHashParam(hHash, HP_HASHVAL, digest, &digest_len, 0);
@@ -251,7 +251,7 @@ void xor_data(unsigned char* data, size_t len)
 
 ### `base64_decode`
 
-`function` | [stub.c:227](../../stub.c#L227)
+`function` | [stub.c:234](../../stub.c#L234)
 
 ```c
 BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)
@@ -278,7 +278,7 @@ BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_l
 
 ### `CryptStringToBinaryA`
 
-`function` | [stub.c:231](../../stub.c#L231)
+`function` | [stub.c:238](../../stub.c#L238)
 
 ```c
 return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);
@@ -300,7 +300,7 @@ return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *o
 
 ### `download_payload`
 
-`function` | [stub.c:237](../../stub.c#L237)
+`function` | [stub.c:244](../../stub.c#L244)
 
 ```c
 HGLOBAL download_payload()
@@ -320,7 +320,7 @@ Session 0 safe.
 
 ### `main`
 
-`function` | [stub.c:321](../../stub.c#L321)
+`function` | [stub.c:328](../../stub.c#L328)
 
 ```c
 int main()
@@ -426,7 +426,7 @@ int main()
 
 ### `AA_SKIP_DEBUGGER`
 
-`macro` | [stub.c:144](../../stub.c#L144)
+`macro` | [stub.c:151](../../stub.c#L151)
 
 ```c
 #define AA_SKIP_DEBUGGER
@@ -442,7 +442,7 @@ Example: set AA_SKIP_BIOS=1&& stub.exe  (skips only the BIOS vendor check)
 
 ### `AA_SKIP_BIOS`
 
-`macro` | [stub.c:145](../../stub.c#L145)
+`macro` | [stub.c:152](../../stub.c#L152)
 
 ```c
 #define AA_SKIP_BIOS
@@ -454,7 +454,7 @@ Example: set AA_SKIP_BIOS=1&& stub.exe  (skips only the BIOS vendor check)
 
 ### `AA_SKIP_UPTIME`
 
-`macro` | [stub.c:146](../../stub.c#L146)
+`macro` | [stub.c:153](../../stub.c#L153)
 
 ```c
 #define AA_SKIP_UPTIME
@@ -466,7 +466,7 @@ Example: set AA_SKIP_BIOS=1&& stub.exe  (skips only the BIOS vendor check)
 
 ### `AA_SKIP_RAM`
 
-`macro` | [stub.c:147](../../stub.c#L147)
+`macro` | [stub.c:154](../../stub.c#L154)
 
 ```c
 #define AA_SKIP_RAM
@@ -478,7 +478,7 @@ Example: set AA_SKIP_BIOS=1&& stub.exe  (skips only the BIOS vendor check)
 
 ### `AA_JITTER_SLEEP`
 
-`macro` | [stub.c:148](../../stub.c#L148)
+`macro` | [stub.c:155](../../stub.c#L155)
 
 ```c
 #define AA_JITTER_SLEEP

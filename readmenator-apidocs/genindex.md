@@ -41,6 +41,8 @@
 - [`anti_analysis`](modules/beacon.c.md#anti_analysis) function in `beacon.c`
 - [`anti_analysis`](modules/stub.c.md#anti_analysis) function in `stub.c`
 - [`api_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#api_t) struct in `bof/desktop_vnc/desktop_vnc.c`
+- [`arp_scan_thread`](modules/beacon.c.md#arp_scan_thread) function in `beacon.c`
+- [`ArpScanArgs`](modules/beacon.c.md#arpscanargs) struct in `beacon.c`
 - [`__attribute__`](modules/COFFLoader3.c.md#__attribute__) function in `COFFLoader3.c`
 - [`__attribute__`](modules/beacon.c.md#__attribute__) function in `beacon.c`
 
@@ -227,6 +229,7 @@
 - [`DecryptPacket`](modules/beacon.c.md#decryptpacket) function in `beacon.c`
 - [`deleteFilesDelay`](modules/beacon.c.md#deletefilesdelay) function in `beacon.c`
 - [`desktop`](modules/bof.desktop_vnc.desktop_vnc.c.md#desktop) function in `bof/desktop_vnc/desktop_vnc.c`
+- [`discover_worker`](modules/beacon.c.md#discover_worker) function in `beacon.c`
 - [`discoverLocalHosts`](modules/beacon.c.md#discoverlocalhosts) function in `beacon.c`
 - [`djb2`](modules/generate_hashs.py.md#djb2) function in `generate_hashs`
 - [`download_payload`](modules/stub.c.md#download_payload) function in `stub.c`
@@ -636,6 +639,7 @@
 - [`LazyDataType`](modules/beacon.c.md#lazydatatype) struct in `beacon.c`
 - [`LC2_HOST`](modules/beacon.c.md#lc2_host) macro in `beacon.c`
 - [`LC2_PATH`](modules/beacon.c.md#lc2_path) macro in `beacon.c`
+- [`LCLIENT_ID`](modules/beacon.c.md#lclient_id) macro in `beacon.c`
 - [`_LDR_DATA_TABLE_ENTRY`](modules/beacon.c.md#_ldr_data_table_entry) struct in `beacon.c`
 - [`_LDR_DATA_TABLE_ENTRY`](modules/stub.c.md#_ldr_data_table_entry) struct in `stub.c`
 - [`Length`](modules/beacon.c.md#length) type_alias in `beacon.c`
@@ -764,11 +768,17 @@
 - [`show_help`](modules/gen_module.sh.md#show_help) function in `gen_module.sh`
 - [`simulateLegitimateTraffic`](modules/beacon.c.md#simulatelegitimatetraffic) function in `beacon.c`
 - [`SLEEP_BASE`](modules/beacon.c.md#sleep_base) macro in `beacon.c`
+- [`socks_accept_thread`](modules/beacon.c.md#socks_accept_thread) function in `beacon.c`
+- [`socks_client_thread`](modules/beacon.c.md#socks_client_thread) function in `beacon.c`
+- [`SocksConn`](modules/beacon.c.md#socksconn) struct in `beacon.c`
+- [`SocksListener`](modules/beacon.c.md#sockslistener) struct in `beacon.c`
 - [`STAGE_SHA256`](modules/stub.c.md#stage_sha256) macro in `stub.c`
 - [`startProxy`](modules/beacon.c.md#startproxy) function in `beacon.c`
+- [`startSocks`](modules/beacon.c.md#startsocks) function in `beacon.c`
 - [`static_strlen`](modules/cJSON.c.md#static_strlen) macro in `cJSON.c`
 - [`Status`](modules/beacon.c.md#status) type_alias in `beacon.c`
 - [`stopProxy`](modules/beacon.c.md#stopproxy) function in `beacon.c`
+- [`stopSocks`](modules/beacon.c.md#stopsocks) function in `beacon.c`
 - [`stristr`](modules/beacon.c.md#stristr) function in `beacon.c`
 - [`SymbolHash`](modules/COFFLoader3.c.md#symbolhash) struct in `COFFLoader3.c`
 - [`SYSCALL_STUB_SIZE`](modules/beacon.c.md#syscall_stub_size) macro in `beacon.c`

@@ -1,7 +1,7 @@
 {
  "metadata": {
-  "generated_at": "2026-12-03T20:16:32.676455+00:00",
-  "source_tree_hash": "dd873a369fc21dae3695acf921ecbd665af7f292c9e2196bec5886955275497e",
+  "generated_at": "2026-12-06T21:33:16.090976+00:00",
+  "source_tree_hash": "c83d8fc47e459bd05bbddc987fb02a72f2bf4cfb9ffd836ccc75669d4975caaa",
   "repo_name": "beacon",
   "depth_level": 2,
   "depth_cap": 3,
@@ -37,7 +37,7 @@
   },
   "beacon.c": {
    "language": "c",
-   "symbols": 185
+   "symbols": 201
   },
   "beacon.h": {
    "language": "h",
@@ -2693,1369 +2693,1497 @@
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::WIN32_LEAN_AND_MEAN",
    "start_line": 2,
-   "end_line": 37,
+   "end_line": 38,
    "type": "FUNCTION",
    "content_hash": "9c37d5ae6f4e47f9"
   },
   "beacon.c|beacon.c::BOF_CAPTURE_MAX": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::BOF_CAPTURE_MAX",
-   "start_line": 38,
-   "end_line": 43,
+   "start_line": 39,
+   "end_line": 44,
    "type": "FUNCTION",
-   "content_hash": "459e80a21422f7c4"
+   "content_hash": "1ff86b9fdcaafbb8"
   },
   "beacon.c|beacon.c::bof_capture_reset": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::bof_capture_reset",
-   "start_line": 44,
-   "end_line": 60,
+   "start_line": 45,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "514eaf9aca76c733"
+   "content_hash": "f9be34891fdabe20"
   },
   "beacon.c|beacon.c::bof_capture_end": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::bof_capture_end",
-   "start_line": 61,
-   "end_line": 67,
+   "start_line": 62,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "a810a8c3f498b496"
+   "content_hash": "e81e87bb56897827"
   },
   "beacon.c|beacon.c::bof_capture_debug_line": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::bof_capture_debug_line",
-   "start_line": 68,
-   "end_line": 76,
+   "start_line": 69,
+   "end_line": 77,
    "type": "FUNCTION",
-   "content_hash": "8a825b6d5968829d"
+   "content_hash": "f59edd7a98e0d42b"
   },
   "beacon.c|beacon.c::bof_capture_append": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::bof_capture_append",
-   "start_line": 77,
-   "end_line": 103,
+   "start_line": 78,
+   "end_line": 104,
    "type": "FUNCTION",
-   "content_hash": "1b47a82f5e409b38"
+   "content_hash": "075466a5230afd51"
   },
   "beacon.c|beacon.c::bof_base64_decode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::bof_base64_decode",
-   "start_line": 104,
-   "end_line": 149,
+   "start_line": 105,
+   "end_line": 150,
    "type": "FUNCTION",
-   "content_hash": "4ff50ccac75c3d3d"
+   "content_hash": "cfeafbaee8788ca6"
   },
   "beacon.c|beacon.c::NTSTATUS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NTSTATUS",
-   "start_line": 826,
-   "end_line": 850,
+   "start_line": 881,
+   "end_line": 905,
    "type": "FUNCTION",
-   "content_hash": "da355805f5d76358"
+   "content_hash": "2bd0764ea7c48c4b"
   },
   "beacon.c|beacon.c::_NTSTATUS_DEFINED": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_NTSTATUS_DEFINED",
-   "start_line": 155,
-   "end_line": 155,
+   "start_line": 156,
+   "end_line": 156,
    "type": "FUNCTION",
-   "content_hash": "c2553ae2343b4c9c"
+   "content_hash": "5f537aed442508d0"
   },
   "beacon.c|beacon.c::NT_SUCCESS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NT_SUCCESS",
-   "start_line": 822,
-   "end_line": 825,
+   "start_line": 877,
+   "end_line": 880,
    "type": "FUNCTION",
-   "content_hash": "29491e3e26d0ba2b"
+   "content_hash": "e8b58ca38f22808b"
   },
   "beacon.c|beacon.c::Length": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::Length",
-   "start_line": 799,
-   "end_line": 799,
+   "start_line": 854,
+   "end_line": 854,
    "type": "FUNCTION",
-   "content_hash": "4fff0003b15883f5"
+   "content_hash": "86b97349c6b5a7fc"
   },
   "beacon.c|beacon.c::_UNICODE_STRING": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_UNICODE_STRING",
-   "start_line": 168,
-   "end_line": 172,
+   "start_line": 169,
+   "end_line": 173,
    "type": "CLASS",
-   "content_hash": "ebd031ffd5d47df8"
+   "content_hash": "324721e8e706f10d"
   },
   "beacon.c|beacon.c::_OBJECT_ATTRIBUTES": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_OBJECT_ATTRIBUTES",
-   "start_line": 174,
-   "end_line": 181,
+   "start_line": 175,
+   "end_line": 182,
    "type": "CLASS",
-   "content_hash": "2536c53a9d92c402"
+   "content_hash": "31dd026e4581bb44"
   },
   "beacon.c|beacon.c::Status": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::Status",
-   "start_line": 182,
-   "end_line": 182,
+   "start_line": 183,
+   "end_line": 183,
    "type": "FUNCTION",
-   "content_hash": "1d2df9f72eb9d20a"
+   "content_hash": "ee008fea5c027e2e"
   },
   "beacon.c|beacon.c::_IO_STATUS_BLOCK": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_IO_STATUS_BLOCK",
-   "start_line": 183,
-   "end_line": 190,
+   "start_line": 184,
+   "end_line": 191,
    "type": "CLASS",
-   "content_hash": "8a3bd65e05a4e58a"
+   "content_hash": "e72cbaf504166f4f"
   },
   "beacon.c|beacon.c::OBJ_CASE_INSENSITIVE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::OBJ_CASE_INSENSITIVE",
-   "start_line": 191,
-   "end_line": 192,
+   "start_line": 192,
+   "end_line": 193,
    "type": "FUNCTION",
-   "content_hash": "d6526b81518eb6f1"
+   "content_hash": "e7b3c8b6c2c931d8"
   },
   "beacon.c|beacon.c::FILE_SYNCHRONOUS_IO_NONALERT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::FILE_SYNCHRONOUS_IO_NONALERT",
-   "start_line": 193,
-   "end_line": 194,
+   "start_line": 194,
+   "end_line": 195,
    "type": "FUNCTION",
-   "content_hash": "d42e1a22ef3abef1"
+   "content_hash": "a1e8da4b07440fc8"
   },
   "beacon.c|beacon.c::FILE_NON_DIRECTORY_FILE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::FILE_NON_DIRECTORY_FILE",
-   "start_line": 195,
-   "end_line": 195,
+   "start_line": 196,
+   "end_line": 196,
    "type": "FUNCTION",
-   "content_hash": "17f012f3eed48862"
+   "content_hash": "23df7ed34a77cb8b"
   },
   "beacon.c|beacon.c::FILE_DIRECTORY_FILE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::FILE_DIRECTORY_FILE",
-   "start_line": 196,
-   "end_line": 207,
+   "start_line": 197,
+   "end_line": 208,
    "type": "FUNCTION",
-   "content_hash": "ab37dbe23e214ad0"
+   "content_hash": "7c5e7c9cab27f0f5"
   },
   "beacon.c|beacon.c::UTF8ToWide": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::UTF8ToWide",
-   "start_line": 208,
-   "end_line": 238,
+   "start_line": 209,
+   "end_line": 239,
    "type": "FUNCTION",
-   "content_hash": "1fa249e9369b6b19"
+   "content_hash": "6ebda6e22a93d27d"
   },
   "beacon.c|beacon.c::XOR_KEY": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::XOR_KEY",
-   "start_line": 239,
-   "end_line": 239,
+   "start_line": 240,
+   "end_line": 240,
    "type": "FUNCTION",
-   "content_hash": "6232c193c0ba003c"
+   "content_hash": "104ee9adc15cec02"
   },
   "beacon.c|beacon.c::DEBUG": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DEBUG",
-   "start_line": 240,
-   "end_line": 240,
+   "start_line": 241,
+   "end_line": 241,
    "type": "FUNCTION",
-   "content_hash": "b81abf669306def5"
+   "content_hash": "a2c6382d70e4c1c7"
   },
   "beacon.c|beacon.c::TIMEOUT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::TIMEOUT",
-   "start_line": 241,
-   "end_line": 241,
+   "start_line": 242,
+   "end_line": 242,
    "type": "FUNCTION",
-   "content_hash": "edce309127373cbd"
+   "content_hash": "a303776f164a59b3"
   },
   "beacon.c|beacon.c::MAX_RESPONSE_SIZE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MAX_RESPONSE_SIZE",
-   "start_line": 242,
-   "end_line": 242,
+   "start_line": 243,
+   "end_line": 243,
    "type": "FUNCTION",
-   "content_hash": "921c71476685c938"
+   "content_hash": "0e1bc925440a26e1"
   },
   "beacon.c|beacon.c::C2_URL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_URL",
-   "start_line": 243,
-   "end_line": 243,
+   "start_line": 244,
+   "end_line": 244,
    "type": "FUNCTION",
-   "content_hash": "58353ada037547c1"
+   "content_hash": "13632226459acd2a"
   },
   "beacon.c|beacon.c::MALEABLE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MALEABLE",
-   "start_line": 244,
-   "end_line": 244,
+   "start_line": 245,
+   "end_line": 245,
    "type": "FUNCTION",
-   "content_hash": "8a1a615aa3ec497e"
+   "content_hash": "0435edb9cdcbaa96"
   },
   "beacon.c|beacon.c::CLIENT_ID": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CLIENT_ID",
-   "start_line": 245,
-   "end_line": 245,
+   "start_line": 246,
+   "end_line": 246,
    "type": "FUNCTION",
-   "content_hash": "23a44a251fab7599"
+   "content_hash": "427c1c2d833a73cf"
+  },
+  "beacon.c|beacon.c::LCLIENT_ID": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::LCLIENT_ID",
+   "start_line": 247,
+   "end_line": 247,
+   "type": "FUNCTION",
+   "content_hash": "7e835d4dc162cf34"
   },
   "beacon.c|beacon.c::SLEEP_BASE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SLEEP_BASE",
-   "start_line": 246,
-   "end_line": 246,
+   "start_line": 248,
+   "end_line": 248,
    "type": "FUNCTION",
-   "content_hash": "2374a55d1fbebeba"
+   "content_hash": "8bf6c026aba41821"
   },
   "beacon.c|beacon.c::MIN_JITTER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MIN_JITTER",
-   "start_line": 247,
-   "end_line": 247,
+   "start_line": 249,
+   "end_line": 249,
    "type": "FUNCTION",
-   "content_hash": "28d9776802091613"
+   "content_hash": "6f0e142a2e6f0526"
   },
   "beacon.c|beacon.c::MAX_JITTER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MAX_JITTER",
-   "start_line": 248,
-   "end_line": 248,
+   "start_line": 250,
+   "end_line": 250,
    "type": "FUNCTION",
-   "content_hash": "89923d5a15189355"
+   "content_hash": "6dfe21ccbfe2882d"
   },
   "beacon.c|beacon.c::MAX_RETRIES": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MAX_RETRIES",
-   "start_line": 249,
-   "end_line": 249,
+   "start_line": 251,
+   "end_line": 251,
    "type": "FUNCTION",
-   "content_hash": "9b9007e12cb0e42f"
+   "content_hash": "39a56c206da79cc0"
   },
   "beacon.c|beacon.c::C2_HOST": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_HOST",
-   "start_line": 250,
-   "end_line": 250,
+   "start_line": 252,
+   "end_line": 252,
    "type": "FUNCTION",
-   "content_hash": "d6553dc57cd74593"
+   "content_hash": "3c3b0244d3e864a4"
   },
   "beacon.c|beacon.c::LC2_HOST": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LC2_HOST",
-   "start_line": 251,
-   "end_line": 251,
+   "start_line": 253,
+   "end_line": 253,
    "type": "FUNCTION",
-   "content_hash": "48a3554cba52b03e"
+   "content_hash": "9190b5d5e6ee8628"
   },
   "beacon.c|beacon.c::C2_USER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_USER",
-   "start_line": 252,
-   "end_line": 252,
+   "start_line": 254,
+   "end_line": 254,
    "type": "FUNCTION",
-   "content_hash": "3bc0fc65354f95b0"
+   "content_hash": "1f804bb8a325c658"
   },
   "beacon.c|beacon.c::C2_PASS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PASS",
-   "start_line": 253,
-   "end_line": 253,
+   "start_line": 255,
+   "end_line": 255,
    "type": "FUNCTION",
-   "content_hash": "da17f765615ee185"
+   "content_hash": "ae8b9c03da214288"
   },
   "beacon.c|beacon.c::C2_PORT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PORT",
-   "start_line": 254,
-   "end_line": 254,
+   "start_line": 256,
+   "end_line": 256,
    "type": "FUNCTION",
-   "content_hash": "7148674433375aa7"
+   "content_hash": "2cca00ffc854cc14"
   },
   "beacon.c|beacon.c::CONFIG_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CONFIG_PATH",
-   "start_line": 255,
-   "end_line": 255,
+   "start_line": 257,
+   "end_line": 257,
    "type": "FUNCTION",
-   "content_hash": "511d6c5fc6b412c4"
+   "content_hash": "2e830963ecd7932a"
   },
   "beacon.c|beacon.c::C2_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PATH",
-   "start_line": 256,
-   "end_line": 256,
+   "start_line": 258,
+   "end_line": 258,
    "type": "FUNCTION",
-   "content_hash": "ab4b616d1114356b"
+   "content_hash": "d6750c611bee1a20"
   },
   "beacon.c|beacon.c::LC2_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LC2_PATH",
-   "start_line": 257,
-   "end_line": 258,
+   "start_line": 259,
+   "end_line": 263,
    "type": "FUNCTION",
-   "content_hash": "038c29f6e81ccf0a"
+   "content_hash": "e263377fb0a542f6"
+  },
+  "beacon.c|beacon.c::valid_runtime_client_id": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::valid_runtime_client_id",
+   "start_line": 264,
+   "end_line": 274,
+   "type": "FUNCTION",
+   "content_hash": "da3380738acff8ff"
+  },
+  "beacon.c|beacon.c::init_client_id": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::init_client_id",
+   "start_line": 275,
+   "end_line": 300,
+   "type": "FUNCTION",
+   "content_hash": "8d4d498f2d832e1d"
   },
   "beacon.c|beacon.c::min": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::min",
-   "start_line": 259,
-   "end_line": 261,
+   "start_line": 301,
+   "end_line": 303,
    "type": "FUNCTION",
-   "content_hash": "674c8209a49b2fdf"
+   "content_hash": "fbabd52e1de6a0e7"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_REVOCATION": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_REVOCATION",
-   "start_line": 262,
-   "end_line": 264,
+   "start_line": 304,
+   "end_line": 306,
    "type": "FUNCTION",
-   "content_hash": "56df21046796b606"
+   "content_hash": "43dab2eb8815e733"
   },
   "beacon.c|beacon.c::INVALID_SOCKET": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::INVALID_SOCKET",
-   "start_line": 265,
-   "end_line": 266,
+   "start_line": 307,
+   "end_line": 308,
    "type": "FUNCTION",
-   "content_hash": "1083d70d7c712a36"
+   "content_hash": "6c097ba4b5fbc9d9"
   },
   "beacon.c|beacon.c::USER_AGENT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::USER_AGENT",
-   "start_line": 267,
-   "end_line": 267,
+   "start_line": 309,
+   "end_line": 309,
    "type": "FUNCTION",
-   "content_hash": "3bb85c62839c124d"
+   "content_hash": "ea47bd27aacddc6e"
   },
   "beacon.c|beacon.c::USER_AGENT_A": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::USER_AGENT_A",
-   "start_line": 268,
-   "end_line": 268,
+   "start_line": 310,
+   "end_line": 310,
    "type": "FUNCTION",
-   "content_hash": "640d12a7f8af7fa5"
+   "content_hash": "0e275365e422487e"
   },
   "beacon.c|beacon.c::IMAGE_DOS_SIGNATURE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_DOS_SIGNATURE",
-   "start_line": 269,
-   "end_line": 269,
+   "start_line": 311,
+   "end_line": 311,
    "type": "FUNCTION",
-   "content_hash": "8dd6816c192d23b2"
+   "content_hash": "df17d7c132e2a5a8"
   },
   "beacon.c|beacon.c::IMAGE_NT_SIGNATURE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_SIGNATURE",
-   "start_line": 270,
-   "end_line": 270,
+   "start_line": 312,
+   "end_line": 312,
    "type": "FUNCTION",
-   "content_hash": "51e6050d2a34230d"
+   "content_hash": "a7c46b1bb8ca4cda"
   },
   "beacon.c|beacon.c::IMAGE_NT_OPTIONAL_HDR32_MAGIC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_OPTIONAL_HDR32_MAGIC",
-   "start_line": 271,
-   "end_line": 271,
+   "start_line": 313,
+   "end_line": 313,
    "type": "FUNCTION",
-   "content_hash": "c0fa0bc8d67b704e"
+   "content_hash": "026b440b95a3f4ab"
   },
   "beacon.c|beacon.c::IMAGE_NT_OPTIONAL_HDR64_MAGIC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_OPTIONAL_HDR64_MAGIC",
-   "start_line": 272,
-   "end_line": 273,
+   "start_line": 314,
+   "end_line": 315,
    "type": "FUNCTION",
-   "content_hash": "8bea074d263daaa3"
+   "content_hash": "cdf3fe1c5ca47d12"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE",
-   "start_line": 274,
-   "end_line": 276,
+   "start_line": 316,
+   "end_line": 318,
    "type": "FUNCTION",
-   "content_hash": "26e8e4b5756c201b"
+   "content_hash": "3382e5081ca79a6c"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_INVALID_POLICY": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_INVALID_POLICY",
-   "start_line": 277,
-   "end_line": 279,
+   "start_line": 319,
+   "end_line": 321,
    "type": "FUNCTION",
-   "content_hash": "dc7a7c239df54bf9"
+   "content_hash": "50efc0de5403c7ca"
   },
   "beacon.c|beacon.c::_SECURITY_PACKAGE_DEFINITION_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_SECURITY_PACKAGE_DEFINITION_",
-   "start_line": 280,
-   "end_line": 282,
+   "start_line": 322,
+   "end_line": 324,
    "type": "FUNCTION",
-   "content_hash": "3a86960ed1f3771f"
+   "content_hash": "b04c8ef952f68722"
   },
   "beacon.c|beacon.c::_PROCESS_BASIC_INFORMATION_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PROCESS_BASIC_INFORMATION_",
-   "start_line": 283,
-   "end_line": 284,
+   "start_line": 325,
+   "end_line": 326,
    "type": "FUNCTION",
-   "content_hash": "6e2787d48414ae25"
+   "content_hash": "f408aeea516933c9"
   },
   "beacon.c|beacon.c::_SP_LSA_MODE_INITIALIZE_DEFINED_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_SP_LSA_MODE_INITIALIZE_DEFINED_",
-   "start_line": 285,
-   "end_line": 290,
+   "start_line": 327,
+   "end_line": 332,
    "type": "FUNCTION",
-   "content_hash": "69936dae16362bb4"
+   "content_hash": "1692f881802f6339"
   },
   "beacon.c|beacon.c::ProcessBasicInformation": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProcessBasicInformation",
-   "start_line": 291,
-   "end_line": 293,
+   "start_line": 333,
+   "end_line": 335,
    "type": "FUNCTION",
-   "content_hash": "7da6632d4c78b643"
+   "content_hash": "7030c2d4d02dcbef"
   },
   "beacon.c|beacon.c::CHECK_ERROR": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CHECK_ERROR",
-   "start_line": 294,
-   "end_line": 294,
+   "start_line": 336,
+   "end_line": 336,
    "type": "FUNCTION",
-   "content_hash": "9def9b7bb5fefb4d"
+   "content_hash": "7173406b2d5c3f96"
   },
   "beacon.c|beacon.c::ExitStatus": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExitStatus",
-   "start_line": 295,
-   "end_line": 296,
+   "start_line": 337,
+   "end_line": 338,
    "type": "FUNCTION",
-   "content_hash": "23a10b3113cbd48b"
+   "content_hash": "f66f09731990beb9"
   },
   "beacon.c|beacon.c::_PROCESS_BASIC_INFORMATION": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PROCESS_BASIC_INFORMATION",
-   "start_line": 297,
-   "end_line": 306,
+   "start_line": 339,
+   "end_line": 348,
    "type": "CLASS",
-   "content_hash": "834aa26cc345d1ad"
+   "content_hash": "7a3d89971c747df7"
   },
   "beacon.c|beacon.c::ProxySession": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxySession",
-   "start_line": 307,
-   "end_line": 314,
+   "start_line": 349,
+   "end_line": 356,
    "type": "CLASS",
-   "content_hash": "624890e5a2ababf9"
+   "content_hash": "ce209cf51a97f1ee"
   },
   "beacon.c|beacon.c::ProxyThreadData": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxyThreadData",
-   "start_line": 315,
-   "end_line": 323,
+   "start_line": 357,
+   "end_line": 365,
    "type": "CLASS",
-   "content_hash": "4ee9fa77bbf35a19"
+   "content_hash": "c663ebdff4811661"
   },
   "beacon.c|beacon.c::ReverseArgs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReverseArgs",
-   "start_line": 324,
-   "end_line": 328,
+   "start_line": 366,
+   "end_line": 370,
    "type": "CLASS",
-   "content_hash": "ea2bad15dec06b1d"
+   "content_hash": "14235d483b7b5434"
   },
   "beacon.c|beacon.c::PortScannerArgs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScannerArgs",
-   "start_line": 329,
-   "end_line": 335,
+   "start_line": 371,
+   "end_line": 377,
    "type": "CLASS",
-   "content_hash": "08771def0db86602"
+   "content_hash": "5b3dfcfcd543406e"
   },
   "beacon.c|beacon.c::LazyDataType": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LazyDataType",
-   "start_line": 336,
-   "end_line": 343,
+   "start_line": 378,
+   "end_line": 385,
    "type": "CLASS",
-   "content_hash": "8e22adc840f60a0b"
+   "content_hash": "2686e47dc709150b"
   },
   "beacon.c|beacon.c::ProxyListener": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxyListener",
-   "start_line": 344,
-   "end_line": 393,
+   "start_line": 386,
+   "end_line": 394,
    "type": "CLASS",
-   "content_hash": "2e9c52b9ee728d34"
+   "content_hash": "3ea5baf6bebf1b63"
+  },
+  "beacon.c|beacon.c::SocksListener": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::SocksListener",
+   "start_line": 395,
+   "end_line": 400,
+   "type": "CLASS",
+   "content_hash": "da3855eff4bff143"
+  },
+  "beacon.c|beacon.c::SocksConn": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::SocksConn",
+   "start_line": 401,
+   "end_line": 448,
+   "type": "CLASS",
+   "content_hash": "6fc9075fe9d693f3"
   },
   "beacon.c|beacon.c::SYSCALL_STUB_SIZE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SYSCALL_STUB_SIZE",
-   "start_line": 394,
-   "end_line": 447,
+   "start_line": 449,
+   "end_line": 502,
    "type": "FUNCTION",
-   "content_hash": "168534bd692a0f62"
+   "content_hash": "9333638632114bfe"
   },
   "beacon.c|beacon.c::RVAtoRawOffset": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::RVAtoRawOffset",
-   "start_line": 448,
-   "end_line": 453,
+   "start_line": 503,
+   "end_line": 508,
    "type": "FUNCTION",
-   "content_hash": "66a87b887024a5f7"
+   "content_hash": "491a9162a2e4b4bb"
   },
   "beacon.c|beacon.c::GetSyscallStub": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetSyscallStub",
-   "start_line": 454,
-   "end_line": 488,
+   "start_line": 509,
+   "end_line": 543,
    "type": "FUNCTION",
-   "content_hash": "7f189d30514601f3"
+   "content_hash": "53b163b614a372b4"
   },
   "beacon.c|beacon.c::InitializeUnhookedSyscalls": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::InitializeUnhookedSyscalls",
-   "start_line": 489,
-   "end_line": 670,
+   "start_line": 544,
+   "end_line": 725,
    "type": "FUNCTION",
-   "content_hash": "1e45a033d20ee957"
+   "content_hash": "525392342870711d"
   },
   "beacon.c|beacon.c::CreateFileA_Unhooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CreateFileA_Unhooked",
-   "start_line": 671,
-   "end_line": 722,
+   "start_line": 726,
+   "end_line": 777,
    "type": "FUNCTION",
-   "content_hash": "597a7de5283d38ee"
+   "content_hash": "4a26a674b15dfdbe"
   },
   "beacon.c|beacon.c::WriteProcessMemory_Unhooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::WriteProcessMemory_Unhooked",
-   "start_line": 723,
-   "end_line": 756,
+   "start_line": 778,
+   "end_line": 811,
    "type": "FUNCTION",
-   "content_hash": "516d43ca4a9f421b"
+   "content_hash": "e43ff8f4f69dc8e8"
   },
   "beacon.c|beacon.c::NUM_USER_AGENTS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_USER_AGENTS",
-   "start_line": 757,
-   "end_line": 765,
+   "start_line": 812,
+   "end_line": 820,
    "type": "FUNCTION",
-   "content_hash": "00d530389a24e3f1"
+   "content_hash": "c6746aae20015737"
   },
   "beacon.c|beacon.c::NUM_URLS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_URLS",
-   "start_line": 766,
-   "end_line": 772,
+   "start_line": 821,
+   "end_line": 827,
    "type": "FUNCTION",
-   "content_hash": "af90e8eb34314a7c"
+   "content_hash": "cb3fa22cc68b79f4"
   },
   "beacon.c|beacon.c::NUM_UAS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_UAS",
-   "start_line": 773,
-   "end_line": 778,
+   "start_line": 828,
+   "end_line": 833,
    "type": "FUNCTION",
-   "content_hash": "21b5c12a5443924b"
+   "content_hash": "e88047a71f2bf9de"
   },
   "beacon.c|beacon.c::ExceptionFilter": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExceptionFilter",
-   "start_line": 779,
-   "end_line": 787,
+   "start_line": 834,
+   "end_line": 842,
    "type": "FUNCTION",
-   "content_hash": "e514aac58221bb0d"
+   "content_hash": "f9d0cc9ca7e57b50"
   },
   "beacon.c|beacon.c::InMemoryOrderLinks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::InMemoryOrderLinks",
-   "start_line": 788,
-   "end_line": 789,
+   "start_line": 843,
+   "end_line": 844,
    "type": "FUNCTION",
-   "content_hash": "4a276fb22a98a8a5"
+   "content_hash": "23f09e7d00de4f7a"
   },
   "beacon.c|beacon.c::_LDR_DATA_TABLE_ENTRY": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_LDR_DATA_TABLE_ENTRY",
-   "start_line": 790,
-   "end_line": 798,
+   "start_line": 845,
+   "end_line": 853,
    "type": "CLASS",
-   "content_hash": "f1e87f4b06bbc683"
+   "content_hash": "8ff229a84e4bb713"
   },
   "beacon.c|beacon.c::_PEB_LDR_DATA": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PEB_LDR_DATA",
-   "start_line": 800,
-   "end_line": 807,
+   "start_line": 855,
+   "end_line": 862,
    "type": "CLASS",
-   "content_hash": "3ccc93bb221457c8"
+   "content_hash": "65c9af5a9cbc42b4"
   },
   "beacon.c|beacon.c::Reserved1": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::Reserved1",
-   "start_line": 808,
-   "end_line": 808,
+   "start_line": 863,
+   "end_line": 863,
    "type": "FUNCTION",
-   "content_hash": "3d476aebc35ea726"
+   "content_hash": "354bc72249402580"
   },
   "beacon.c|beacon.c::_PEB": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PEB",
-   "start_line": 809,
-   "end_line": 817,
+   "start_line": 864,
+   "end_line": 872,
    "type": "CLASS",
-   "content_hash": "7c0eeb1881132a4d"
+   "content_hash": "413e9f2d6f0413b1"
   },
   "beacon.c|beacon.c::PacketEncryptionContext": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PacketEncryptionContext",
-   "start_line": 851,
-   "end_line": 856,
+   "start_line": 906,
+   "end_line": 911,
    "type": "CLASS",
-   "content_hash": "a50b7036a2ec2c42"
+   "content_hash": "bac325d47dd5eaf3"
   },
   "beacon.c|beacon.c::get_shell_cmd": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_shell_cmd",
-   "start_line": 857,
-   "end_line": 864,
+   "start_line": 912,
+   "end_line": 919,
    "type": "FUNCTION",
-   "content_hash": "d51dfcfee12ae1ea"
+   "content_hash": "1a12bb36cc3ff46b"
   },
   "beacon.c|beacon.c::PortResult": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortResult",
-   "start_line": 865,
-   "end_line": 937,
+   "start_line": 920,
+   "end_line": 995,
    "type": "CLASS",
-   "content_hash": "5db6f855066ec753"
+   "content_hash": "6645282773696519"
   },
   "beacon.c|beacon.c::__declspec": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::__declspec",
-   "start_line": 1040,
-   "end_line": 1065,
+   "start_line": 1098,
+   "end_line": 1123,
    "type": "FUNCTION",
-   "content_hash": "e5b952a6fc6a8bf8"
+   "content_hash": "b440a7e4958fd0dc"
   },
   "beacon.c|beacon.c::MapDllNameToModule": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapDllNameToModule",
-   "start_line": 1066,
-   "end_line": 1093,
+   "start_line": 1124,
+   "end_line": 1151,
    "type": "FUNCTION",
-   "content_hash": "482d31c1db8f6b03"
+   "content_hash": "dde2e5df84f63b06"
   },
   "beacon.c|beacon.c::GetSyscallNumber": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetSyscallNumber",
-   "start_line": 1094,
-   "end_line": 1105,
+   "start_line": 1152,
+   "end_line": 1163,
    "type": "FUNCTION",
-   "content_hash": "60c3c80992c6ed58"
+   "content_hash": "15d5a502476e1f6e"
   },
   "beacon.c|beacon.c::HellsGate": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::HellsGate",
-   "start_line": 1106,
-   "end_line": 1110,
+   "start_line": 1164,
+   "end_line": 1168,
    "type": "FUNCTION",
-   "content_hash": "f61457949ee93ae5"
+   "content_hash": "63d2c79392325214"
   },
   "beacon.c|beacon.c::__attribute__": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::__attribute__",
-   "start_line": 1111,
-   "end_line": 1126,
+   "start_line": 1169,
+   "end_line": 1184,
    "type": "FUNCTION",
-   "content_hash": "be71821cbd3fb7b8"
+   "content_hash": "6364089feba7b6b9"
   },
   "beacon.c|beacon.c::GetProcessIdByName": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetProcessIdByName",
-   "start_line": 1127,
-   "end_line": 1144,
+   "start_line": 1185,
+   "end_line": 1202,
    "type": "FUNCTION",
-   "content_hash": "5bdfec53a2f1d6e3"
+   "content_hash": "5df0f45446d7cb05"
   },
   "beacon.c|beacon.c::ExecuteTLSCallbacks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExecuteTLSCallbacks",
-   "start_line": 1145,
-   "end_line": 1161,
+   "start_line": 1203,
+   "end_line": 1219,
    "type": "FUNCTION",
-   "content_hash": "4d0c734a8c2d0e1a"
+   "content_hash": "d6ebd44ab211aca0"
   },
   "beacon.c|beacon.c::MapModuleToMemory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapModuleToMemory",
-   "start_line": 1162,
-   "end_line": 1250,
+   "start_line": 1220,
+   "end_line": 1308,
    "type": "FUNCTION",
-   "content_hash": "63b6efffe7cedf28"
+   "content_hash": "4bf52a792cf70927"
   },
   "beacon.c|beacon.c::ExecuteModule": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExecuteModule",
-   "start_line": 1251,
-   "end_line": 1295,
+   "start_line": 1309,
+   "end_line": 1353,
    "type": "FUNCTION",
-   "content_hash": "fe0c0109eb18b2f1"
+   "content_hash": "3c4cd3507017b024"
   },
   "beacon.c|beacon.c::LoadModuleFromURL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LoadModuleFromURL",
-   "start_line": 1296,
-   "end_line": 1339,
+   "start_line": 1354,
+   "end_line": 1397,
    "type": "FUNCTION",
-   "content_hash": "25772e286a7d752f"
+   "content_hash": "29a82f728ffd75e2"
   },
   "beacon.c|beacon.c::xor_string": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::xor_string",
-   "start_line": 1340,
-   "end_line": 1346,
+   "start_line": 1398,
+   "end_line": 1404,
    "type": "FUNCTION",
-   "content_hash": "c3bcaa55a616d613"
+   "content_hash": "f54959dedff2c745"
   },
   "beacon.c|beacon.c::anti_analysis": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::anti_analysis",
-   "start_line": 1347,
-   "end_line": 1370,
+   "start_line": 1405,
+   "end_line": 1428,
    "type": "FUNCTION",
-   "content_hash": "5a9421e092e6dec5"
+   "content_hash": "627171aaa75da653"
   },
   "beacon.c|beacon.c::load_lazyconf": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::load_lazyconf",
-   "start_line": 1371,
-   "end_line": 1642,
+   "start_line": 1429,
+   "end_line": 1700,
    "type": "FUNCTION",
-   "content_hash": "7340d8e1fcc0149f"
+   "content_hash": "693e2b6beba7463f"
   },
   "beacon.c|beacon.c::GetNtdllBase": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetNtdllBase",
-   "start_line": 1643,
-   "end_line": 1690,
+   "start_line": 1701,
+   "end_line": 1748,
    "type": "FUNCTION",
-   "content_hash": "dde41781144f4a76"
+   "content_hash": "5ec571fd3a03c8f5"
   },
   "beacon.c|beacon.c::isVMByMAC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isVMByMAC",
-   "start_line": 1691,
-   "end_line": 1761,
+   "start_line": 1749,
+   "end_line": 1819,
    "type": "FUNCTION",
-   "content_hash": "e37fca388525b884"
+   "content_hash": "82775ca8dfeb777b"
   },
   "beacon.c|beacon.c::extract_shellcode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::extract_shellcode",
-   "start_line": 1762,
-   "end_line": 1792,
+   "start_line": 1820,
+   "end_line": 1850,
    "type": "FUNCTION",
-   "content_hash": "d82d90a1a1725960"
+   "content_hash": "764ee8bb1de05dc6"
   },
   "beacon.c|beacon.c::hex_char_to_byte": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hex_char_to_byte",
-   "start_line": 1793,
-   "end_line": 1799,
+   "start_line": 1851,
+   "end_line": 1857,
    "type": "FUNCTION",
-   "content_hash": "b6f22a67f8db2574"
+   "content_hash": "5715d598c1be3dcd"
   },
   "beacon.c|beacon.c::hex_to_bytes": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hex_to_bytes",
-   "start_line": 1800,
-   "end_line": 1806,
+   "start_line": 1858,
+   "end_line": 1864,
    "type": "FUNCTION",
-   "content_hash": "ebaa6a071b10985b"
+   "content_hash": "c2f3f80b5f288901"
   },
   "beacon.c|beacon.c::executeLoader": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeLoader",
-   "start_line": 1807,
-   "end_line": 1862,
+   "start_line": 1865,
+   "end_line": 1920,
    "type": "FUNCTION",
-   "content_hash": "37aa3bce6154f40c"
+   "content_hash": "a8d30c10fb1b2d59"
   },
   "beacon.c|beacon.c::ReverseShell": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReverseShell",
-   "start_line": 1863,
-   "end_line": 1971,
+   "start_line": 1921,
+   "end_line": 2029,
    "type": "FUNCTION",
-   "content_hash": "5ad6137fc0cd1154"
+   "content_hash": "4ae910521112f8b4"
   },
   "beacon.c|beacon.c::ReadFromProcess": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReadFromProcess",
-   "start_line": 1972,
-   "end_line": 2045,
+   "start_line": 2030,
+   "end_line": 2103,
    "type": "FUNCTION",
-   "content_hash": "c90ee5683a4ec19f"
+   "content_hash": "b5e6bbd01ac06d5d"
   },
   "beacon.c|beacon.c::GetJitteredSleep": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetJitteredSleep",
-   "start_line": 2046,
-   "end_line": 2050,
+   "start_line": 2104,
+   "end_line": 2108,
    "type": "FUNCTION",
-   "content_hash": "e67c8fa8554b746d"
+   "content_hash": "260af6d32ccb9fea"
   },
   "beacon.c|beacon.c::GetUsefulSoftware": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetUsefulSoftware",
-   "start_line": 2051,
-   "end_line": 2085,
+   "start_line": 2109,
+   "end_line": 2143,
    "type": "FUNCTION",
-   "content_hash": "16864e66d85f2f31"
+   "content_hash": "694ea7dc1f6b3e8f"
   },
   "beacon.c|beacon.c::base64_encode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::base64_encode",
-   "start_line": 2086,
-   "end_line": 2121,
+   "start_line": 2144,
+   "end_line": 2179,
    "type": "FUNCTION",
-   "content_hash": "f223b74a56b1ae54"
+   "content_hash": "4fc9a6bb8a4c85e9"
   },
   "beacon.c|beacon.c::base64_decode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::base64_decode",
-   "start_line": 2122,
-   "end_line": 2154,
+   "start_line": 2180,
+   "end_line": 2212,
    "type": "FUNCTION",
-   "content_hash": "0135ffd991000eee"
+   "content_hash": "7286ed39fbddaab2"
+  },
+  "beacon.c|beacon.c::ArpScanArgs": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::ArpScanArgs",
+   "start_line": 2213,
+   "end_line": 2219,
+   "type": "CLASS",
+   "content_hash": "a42921c9f5c05f32"
+  },
+  "beacon.c|beacon.c::tcp_probe_alive": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::tcp_probe_alive",
+   "start_line": 2220,
+   "end_line": 2256,
+   "type": "FUNCTION",
+   "content_hash": "63e6b6c0a0173f77"
+  },
+  "beacon.c|beacon.c::arp_scan_thread": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::arp_scan_thread",
+   "start_line": 2257,
+   "end_line": 2274,
+   "type": "FUNCTION",
+   "content_hash": "04816fac178c2d9f"
   },
   "beacon.c|beacon.c::discoverLocalHosts": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::discoverLocalHosts",
-   "start_line": 2155,
-   "end_line": 2211,
+   "start_line": 2275,
+   "end_line": 2338,
    "type": "FUNCTION",
-   "content_hash": "6decdc3cce56a543"
+   "content_hash": "4c413c273982a9d1"
+  },
+  "beacon.c|beacon.c::discover_worker": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::discover_worker",
+   "start_line": 2339,
+   "end_line": 2346,
+   "type": "FUNCTION",
+   "content_hash": "a7a01036b218ae5e"
   },
   "beacon.c|beacon.c::initProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::initProxy",
-   "start_line": 2212,
-   "end_line": 2221,
+   "start_line": 2347,
+   "end_line": 2356,
    "type": "FUNCTION",
-   "content_hash": "2c6e1fbe01d87835"
+   "content_hash": "d7214c285708ee43"
   },
   "beacon.c|beacon.c::relay_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::relay_thread",
-   "start_line": 2222,
-   "end_line": 2242,
+   "start_line": 2357,
+   "end_line": 2377,
    "type": "FUNCTION",
-   "content_hash": "a9ac4ed98995019d"
+   "content_hash": "214e40fd281eb2de"
   },
   "beacon.c|beacon.c::proxy_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::proxy_thread",
-   "start_line": 2243,
-   "end_line": 2313,
+   "start_line": 2378,
+   "end_line": 2448,
    "type": "FUNCTION",
-   "content_hash": "768e08dad5357f66"
+   "content_hash": "a23caad7d0bcd5fe"
   },
   "beacon.c|beacon.c::proxy_accept_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::proxy_accept_thread",
-   "start_line": 2314,
-   "end_line": 2381,
+   "start_line": 2449,
+   "end_line": 2516,
    "type": "FUNCTION",
-   "content_hash": "4de988c41f50fb3d"
+   "content_hash": "d704fc0c266e984b"
   },
   "beacon.c|beacon.c::startProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::startProxy",
-   "start_line": 2382,
-   "end_line": 2468,
+   "start_line": 2517,
+   "end_line": 2603,
    "type": "FUNCTION",
-   "content_hash": "6a23c7ce2460971b"
+   "content_hash": "8fce15da1ce3f4cc"
   },
   "beacon.c|beacon.c::stopProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::stopProxy",
-   "start_line": 2469,
-   "end_line": 2520,
+   "start_line": 2604,
+   "end_line": 2655,
    "type": "FUNCTION",
-   "content_hash": "fc687080c1d92bae"
+   "content_hash": "c508d2cc22fff6dc"
   },
   "beacon.c|beacon.c::cleanupProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::cleanupProxy",
-   "start_line": 2521,
-   "end_line": 2552,
+   "start_line": 2656,
+   "end_line": 2687,
    "type": "FUNCTION",
-   "content_hash": "7a54365652e04251"
+   "content_hash": "23ed6546f3e67099"
+  },
+  "beacon.c|beacon.c::socks_read_full": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::socks_read_full",
+   "start_line": 2688,
+   "end_line": 2699,
+   "type": "FUNCTION",
+   "content_hash": "114463ec828c4c79"
+  },
+  "beacon.c|beacon.c::socks_write_full": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::socks_write_full",
+   "start_line": 2700,
+   "end_line": 2711,
+   "type": "FUNCTION",
+   "content_hash": "3c24f4b12f4d303f"
+  },
+  "beacon.c|beacon.c::socks_relay_pair": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::socks_relay_pair",
+   "start_line": 2712,
+   "end_line": 2729,
+   "type": "FUNCTION",
+   "content_hash": "14f0ce7384b0dab8"
+  },
+  "beacon.c|beacon.c::socks_client_thread": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::socks_client_thread",
+   "start_line": 2730,
+   "end_line": 2859,
+   "type": "FUNCTION",
+   "content_hash": "76ad6034c80e2ed6"
+  },
+  "beacon.c|beacon.c::socks_accept_thread": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::socks_accept_thread",
+   "start_line": 2860,
+   "end_line": 2882,
+   "type": "FUNCTION",
+   "content_hash": "e38f0d930e46d4df"
+  },
+  "beacon.c|beacon.c::startSocks": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::startSocks",
+   "start_line": 2883,
+   "end_line": 2935,
+   "type": "FUNCTION",
+   "content_hash": "b8c095e36b75241c"
+  },
+  "beacon.c|beacon.c::stopSocks": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::stopSocks",
+   "start_line": 2936,
+   "end_line": 2955,
+   "type": "FUNCTION",
+   "content_hash": "271b422d39095736"
   },
   "beacon.c|beacon.c::compressDirectory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::compressDirectory",
-   "start_line": 2553,
-   "end_line": 2562,
+   "start_line": 2956,
+   "end_line": 2965,
    "type": "FUNCTION",
-   "content_hash": "83e49a5b4e4a5f01"
+   "content_hash": "276ba1c7c75efc66"
   },
   "beacon.c|beacon.c::getNetworkConfig": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::getNetworkConfig",
-   "start_line": 2563,
-   "end_line": 2566,
+   "start_line": 2966,
+   "end_line": 2969,
    "type": "FUNCTION",
-   "content_hash": "c53eee8f99a94af3"
+   "content_hash": "2e07d6ea3d59b61e"
   },
   "beacon.c|beacon.c::UploadFileToC2": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::UploadFileToC2",
-   "start_line": 2567,
-   "end_line": 2738,
+   "start_line": 2970,
+   "end_line": 3141,
    "type": "FUNCTION",
-   "content_hash": "16e5f9647423810e"
+   "content_hash": "548aa1d54475171c"
   },
   "beacon.c|beacon.c::handleUpload": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleUpload",
-   "start_line": 2739,
-   "end_line": 2759,
+   "start_line": 3142,
+   "end_line": 3162,
    "type": "FUNCTION",
-   "content_hash": "370e78ae729387b0"
+   "content_hash": "6c09bdb38c2cdcb4"
   },
   "beacon.c|beacon.c::FileExistsA": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::FileExistsA",
-   "start_line": 2760,
-   "end_line": 2764,
+   "start_line": 3163,
+   "end_line": 3167,
    "type": "FUNCTION",
-   "content_hash": "19e7b3935e39c7d9"
+   "content_hash": "a4fc7e8ccdb10bbe"
   },
   "beacon.c|beacon.c::selfDestruct": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::selfDestruct",
-   "start_line": 2765,
-   "end_line": 2820,
+   "start_line": 3168,
+   "end_line": 3223,
    "type": "FUNCTION",
-   "content_hash": "90f78f65267c4b26"
+   "content_hash": "5280b40574109347"
   },
   "beacon.c|beacon.c::stristr": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::stristr",
-   "start_line": 2821,
-   "end_line": 2836,
+   "start_line": 3224,
+   "end_line": 3239,
    "type": "FUNCTION",
-   "content_hash": "955a02361e5c37e8"
+   "content_hash": "31841f58a110d367"
   },
   "beacon.c|beacon.c::isSensitiveFile": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isSensitiveFile",
-   "start_line": 2837,
-   "end_line": 2883,
+   "start_line": 3240,
+   "end_line": 3286,
    "type": "FUNCTION",
-   "content_hash": "3738b964ebd5ad43"
+   "content_hash": "5121683fd8562a17"
   },
   "beacon.c|beacon.c::searchCredentials": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::searchCredentials",
-   "start_line": 2884,
-   "end_line": 3012,
+   "start_line": 3287,
+   "end_line": 3415,
    "type": "FUNCTION",
-   "content_hash": "83e46b4918aa2b7a"
+   "content_hash": "d01552fefa249a07"
   },
   "beacon.c|beacon.c::obfuscateFileTimestamp": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::obfuscateFileTimestamp",
-   "start_line": 3013,
-   "end_line": 3042,
+   "start_line": 3416,
+   "end_line": 3445,
    "type": "FUNCTION",
-   "content_hash": "82253c678a08d94d"
+   "content_hash": "659a88cc53fdad3e"
   },
   "beacon.c|beacon.c::obfuscateFileTimestamps": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::obfuscateFileTimestamps",
-   "start_line": 3043,
-   "end_line": 3106,
+   "start_line": 3446,
+   "end_line": 3509,
    "type": "FUNCTION",
-   "content_hash": "f333d4a0d9a0fc79"
+   "content_hash": "ea015dcc464ed7df"
   },
   "beacon.c|beacon.c::simulateLegitimateTraffic": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::simulateLegitimateTraffic",
-   "start_line": 3107,
-   "end_line": 3185,
+   "start_line": 3510,
+   "end_line": 3588,
    "type": "FUNCTION",
-   "content_hash": "5af94528c844e42e"
+   "content_hash": "e1acba93c904160a"
   },
   "beacon.c|beacon.c::restartClient": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::restartClient",
-   "start_line": 3186,
-   "end_line": 3226,
+   "start_line": 3589,
+   "end_line": 3629,
    "type": "FUNCTION",
-   "content_hash": "e90df99ba7927567"
+   "content_hash": "aec9c8f8b8317573"
   },
   "beacon.c|beacon.c::checkDebuggers": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::checkDebuggers",
-   "start_line": 3227,
-   "end_line": 3288,
+   "start_line": 3630,
+   "end_line": 3691,
    "type": "FUNCTION",
-   "content_hash": "c136240701a1403c"
+   "content_hash": "bc5454d97d487900"
   },
   "beacon.c|beacon.c::MapPEToMemory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapPEToMemory",
-   "start_line": 3289,
-   "end_line": 3311,
+   "start_line": 3692,
+   "end_line": 3714,
    "type": "FUNCTION",
-   "content_hash": "b73af3912526259b"
+   "content_hash": "851abceda1bbfc3c"
   },
   "beacon.c|beacon.c::downloadAndExecute": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::downloadAndExecute",
-   "start_line": 3312,
-   "end_line": 3361,
+   "start_line": 3715,
+   "end_line": 3764,
    "type": "FUNCTION",
-   "content_hash": "5c11a3b18313626c"
+   "content_hash": "2ce989794d7c5d9a"
   },
   "beacon.c|beacon.c::DecryptPacket": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DecryptPacket",
-   "start_line": 3362,
-   "end_line": 3457,
+   "start_line": 3765,
+   "end_line": 3860,
    "type": "FUNCTION",
-   "content_hash": "06050a247de3f273"
+   "content_hash": "3cb3ba8cf1826ca1"
   },
   "beacon.c|beacon.c::GetIPs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetIPs",
-   "start_line": 3458,
-   "end_line": 3491,
+   "start_line": 3861,
+   "end_line": 3894,
    "type": "FUNCTION",
-   "content_hash": "1885959291f58998"
+   "content_hash": "b46af474023cc222"
   },
   "beacon.c|beacon.c::GetHostname": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetHostname",
-   "start_line": 3492,
-   "end_line": 3507,
+   "start_line": 3895,
+   "end_line": 3910,
    "type": "FUNCTION",
-   "content_hash": "94ac017d191a59c1"
+   "content_hash": "b2494a7463e26dd8"
   },
   "beacon.c|beacon.c::GetUsername": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetUsername",
-   "start_line": 3508,
-   "end_line": 3524,
+   "start_line": 3911,
+   "end_line": 3927,
    "type": "FUNCTION",
-   "content_hash": "c4133d86c7377b91"
+   "content_hash": "2cc4390965fe25dc"
   },
   "beacon.c|beacon.c::patchAMSI": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::patchAMSI",
-   "start_line": 3525,
-   "end_line": 3542,
+   "start_line": 3928,
+   "end_line": 3945,
    "type": "FUNCTION",
-   "content_hash": "0547eb71774af76f"
+   "content_hash": "f09737f3142f2a4f"
   },
   "beacon.c|beacon.c::get_nt_headers": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_nt_headers",
-   "start_line": 3543,
-   "end_line": 3551,
+   "start_line": 3946,
+   "end_line": 3954,
    "type": "FUNCTION",
-   "content_hash": "b769d175cd45c509"
+   "content_hash": "03b3cdc9fc46f2e5"
   },
   "beacon.c|beacon.c::is_64bit": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::is_64bit",
-   "start_line": 3552,
-   "end_line": 3557,
+   "start_line": 3955,
+   "end_line": 3960,
    "type": "FUNCTION",
-   "content_hash": "a7c8219de5dbaf8b"
+   "content_hash": "230f4c38764e68c4"
   },
   "beacon.c|beacon.c::get_image_size": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_image_size",
-   "start_line": 3558,
-   "end_line": 3563,
+   "start_line": 3961,
+   "end_line": 3966,
    "type": "FUNCTION",
-   "content_hash": "cc14ae1d379095f4"
+   "content_hash": "a961d1520a016443"
   },
   "beacon.c|beacon.c::get_entry_point_rva": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_entry_point_rva",
-   "start_line": 3564,
-   "end_line": 3569,
+   "start_line": 3967,
+   "end_line": 3972,
    "type": "FUNCTION",
-   "content_hash": "2d8a963ecf28e18b"
+   "content_hash": "92645f5999b46fac"
   },
   "beacon.c|beacon.c::pe_buffer_to_virtual_image": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::pe_buffer_to_virtual_image",
-   "start_line": 3570,
-   "end_line": 3599,
+   "start_line": 3973,
+   "end_line": 4002,
    "type": "FUNCTION",
-   "content_hash": "99045ff79a1ccd6e"
+   "content_hash": "c4fe6652b0c1235b"
   },
   "beacon.c|beacon.c::create_suspended_process": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::create_suspended_process",
-   "start_line": 3600,
-   "end_line": 3606,
+   "start_line": 4003,
+   "end_line": 4009,
    "type": "FUNCTION",
-   "content_hash": "49d338e5cbb343ce"
+   "content_hash": "8fd03490f94ae0bc"
   },
   "beacon.c|beacon.c::get_remote_image_base": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_remote_image_base",
-   "start_line": 3607,
-   "end_line": 3700,
+   "start_line": 4010,
+   "end_line": 4103,
    "type": "FUNCTION",
-   "content_hash": "cd56e3ffedfd060e"
+   "content_hash": "4f45894f1ac34ad9"
   },
   "beacon.c|beacon.c::update_remote_entry_point": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::update_remote_entry_point",
-   "start_line": 3701,
-   "end_line": 3727,
+   "start_line": 4104,
+   "end_line": 4130,
    "type": "FUNCTION",
-   "content_hash": "769b1c09e1c84d94"
+   "content_hash": "6cb422e2f62f6d7f"
   },
   "beacon.c|beacon.c::overWrite": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::overWrite",
-   "start_line": 3728,
-   "end_line": 3834,
+   "start_line": 4131,
+   "end_line": 4237,
    "type": "FUNCTION",
-   "content_hash": "0509e845bce3dcfa"
+   "content_hash": "19e3a38584f38aa2"
   },
   "beacon.c|beacon.c::cleanSystemLogs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::cleanSystemLogs",
-   "start_line": 3835,
-   "end_line": 3871,
+   "start_line": 4238,
+   "end_line": 4274,
    "type": "FUNCTION",
-   "content_hash": "02bb96df788e2bb8"
+   "content_hash": "b7f6f8770403a012"
   },
   "beacon.c|beacon.c::ensurePersistence": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ensurePersistence",
-   "start_line": 3872,
-   "end_line": 3932,
+   "start_line": 4275,
+   "end_line": 4335,
    "type": "FUNCTION",
-   "content_hash": "3f9f8848b6033484"
+   "content_hash": "0f82ff7942b43ce4"
   },
   "beacon.c|beacon.c::isSandboxEnvironment": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isSandboxEnvironment",
-   "start_line": 3933,
-   "end_line": 4002,
+   "start_line": 4336,
+   "end_line": 4405,
    "type": "FUNCTION",
-   "content_hash": "32a7f6c2dd4bfaf6"
+   "content_hash": "e6f283fbf25125e4"
   },
   "beacon.c|beacon.c::tryPrivilegeEscalation": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::tryPrivilegeEscalation",
-   "start_line": 4003,
-   "end_line": 4007,
+   "start_line": 4406,
+   "end_line": 4410,
    "type": "FUNCTION",
-   "content_hash": "539a9f088a376cf8"
+   "content_hash": "71a3adf7403f6d54"
   },
   "beacon.c|beacon.c::executeUACBypass": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeUACBypass",
-   "start_line": 4008,
-   "end_line": 4060,
+   "start_line": 4411,
+   "end_line": 4463,
    "type": "FUNCTION",
-   "content_hash": "b22a809cc2ec709b"
+   "content_hash": "9c1b289862296c83"
   },
   "beacon.c|beacon.c::scanPort": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::scanPort",
-   "start_line": 4061,
-   "end_line": 4111,
+   "start_line": 4464,
+   "end_line": 4514,
    "type": "FUNCTION",
-   "content_hash": "f9469aa65e583461"
+   "content_hash": "ba9dd08cc6b9372d"
   },
   "beacon.c|beacon.c::PortScanner": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScanner",
-   "start_line": 4112,
-   "end_line": 4156,
+   "start_line": 4515,
+   "end_line": 4559,
    "type": "FUNCTION",
-   "content_hash": "4d998c8ce13ff44f"
+   "content_hash": "8751b88f3c8cc81d"
   },
   "beacon.c|beacon.c::PortScannerWrapper": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScannerWrapper",
-   "start_line": 4157,
-   "end_line": 4179,
+   "start_line": 4560,
+   "end_line": 4582,
    "type": "FUNCTION",
-   "content_hash": "148a2a5e5b153852"
+   "content_hash": "c7c1b0a51b520485"
   },
   "beacon.c|beacon.c::EarlyBirdInject": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::EarlyBirdInject",
-   "start_line": 4180,
-   "end_line": 4388,
+   "start_line": 4583,
+   "end_line": 4791,
    "type": "FUNCTION",
-   "content_hash": "63ad9207ca1431a2"
+   "content_hash": "2203f9702951d808"
   },
   "beacon.c|beacon.c::init_aes_context": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::init_aes_context",
-   "start_line": 4389,
-   "end_line": 4406,
+   "start_line": 4792,
+   "end_line": 4809,
    "type": "FUNCTION",
-   "content_hash": "22806cb42740c8f4"
+   "content_hash": "7b82da52828ebd92"
   },
   "beacon.c|beacon.c::retry_http_request": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::retry_http_request",
-   "start_line": 4407,
-   "end_line": 4660,
+   "start_line": 4810,
+   "end_line": 5063,
    "type": "FUNCTION",
-   "content_hash": "c31bc046e09f531d"
+   "content_hash": "59e35dce65ca6993"
   },
   "beacon.c|beacon.c::exec_cmd": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::exec_cmd",
-   "start_line": 4661,
-   "end_line": 4688,
+   "start_line": 5064,
+   "end_line": 5091,
    "type": "FUNCTION",
-   "content_hash": "ddd516e39414e4d3"
+   "content_hash": "e02be97cf646370e"
   },
   "beacon.c|beacon.c::GetC2Command": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetC2Command",
-   "start_line": 4689,
-   "end_line": 4835,
+   "start_line": 5092,
+   "end_line": 5238,
    "type": "FUNCTION",
-   "content_hash": "8d7a5b0c6e619be3"
+   "content_hash": "5ee28a2f7eba0a9d"
   },
   "beacon.c|beacon.c::DownloadToBuffer": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DownloadToBuffer",
-   "start_line": 4836,
-   "end_line": 4929,
+   "start_line": 5239,
+   "end_line": 5332,
    "type": "FUNCTION",
-   "content_hash": "307981df03ed3c0c"
+   "content_hash": "12991fa33d9bea03"
   },
   "beacon.c|beacon.c::DownloadFromURL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DownloadFromURL",
-   "start_line": 4930,
-   "end_line": 4960,
+   "start_line": 5333,
+   "end_line": 5363,
    "type": "FUNCTION",
-   "content_hash": "a2ff410d3d8c8d4a"
+   "content_hash": "76362c7da5b2f4c2"
   },
   "beacon.c|beacon.c::encrypt_data": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::encrypt_data",
-   "start_line": 4961,
-   "end_line": 5018,
+   "start_line": 5364,
+   "end_line": 5421,
    "type": "FUNCTION",
-   "content_hash": "45740e924d38a9dd"
+   "content_hash": "59b29beaac3fbbcb"
   },
   "beacon.c|beacon.c::isValidUUID": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isValidUUID",
-   "start_line": 5019,
-   "end_line": 5043,
+   "start_line": 5422,
+   "end_line": 5446,
    "type": "FUNCTION",
-   "content_hash": "e0205f46630436f5"
+   "content_hash": "aee8c4432b5b7bff"
   },
   "beacon.c|beacon.c::deleteFilesDelay": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::deleteFilesDelay",
-   "start_line": 5044,
-   "end_line": 5057,
+   "start_line": 5447,
+   "end_line": 5460,
    "type": "FUNCTION",
-   "content_hash": "407675eea026d825"
+   "content_hash": "f8aa409634f7edea"
   },
   "beacon.c|beacon.c::executeCommand": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeCommand",
-   "start_line": 5058,
-   "end_line": 5066,
+   "start_line": 5461,
+   "end_line": 5469,
    "type": "FUNCTION",
-   "content_hash": "0aa02c17e10a9c83"
+   "content_hash": "9d438991acf594b2"
   },
   "beacon.c|beacon.c::handleAtomic": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleAtomic",
-   "start_line": 5067,
-   "end_line": 5189,
+   "start_line": 5470,
+   "end_line": 5592,
    "type": "FUNCTION",
-   "content_hash": "c64badf51580cbac"
+   "content_hash": "312be86b92751ce4"
   },
   "beacon.c|beacon.c::handleDownload": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleDownload",
-   "start_line": 5190,
-   "end_line": 5209,
+   "start_line": 5593,
+   "end_line": 5612,
    "type": "FUNCTION",
-   "content_hash": "bc5d30e03e0ff890"
+   "content_hash": "f3b0f6c204c18ef1"
   },
   "beacon.c|beacon.c::SerializeBeaconString": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SerializeBeaconString",
-   "start_line": 5210,
-   "end_line": 5218,
+   "start_line": 5613,
+   "end_line": 5621,
    "type": "FUNCTION",
-   "content_hash": "b64785161fc44cb9"
+   "content_hash": "8b12f3f379eabf54"
   },
   "beacon.c|beacon.c::BeaconDataSerializeString": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::BeaconDataSerializeString",
-   "start_line": 5219,
-   "end_line": 5226,
+   "start_line": 5622,
+   "end_line": 5629,
    "type": "FUNCTION",
-   "content_hash": "0e6f3d7cd8f0809c"
+   "content_hash": "3bab03c21c308f48"
   },
   "beacon.c|beacon.c::go": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::go",
-   "start_line": 5227,
-   "end_line": 5249,
+   "start_line": 5630,
+   "end_line": 5652,
    "type": "FUNCTION",
-   "content_hash": "975cecda055d313f"
+   "content_hash": "01ca6a0114071138"
   },
   "beacon.c|beacon.c::hooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hooked",
-   "start_line": 5250,
-   "end_line": 5316,
+   "start_line": 5653,
+   "end_line": 5719,
    "type": "FUNCTION",
-   "content_hash": "bc5ed81b9ed140a2"
+   "content_hash": "f97261de8da18290"
   },
   "beacon.c|beacon.c::handleAdversary": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleAdversary",
-   "start_line": 5317,
-   "end_line": 5841,
+   "start_line": 5720,
+   "end_line": 6268,
    "type": "FUNCTION",
-   "content_hash": "12adba232433136f"
+   "content_hash": "5836deac0f48c807"
   },
   "beacon.c|beacon.c::main": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::main",
-   "start_line": 5842,
-   "end_line": 5903,
+   "start_line": 6269,
+   "end_line": 6333,
    "type": "FUNCTION",
-   "content_hash": "f880f0f360d2b67d"
+   "content_hash": "a4a9e659569b81fc"
   },
   "beacon.h|beacon.h::BEACON_H": {
    "file_path": "beacon.h",
@@ -6837,17 +6965,17 @@
    "file_path": "gen_beacon.sh",
    "qualified_name": "gen_beacon.sh::xor_string",
    "start_line": 231,
-   "end_line": 6222,
+   "end_line": 6652,
    "type": "FUNCTION",
    "content_hash": "3e70e158132da694"
   },
   "gen_beacon.sh|gen_beacon.sh::crc32": {
    "file_path": "gen_beacon.sh",
    "qualified_name": "gen_beacon.sh::crc32",
-   "start_line": 6223,
-   "end_line": 6712,
+   "start_line": 6653,
+   "end_line": 7143,
    "type": "FUNCTION",
-   "content_hash": "fe9da379ad0352a6"
+   "content_hash": "984fb1af9079c024"
   },
   "gen_dll_rev.sh|gen_dll_rev.sh::usage": {
    "file_path": "gen_dll_rev.sh",
@@ -7037,129 +7165,129 @@
    "file_path": "stub.c",
    "qualified_name": "stub.c::selfDestruct",
    "start_line": 56,
-   "end_line": 104,
+   "end_line": 111,
    "type": "FUNCTION",
    "content_hash": "64843e1bd2311c97"
   },
   "stub.c|stub.c::GetNtdllBase": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::GetNtdllBase",
-   "start_line": 105,
-   "end_line": 143,
+   "start_line": 112,
+   "end_line": 150,
    "type": "FUNCTION",
-   "content_hash": "4e821f07f6deb2d9"
+   "content_hash": "a59d26d39bdd144b"
   },
   "stub.c|stub.c::AA_SKIP_DEBUGGER": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::AA_SKIP_DEBUGGER",
-   "start_line": 144,
-   "end_line": 144,
+   "start_line": 151,
+   "end_line": 151,
    "type": "FUNCTION",
-   "content_hash": "81c1b8f9835de203"
+   "content_hash": "f4f3087eb78fe7d1"
   },
   "stub.c|stub.c::AA_SKIP_BIOS": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::AA_SKIP_BIOS",
-   "start_line": 145,
-   "end_line": 145,
+   "start_line": 152,
+   "end_line": 152,
    "type": "FUNCTION",
-   "content_hash": "e6677dd9f801edf0"
+   "content_hash": "4c184af8a3116c3a"
   },
   "stub.c|stub.c::AA_SKIP_UPTIME": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::AA_SKIP_UPTIME",
-   "start_line": 146,
-   "end_line": 146,
+   "start_line": 153,
+   "end_line": 153,
    "type": "FUNCTION",
-   "content_hash": "54c6e3c10f498ce1"
+   "content_hash": "e716a2860d0c8ea4"
   },
   "stub.c|stub.c::AA_SKIP_RAM": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::AA_SKIP_RAM",
-   "start_line": 147,
-   "end_line": 147,
+   "start_line": 154,
+   "end_line": 154,
    "type": "FUNCTION",
-   "content_hash": "4e1517314a58e9fb"
+   "content_hash": "3e1199f0c7dc4a56"
   },
   "stub.c|stub.c::AA_JITTER_SLEEP": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::AA_JITTER_SLEEP",
-   "start_line": 148,
-   "end_line": 150,
+   "start_line": 155,
+   "end_line": 157,
    "type": "FUNCTION",
-   "content_hash": "0c6741b35f1af3d3"
+   "content_hash": "42d0bbe24b4f2fa5"
   },
   "stub.c|stub.c::aa_flag": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::aa_flag",
-   "start_line": 151,
-   "end_line": 160,
+   "start_line": 158,
+   "end_line": 167,
    "type": "FUNCTION",
-   "content_hash": "8af689d21690098d"
+   "content_hash": "2704748c21f61eb8"
   },
   "stub.c|stub.c::anti_analysis": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::anti_analysis",
-   "start_line": 161,
-   "end_line": 196,
+   "start_line": 168,
+   "end_line": 203,
    "type": "FUNCTION",
-   "content_hash": "5c46ed6ae8815a77"
+   "content_hash": "c2df4c7f122dff45"
   },
   "stub.c|stub.c::xor_data": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::xor_data",
-   "start_line": 197,
-   "end_line": 202,
+   "start_line": 204,
+   "end_line": 209,
    "type": "FUNCTION",
-   "content_hash": "27bf699a34ce0c10"
+   "content_hash": "4787cb2a65f74990"
   },
   "stub.c|stub.c::verify_stage_sha256": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::verify_stage_sha256",
-   "start_line": 203,
-   "end_line": 209,
+   "start_line": 210,
+   "end_line": 216,
    "type": "FUNCTION",
-   "content_hash": "dddc1cb3d0c438c6"
+   "content_hash": "6dfb786e9617e07d"
   },
   "stub.c|stub.c::CryptHashData": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::CryptHashData",
-   "start_line": 210,
-   "end_line": 226,
+   "start_line": 217,
+   "end_line": 233,
    "type": "FUNCTION",
-   "content_hash": "c3e59682cf666e40"
+   "content_hash": "5c6d0c8a0024fe33"
   },
   "stub.c|stub.c::base64_decode": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::base64_decode",
-   "start_line": 227,
-   "end_line": 230,
+   "start_line": 234,
+   "end_line": 237,
    "type": "FUNCTION",
-   "content_hash": "b9da8eb3fae8adfe"
+   "content_hash": "0b0df5206254d8a9"
   },
   "stub.c|stub.c::CryptStringToBinaryA": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::CryptStringToBinaryA",
-   "start_line": 231,
-   "end_line": 236,
+   "start_line": 238,
+   "end_line": 243,
    "type": "FUNCTION",
-   "content_hash": "af6f74f46ec24bf4"
+   "content_hash": "9ed7edc865852c8d"
   },
   "stub.c|stub.c::download_payload": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::download_payload",
-   "start_line": 237,
-   "end_line": 320,
+   "start_line": 244,
+   "end_line": 327,
    "type": "FUNCTION",
-   "content_hash": "d98fc383d2be8daa"
+   "content_hash": "ea5c871d75fbff06"
   },
   "stub.c|stub.c::main": {
    "file_path": "stub.c",
    "qualified_name": "stub.c::main",
-   "start_line": 321,
-   "end_line": 391,
+   "start_line": 328,
+   "end_line": 398,
    "type": "FUNCTION",
-   "content_hash": "87d495ffaed80dd8"
+   "content_hash": "b097f64cb8683747"
   }
  },
  "components": [
@@ -8721,6 +8849,7 @@
       "beacon.c::C2_URL",
       "beacon.c::MALEABLE",
       "beacon.c::CLIENT_ID",
+      "beacon.c::LCLIENT_ID",
       "beacon.c::SLEEP_BASE",
       "beacon.c::MIN_JITTER",
       "beacon.c::MAX_JITTER",
@@ -8733,6 +8862,8 @@
       "beacon.c::CONFIG_PATH",
       "beacon.c::C2_PATH",
       "beacon.c::LC2_PATH",
+      "beacon.c::valid_runtime_client_id",
+      "beacon.c::init_client_id",
       "beacon.c::min",
       "beacon.c::SECURITY_FLAG_IGNORE_REVOCATION",
       "beacon.c::INVALID_SOCKET",
@@ -8757,6 +8888,8 @@
       "beacon.c::PortScannerArgs",
       "beacon.c::LazyDataType",
       "beacon.c::ProxyListener",
+      "beacon.c::SocksListener",
+      "beacon.c::SocksConn",
       "beacon.c::SYSCALL_STUB_SIZE",
       "beacon.c::RVAtoRawOffset",
       "beacon.c::GetSyscallStub",
@@ -8811,7 +8944,11 @@
       "beacon.c::GetUsefulSoftware",
       "beacon.c::base64_encode",
       "beacon.c::base64_decode",
+      "beacon.c::ArpScanArgs",
+      "beacon.c::tcp_probe_alive",
+      "beacon.c::arp_scan_thread",
       "beacon.c::discoverLocalHosts",
+      "beacon.c::discover_worker",
       "beacon.c::initProxy",
       "beacon.c::relay_thread",
       "beacon.c::proxy_thread",
@@ -8819,6 +8956,13 @@
       "beacon.c::startProxy",
       "beacon.c::stopProxy",
       "beacon.c::cleanupProxy",
+      "beacon.c::socks_read_full",
+      "beacon.c::socks_write_full",
+      "beacon.c::socks_relay_pair",
+      "beacon.c::socks_client_thread",
+      "beacon.c::socks_accept_thread",
+      "beacon.c::startSocks",
+      "beacon.c::stopSocks",
       "beacon.c::compressDirectory",
       "beacon.c::getNetworkConfig",
       "beacon.c::UploadFileToC2",
@@ -9056,7 +9200,7 @@
    "components": [],
    "components_relations": [],
    "layer": "utility",
-   "symbol_count": 412,
+   "symbol_count": 428,
    "top_symbols": [
     {
      "n": "_AES_H_",
@@ -9071,7 +9215,7 @@
      "k": "macro"
     }
    ],
-   "top_symbols_more": 299,
+   "top_symbols_more": 315,
    "hub": false
   }
  ],
@@ -9634,9 +9778,9 @@
    "relation": "calls into",
    "src_name": "root",
    "dst_name": "bof/test",
-   "evidence": "2 imports, 7 calls across the boundary",
+   "evidence": "2 imports, 6 calls across the boundary",
    "import_count": 2,
-   "call_count": 7,
+   "call_count": 6,
    "key_edges": [
     {
      "source": "COFFLoader.h|COFFLoader.h::COFFLOADER_H",
@@ -9654,7 +9798,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtCreateFileUnhooked",
      "call_sites": [
       {
-       "line": 701,
+       "line": 756,
        "column": 22
       }
      ],
@@ -9665,52 +9809,41 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtWriteVirtualMemoryUnhooked",
      "call_sites": [
       {
-       "line": 735,
+       "line": 790,
        "column": 22
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::scanPort",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ZERO",
      "call_sites": [
       {
-       "line": 4091,
-       "column": 4
+       "line": 2238,
+       "column": 12
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::scanPort",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_SET",
      "call_sites": [
       {
-       "line": 4092,
-       "column": 4
+       "line": 2239,
+       "column": 12
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::EarlyBirdInject",
-     "target": "COFFLoader3.c|COFFLoader3.c::g_pNtProtectVirtualMemoryUnhooked",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
+     "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ISSET",
      "call_sites": [
       {
-       "line": 4302,
-       "column": 26
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "beacon.c|beacon.c::EarlyBirdInject",
-     "target": "COFFLoader3.c|COFFLoader3.c::g_pNtResumeThreadUnhooked",
-     "call_sites": [
-      {
-       "line": 4349,
-       "column": 17
+       "line": 2241,
+       "column": 65
       }
      ],
      "description": ""
@@ -9736,7 +9869,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtCreateFileUnhooked",
      "call_sites": [
       {
-       "line": 701,
+       "line": 756,
        "column": 22
       }
      ],
@@ -9747,52 +9880,41 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtWriteVirtualMemoryUnhooked",
      "call_sites": [
       {
-       "line": 735,
+       "line": 790,
        "column": 22
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::scanPort",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ZERO",
      "call_sites": [
       {
-       "line": 4091,
-       "column": 4
+       "line": 2238,
+       "column": 12
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::scanPort",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_SET",
      "call_sites": [
       {
-       "line": 4092,
-       "column": 4
+       "line": 2239,
+       "column": 12
       }
      ],
      "description": ""
     },
     {
-     "source": "beacon.c|beacon.c::EarlyBirdInject",
-     "target": "COFFLoader3.c|COFFLoader3.c::g_pNtProtectVirtualMemoryUnhooked",
+     "source": "beacon.c|beacon.c::tcp_probe_alive",
+     "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ISSET",
      "call_sites": [
       {
-       "line": 4302,
-       "column": 26
-      }
-     ],
-     "description": ""
-    },
-    {
-     "source": "beacon.c|beacon.c::EarlyBirdInject",
-     "target": "COFFLoader3.c|COFFLoader3.c::g_pNtResumeThreadUnhooked",
-     "call_sites": [
-      {
-       "line": 4349,
-       "column": 17
+       "line": 2241,
+       "column": 65
       }
      ],
      "description": ""

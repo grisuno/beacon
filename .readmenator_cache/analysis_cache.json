@@ -10,12 +10,12 @@
         30.4
       ],
       [
-        "COFFLoader3.c",
-        27.900000000000002
+        "beacon.c",
+        28.1
       ],
       [
-        "beacon.c",
-        26.5
+        "COFFLoader3.c",
+        27.900000000000002
       ],
       [
         "cJSON.c",
@@ -47,30 +47,30 @@
         "id": 0,
         "label": "bof/test",
         "file_ids": [
-          "bof/test/winver.c",
-          "bof/test/upload.c",
-          "bof/test/getenv.c",
-          "bof/test/beacon.h",
-          "beacon.h",
           "bof/test/amsibypass.c",
-          "bof/test/loadvnc.c",
-          "bof/test/uacbypass.c",
-          "bof/test/disablelog.c",
-          "bof/test/sock5.c",
-          "bof/test/vncrelay.c",
           "bof/test/persistsvc.c",
-          "bof/whoami/beacon.h",
-          "bof/calc/beacon.h",
-          "bof/etw/etw.c",
-          "bof/calc/calc.c",
+          "bof/test/loadvnc.c",
           "COFFLoader3.c",
-          "bof/test/Test.c",
-          "bof/etw/beacon.h",
-          "bof/whoami/whoami.c",
-          "bof/test/shellcode.c",
           "bof/test/cmdwhoami.c",
+          "bof/calc/calc.c",
+          "bof/test/upload.c",
+          "bof/whoami/whoami.c",
+          "bof/calc/beacon.h",
+          "bof/test/sock5.c",
+          "beacon.h",
+          "bof/test/winver.c",
+          "bof/test/beacon.h",
+          "bof/test/shellcode.c",
           "bof/test/scan_shellcode.c",
-          "bof/test/persist.c"
+          "bof/test/Test.c",
+          "bof/test/getenv.c",
+          "bof/test/persist.c",
+          "bof/test/uacbypass.c",
+          "bof/test/vncrelay.c",
+          "bof/whoami/beacon.h",
+          "bof/test/disablelog.c",
+          "bof/etw/beacon.h",
+          "bof/etw/etw.c"
         ],
         "cohesion": 0.9736842105263158,
         "size": 24
@@ -79,12 +79,12 @@
         "id": 1,
         "label": "root",
         "file_ids": [
-          "cJSON.c",
-          "cJSON.h",
-          "beacon.c",
           "COFFLoader.h",
+          "beacon.c",
           "aes.h",
-          "aes.c"
+          "cJSON.c",
+          "aes.c",
+          "cJSON.h"
         ],
         "cohesion": 0.8333333333333334,
         "size": 6
@@ -125,7 +125,7 @@
     "suggested_questions": [
       "What does beacon.h depend on, and what depends on it? (20 connections)",
       "What does beacon.h depend on, and what depends on it? (15 connections)",
-      "What does COFFLoader3.c depend on, and what depends on it? (1 connections)",
+      "What does beacon.c depend on, and what depends on it? (4 connections)",
       "How are the 24 files in 'bof/test' related to each other?",
       "Why are aes.c and beacon.h connected through 5 hops across 2 communities?"
     ]

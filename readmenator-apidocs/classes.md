@@ -17,6 +17,7 @@ Project types nested under the project types they derive from. External bases ar
 - [`_UNICODE_STRING`](modules/stub.c.md#_unicode_string) struct in `stub.c`
 - [`AES_ctx`](modules/aes.h.md#aes_ctx) struct in `aes.h`
 - [`api_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#api_t) struct in `bof/desktop_vnc/desktop_vnc.c`
+- [`ArpScanArgs`](modules/beacon.c.md#arpscanargs) struct in `beacon.c`
 - [`cJSON`](modules/cJSON.h.md#cjson) struct in `cJSON.h`
 - [`cJSON_bool`](modules/cJSON.h.md#cjson_bool) type_alias in `cJSON.h`
 - [`cJSON_Hooks`](modules/cJSON.h.md#cjson_hooks) struct in `cJSON.h`
@@ -53,6 +54,8 @@ Project types nested under the project types they derive from. External bases ar
 - [`Reserved1`](modules/beacon.c.md#reserved1) type_alias in `beacon.c`
 - [`Reserved1`](modules/stub.c.md#reserved1) type_alias in `stub.c`
 - [`ReverseArgs`](modules/beacon.c.md#reverseargs) struct in `beacon.c`
+- [`SocksConn`](modules/beacon.c.md#socksconn) struct in `beacon.c`
+- [`SocksListener`](modules/beacon.c.md#sockslistener) struct in `beacon.c`
 - [`Status`](modules/beacon.c.md#status) type_alias in `beacon.c`
 - [`SymbolHash`](modules/COFFLoader3.c.md#symbolhash) struct in `COFFLoader3.c`
 - [`vnc_ctx_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#vnc_ctx_t) struct in `bof/desktop_vnc/desktop_vnc.c`

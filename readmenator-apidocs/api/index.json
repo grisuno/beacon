@@ -3,7 +3,7 @@
  "format": "jsonl",
  "meta": {
   "modules": 25,
-  "entities": 733,
+  "entities": 743,
   "languages": {
    "c": 9,
    "h": 7,
@@ -11,10 +11,10 @@
    "sh": 7
   },
   "kinds": {
-   "function": 222,
-   "macro": 168,
+   "function": 228,
+   "macro": 169,
    "module": 25,
-   "struct": 36,
+   "struct": 39,
    "type_alias": 16,
    "variable": 266
   },
@@ -25,19 +25,19 @@
  "coverage": {
   "overall": {
    "documented": 104,
-   "total": 467,
-   "percent": 22.3
+   "total": 477,
+   "percent": 21.8
   },
   "by_kind": {
    "function": {
     "documented": 65,
-    "total": 222,
-    "percent": 29.3
+    "total": 228,
+    "percent": 28.5
    },
    "macro": {
     "documented": 20,
-    "total": 168,
-    "percent": 11.9
+    "total": 169,
+    "percent": 11.8
    },
    "module": {
     "documented": 10,
@@ -46,8 +46,8 @@
    },
    "struct": {
     "documented": 3,
-    "total": 36,
-    "percent": 8.3
+    "total": 39,
+    "percent": 7.7
    },
    "type_alias": {
     "documented": 6,
@@ -83,8 +83,8 @@
    },
    "beacon.c": {
     "documented": 50,
-    "total": 178,
-    "percent": 28.1
+    "total": 188,
+    "percent": 26.6
    },
    "beacon.h": {
     "documented": 0,
@@ -212,7 +212,7 @@
   {
    "uid": "beacon.c",
    "path": "modules/beacon.c.jsonl",
-   "entities": 178
+   "entities": 188
   },
   {
    "uid": "beacon.h",
@@ -312,7 +312,7 @@
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 363
+  "total": 373
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

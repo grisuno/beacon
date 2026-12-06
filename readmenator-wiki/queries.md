@@ -12,7 +12,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: What does COFFLoader3.c depend on, and what depends on it? (1 connections)
+### Q: What does beacon.c depend on, and what depends on it? (4 connections)
 
 - Status: unanswered
 

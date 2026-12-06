@@ -2,7 +2,7 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 42 files at commit `233a592f1cf9`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
+Generated from 42 files at commit `17d335978633`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
@@ -44,9 +44,9 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 25 files, 883 symbols; docstrings on 15% of symbols; functions snake_case (46%); types PascalCase (42%); median file 164 lines, max 5903.
+- c: 25 files, 899 symbols; docstrings on 15% of symbols; functions snake_case (47%); types PascalCase (46%); median file 164 lines, max 6333.
 - h: 8 files, 79 symbols; docstrings on 8% of symbols; functions snake_case (11%); types PascalCase (0%); median file 44 lines, max 295.
-- sh: 7 files, 8 symbols; docstrings on 88% of symbols; functions snake_case (100%); median file 163 lines, max 6712.
+- sh: 7 files, 8 symbols; docstrings on 88% of symbols; functions snake_case (100%); median file 163 lines, max 7143.
 - py: 2 files, 4 symbols; docstrings on 0% of symbols; functions snake_case (100%); median file 596 lines, max 596.
 - Tests: 17 files under bof/test; follow the existing naming (e.g. `Test.c`).
 
@@ -65,7 +65,7 @@ Measured baseline:
 
 ## 6. Risks to respect
 
-- God nodes (changes ripple widely): `beacon.h`, `bof/test/beacon.h`, `COFFLoader3.c`, `beacon.c`, `cJSON.c`
+- God nodes (changes ripple widely): `beacon.h`, `bof/test/beacon.h`, `beacon.c`, `COFFLoader3.c`, `cJSON.c`
 - Hotspots (complex and central): `beacon.c`, `COFFLoader3.c`, `beacon.h`, `cJSON.c`, `bof/test/beacon.h`
 - Full blast radius: `readmenator-agent/GOTCHAS.md`; findings: `readmenator-agent/SECURITY.md`.
 

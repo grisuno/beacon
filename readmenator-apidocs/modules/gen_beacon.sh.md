@@ -42,7 +42,7 @@ xor_string()
 
 ### `crc32`
 
-`function` | [gen_beacon.sh:6223](../../gen_beacon.sh#L6223)
+`function` | [gen_beacon.sh:6653](../../gen_beacon.sh#L6653)
 
 ```bash
 crc32()

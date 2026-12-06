@@ -1,13 +1,13 @@
 # beacon
 
-> Static analysis knowledge base for beacon: 2 communities, 42 files, 110 imports, 4 languages, 974 symbols.
+> Static analysis knowledge base for beacon: 2 communities, 42 files, 111 imports, 4 languages, 990 symbols.
 
 Generated offline by readmenator (zero LLM tokens). Start with the wiki index for the big picture, then the agent INDEX for file lookup.
 
 ## Wiki
 
-- [readmenator-wiki/index.md](md/readmenator-wiki/index.md): The codebase centres on beacon.h, bof/test/beacon.h, COFFLoader3.c. Architecturally it is 2 layers, dominant utility (24 files) across 3 import-based...
-- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: beacon | 2026-12-03 | offline, deterministic
+- [readmenator-wiki/index.md](md/readmenator-wiki/index.md): The codebase centres on beacon.h, bof/test/beacon.h, beacon.c. Architecturally it is 2 layers, dominant utility (24 files) across 3 import-based communities....
+- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: beacon | 2026-12-06 | offline, deterministic
 - [readmenator-wiki/community_0_bof_test.md](md/readmenator-wiki/community_0_bof_test.md): Community 0 | 24 files | cohesion 0.97
 - [readmenator-wiki/community_1_root.md](md/readmenator-wiki/community_1_root.md): Community 1 | 6 files | cohesion 0.83
 - [readmenator-wiki/community_2_orphans.md](md/readmenator-wiki/community_2_orphans.md): Community 2 | 12 files | cohesion 0.00
@@ -16,7 +16,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 
 ## GraphRAG
 
-- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 1104 | Relationships: 1568 | Communities: 3 | Themes: 2 | Text units: 974
+- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 1120 | Relationships: 1585 | Communities: 3 | Themes: 2 | Text units: 990
 
 ## Agent Docs
 
@@ -30,12 +30,14 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 - [readmenator-agent/KB_misc.md](md/readmenator-agent/KB_misc.md): vncctxt (struct, line 126)
 - [readmenator-agent/KB_root.md](md/readmenator-agent/KB_root.md): COFFLOADERH (macro, line 21) #define COFFLOADERH
 - [readmenator-agent/KB_root_p2.md](md/readmenator-agent/KB_root_p2.md): Doc: bofbase64decode: The C2 /bof/ endpoint serves base64(obj) + CRLF (the upstream wire format...
+- [readmenator-agent/KB_root_p3.md](md/readmenator-agent/KB_root_p3.md): Doc: === CONFIGURATION === === STRUCTURES AND HELLGATE (for analysis evasion only) ===
 - [readmenator-agent/KB_test.md](md/readmenator-agent/KB_test.md): go (function, line 3) void go(char args, int alen)
 - [readmenator-agent/KB_whoami.md](md/readmenator-agent/KB_whoami.md): BEACONH (macro, line 21) #define BEACONH
-- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 42 files at commit 233a592f1cf9. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
+- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 42 files at commit 17d335978633. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
 - [readmenator-agent/SECURITY.md](md/readmenator-agent/SECURITY.md)
 - [readmenator-agent/SYMBOLS.md](md/readmenator-agent/SYMBOLS.md)
 - [readmenator-agent/SYMBOLS_p2.md](md/readmenator-agent/SYMBOLS_p2.md)
+- [readmenator-agent/SYMBOLS_p3.md](md/readmenator-agent/SYMBOLS_p3.md)
 - [readmenator-agent/recipes/add-function.md](md/readmenator-agent/recipes/add-function.md): Find the target file by purpose: grep -in '<topic>' readmenator-agent/INDEX.md
 - [readmenator-agent/recipes/change-impact.md](md/readmenator-agent/recipes/change-impact.md): Riskiest file: aes.h (2 dependents)
 - [readmenator-agent/recipes/fix-cycle.md](md/readmenator-agent/recipes/fix-cycle.md): Read cycles: grep -A5 'Dependency Cycles' readmenator-agent/GOTCHAS.md

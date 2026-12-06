@@ -69,12 +69,11 @@ This community groups 12 file(s) rooted at `root` with dominant language sh (coh
 
 - [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:847` `serve_client` `do_ioctl`: `do_ioctl` assigned at line 847 but never read afterwards.
 - [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:200` `show_help` `aa`: Result of allocator stored in `aa` is never checked against NULL.
-- [dataflow DEAD_STORE] `gen_beacon.sh:4314` `xor_string` `maliciousCmd`: `maliciousCmd` assigned at line 4314 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2057` `xor_string` `sc`: Result of allocator stored in `sc` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:4365` `xor_string` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2482` `xor_string` `reply`: Result of allocator stored in `reply` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2540` `xor_string` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2720` `xor_string` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow DEAD_STORE] `gen_beacon.sh:4717` `xor_string` `maliciousCmd`: `maliciousCmd` assigned at line 4717 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:2115` `xor_string` `sc`: Result of allocator stored in `sc` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:4768` `xor_string` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:3117` `xor_string` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:3200` `xor_string` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
 
 ## Open Questions
 

@@ -14,7 +14,7 @@ flowchart TB
         direction LR
         n_d_bof["bof<br/>1 files, 67 symbols<br/>Core / utility"]:::default
         n_d__root_["(root)<br/>9 files, 12 symbols<br/>Core / utility"]:::entry
-        n_c1["root<br/>6 files, 412 symbols<br/>Core / utility"]:::default
+        n_c1["root<br/>6 files, 428 symbols<br/>Core / utility"]:::default
     end
     subgraph lane_1["Tier 2 - foundation"]
         direction LR
@@ -46,7 +46,7 @@ flowchart LR
 
 ### `stub.main`
 
-`stub.c:321`, score 11: `main` in a compiled-language file; entry-style name `main`.
+`stub.c:328`, score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -54,14 +54,14 @@ Call tree:
 flowchart LR
     classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
-    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:321"]:::entry
-    n_stub_c__anti_analysis["stub.anti_analysis<br/>stub.c:161"]:::default
-    n_stub_c__aa_flag["stub.aa_flag<br/>stub.c:151"]:::default
-    n_stub_c__download_payload["stub.download_payload<br/>=== DESCARGA === WinHttp (not WinInet): WinIn...<br/>stub.c:237"]:::default
-    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:227"]:::default
-    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:231"]:::default
-    n_stub_c__xor_data["stub.xor_data<br/>=== XOR + BASE64 ===<br/>stub.c:197"]:::default
-    n_stub_c__verify_stage_sha256["stub.verify_stage_sha256<br/>stub.c:203"]:::default
+    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:328"]:::entry
+    n_stub_c__anti_analysis["stub.anti_analysis<br/>stub.c:168"]:::default
+    n_stub_c__aa_flag["stub.aa_flag<br/>stub.c:158"]:::default
+    n_stub_c__download_payload["stub.download_payload<br/>=== DESCARGA === WinHttp (not WinInet): WinIn...<br/>stub.c:244"]:::default
+    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:234"]:::default
+    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:238"]:::default
+    n_stub_c__xor_data["stub.xor_data<br/>=== XOR + BASE64 ===<br/>stub.c:204"]:::default
+    n_stub_c__verify_stage_sha256["stub.verify_stage_sha256<br/>stub.c:210"]:::default
     n_stub_c__selfDestruct["stub.selfDestruct<br/>stub.c:56"]:::default
     n_stub_c__main -.->|"recursion"| n_stub_c__main
     n_stub_c__main -->|"1"| n_stub_c__anti_analysis

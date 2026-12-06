@@ -1,5 +1,5 @@
-# Subsystem: root (page 1 of 2)
-Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md)
+# Subsystem: root (page 1 of 3)
+Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md), [KB_root_p3.md](KB_root_p3.md)
 
 ## COFFLoader.h
 - Layer: utility

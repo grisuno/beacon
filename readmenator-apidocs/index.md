@@ -1,6 +1,6 @@
 # beacon API Reference
 
-> Generated offline by readmenator: 25 modules, 733 documented entities, documentation coverage 22.3% (104/467 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
+> Generated offline by readmenator: 25 modules, 743 documented entities, documentation coverage 21.8% (104/477 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
 
 Navigate: [Interactive architecture and flows](flows.html) | [Architecture and flows (Mermaid)](architecture.md) | [Class hierarchy](classes.md) | [General index](genindex.md) | [Coverage and warnings](COVERAGE.md) | [`api/index.json`](api/index.json) | [HTML browser](index.html)
 
@@ -17,7 +17,7 @@ Languages: c (9), h (7), py (2), sh (7)
 | [`aes.c`](modules/aes.c.md) | aes.c - tiny-AES-c (https://github.com/kokke/tiny-AES-c) | 0 | 23 | 33.3% |
 | [`aes.h`](modules/aes.h.md) | #define the macros below to 1/0 to enable/disable the mode of operation. | 1 | 19 | 23.8% |
 | [`app`](modules/app.py.md) | app.py | 0 | 0 | 100.0% |
-| [`beacon.c`](modules/beacon.c.md) |  | 26 | 151 | 28.1% |
+| [`beacon.c`](modules/beacon.c.md) |  | 29 | 158 | 26.6% |
 | [`beacon.h`](modules/beacon.h.md) |  | 1 | 2 | 0.0% |
 | [`cJSON.c`](modules/cJSON.c.md) |  | 4 | 84 | 6.7% |
 | [`cJSON.h`](modules/cJSON.h.md) |  | 3 | 33 | 21.6% |

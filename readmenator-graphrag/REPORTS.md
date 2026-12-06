@@ -1,12 +1,12 @@
 # GraphRAG Community Reports
 
-Entities: 1104 | Relationships: 1568 | Communities: 3 | Themes: 2 | Text units: 974
+Entities: 1120 | Relationships: 1585 | Communities: 3 | Themes: 2 | Text units: 990
 
 Query with `readmenator . ask "<question>"` (local: BM25 + Personalized PageRank; global: map-reduce over these reports) or the MCP tool `readmenator.graphrag`.
 
 ## Project overview (`root`, root, rating 7.0)
 
-42 files in 3 communities and 2 themes. Highest-impact communities: bof/test (7.0), unassigned files (2.1), root (1.4). God nodes: beacon.h, bof/test/beacon.h, COFFLoader3.c, beacon.c, cJSON.c.
+42 files in 3 communities and 2 themes. Highest-impact communities: bof/test (7.0), unassigned files (2.1), root (1.4). God nodes: beacon.h, bof/test/beacon.h, beacon.c, COFFLoader3.c, cJSON.c.
 
 - [bof/test] rating 7.0: `bof/test/beacon.h` ranks 1 by PageRank, 15 importers, 4 symbols.
 - [unassigned files] rating 2.1: `app.py` ranks 1 by PageRank, 0 importers, 0 symbols: This file is part of Black Basalt Beacon.
@@ -44,8 +44,8 @@ Theme of 1 communities and 12 files: unassigned files (12 files, rating 2.1).
 - `bof/test/beacon.h` ranks 1 by PageRank, 15 importers, 4 symbols.
 - `beacon.h` ranks 2 by PageRank, 2 importers, 4 symbols.
 - `bof/calc/beacon.h` ranks 3 by PageRank, 1 importers, 4 symbols.
-- Hotspot `COFFLoader3.c`: 259 symbols, 7 connections (score 0.54).
-- Hotspot `beacon.h`: 4 symbols, 23 connections (score 0.45).
+- Hotspot `COFFLoader3.c`: 259 symbols, 7 connections (score 0.53).
+- Hotspot `beacon.h`: 4 symbols, 23 connections (score 0.44).
 - Surprising bridge: aes.c <-> beacon.h (5 hops across communities).
 - Key entities: file:COFFLoader3.c, file:bof/test/sock5.c, file:bof/test/upload.c, file:bof/test/beacon.h, file:bof/test/persistsvc.c, file:bof/test/disablelog.c, file:bof/test/scan_shellcode.c, file:bof/test/vncrelay.c
 - Rating 7.0/10 = 7 x PageRank share 1.00 + 3 x risk 0.00. Internal imports: 19.
@@ -59,7 +59,7 @@ Theme of 1 communities and 12 files: unassigned files (12 files, rating 2.1).
 - `bof/test/make_table.c` ranks 3 by PageRank, 0 importers, 2 symbols.
 - Hotspot `stub.c`: 31 symbols, 6 connections (score 0.16).
 - Hotspot `bof/desktop_vnc/desktop_vnc.c`: 67 symbols, 2 connections (score 0.14).
-- Dataflow: 8 INFERRED issues (first: DEAD_STORE in serve_client).
+- Dataflow: 7 INFERRED issues (first: DEAD_STORE in serve_client).
 - Key entities: file:bof/desktop_vnc/desktop_vnc.c, file:stub.c, file:generate_hashs.py, file:gen_module.sh, file:gen_beacon.sh, file:bof/test/make_table.c, sym:generate_hashs.py::main@553, file:gen_dll_rev.sh
 - Rating 2.1/10 = 7 x PageRank share 0.30 + 3 x risk 0.00. Internal imports: 0.
 
@@ -70,9 +70,9 @@ Theme of 1 communities and 12 files: unassigned files (12 files, rating 2.1).
 - `aes.h` ranks 1 by PageRank, 2 importers, 21 symbols: #define the macros below to 1/0 to enable/disable the mode of operation.
 - `cJSON.h` ranks 2 by PageRank, 2 importers, 37 symbols: cJSON: #define cJSON_Invalid (0) #define cJSON_False  (1 << 0) #define cJSON_True   (1 << 1) #define cJSON_NULL   (1 << 2) #define cJSON_Number (1 << 3) #define cJSON_String (1 << 4) #define cJSON_Array  (1 << 5) #define cJSON_Object (1...
 - `COFFLoader.h` ranks 3 by PageRank, 1 importers, 1 symbols.
-- Hotspot `beacon.c`: 185 symbols, 31 connections (score 0.89).
-- Hotspot `cJSON.c`: 125 symbols, 10 connections (score 0.39).
-- Dataflow: 9 INFERRED issues (first: UNCHECKED_ALLOC in extract_shellcode).
+- Hotspot `beacon.c`: 201 symbols, 32 connections (score 0.91).
+- Hotspot `cJSON.c`: 125 symbols, 10 connections (score 0.38).
+- Dataflow: 11 INFERRED issues (first: UNCHECKED_ALLOC in extract_shellcode).
 - Surprising bridge: aes.c <-> beacon.h (5 hops across communities).
 - Key entities: file:beacon.c, file:cJSON.c, file:aes.c, file:cJSON.h, file:aes.h, file:COFFLoader.h, sym:cJSON.c::print@1243, sym:cJSON.h::CJSON_CDECL@44
 - Rating 1.4/10 = 7 x PageRank share 0.21 + 3 x risk 0.00. Internal imports: 5.

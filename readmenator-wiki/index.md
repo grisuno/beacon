@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-12-03 | 42 files | 3 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-06 | 42 files | 3 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `beacon.h`, `bof/test/beacon.h`, `COFFLoader3.c`. Architecturally it is 2 layers, dominant utility (24 files) across 3 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `beacon.h`, `bof/test/beacon.h`, `beacon.c`. Architecturally it is 2 layers, dominant utility (24 files) across 3 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Surprising tissue lives between bof/test, root, orphans: 1 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -18,13 +18,13 @@ Open work clusters around documentation (31% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 42 |
-| Symbols | 974 |
+| Symbols | 990 |
 | Resolved imports | 25 |
 | Languages | c, h, py, sh |
 | Communities | 3 |
 | Doc coverage | 31% (13/42 files) |
 | Security findings | 0 |
-| Estimated read cost | ~9388 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~9461 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -49,8 +49,8 @@ readmenator query "<question>" --target beacon
 |------|-------|
 | `beacon.h` | 40.4 |
 | `bof/test/beacon.h` | 30.4 |
+| `beacon.c` | 28.1 |
 | `COFFLoader3.c` | 27.9 |
-| `beacon.c` | 26.5 |
 | `cJSON.c` | 14.5 |
 
 ## Strongest Connections
