@@ -69,110 +69,136 @@ Depends on: `COFFLoader.h`, `aes.h`, `beacon.h`, `cJSON.h`
     LP...` -- Encuentra y copia el stub de la syscall
 - `InitializeUnhookedSyscalls` (function) `beacon.c:544` `BOOL InitializeUnhookedSyscalls()` -- Inicializa los stubs unhooked desde disco
 - `CreateFileA_Unhooked` (function) `beacon.c:726` `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...` -- Wrapper para reemplazar CreateFileA con NtCreateFile unhooked
-- `WriteProcessMemory_Unhooked` (function) `beacon.c:778` `BOOL WriteProcessMemory_Unhooked(
+- `WriteProcessMemory_Unhooked` (function) `beacon.c:782` `BOOL WriteProcessMemory_Unhooked(
     HANDLE hProcess,
     LPVOID lpBaseAddress,
     LPCVOID lpBu...` -- Wrapper para reemplazar WriteProcessMemory con NtWriteVirtualMemory unhooked
-- `ExceptionFilter` (function) `beacon.c:834` `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
-- `get_shell_cmd` (function) `beacon.c:912` `const char* get_shell_cmd()`
-- `MapDllNameToModule` (function) `beacon.c:1124` `HMODULE MapDllNameToModule(char* dllName)` -- === MAP DLL NAME TO REAL DLL ===
-- `GetSyscallNumber` (function) `beacon.c:1152` `DWORD GetSyscallNumber(PVOID func_addr)`
-- `HellsGate` (function) `beacon.c:1164` `DWORD HellsGate(DWORD ssn)`
-- `GetProcessIdByName` (function) `beacon.c:1185` `DWORD GetProcessIdByName(const char* processName)`
-- `ExecuteTLSCallbacks` (function) `beacon.c:1203` `void ExecuteTLSCallbacks(PVOID moduleBase)` -- === EJECUTAR TLS CALLBACKS ===
-- `MapModuleToMemory` (function) `beacon.c:1220` `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` -- === Loads a module into memory ===
-- `ExecuteModule` (function) `beacon.c:1309` `BOOL ExecuteModule(PVOID moduleBase)` -- === Runs the module (DllMain or EntryPoint) ===
-- `LoadModuleFromURL` (function) `beacon.c:1354` `BOOL LoadModuleFromURL(const char* url)` -- === Loads and runs a module from a URL ===
-- `xor_string` (function) `beacon.c:1398` `void xor_string(char* data, size_t len, char key)` -- === XOR ===
-- `anti_analysis` (function) `beacon.c:1405` `BOOL anti_analysis()` -- === ANTI-ANALYSIS ===
-- `load_lazyconf` (function) `beacon.c:1429` `BOOL load_lazyconf()`
-- `GetNtdllBase` (function) `beacon.c:1701` `HMODULE GetNtdllBase()`
-- `isVMByMAC` (function) `beacon.c:1749` `BOOL isVMByMAC()`
-- `extract_shellcode` (function) `beacon.c:1820` `int extract_shellcode(const char* input, size_t len, unsigned char** out)` -- === EXTRAER SHELLCODE ===
-- `hex_char_to_byte` (function) `beacon.c:1851` `BYTE hex_char_to_byte(char c)` -- Function to convert hex to bytes
-- `hex_to_bytes` (function) `beacon.c:1858` `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
-- `executeLoader` (function) `beacon.c:1865` `void executeLoader(void *arg)` -- === executeLoader ===
-- `ReverseShell` (function) `beacon.c:1921` `void __cdecl ReverseShell(void* arg)`
-- `ReadFromProcess` (function) `beacon.c:2030` `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` -- === Hilo para leer salida del proceso (como en el ejemplo que funciona) ===
-- `GetJitteredSleep` (function) `beacon.c:2104` `DWORD GetJitteredSleep(DWORD base_ms)`
-- `GetUsefulSoftware` (function) `beacon.c:2109` `char* GetUsefulSoftware()`
-- `base64_encode` (function) `beacon.c:2144` `char* base64_encode(const unsigned char* data, size_t inputLen)`
-- `base64_decode` (function) `beacon.c:2180` `char* base64_decode(const char* input, size_t* out_len)`
-- `tcp_probe_alive` (function) `beacon.c:2220` `static int tcp_probe_alive(const char* ip)`
-- `arp_scan_thread` (function) `beacon.c:2257` `void WINAPI arp_scan_thread(void* param)`
-- `discoverLocalHosts` (function) `beacon.c:2275` `void discoverLocalHosts()`
-- `discover_worker` (function) `beacon.c:2339` `void WINAPI discover_worker(void* param)`
-- `initProxy` (function) `beacon.c:2347` `void initProxy()`
-- `relay_thread` (function) `beacon.c:2357` `void WINAPI relay_thread(void* param)` -- Function to relay data between sockets
-- `proxy_thread` (function) `beacon.c:2378` `void WINAPI proxy_thread(void* param)` -- Your proxy_thread function using your exact structures
-- `proxy_accept_thread` (function) `beacon.c:2449` `void WINAPI proxy_accept_thread(void* param)` -- Thread para aceptar conexiones
-- `startProxy` (function) `beacon.c:2517` `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
-- `stopProxy` (function) `beacon.c:2604` `BOOL stopProxy(const char* listenAddr)`
-- `cleanupProxy` (function) `beacon.c:2656` `void cleanupProxy()`
-- `socks_read_full` (function) `beacon.c:2688` `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` -- Minimal SOCKS5 (CONNECT) listener for operator-side pivoting.
-- `socks_write_full` (function) `beacon.c:2700` `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
-- `socks_relay_pair` (function) `beacon.c:2712` `static void socks_relay_pair(SOCKET client, SOCKET server)`
-- `socks_client_thread` (function) `beacon.c:2730` `void WINAPI socks_client_thread(void* param)`
-- `socks_accept_thread` (function) `beacon.c:2860` `void WINAPI socks_accept_thread(void* param)`
-- `startSocks` (function) `beacon.c:2883` `BOOL startSocks(int listenPort)`
-- `stopSocks` (function) `beacon.c:2936` `BOOL stopSocks(int listenPort)`
-- `compressDirectory` (function) `beacon.c:2956` `BOOL compressDirectory(const char* dirPath)` -- Simplified function for directory compression
-- `getNetworkConfig` (function) `beacon.c:2966` `char* getNetworkConfig()` -- Para netconfig
-- `UploadFileToC2` (function) `beacon.c:2970` `BOOL UploadFileToC2(const char* url, const char* filePath)`
-- `handleUpload` (function) `beacon.c:3142` `BOOL handleUpload(const char* command)` -- === handleUpload: sends from the beacon to the C2 ===
-- `FileExistsA` (function) `beacon.c:3163` `BOOL FileExistsA(const char* filePath)` -- Function to check whether a file exists
-- `selfDestruct` (function) `beacon.c:3168` `void selfDestruct()`
-- `stristr` (function) `beacon.c:3224` `char* stristr(const char* str, const char* pattern)`
-- `isSensitiveFile` (function) `beacon.c:3240` `int isSensitiveFile(const char* filename)`
-- `searchCredentials` (function) `beacon.c:3287` `char* searchCredentials(const char* basePath)`
-- `obfuscateFileTimestamp` (function) `beacon.c:3416` `BOOL obfuscateFileTimestamp(const char* filepath)` -- Ofusca los timestamps de un archivo
-- `obfuscateFileTimestamps` (function) `beacon.c:3446` `void obfuscateFileTimestamps(const char* basePath, int depth)` -- Recorre directorios buscando archivos sensibles
-- `simulateLegitimateTraffic` (function) `beacon.c:3510` `void simulateLegitimateTraffic(void* param)`
-- `restartClient` (function) `beacon.c:3589` `void restartClient()`
-- `checkDebuggers` (function) `beacon.c:3630` `BOOL checkDebuggers()`
-- `MapPEToMemory` (function) `beacon.c:3692` `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
-- `downloadAndExecute` (function) `beacon.c:3715` `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
-- `DecryptPacket` (function) `beacon.c:3765` `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
-- `GetIPs` (function) `beacon.c:3861` `char* GetIPs()`
-- `GetHostname` (function) `beacon.c:3895` `char* GetHostname()`
-- `GetUsername` (function) `beacon.c:3911` `char* GetUsername()`
-- `patchAMSI` (function) `beacon.c:3928` `BOOL patchAMSI(void)`
-- `get_nt_headers` (function) `beacon.c:3946` `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
-- `is_64bit` (function) `beacon.c:3955` `BOOL is_64bit(BYTE* buffer)`
-- `get_image_size` (function) `beacon.c:3961` `DWORD get_image_size(BYTE* buffer)`
-- `get_entry_point_rva` (function) `beacon.c:3967` `DWORD get_entry_point_rva(BYTE* buffer)`
-- `pe_buffer_to_virtual_image` (function) `beacon.c:3973` `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
-- `create_suspended_process` (function) `beacon.c:4003` `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
-- `get_remote_image_base` (function) `beacon.c:4010` `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
-- `update_remote_entry_point` (function) `beacon.c:4104` `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
-- `overWrite` (function) `beacon.c:4131` `void overWrite(const char* targetPath, const char* payloadPath)`
-- `cleanSystemLogs` (function) `beacon.c:4238` `void cleanSystemLogs()` -- Limpia el historial de comandos de la consola actual
-- `ensurePersistence` (function) `beacon.c:4275` `BOOL ensurePersistence()`
-- `isSandboxEnvironment` (function) `beacon.c:4336` `BOOL isSandboxEnvironment()`
-- `tryPrivilegeEscalation` (function) `beacon.c:4406` `void tryPrivilegeEscalation()`
-- `executeUACBypass` (function) `beacon.c:4411` `BOOL executeUACBypass(const char* payloadPath)`
-- `scanPort` (function) `beacon.c:4464` `void scanPort(void* arg)`
-- `PortScanner` (function) `beacon.c:4515` `void PortScanner(char* targetIP, int* ports, int numPorts)`
-- `PortScannerWrapper` (function) `beacon.c:4560` `void PortScannerWrapper(void* arg)`
-- `EarlyBirdInject` (function) `beacon.c:4583` `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` -- === EARLY BIRD + SYSCALL INJECTION ===
-- `init_aes_context` (function) `beacon.c:4792` `PacketEncryptionContext* init_aes_context(const char* key_hex)`
-- `retry_http_request` (function) `beacon.c:4810` `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
-- `exec_cmd` (function) `beacon.c:5064` `char* exec_cmd(const char* cmd)`
-- `GetC2Command` (function) `beacon.c:5092` `char* GetC2Command(const char* host, const char* path)`
-- `DownloadToBuffer` (function) `beacon.c:5239` `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
-- `DownloadFromURL` (function) `beacon.c:5333` `BOOL DownloadFromURL(const char* url, const char* filepath)`
-- `encrypt_data` (function) `beacon.c:5364` `char* encrypt_data(const char* data)`
-- `isValidUUID` (function) `beacon.c:5422` `BOOL isValidUUID(const char* uuid)`
-- `deleteFilesDelay` (function) `beacon.c:5447` `void deleteFilesDelay(void* arg)`
-- `executeCommand` (function) `beacon.c:5461` `void executeCommand(void* cmdPtr)`
-- `handleAtomic` (function) `beacon.c:5470` `void handleAtomic(char* command)`
-- `handleDownload` (function) `beacon.c:5593` `BOOL handleDownload(const char* command)` -- === handleDownload: descarga del C2 al beacon ===
-- `SerializeBeaconString` (function) `beacon.c:5613` `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
-- `BeaconDataSerializeString` (function) `beacon.c:5622` `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
-- `go` (function) `beacon.c:5630` `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
-- `hooked` (function) `beacon.c:5653` `int hooked()`
-- `handleAdversary` (function) `beacon.c:5720` `void handleAdversary(char* command)` -- Main command handling function
-- `main` (function) `beacon.c:6269` `int main()`
+- `ExceptionFilter` (function) `beacon.c:853` `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
+- `get_shell_cmd` (function) `beacon.c:931` `const char* get_shell_cmd()`
+- `MapDllNameToModule` (function) `beacon.c:1143` `HMODULE MapDllNameToModule(char* dllName)` -- === MAP DLL NAME TO REAL DLL ===
+- `GetSyscallNumber` (function) `beacon.c:1171` `DWORD GetSyscallNumber(PVOID func_addr)`
+- `LoadTprtModule` (function) `beacon.c:1202` `static HMODULE LoadTprtModule()`
+- `InitializeTprtSyscalls` (function) `beacon.c:1213` `BOOL InitializeTprtSyscalls()` -- Maps syscall number -> stub address inside tprtdll's own NT syscall table.
+- `TprtStub` (function) `beacon.c:1258` `PVOID TprtStub(DWORD ssn)`
+- `syscall_origin_mode_name` (function) `beacon.c:1269` `static const char* syscall_origin_mode_name(DWORD mode)`
+- `syscall_origin_effective` (function) `beacon.c:1276` `static const char* syscall_origin_effective()` -- Effective syscall origin for the current mode (reported to the C2).
+- `set_syscall_origin` (function) `beacon.c:1281` `BOOL set_syscall_origin(const char* name)`
+- `TprtStubForCall` (function) `beacon.c:1295` `PVOID TprtStubForCall(DWORD ssn)` -- Stub for one call, honoring the selected origin.
+- `HellsGate` (function) `beacon.c:1300` `DWORD HellsGate(DWORD ssn)`
+- `HellDescent` (function) `beacon.c:1322` `NTSTATUS HellDescent(
+    DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
+    DWORD64 arg4, DWORD64 arg...`
+- `GetProcessIdByName` (function) `beacon.c:1334` `DWORD GetProcessIdByName(const char* processName)`
+- `ExecuteTLSCallbacks` (function) `beacon.c:1352` `void ExecuteTLSCallbacks(PVOID moduleBase)` -- === EJECUTAR TLS CALLBACKS ===
+- `MapModuleToMemory` (function) `beacon.c:1369` `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` -- === Loads a module into memory ===
+- `ExecuteModule` (function) `beacon.c:1458` `BOOL ExecuteModule(PVOID moduleBase)` -- === Runs the module (DllMain or EntryPoint) ===
+- `LoadModuleFromURL` (function) `beacon.c:1503` `BOOL LoadModuleFromURL(const char* url)` -- === Loads and runs a module from a URL ===
+- `xor_string` (function) `beacon.c:1547` `void xor_string(char* data, size_t len, char key)` -- === XOR ===
+- `anti_analysis` (function) `beacon.c:1554` `BOOL anti_analysis()` -- === ANTI-ANALYSIS ===
+- `load_lazyconf` (function) `beacon.c:1584` `BOOL load_lazyconf()`
+- `GetNtdllBase` (function) `beacon.c:1856` `HMODULE GetNtdllBase()`
+- `isVMByMAC` (function) `beacon.c:1904` `BOOL isVMByMAC()`
+- `extract_shellcode` (function) `beacon.c:1975` `int extract_shellcode(const char* input, size_t len, unsigned char** out)` -- === EXTRAER SHELLCODE ===
+- `hex_char_to_byte` (function) `beacon.c:2006` `BYTE hex_char_to_byte(char c)` -- Function to convert hex to bytes
+- `hex_to_bytes` (function) `beacon.c:2013` `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
+- `executeLoader` (function) `beacon.c:2020` `void executeLoader(void *arg)` -- === executeLoader ===
+- `ReverseShell` (function) `beacon.c:2076` `void __cdecl ReverseShell(void* arg)`
+- `ReadFromProcess` (function) `beacon.c:2185` `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` -- === Hilo para leer salida del proceso (como en el ejemplo que funciona) ===
+- `GetJitteredSleep` (function) `beacon.c:2259` `DWORD GetJitteredSleep(DWORD base_ms)`
+- `GetUsefulSoftware` (function) `beacon.c:2264` `char* GetUsefulSoftware()`
+- `base64_encode` (function) `beacon.c:2299` `char* base64_encode(const unsigned char* data, size_t inputLen)`
+- `base64_decode` (function) `beacon.c:2335` `char* base64_decode(const char* input, size_t* out_len)`
+- `tcp_probe_alive` (function) `beacon.c:2375` `static int tcp_probe_alive(const char* ip)`
+- `arp_scan_thread` (function) `beacon.c:2412` `void WINAPI arp_scan_thread(void* param)`
+- `discoverLocalHosts` (function) `beacon.c:2430` `void discoverLocalHosts()`
+- `discover_worker` (function) `beacon.c:2494` `void WINAPI discover_worker(void* param)`
+- `initProxy` (function) `beacon.c:2502` `void initProxy()`
+- `relay_thread` (function) `beacon.c:2512` `void WINAPI relay_thread(void* param)` -- Function to relay data between sockets
+- `proxy_thread` (function) `beacon.c:2533` `void WINAPI proxy_thread(void* param)` -- Your proxy_thread function using your exact structures
+- `proxy_accept_thread` (function) `beacon.c:2604` `void WINAPI proxy_accept_thread(void* param)` -- Thread para aceptar conexiones
+- `startProxy` (function) `beacon.c:2672` `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
+- `stopProxy` (function) `beacon.c:2759` `BOOL stopProxy(const char* listenAddr)`
+- `cleanupProxy` (function) `beacon.c:2811` `void cleanupProxy()`
+- `socks_read_full` (function) `beacon.c:2843` `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` -- Minimal SOCKS5 (CONNECT) listener for operator-side pivoting.
+- `socks_write_full` (function) `beacon.c:2855` `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
+- `socks_relay_pair` (function) `beacon.c:2867` `static void socks_relay_pair(SOCKET client, SOCKET server)`
+- `socks_client_thread` (function) `beacon.c:2885` `void WINAPI socks_client_thread(void* param)`
+- `socks_accept_thread` (function) `beacon.c:3015` `void WINAPI socks_accept_thread(void* param)`
+- `startSocks` (function) `beacon.c:3038` `BOOL startSocks(int listenPort)`
+- `stopSocks` (function) `beacon.c:3091` `BOOL stopSocks(int listenPort)`
+- `compressDirectory` (function) `beacon.c:3111` `BOOL compressDirectory(const char* dirPath)` -- Simplified function for directory compression
+- `getNetworkConfig` (function) `beacon.c:3121` `char* getNetworkConfig()` -- Para netconfig
+- `UploadFileToC2` (function) `beacon.c:3125` `BOOL UploadFileToC2(const char* url, const char* filePath)`
+- `handleUpload` (function) `beacon.c:3297` `BOOL handleUpload(const char* command)` -- === handleUpload: sends from the beacon to the C2 ===
+- `FileExistsA` (function) `beacon.c:3318` `BOOL FileExistsA(const char* filePath)` -- Function to check whether a file exists
+- `selfDestruct` (function) `beacon.c:3323` `void selfDestruct()`
+- `stristr` (function) `beacon.c:3379` `char* stristr(const char* str, const char* pattern)`
+- `isSensitiveFile` (function) `beacon.c:3395` `int isSensitiveFile(const char* filename)`
+- `searchCredentials` (function) `beacon.c:3442` `char* searchCredentials(const char* basePath)`
+- `obfuscateFileTimestamp` (function) `beacon.c:3571` `BOOL obfuscateFileTimestamp(const char* filepath)` -- Ofusca los timestamps de un archivo
+- `obfuscateFileTimestamps` (function) `beacon.c:3601` `void obfuscateFileTimestamps(const char* basePath, int depth)` -- Recorre directorios buscando archivos sensibles
+- `simulateLegitimateTraffic` (function) `beacon.c:3665` `void simulateLegitimateTraffic(void* param)`
+- `restartClient` (function) `beacon.c:3744` `void restartClient()`
+- `checkDebuggers` (function) `beacon.c:3785` `BOOL checkDebuggers()`
+- `MapPEToMemory` (function) `beacon.c:3847` `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
+- `downloadAndExecute` (function) `beacon.c:3870` `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
+- `DecryptPacket` (function) `beacon.c:3920` `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
+- `GetIPs` (function) `beacon.c:4016` `char* GetIPs()`
+- `GetHostname` (function) `beacon.c:4050` `char* GetHostname()`
+- `GetUsername` (function) `beacon.c:4066` `char* GetUsername()`
+- `patchAMSI` (function) `beacon.c:4083` `BOOL patchAMSI(void)`
+- `get_nt_headers` (function) `beacon.c:4101` `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
+- `is_64bit` (function) `beacon.c:4110` `BOOL is_64bit(BYTE* buffer)`
+- `get_image_size` (function) `beacon.c:4116` `DWORD get_image_size(BYTE* buffer)`
+- `get_entry_point_rva` (function) `beacon.c:4122` `DWORD get_entry_point_rva(BYTE* buffer)`
+- `pe_buffer_to_virtual_image` (function) `beacon.c:4128` `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
+- `create_suspended_process` (function) `beacon.c:4158` `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
+- `get_remote_image_base` (function) `beacon.c:4165` `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
+- `update_remote_entry_point` (function) `beacon.c:4259` `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
+- `overWrite` (function) `beacon.c:4286` `void overWrite(const char* targetPath, const char* payloadPath)`
+- `cleanSystemLogs` (function) `beacon.c:4393` `void cleanSystemLogs()` -- Limpia el historial de comandos de la consola actual
+- `ensurePersistence` (function) `beacon.c:4430` `BOOL ensurePersistence()`
+- `isSandboxEnvironment` (function) `beacon.c:4491` `BOOL isSandboxEnvironment()`
+- `tryPrivilegeEscalation` (function) `beacon.c:4561` `void tryPrivilegeEscalation()`
+- `executeUACBypass` (function) `beacon.c:4566` `BOOL executeUACBypass(const char* payloadPath)`
+- `scanPort` (function) `beacon.c:4619` `void scanPort(void* arg)`
+- `PortScanner` (function) `beacon.c:4670` `void PortScanner(char* targetIP, int* ports, int numPorts)`
+- `PortScannerWrapper` (function) `beacon.c:4715` `void PortScannerWrapper(void* arg)`
+- `EarlyBirdInject` (function) `beacon.c:4738` `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` -- === EARLY BIRD + SYSCALL INJECTION ===
+- `init_aes_context` (function) `beacon.c:4967` `PacketEncryptionContext* init_aes_context(const char* key_hex)`
+- `retry_http_request` (function) `beacon.c:4985` `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
+- `exec_cmd` (function) `beacon.c:5239` `char* exec_cmd(const char* cmd)`
+- `GetC2Command` (function) `beacon.c:5267` `char* GetC2Command(const char* host, const char* path)`
+- `DownloadToBuffer` (function) `beacon.c:5414` `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
+- `DownloadFromURL` (function) `beacon.c:5508` `BOOL DownloadFromURL(const char* url, const char* filepath)`
+- `encrypt_data` (function) `beacon.c:5539` `char* encrypt_data(const char* data)`
+- `isValidUUID` (function) `beacon.c:5597` `BOOL isValidUUID(const char* uuid)`
+- `deleteFilesDelay` (function) `beacon.c:5622` `void deleteFilesDelay(void* arg)`
+- `executeCommand` (function) `beacon.c:5636` `void executeCommand(void* cmdPtr)`
+- `handleAtomic` (function) `beacon.c:5645` `void handleAtomic(char* command)`
+- `handleDownload` (function) `beacon.c:5768` `BOOL handleDownload(const char* command)` -- === handleDownload: descarga del C2 al beacon ===
+- `SerializeBeaconString` (function) `beacon.c:5788` `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
+- `BeaconDataSerializeString` (function) `beacon.c:5797` `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
+- `go` (function) `beacon.c:5805` `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
+- `hooked` (function) `beacon.c:5828` `int hooked()`
+- `handleAdversary` (function) `beacon.c:5895` `void handleAdversary(char* command)` -- Main command handling function
+- `main` (function) `beacon.c:6459` `int main()`
+
+## bof/blister_loader/blister_loader.c
+Depends on: `bof/blister_loader/beacon.h`
+- `bl_strlen` (function) `bof/blister_loader/blister_loader.c:42` `static int bl_strlen(const char *s)`
+- `bl_copy` (function) `bof/blister_loader/blister_loader.c:49` `static int bl_copy(char *dst, int cap, const char *src)`
+- `bl_eq_ci` (function) `bof/blister_loader/blister_loader.c:62` `static int bl_eq_ci(const char *a, const char *b)`
+- `bl_starts_ci` (function) `bof/blister_loader/blister_loader.c:76` `static int bl_starts_ci(const char *text, const char *prefix)`
+- `bl_contains` (function) `bof/blister_loader/blister_loader.c:90` `static int bl_contains(const char *text, const char *needle)`
+- `b64_value` (function) `bof/blister_loader/blister_loader.c:102` `static int b64_value(unsigned char c)`
+- `decode_b64_file` (function) `bof/blister_loader/blister_loader.c:111` `static int decode_b64_file(
+    CreateFileA_t create_file,
+    ReadFile_t read_file,
+    WriteFil...`
+- `next_token` (function) `bof/blister_loader/blister_loader.c:182` `static int next_token(char **cursor, char *end, char *out, int cap)`
+- `state_name` (function) `bof/blister_loader/blister_loader.c:195` `static const char *state_name(DWORD state)`
+- `go` (function) `bof/blister_loader/blister_loader.c:208` `void go(char *args, int alen)`
 
 ## bof/calc/calc.c
 Depends on: `bof/calc/beacon.h`
@@ -337,7 +363,7 @@ Imported by: `beacon.c`, `cJSON.c`
 ## gen_beacon.sh
 - `show_help` (function) `gen_beacon.sh:46` -- === FUNCIONES ===
 - `xor_string` (function) `gen_beacon.sh:231` -- === XOR STRING TO BYTES ===
-- `crc32` (function) `gen_beacon.sh:6653`
+- `crc32` (function) `gen_beacon.sh:6849`
 
 ## gen_dll_rev.sh
 - `usage` (function) `gen_dll_rev.sh:12` -- === USAGE ===

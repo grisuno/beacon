@@ -3,7 +3,7 @@
     "god_nodes": [
       [
         "beacon.h",
-        40.4
+        42.4
       ],
       [
         "bof/test/beacon.h",
@@ -11,7 +11,7 @@
       ],
       [
         "beacon.c",
-        28.1
+        29.400000000000002
       ],
       [
         "COFFLoader3.c",
@@ -47,50 +47,58 @@
         "id": 0,
         "label": "bof/test",
         "file_ids": [
+          "bof/test/scan_shellcode.c",
+          "bof/test/winver.c",
+          "bof/blister_loader/blister_loader.c",
+          "bof/test/Test.c",
+          "bof/test/persist.c",
+          "bof/whoami/beacon.h",
+          "bof/test/beacon.h",
+          "bof/test/vncrelay.c",
+          "bof/test/upload.c",
+          "bof/blister_loader/beacon.h",
           "bof/test/amsibypass.c",
-          "bof/test/persistsvc.c",
+          "bof/etw/beacon.h",
+          "bof/etw/etw.c",
+          "bof/test/shellcode.c",
+          "bof/whoami/whoami.c",
+          "bof/test/sock5.c",
+          "bof/calc/beacon.h",
           "bof/test/loadvnc.c",
           "COFFLoader3.c",
-          "bof/test/cmdwhoami.c",
-          "bof/calc/calc.c",
-          "bof/test/upload.c",
-          "bof/whoami/whoami.c",
-          "bof/calc/beacon.h",
-          "bof/test/sock5.c",
           "beacon.h",
-          "bof/test/winver.c",
-          "bof/test/beacon.h",
-          "bof/test/shellcode.c",
-          "bof/test/scan_shellcode.c",
-          "bof/test/Test.c",
-          "bof/test/getenv.c",
-          "bof/test/persist.c",
-          "bof/test/uacbypass.c",
-          "bof/test/vncrelay.c",
-          "bof/whoami/beacon.h",
           "bof/test/disablelog.c",
-          "bof/etw/beacon.h",
-          "bof/etw/etw.c"
+          "bof/test/getenv.c",
+          "bof/test/persistsvc.c",
+          "bof/test/uacbypass.c",
+          "bof/calc/calc.c",
+          "bof/test/cmdwhoami.c"
         ],
-        "cohesion": 0.9736842105263158,
-        "size": 24
+        "cohesion": 0.975,
+        "size": 26
       },
       {
         "id": 1,
         "label": "root",
         "file_ids": [
-          "COFFLoader.h",
-          "beacon.c",
-          "aes.h",
           "cJSON.c",
+          "beacon.c",
           "aes.c",
-          "cJSON.h"
+          "aes.h",
+          "cJSON.h",
+          "COFFLoader.h"
         ],
         "cohesion": 0.8333333333333334,
         "size": 6
       }
     ],
     "surprising_connections": [
+      [
+        "aes.c",
+        "bof/blister_loader/beacon.h",
+        5,
+        "{0, 1}"
+      ],
       [
         "aes.c",
         "bof/calc/beacon.h",
@@ -114,19 +122,13 @@
         "bof/whoami/beacon.h",
         5,
         "{0, 1}"
-      ],
-      [
-        "bof/calc/beacon.h",
-        "cJSON.c",
-        5,
-        "{0, 1}"
       ]
     ],
     "suggested_questions": [
-      "What does beacon.h depend on, and what depends on it? (20 connections)",
+      "What does beacon.h depend on, and what depends on it? (21 connections)",
       "What does beacon.h depend on, and what depends on it? (15 connections)",
       "What does beacon.c depend on, and what depends on it? (4 connections)",
-      "How are the 24 files in 'bof/test' related to each other?",
+      "How are the 26 files in 'bof/test' related to each other?",
       "Why are aes.c and beacon.h connected through 5 hops across 2 communities?"
     ]
   },
@@ -138,6 +140,8 @@
     "app.py": "utility",
     "beacon.c": "utility",
     "beacon.h": "utility",
+    "bof/blister_loader/beacon.h": "utility",
+    "bof/blister_loader/blister_loader.c": "utility",
     "bof/calc/beacon.h": "utility",
     "bof/calc/calc.c": "utility",
     "bof/desktop_vnc/desktop_vnc.c": "utility",

@@ -3,42 +3,75 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `load_lazyconf` | function | `beacon.c:1429` | `BOOL load_lazyconf()` |
-| `main` | function | `beacon.c:6269` | `int main()` |
+| `hex_to_bytes` | function | `beacon.c:2013` | `void hex_to_bytes(const char* hex, BYTE* output, size_t len)` |
+| `hooked` | function | `beacon.c:5828` | `int hooked()` |
+| `initProxy` | function | `beacon.c:2502` | `void initProxy()` |
+| `init_aes_context` | function | `beacon.c:4967` | `PacketEncryptionContext* init_aes_context(const char* key_hex)` |
+| `init_client_id` | function | `beacon.c:275` | `static void init_client_id(void)` |
+| `isSandboxEnvironment` | function | `beacon.c:4491` | `BOOL isSandboxEnvironment()` |
+| `isSensitiveFile` | function | `beacon.c:3395` | `int isSensitiveFile(const char* filename)` |
+| `isVMByMAC` | function | `beacon.c:1904` | `BOOL isVMByMAC()` |
+| `isValidUUID` | function | `beacon.c:5597` | `BOOL isValidUUID(const char* uuid)` |
+| `is_64bit` | function | `beacon.c:4110` | `BOOL is_64bit(BYTE* buffer)` |
+| `load_lazyconf` | function | `beacon.c:1584` | `BOOL load_lazyconf()` |
+| `main` | function | `beacon.c:6459` | `int main()` |
 | `min` | macro | `beacon.c:301` | `#define min(a,b)` |
-| `obfuscateFileTimestamp` | function | `beacon.c:3416` | `BOOL obfuscateFileTimestamp(const char* filepath)` |
-| `obfuscateFileTimestamps` | function | `beacon.c:3446` | `void obfuscateFileTimestamps(const char* basePath, int depth)` |
-| `overWrite` | function | `beacon.c:4131` | `void overWrite(const char* targetPath, const char* payloadPath)` |
-| `patchAMSI` | function | `beacon.c:3928` | `BOOL patchAMSI(void)` |
-| `pe_buffer_to_virtual_image` | function | `beacon.c:3973` | `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)` |
-| `proxy_accept_thread` | function | `beacon.c:2449` | `void WINAPI proxy_accept_thread(void* param)` |
-| `proxy_thread` | function | `beacon.c:2378` | `void WINAPI proxy_thread(void* param)` |
-| `relay_thread` | function | `beacon.c:2357` | `void WINAPI relay_thread(void* param)` |
-| `restartClient` | function | `beacon.c:3589` | `void restartClient()` |
-| `retry_http_request` | function | `beacon.c:4810` | `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)` |
-| `scanPort` | function | `beacon.c:4464` | `void scanPort(void* arg)` |
-| `searchCredentials` | function | `beacon.c:3287` | `char* searchCredentials(const char* basePath)` |
-| `selfDestruct` | function | `beacon.c:3168` | `void selfDestruct()` |
-| `simulateLegitimateTraffic` | function | `beacon.c:3510` | `void simulateLegitimateTraffic(void* param)` |
-| `socks_accept_thread` | function | `beacon.c:2860` | `void WINAPI socks_accept_thread(void* param)` |
-| `socks_client_thread` | function | `beacon.c:2730` | `void WINAPI socks_client_thread(void* param)` |
-| `socks_read_full` | function | `beacon.c:2688` | `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` |
-| `socks_relay_pair` | function | `beacon.c:2712` | `static void socks_relay_pair(SOCKET client, SOCKET server)` |
-| `socks_write_full` | function | `beacon.c:2700` | `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)` |
-| `startProxy` | function | `beacon.c:2517` | `BOOL startProxy(const char* listenAddr, const char* targetAddr)` |
-| `startSocks` | function | `beacon.c:2883` | `BOOL startSocks(int listenPort)` |
-| `stopProxy` | function | `beacon.c:2604` | `BOOL stopProxy(const char* listenAddr)` |
-| `stopSocks` | function | `beacon.c:2936` | `BOOL stopSocks(int listenPort)` |
-| `stristr` | function | `beacon.c:3224` | `char* stristr(const char* str, const char* pattern)` |
-| `tcp_probe_alive` | function | `beacon.c:2220` | `static int tcp_probe_alive(const char* ip)` |
-| `tryPrivilegeEscalation` | function | `beacon.c:4406` | `void tryPrivilegeEscalation()` |
-| `update_remote_entry_point` | function | `beacon.c:4104` | `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)` |
+| `obfuscateFileTimestamp` | function | `beacon.c:3571` | `BOOL obfuscateFileTimestamp(const char* filepath)` |
+| `obfuscateFileTimestamps` | function | `beacon.c:3601` | `void obfuscateFileTimestamps(const char* basePath, int depth)` |
+| `overWrite` | function | `beacon.c:4286` | `void overWrite(const char* targetPath, const char* payloadPath)` |
+| `patchAMSI` | function | `beacon.c:4083` | `BOOL patchAMSI(void)` |
+| `pe_buffer_to_virtual_image` | function | `beacon.c:4128` | `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)` |
+| `proxy_accept_thread` | function | `beacon.c:2604` | `void WINAPI proxy_accept_thread(void* param)` |
+| `proxy_thread` | function | `beacon.c:2533` | `void WINAPI proxy_thread(void* param)` |
+| `relay_thread` | function | `beacon.c:2512` | `void WINAPI relay_thread(void* param)` |
+| `restartClient` | function | `beacon.c:3744` | `void restartClient()` |
+| `retry_http_request` | function | `beacon.c:4985` | `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)` |
+| `scanPort` | function | `beacon.c:4619` | `void scanPort(void* arg)` |
+| `searchCredentials` | function | `beacon.c:3442` | `char* searchCredentials(const char* basePath)` |
+| `selfDestruct` | function | `beacon.c:3323` | `void selfDestruct()` |
+| `set_syscall_origin` | function | `beacon.c:1281` | `BOOL set_syscall_origin(const char* name)` |
+| `simulateLegitimateTraffic` | function | `beacon.c:3665` | `void simulateLegitimateTraffic(void* param)` |
+| `socks_accept_thread` | function | `beacon.c:3015` | `void WINAPI socks_accept_thread(void* param)` |
+| `socks_client_thread` | function | `beacon.c:2885` | `void WINAPI socks_client_thread(void* param)` |
+| `socks_read_full` | function | `beacon.c:2843` | `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` |
+| `socks_relay_pair` | function | `beacon.c:2867` | `static void socks_relay_pair(SOCKET client, SOCKET server)` |
+| `socks_write_full` | function | `beacon.c:2855` | `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)` |
+| `startProxy` | function | `beacon.c:2672` | `BOOL startProxy(const char* listenAddr, const char* targetAddr)` |
+| `startSocks` | function | `beacon.c:3038` | `BOOL startSocks(int listenPort)` |
+| `stopProxy` | function | `beacon.c:2759` | `BOOL stopProxy(const char* listenAddr)` |
+| `stopSocks` | function | `beacon.c:3091` | `BOOL stopSocks(int listenPort)` |
+| `stristr` | function | `beacon.c:3379` | `char* stristr(const char* str, const char* pattern)` |
+| `syscall_origin_effective` | function | `beacon.c:1276` | `static const char* syscall_origin_effective()` |
+| `syscall_origin_mode_name` | function | `beacon.c:1269` | `static const char* syscall_origin_mode_name(DWORD mode)` |
+| `tcp_probe_alive` | function | `beacon.c:2375` | `static int tcp_probe_alive(const char* ip)` |
+| `tryPrivilegeEscalation` | function | `beacon.c:4561` | `void tryPrivilegeEscalation()` |
+| `update_remote_entry_point` | function | `beacon.c:4259` | `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)` |
 | `valid_runtime_client_id` | function | `beacon.c:264` | `static BOOL valid_runtime_client_id(const char* value)` |
-| `xor_string` | function | `beacon.c:1398` | `void xor_string(char* data, size_t len, char key)` |
+| `xor_string` | function | `beacon.c:1547` | `void xor_string(char* data, size_t len, char key)` |
 | `BEACON_H` | macro | `beacon.h:21` | `#define BEACON_H` |
 | `CALLBACK_ERROR` | macro | `beacon.h:42` | `#define CALLBACK_ERROR` |
 | `CALLBACK_OUTPUT` | macro | `beacon.h:41` | `#define CALLBACK_OUTPUT` |
 | `datap` | struct | `beacon.h:25` | `` |
+| `BEACON_H` | macro | `bof/blister_loader/beacon.h:21` | `#define BEACON_H` |
+| `CALLBACK_ERROR` | macro | `bof/blister_loader/beacon.h:42` | `#define CALLBACK_ERROR` |
+| `CALLBACK_OUTPUT` | macro | `bof/blister_loader/beacon.h:41` | `#define CALLBACK_OUTPUT` |
+| `datap` | struct | `bof/blister_loader/beacon.h:25` | `` |
+| `CALLBACK_ERROR` | macro | `bof/blister_loader/blister_loader.c:8` | `#define CALLBACK_ERROR` |
+| `CALLBACK_OUTPUT` | macro | `bof/blister_loader/blister_loader.c:5` | `#define CALLBACK_OUTPUT` |
+| `ERROR_SERVICE_ALREADY_RUNNING` | macro | `bof/blister_loader/blister_loader.c:15` | `#define ERROR_SERVICE_ALREADY_RUNNING` |
+| `ERROR_SERVICE_EXISTS` | macro | `bof/blister_loader/blister_loader.c:12` | `#define ERROR_SERVICE_EXISTS` |
+| `__imp_GetProcAddress` | variable | `bof/blister_loader/blister_loader.c:19` | `extern PVOID __imp_GetProcAddress;` |
+| `__imp_LoadLibraryA` | variable | `bof/blister_loader/blister_loader.c:18` | `extern PVOID __imp_LoadLibraryA;` |
+| `b64_value` | function | `bof/blister_loader/blister_loader.c:102` | `static int b64_value(unsigned char c)` |
+| `bl_contains` | function | `bof/blister_loader/blister_loader.c:90` | `static int bl_contains(const char *text, const char *needle)` |
+| `bl_copy` | function | `bof/blister_loader/blister_loader.c:49` | `static int bl_copy(char *dst, int cap, const char *src)` |
+| `bl_eq_ci` | function | `bof/blister_loader/blister_loader.c:62` | `static int bl_eq_ci(const char *a, const char *b)` |
+| `bl_starts_ci` | function | `bof/blister_loader/blister_loader.c:76` | `static int bl_starts_ci(const char *text, const char *prefix)` |
+| `bl_strlen` | function | `bof/blister_loader/blister_loader.c:42` | `static int bl_strlen(const char *s)` |
+| `decode_b64_file` | function | `bof/blister_loader/blister_loader.c:111` | `static int decode_b64_file(     CreateFileA_t create_file,     ReadFile_t read_file,     WriteFil...` |
+| `go` | function | `bof/blister_loader/blister_loader.c:208` | `void go(char *args, int alen)` |
+| `next_token` | function | `bof/blister_loader/blister_loader.c:182` | `static int next_token(char **cursor, char *end, char *out, int cap)` |
+| `state_name` | function | `bof/blister_loader/blister_loader.c:195` | `static const char *state_name(DWORD state)` |
 | `BEACON_H` | macro | `bof/calc/beacon.h:21` | `#define BEACON_H` |
 | `CALLBACK_ERROR` | macro | `bof/calc/beacon.h:42` | `#define CALLBACK_ERROR` |
 | `CALLBACK_OUTPUT` | macro | `bof/calc/beacon.h:41` | `#define CALLBACK_OUTPUT` |
@@ -457,44 +490,11 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `cJSON_bool` | type_alias | `cJSON.h:120` | `typedef int cJSON_bool;` |
 | `next` | variable | `cJSON.h:27` | `extern "C" { #endif #if !defined(__WINDOWS__) && (defined(WIN32) \|\| defined(WIN64) \|\| defined(_MSC_VER) \|\|...` |
 | `sensitive` | function | `cJSON.h:249` | `* case_sensitive determines if object keys are treated case sensitive (1) or case insensitive (0) */...` |
-| `crc32` | function | `gen_beacon.sh:6653` | `` |
+| `crc32` | function | `gen_beacon.sh:6849` | `` |
 | `show_help` | function | `gen_beacon.sh:46` | `` |
 | `xor_string` | function | `gen_beacon.sh:231` | `` |
 | `usage` | function | `gen_dll_rev.sh:12` | `` |
 | `usage` | function | `gen_dll_ss.sh:10` | `` |
 | `usage` | function | `gen_key.sh:10` | `` |
-| `show_help` | function | `gen_module.sh:18` | `` |
-| `xor_obfuscate` | function | `gen_module.sh:35` | `` |
-| `djb2` | function | `generate_hashs.py:23` | `def djb2(s)` |
-| `generate_bof_test` | function | `generate_hashs.py:491` | `def generate_bof_test()` |
-| `generate_coff_loader` | function | `generate_hashs.py:223` | `def generate_coff_loader()` |
-| `main` | function | `generate_hashs.py:553` | `def main()` |
-| `AA_JITTER_SLEEP` | macro | `stub.c:155` | `#define AA_JITTER_SLEEP` |
-| `AA_SKIP_BIOS` | macro | `stub.c:152` | `#define AA_SKIP_BIOS` |
-| `AA_SKIP_DEBUGGER` | macro | `stub.c:151` | `#define AA_SKIP_DEBUGGER` |
-| `AA_SKIP_RAM` | macro | `stub.c:154` | `#define AA_SKIP_RAM` |
-| `AA_SKIP_UPTIME` | macro | `stub.c:153` | `#define AA_SKIP_UPTIME` |
-| `C2_HOST_A` | macro | `stub.c:13` | `#define C2_HOST_A` |
-| `C2_PATH` | macro | `stub.c:15` | `#define C2_PATH` |
-| `C2_PORT` | macro | `stub.c:14` | `#define C2_PORT` |
-| `C2_URL` | macro | `stub.c:12` | `#define C2_URL` |
-| `CryptHashData` | function | `stub.c:217` | `&& CryptHashData(hHash, data, (DWORD)len, 0) && CryptGetHashParam(hHash, HP_HASHVAL, digest, &digest_len, 0);` |
-| `CryptStringToBinaryA` | function | `stub.c:238` | `return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);` |
-| `GetNtdllBase` | function | `stub.c:112` | `HMODULE GetNtdllBase()` |
-| `InMemoryOrderLinks` | type_alias | `stub.c:26` | `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;` |
-| `Length` | type_alias | `stub.c:21` | `typedef struct _UNICODE_STRING { USHORT Length;` |
-| `Length` | type_alias | `stub.c:36` | `typedef struct _PEB_LDR_DATA { DWORD Length;` |
-| `MAX_PAYLOAD_SIZE` | macro | `stub.c:17` | `#define MAX_PAYLOAD_SIZE` |
-| `Reserved1` | type_alias | `stub.c:45` | `typedef struct _PEB { BYTE Reserved1[2];` |
-| `STAGE_SHA256` | macro | `stub.c:18` | `#define STAGE_SHA256` |
-| `XOR_KEY` | macro | `stub.c:16` | `#define XOR_KEY` |
-| `_LDR_DATA_TABLE_ENTRY` | struct | `stub.c:27` | `` |
-| `_PEB` | struct | `stub.c:46` | `` |
-| `_PEB_LDR_DATA` | struct | `stub.c:37` | `` |
-| `_UNICODE_STRING` | struct | `stub.c:21` | `` |
-| `aa_flag` | function | `stub.c:158` | `static int aa_flag(const char* name, int deflt)` |
-| `anti_analysis` | function | `stub.c:168` | `BOOL anti_analysis()` |
-| `base64_decode` | function | `stub.c:234` | `BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)` |
-| `download_payload` | function | `stub.c:244` | `HGLOBAL download_payload()` |
 
 Next: [SYMBOLS_p3.md](SYMBOLS_p3.md)

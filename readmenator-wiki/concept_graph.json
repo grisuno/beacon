@@ -4,6 +4,8 @@
       "name": "bof",
       "files": [
         "beacon.c",
+        "bof/blister_loader/beacon.h",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/beacon.h",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
@@ -30,7 +32,7 @@
         "bof/whoami/whoami.c",
         "generate_hashs.py"
       ],
-      "mentions": 37,
+      "mentions": 39,
       "confidence": "EXTRACTED"
     },
     {
@@ -39,6 +41,7 @@
         "COFFLoader3.c",
         "aes.c",
         "beacon.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
@@ -58,13 +61,14 @@
         "cJSON.c",
         "stub.c"
       ],
-      "mentions": 102,
+      "mentions": 103,
       "confidence": "EXTRACTED"
     },
     {
       "name": "imp",
       "files": [
         "COFFLoader3.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
@@ -84,13 +88,15 @@
         "bof/test/winver.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 307,
+      "mentions": 309,
       "confidence": "EXTRACTED"
     },
     {
       "name": "address",
       "files": [
         "COFFLoader3.c",
+        "beacon.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
@@ -107,7 +113,7 @@
         "bof/whoami/whoami.c",
         "cJSON.c"
       ],
-      "mentions": 16,
+      "mentions": 18,
       "confidence": "EXTRACTED"
     },
     {
@@ -115,6 +121,7 @@
       "files": [
         "COFFLoader3.c",
         "beacon.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/amsibypass.c",
@@ -129,13 +136,14 @@
         "bof/test/vncrelay.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 18,
+      "mentions": 20,
       "confidence": "EXTRACTED"
     },
     {
       "name": "proc",
       "files": [
         "COFFLoader3.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/etw.c",
@@ -151,13 +159,14 @@
         "bof/test/vncrelay.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 16,
+      "mentions": 17,
       "confidence": "EXTRACTED"
     },
     {
       "name": "library",
       "files": [
         "COFFLoader3.c",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/amsibypass.c",
@@ -172,7 +181,27 @@
         "bof/test/vncrelay.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 16,
+      "mentions": 17,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "beacon",
+      "files": [
+        "COFFLoader3.c",
+        "app.py",
+        "beacon.c",
+        "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/etw/etw.c",
+        "bof/test/beacon.h",
+        "bof/test/sock5.c",
+        "bof/whoami/beacon.h",
+        "gen_beacon.sh"
+      ],
+      "mentions": 44,
       "confidence": "EXTRACTED"
     },
     {
@@ -216,22 +245,41 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "beacon",
+      "name": "output",
       "files": [
         "COFFLoader3.c",
-        "app.py",
-        "beacon.c",
         "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/blister_loader/blister_loader.c",
         "bof/calc/beacon.h",
         "bof/desktop_vnc/desktop_vnc.c",
         "bof/etw/beacon.h",
-        "bof/etw/etw.c",
         "bof/test/beacon.h",
         "bof/test/sock5.c",
         "bof/whoami/beacon.h",
-        "gen_beacon.sh"
+        "cJSON.c",
+        "gen_module.sh"
       ],
-      "mentions": 41,
+      "mentions": 40,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "error",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
+        "bof/test/sock5.c",
+        "bof/whoami/beacon.h",
+        "cJSON.c"
+      ],
+      "mentions": 19,
       "confidence": "EXTRACTED"
     },
     {
@@ -253,23 +301,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "output",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h",
-        "cJSON.c",
-        "gen_module.sh"
-      ],
-      "mentions": 38,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "key",
       "files": [
         "COFFLoader3.c",
@@ -287,23 +318,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "error",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h",
-        "cJSON.c"
-      ],
-      "mentions": 15,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "imports",
       "files": [
         "bof/calc/calc.c",
@@ -318,6 +332,22 @@
         "generate_hashs.py"
       ],
       "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "callback",
+      "files": [
+        "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
+        "bof/test/sock5.c",
+        "bof/whoami/beacon.h"
+      ],
+      "mentions": 19,
       "confidence": "EXTRACTED"
     },
     {
@@ -347,6 +377,21 @@
         "bof/test/disablelog.c",
         "bof/whoami/whoami.c",
         "gen_module.sh"
+      ],
+      "mentions": 23,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "name",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "bof/whoami/whoami.c"
       ],
       "mentions": 22,
       "confidence": "EXTRACTED"
@@ -381,6 +426,20 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "set",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "aes.h",
+        "beacon.c",
+        "bof/test/persist.c",
+        "bof/test/sock5.c",
+        "cJSON.h"
+      ],
+      "mentions": 43,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "size",
       "files": [
         "COFFLoader3.c",
@@ -409,20 +468,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "name",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/calc/calc.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "bof/whoami/whoami.c"
-      ],
-      "mentions": 19,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "gen",
       "files": [
         "COFFLoader3.c",
@@ -437,17 +482,31 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "callback",
+      "name": "next",
       "files": [
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h"
+        "COFFLoader3.c",
+        "aes.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/upload.c",
+        "cJSON.c",
+        "cJSON.h"
       ],
-      "mentions": 15,
+      "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "copy",
+      "files": [
+        "COFFLoader3.c",
+        "app.py",
+        "bof/blister_loader/blister_loader.c",
+        "bof/etw/etw.c",
+        "bof/test/amsibypass.c",
+        "bof/test/shellcode.c",
+        "cJSON.c"
+      ],
+      "mentions": 9,
       "confidence": "EXTRACTED"
     },
     {
@@ -506,19 +565,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "set",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "aes.h",
-        "bof/test/persist.c",
-        "bof/test/sock5.c",
-        "cJSON.h"
-      ],
-      "mentions": 42,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "define",
       "files": [
         "aes.h",
@@ -529,6 +575,19 @@
         "cJSON.h"
       ],
       "mentions": 26,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "value",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/test/persist.c",
+        "cJSON.c",
+        "cJSON.h"
+      ],
+      "mentions": 23,
       "confidence": "EXTRACTED"
     },
     {
@@ -571,32 +630,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "next",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/upload.c",
-        "cJSON.c",
-        "cJSON.h"
-      ],
-      "mentions": 10,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "copy",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "bof/etw/etw.c",
-        "bof/test/amsibypass.c",
-        "bof/test/shellcode.c",
-        "cJSON.c"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "table",
       "files": [
         "COFFLoader3.c",
@@ -606,7 +639,20 @@
         "generate_hashs.py",
         "stub.c"
       ],
-      "mentions": 7,
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "datap",
+      "files": [
+        "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/calc/beacon.h",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
+        "bof/whoami/beacon.h"
+      ],
+      "mentions": 6,
       "confidence": "EXTRACTED"
     },
     {
@@ -629,18 +675,6 @@
         "bof/test/disablelog.c",
         "bof/test/scan_shellcode.c",
         "cJSON.c"
-      ],
-      "mentions": 22,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "value",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "bof/test/persist.c",
-        "cJSON.c",
-        "cJSON.h"
       ],
       "mentions": 22,
       "confidence": "EXTRACTED"
@@ -678,7 +712,7 @@
         "gen_module.sh",
         "stub.c"
       ],
-      "mentions": 13,
+      "mentions": 14,
       "confidence": "EXTRACTED"
     },
     {
@@ -714,7 +748,7 @@
         "cJSON.c",
         "stub.c"
       ],
-      "mentions": 9,
+      "mentions": 10,
       "confidence": "EXTRACTED"
     },
     {
@@ -764,18 +798,6 @@
       ],
       "mentions": 6,
       "confidence": "EXTRACTED"
-    },
-    {
-      "name": "datap",
-      "files": [
-        "beacon.h",
-        "bof/calc/beacon.h",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/whoami/beacon.h"
-      ],
-      "mentions": 5,
-      "confidence": "EXTRACTED"
     }
   ],
   "relations": [
@@ -787,6 +809,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -794,8 +817,7 @@
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
@@ -806,6 +828,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -813,8 +836,7 @@
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
@@ -825,6 +847,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -832,8 +855,7 @@
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
@@ -844,6 +866,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -851,8 +874,7 @@
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
@@ -863,6 +885,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -870,8 +893,7 @@
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
@@ -882,6 +904,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -889,8 +912,7 @@
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
@@ -901,6 +923,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -908,8 +931,7 @@
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
@@ -920,6 +942,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -927,8 +950,7 @@
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
@@ -939,6 +961,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/Test.c->beacon.h",
@@ -946,8 +969,7 @@
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
@@ -958,6 +980,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/Test.c->bof/test/beacon.h",
@@ -965,8 +988,7 @@
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
@@ -977,6 +999,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -984,8 +1007,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -996,6 +1018,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1003,8 +1026,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -1015,6 +1037,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1022,8 +1045,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -1034,6 +1056,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1041,8 +1064,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -1053,6 +1075,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1060,8 +1083,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -1072,6 +1094,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1079,8 +1102,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -1091,6 +1113,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1098,8 +1121,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -1110,6 +1132,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1117,8 +1140,7 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
@@ -1129,6 +1151,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1136,8 +1159,7 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/persist.c->beacon.h"
       ]
     },
     {
@@ -1148,6 +1170,7 @@
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1155,207 +1178,207 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/persist.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "bof/test/loadvnc.c->beacon.h"
       ]
     },
     {
       "source": "get",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "bof/test/loadvnc.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "imp",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.89,
+      "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1364,417 +1387,417 @@
         "bof/test/getenv.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persist.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/persistsvc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "callback",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/persistsvc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "callback",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "datap",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/persistsvc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "datap",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "error",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/persistsvc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "error",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "output",
+      "verb": "consumes",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/persistsvc.c->beacon.h"
+      ]
+    },
+    {
+      "source": "address",
+      "target": "output",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/persistsvc.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "get",
+      "target": "bof",
+      "verb": "depends_on",
+      "strength": 0.8,
+      "confidence": "INFERRED",
+      "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/getenv.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
-      "source": "get",
-      "target": "bof",
-      "verb": "depends_on",
-      "strength": 0.79,
-      "confidence": "INFERRED",
-      "evidence": [
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "callback",
-      "verb": "depends_on",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "datap",
-      "verb": "depends_on",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.74,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
       "source": "load",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1782,18 +1805,18 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1801,18 +1824,18 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1820,18 +1843,18 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1839,18 +1862,18 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1858,18 +1881,18 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1877,18 +1900,18 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1896,18 +1919,18 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1915,18 +1938,18 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
@@ -1934,18 +1957,18 @@
         "bof/test/disablelog.c->beacon.h",
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
+        "bof/test/scan_shellcode.c->beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.74,
+      "strength": 0.75,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1953,17 +1976,17 @@
         "bof/test/disablelog.c->bof/test/beacon.h",
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
+        "bof/test/scan_shellcode.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "address",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -1972,18 +1995,18 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
@@ -1991,18 +2014,18 @@
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
         "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
+        "bof/test/sock5.c->beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2010,18 +2033,18 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
@@ -2029,18 +2052,18 @@
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
         "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
+        "bof/test/sock5.c->beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2048,18 +2071,18 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
@@ -2067,18 +2090,18 @@
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
         "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
+        "bof/test/sock5.c->beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2086,18 +2109,18 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
@@ -2105,18 +2128,18 @@
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
         "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
+        "bof/test/sock5.c->beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2124,18 +2147,18 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
         "bof/test/cmdwhoami.c->beacon.h",
@@ -2143,18 +2166,18 @@
         "bof/test/loadvnc.c->beacon.h",
         "bof/test/persistsvc.c->beacon.h",
         "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
+        "bof/test/sock5.c->beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2162,17 +2185,17 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "proc",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.68,
+      "strength": 0.7,
       "confidence": "INFERRED",
       "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/etw/etw.c->bof/etw/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
@@ -2181,207 +2204,17 @@
         "bof/test/loadvnc.c->bof/test/beacon.h",
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "callback",
-      "verb": "depends_on",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "datap",
-      "verb": "depends_on",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.63,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/sock5.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "library",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.63,
+      "strength": 0.65,
       "confidence": "INFERRED",
       "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2390,17 +2223,17 @@
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
         "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/upload.c->bof/test/beacon.h"
+        "bof/test/uacbypass.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "load",
       "target": "bof",
       "verb": "depends_on",
-      "strength": 0.63,
+      "strength": 0.65,
       "confidence": "INFERRED",
       "evidence": [
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
@@ -2409,15 +2242,204 @@
         "bof/test/persistsvc.c->bof/test/beacon.h",
         "bof/test/scan_shellcode.c->bof/test/beacon.h",
         "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/upload.c->bof/test/beacon.h"
+        "bof/test/uacbypass.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/scan_shellcode.c->beacon.h",
+        "bof/test/sock5.c->beacon.h",
+        "bof/test/uacbypass.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/scan_shellcode.c->bof/test/beacon.h",
+        "bof/test/sock5.c->bof/test/beacon.h",
+        "bof/test/uacbypass.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "callback",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/scan_shellcode.c->beacon.h",
+        "bof/test/sock5.c->beacon.h",
+        "bof/test/uacbypass.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "callback",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/scan_shellcode.c->bof/test/beacon.h",
+        "bof/test/sock5.c->bof/test/beacon.h",
+        "bof/test/uacbypass.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "datap",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/scan_shellcode.c->beacon.h",
+        "bof/test/sock5.c->beacon.h",
+        "bof/test/uacbypass.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "datap",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/scan_shellcode.c->bof/test/beacon.h",
+        "bof/test/sock5.c->bof/test/beacon.h",
+        "bof/test/uacbypass.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "error",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/scan_shellcode.c->beacon.h",
+        "bof/test/sock5.c->beacon.h",
+        "bof/test/uacbypass.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "error",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/scan_shellcode.c->bof/test/beacon.h",
+        "bof/test/sock5.c->bof/test/beacon.h",
+        "bof/test/uacbypass.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "output",
+      "verb": "consumes",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/loadvnc.c->beacon.h",
+        "bof/test/scan_shellcode.c->beacon.h",
+        "bof/test/sock5.c->beacon.h",
+        "bof/test/uacbypass.c->beacon.h"
+      ]
+    },
+    {
+      "source": "handle",
+      "target": "output",
+      "verb": "depends_on",
+      "strength": 0.6,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/loadvnc.c->bof/test/beacon.h",
+        "bof/test/scan_shellcode.c->bof/test/beacon.h",
+        "bof/test/sock5.c->bof/test/beacon.h",
+        "bof/test/uacbypass.c->bof/test/beacon.h"
       ]
     },
     {
       "source": "close",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2436,7 +2458,7 @@
       "source": "close",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2455,7 +2477,7 @@
       "source": "close",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2474,7 +2496,7 @@
       "source": "close",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2493,7 +2515,7 @@
       "source": "close",
       "target": "datap",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2512,7 +2534,7 @@
       "source": "close",
       "target": "datap",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2531,7 +2553,7 @@
       "source": "close",
       "target": "error",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2550,7 +2572,7 @@
       "source": "close",
       "target": "error",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2569,7 +2591,7 @@
       "source": "close",
       "target": "output",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2588,7 +2610,7 @@
       "source": "close",
       "target": "output",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2607,7 +2629,7 @@
       "source": "function",
       "target": "beacon",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2626,7 +2648,7 @@
       "source": "function",
       "target": "beacon",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2645,7 +2667,7 @@
       "source": "function",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2664,7 +2686,7 @@
       "source": "function",
       "target": "callback",
       "verb": "depends_on",
-      "strength": 0.53,
+      "strength": 0.5,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
@@ -2681,15 +2703,15 @@
     }
   ],
   "dialectic": [
-    "Thesis: `address` centralizes 16 files; Antithesis: `bof` pulls 26 files with 14 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.59); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.56); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `function` pulls 13 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `get` pulls 21 files with 16 shared (Jaccard 0.76); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `handle` pulls 13 files with 12 shared (Jaccard 0.71); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `imp` pulls 19 files with 15 shared (Jaccard 0.75); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `lean` pulls 7 files with 6 shared (Jaccard 0.35); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 16 files; Antithesis: `library` pulls 14 files with 14 shared (Jaccard 0.88); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+    "Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 28 files with 16 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 13 files with 11 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 22 files with 18 shared (Jaccard 0.82); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `handle` pulls 13 files with 13 shared (Jaccard 0.72); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `imp` pulls 20 files with 16 shared (Jaccard 0.73); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.47); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `lean` pulls 7 files with 7 shared (Jaccard 0.39); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `library` pulls 15 files with 15 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
   ]
 }

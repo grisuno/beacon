@@ -11,6 +11,14 @@
     "community_a": 1,
     "community_b": 0,
     "connection_type": "bridges",
+    "explanation": "Inferred cross-community bridge: aes.c reaches bof/blister_loader/beacon.h in 5 hops.",
+    "strength": 0.5,
+    "confidence": "INFERRED"
+  },
+  {
+    "community_a": 1,
+    "community_b": 0,
+    "connection_type": "bridges",
     "explanation": "Inferred cross-community bridge: aes.c reaches bof/calc/beacon.h in 5 hops.",
     "strength": 0.5,
     "confidence": "INFERRED"
@@ -36,14 +44,6 @@
     "community_b": 0,
     "connection_type": "bridges",
     "explanation": "Inferred cross-community bridge: aes.c reaches bof/whoami/beacon.h in 5 hops.",
-    "strength": 0.5,
-    "confidence": "INFERRED"
-  },
-  {
-    "community_a": 0,
-    "community_b": 1,
-    "connection_type": "bridges",
-    "explanation": "Inferred cross-community bridge: bof/calc/beacon.h reaches cJSON.c in 5 hops.",
     "strength": 0.5,
     "confidence": "INFERRED"
   },

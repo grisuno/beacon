@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 6 file(s) rooted at `root` with dominant language h (cohesion 0.83). Central symbols: `AES256`, `AES_BLOCKLEN`, `AES_CBC_decrypt_buffer`, `AES_CBC_encrypt_buffer`, `AES_CTR_xcrypt_buffer`, `AES_ECB_decrypt`, `AES_ECB_encrypt`, `AES_KEYLEN`. Core file: `beacon.c` (201 symbols). Documented purpose: tiny-AES-c (https://github.com/kokke/tiny-AES-c).
+This community groups 6 file(s) rooted at `root` with dominant language h (cohesion 0.83). Central symbols: `AES256`, `AES_BLOCKLEN`, `AES_CBC_decrypt_buffer`, `AES_CBC_encrypt_buffer`, `AES_CTR_xcrypt_buffer`, `AES_ECB_decrypt`, `AES_ECB_encrypt`, `AES_KEYLEN`. Core file: `beacon.c` (214 symbols). Documented purpose: tiny-AES-c (https://github.com/kokke/tiny-AES-c).
 
 ## Files
 
@@ -13,7 +13,7 @@ This community groups 6 file(s) rooted at `root` with dominant language h (cohes
 | `COFFLoader.h` | h | utility | 1 | no |
 | `aes.c` | c | utility | 43 | yes |
 | `aes.h` | h | utility | 21 | yes |
-| `beacon.c` | c | utility | 201 | no |
+| `beacon.c` | c | utility | 214 | no |
 | `cJSON.c` | c | utility | 125 | no |
 | `cJSON.h` | h | utility | 37 | no |
 
@@ -58,24 +58,24 @@ This community groups 6 file(s) rooted at `root` with dominant language h (cohes
 ## Connections
 
 - [EXTRACTED] depends_on community 1 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
+- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/blister_loader/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/calc/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/etw/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/test/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/whoami/beacon.h in 5 hops.
-- [INFERRED] bridges community 0 <-> 1 (strength 0.5): Inferred cross-community bridge: bof/calc/beacon.h reaches cJSON.c in 5 hops.
 - [INFERRED] shares_context community 1 <-> 2 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (root) and community 2 (orphans).
 
 ## Risks
 
-- [dataflow UNCHECKED_ALLOC] `beacon.c:1822` `extract_shellcode` `sc`: Result of allocator stored in `sc` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:1946` `ReverseShell` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2223` `tcp_probe_alive` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2382` `proxy_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2562` `startProxy` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2824` `socks_client_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2907` `startSocks` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- [dataflow DEAD_STORE] `beacon.c:4424` `executeUACBypass` `maliciousCmd`: `maliciousCmd` assigned at line 4424 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:4475` `scanPort` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:1977` `extract_shellcode` `sc`: Result of allocator stored in `sc` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2101` `ReverseShell` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2378` `tcp_probe_alive` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2537` `proxy_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2717` `startProxy` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2979` `socks_client_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:3062` `startSocks` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow DEAD_STORE] `beacon.c:4579` `executeUACBypass` `maliciousCmd`: `maliciousCmd` assigned at line 4579 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:4630` `scanPort` `s`: Result of allocator stored in `s` is never checked against NULL.
 - [dataflow DEAD_STORE] `cJSON.c:1654` `print_array` `output_pointer`: `output_pointer` assigned at line 1654 but never read afterwards.
 - [dataflow DEAD_STORE] `cJSON.c:1887` `print_object` `output_pointer`: `output_pointer` assigned at line 1887 but never read afterwards.
 

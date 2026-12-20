@@ -25,6 +25,7 @@ Project types nested under the project types they derive from. External bases ar
 - [`COFFRelocation`](modules/COFFLoader3.c.md#coffrelocation) struct in `COFFLoader3.c`
 - [`COFFSection`](modules/COFFLoader3.c.md#coffsection) struct in `COFFLoader3.c`
 - [`datap`](modules/beacon.h.md#datap) struct in `beacon.h`
+- [`datap`](modules/bof.blister_loader.beacon.h.md#datap) struct in `bof/blister_loader/beacon.h`
 - [`datap`](modules/bof.calc.beacon.h.md#datap) struct in `bof/calc/beacon.h`
 - [`datap`](modules/bof.etw.beacon.h.md#datap) struct in `bof/etw/beacon.h`
 - [`datap`](modules/bof.whoami.beacon.h.md#datap) struct in `bof/whoami/beacon.h`

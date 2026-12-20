@@ -1,6 +1,6 @@
 # bof/test
 
-bof/test groups 24 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, BEACON_H. SymbolHash: === Symbol table by hash ===
+bof/test groups 26 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, BEACON_H. SymbolHash: === Symbol table by hash ===
 
 ```mermaid
 graph LR
@@ -11,7 +11,7 @@ graph LR
 
 ## bof (1.1)
 
-bof groups 22 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, BEACON_H.
+bof groups 24 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERROR, BEACON_H.
 
 ## root (1.2)
 
@@ -21,6 +21,8 @@ root groups 2 files (c, h) around BEACON_H, datap, CALLBACK_OUTPUT, CALLBACK_ERR
 
 - COFFLoader3.c
 - beacon.h
+- bof/blister_loader/beacon.h
+- bof/blister_loader/blister_loader.c
 - bof/calc/beacon.h
 - bof/calc/calc.c
 - bof/etw/beacon.h

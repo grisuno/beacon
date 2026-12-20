@@ -1,10 +1,10 @@
 # bof/test
 
-*Community 0 | 24 files | cohesion 0.97*
+*Community 0 | 26 files | cohesion 0.97*
 
 ## Definition
 
-This community groups 24 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (259 symbols).
+This community groups 26 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (259 symbols).
 
 ## Files
 
@@ -22,8 +22,6 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 | `bof/test/persist.c` | c | testing | 4 | no |
 | `bof/test/persistsvc.c` | c | testing | 13 | no |
 | `bof/test/scan_shellcode.c` | c | testing | 9 | no |
-| `bof/test/shellcode.c` | c | testing | 3 | no |
-| `bof/test/sock5.c` | c | testing | 41 | yes |
 
 ### `.` (2 files)
 
@@ -31,6 +29,13 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 |------|----------|-------|---------|-----|
 | `COFFLoader3.c` | c | utility | 259 | no |
 | `beacon.h` | h | utility | 4 | no |
+
+### `bof/blister_loader` (2 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| `bof/blister_loader/beacon.h` | h | utility | 4 | no |
+| `bof/blister_loader/blister_loader.c` | c | utility | 16 | no |
 
 ### `bof/calc` (2 files)
 
@@ -53,7 +58,7 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 | `bof/whoami/beacon.h` | h | utility | 4 | no |
 | `bof/whoami/whoami.c` | c | utility | 5 | no |
 
-*... and 4 more files in this community.*
+*... and 6 more files in this community.*
 
 
 ## Key Symbols
@@ -91,17 +96,17 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 19
+- Internal resolved imports (EXTRACTED): 20
 - Cross-boundary resolved imports (EXTRACTED): 1
 
 ## Connections
 
 - [EXTRACTED] depends_on community 1 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
+- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/blister_loader/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/calc/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/etw/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/test/beacon.h in 5 hops.
 - [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/whoami/beacon.h in 5 hops.
-- [INFERRED] bridges community 0 <-> 1 (strength 0.5): Inferred cross-community bridge: bof/calc/beacon.h reaches cJSON.c in 5 hops.
 
 ## Risks
 
@@ -109,7 +114,7 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 
 ## Open Questions
 
-- Why do 22 file(s) lack file-level docs (e.g. `COFFLoader3.c`)? What purpose do they serve?
+- Why do 24 file(s) lack file-level docs (e.g. `COFFLoader3.c`)? What purpose do they serve?
 - What would break if the most connected file in bof/test changed?
 - Should bof/test be split, given cohesion 0.97?
 
@@ -117,6 +122,8 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 
 - `COFFLoader3.c`
 - `beacon.h`
+- `bof/blister_loader/beacon.h`
+- `bof/blister_loader/blister_loader.c`
 - `bof/calc/beacon.h`
 - `bof/calc/calc.c`
 - `bof/etw/beacon.h`
@@ -133,6 +140,4 @@ This community groups 24 file(s) rooted at `bof/test` with dominant language c (
 - `bof/test/scan_shellcode.c`
 - `bof/test/shellcode.c`
 - `bof/test/sock5.c`
-- `bof/test/uacbypass.c`
-- `bof/test/upload.c`
-- *... and 4 more*
+- *... and 6 more*

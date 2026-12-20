@@ -8,6 +8,7 @@
 - `beacon.c` -> `aes.h`
 - `beacon.c` -> `beacon.h`
 - `beacon.c` -> `cJSON.h`
+- `bof/blister_loader/blister_loader.c` -> `bof/blister_loader/beacon.h`
 - `bof/calc/calc.c` -> `bof/calc/beacon.h`
 - `bof/etw/etw.c` -> `bof/etw/beacon.h`
 - `bof/test/Test.c` -> `bof/test/beacon.h`
@@ -37,6 +38,8 @@
 - `app.py` -> os
 - `beacon.c` -> bcrypt.h, ctype.h, icmpapi.h, io.h, iphlpapi.h, ntstatus.h, objbase.h, process.h, psapi.h, setjmp.h, shellapi.h, shlobj.h, stdio.h, stdlib.h, string.h, time.h, tlhelp32.h, wincrypt.h, windows.h, winhttp.h, winioctl.h, winnt.h, winsock2.h, ws2tcpip.h
 - `beacon.h` -> windows.h
+- `bof/blister_loader/beacon.h` -> windows.h
+- `bof/blister_loader/blister_loader.c` -> windows.h
 - `bof/calc/beacon.h` -> windows.h
 - `bof/calc/calc.c` -> windows.h
 - `bof/desktop_vnc/desktop_vnc.c` -> windows.h, winsock2.h

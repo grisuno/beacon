@@ -5,6 +5,8 @@
 {"confidence": "INFERRED", "description": "address consumes error", "relation": "depends_on", "source": "concept:address", "target": "concept:error", "weight": 0.6}
 {"confidence": "INFERRED", "description": "address consumes output", "relation": "depends_on", "source": "concept:address", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept address appears in COFFLoader3.c", "relation": "documents", "source": "concept:address", "target": "file:COFFLoader3.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept address appears in beacon.c", "relation": "documents", "source": "concept:address", "target": "file:beacon.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept address appears in blister_loader.c", "relation": "documents", "source": "concept:address", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept address appears in calc.c", "relation": "documents", "source": "concept:address", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept address appears in desktop_vnc.c", "relation": "documents", "source": "concept:address", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept address appears in etw.c", "relation": "documents", "source": "concept:address", "target": "file:bof/etw/etw.c", "weight": 0.45}
@@ -29,6 +31,7 @@
 {"confidence": "INFERRED", "description": "concept beacon appears in app.py", "relation": "documents", "source": "concept:beacon", "target": "file:app.py", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in beacon.c", "relation": "documents", "source": "concept:beacon", "target": "file:beacon.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in beacon.h", "relation": "documents", "source": "concept:beacon", "target": "file:beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept beacon appears in beacon.h", "relation": "documents", "source": "concept:beacon", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in beacon.h", "relation": "documents", "source": "concept:beacon", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in desktop_vnc.c", "relation": "documents", "source": "concept:beacon", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept beacon appears in beacon.h", "relation": "documents", "source": "concept:beacon", "target": "file:bof/etw/beacon.h", "weight": 0.45}
@@ -43,6 +46,8 @@
 {"confidence": "INFERRED", "description": "bof consumes error", "relation": "depends_on", "source": "concept:bof", "target": "concept:error", "weight": 0.6}
 {"confidence": "INFERRED", "description": "bof consumes output", "relation": "depends_on", "source": "concept:bof", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept bof appears in beacon.c", "relation": "documents", "source": "concept:bof", "target": "file:beacon.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept bof appears in beacon.h", "relation": "documents", "source": "concept:bof", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept bof appears in blister_loader.c", "relation": "documents", "source": "concept:bof", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bof appears in beacon.h", "relation": "documents", "source": "concept:bof", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bof appears in calc.c", "relation": "documents", "source": "concept:bof", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bof appears in desktop_vnc.c", "relation": "documents", "source": "concept:bof", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
@@ -82,6 +87,8 @@
 {"confidence": "INFERRED", "description": "concept bytes appears in cJSON.c", "relation": "documents", "source": "concept:bytes", "target": "file:cJSON.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept bytes appears in gen_beacon.sh", "relation": "documents", "source": "concept:bytes", "target": "file:gen_beacon.sh", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept callback appears in beacon.h", "relation": "documents", "source": "concept:callback", "target": "file:beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept callback appears in beacon.h", "relation": "documents", "source": "concept:callback", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept callback appears in blister_loader.c", "relation": "documents", "source": "concept:callback", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept callback appears in beacon.h", "relation": "documents", "source": "concept:callback", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept callback appears in desktop_vnc.c", "relation": "documents", "source": "concept:callback", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept callback appears in beacon.h", "relation": "documents", "source": "concept:callback", "target": "file:bof/etw/beacon.h", "weight": 0.45}
@@ -111,6 +118,7 @@
 {"confidence": "INFERRED", "description": "concept command appears in gen_module.sh", "relation": "documents", "source": "concept:command", "target": "file:gen_module.sh", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept copy appears in COFFLoader3.c", "relation": "documents", "source": "concept:copy", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept copy appears in app.py", "relation": "documents", "source": "concept:copy", "target": "file:app.py", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept copy appears in blister_loader.c", "relation": "documents", "source": "concept:copy", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept copy appears in etw.c", "relation": "documents", "source": "concept:copy", "target": "file:bof/etw/etw.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept copy appears in amsibypass.c", "relation": "documents", "source": "concept:copy", "target": "file:bof/test/amsibypass.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept copy appears in shellcode.c", "relation": "documents", "source": "concept:copy", "target": "file:bof/test/shellcode.c", "weight": 0.45}
@@ -126,6 +134,7 @@
 {"confidence": "INFERRED", "description": "concept data appears in upload.c", "relation": "documents", "source": "concept:data", "target": "file:bof/test/upload.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept data appears in stub.c", "relation": "documents", "source": "concept:data", "target": "file:stub.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept datap appears in beacon.h", "relation": "documents", "source": "concept:datap", "target": "file:beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept datap appears in beacon.h", "relation": "documents", "source": "concept:datap", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept datap appears in beacon.h", "relation": "documents", "source": "concept:datap", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept datap appears in beacon.h", "relation": "documents", "source": "concept:datap", "target": "file:bof/etw/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept datap appears in beacon.h", "relation": "documents", "source": "concept:datap", "target": "file:bof/test/beacon.h", "weight": 0.45}
@@ -163,6 +172,8 @@
 {"confidence": "INFERRED", "description": "concept error appears in COFFLoader3.c", "relation": "documents", "source": "concept:error", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept error appears in beacon.c", "relation": "documents", "source": "concept:error", "target": "file:beacon.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept error appears in beacon.h", "relation": "documents", "source": "concept:error", "target": "file:beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept error appears in beacon.h", "relation": "documents", "source": "concept:error", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept error appears in blister_loader.c", "relation": "documents", "source": "concept:error", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept error appears in beacon.h", "relation": "documents", "source": "concept:error", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept error appears in desktop_vnc.c", "relation": "documents", "source": "concept:error", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept error appears in beacon.h", "relation": "documents", "source": "concept:error", "target": "file:bof/etw/beacon.h", "weight": 0.45}
@@ -207,6 +218,7 @@
 {"confidence": "INFERRED", "description": "concept get appears in COFFLoader3.c", "relation": "documents", "source": "concept:get", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in aes.c", "relation": "documents", "source": "concept:get", "target": "file:aes.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in beacon.c", "relation": "documents", "source": "concept:get", "target": "file:beacon.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept get appears in blister_loader.c", "relation": "documents", "source": "concept:get", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in calc.c", "relation": "documents", "source": "concept:get", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in desktop_vnc.c", "relation": "documents", "source": "concept:get", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept get appears in etw.c", "relation": "documents", "source": "concept:get", "target": "file:bof/etw/etw.c", "weight": 0.45}
@@ -250,6 +262,7 @@
 {"confidence": "INFERRED", "description": "imp consumes error", "relation": "depends_on", "source": "concept:imp", "target": "concept:error", "weight": 0.6}
 {"confidence": "INFERRED", "description": "imp consumes output", "relation": "depends_on", "source": "concept:imp", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept imp appears in COFFLoader3.c", "relation": "documents", "source": "concept:imp", "target": "file:COFFLoader3.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept imp appears in blister_loader.c", "relation": "documents", "source": "concept:imp", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in calc.c", "relation": "documents", "source": "concept:imp", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in desktop_vnc.c", "relation": "documents", "source": "concept:imp", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept imp appears in etw.c", "relation": "documents", "source": "concept:imp", "target": "file:bof/etw/etw.c", "weight": 0.45}
@@ -302,6 +315,7 @@
 {"confidence": "INFERRED", "description": "library consumes error", "relation": "depends_on", "source": "concept:library", "target": "concept:error", "weight": 0.6}
 {"confidence": "INFERRED", "description": "library consumes output", "relation": "depends_on", "source": "concept:library", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept library appears in COFFLoader3.c", "relation": "documents", "source": "concept:library", "target": "file:COFFLoader3.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept library appears in blister_loader.c", "relation": "documents", "source": "concept:library", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept library appears in calc.c", "relation": "documents", "source": "concept:library", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept library appears in desktop_vnc.c", "relation": "documents", "source": "concept:library", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept library appears in amsibypass.c", "relation": "documents", "source": "concept:library", "target": "file:bof/test/amsibypass.c", "weight": 0.45}
@@ -323,6 +337,7 @@
 {"confidence": "INFERRED", "description": "load consumes output", "relation": "depends_on", "source": "concept:load", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept load appears in COFFLoader3.c", "relation": "documents", "source": "concept:load", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in beacon.c", "relation": "documents", "source": "concept:load", "target": "file:beacon.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept load appears in blister_loader.c", "relation": "documents", "source": "concept:load", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in calc.c", "relation": "documents", "source": "concept:load", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in desktop_vnc.c", "relation": "documents", "source": "concept:load", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept load appears in amsibypass.c", "relation": "documents", "source": "concept:load", "target": "file:bof/test/amsibypass.c", "weight": 0.45}
@@ -364,6 +379,7 @@
 {"confidence": "INFERRED", "description": "concept module appears in gen_module.sh", "relation": "documents", "source": "concept:module", "target": "file:gen_module.sh", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in COFFLoader3.c", "relation": "documents", "source": "concept:name", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in beacon.c", "relation": "documents", "source": "concept:name", "target": "file:beacon.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept name appears in blister_loader.c", "relation": "documents", "source": "concept:name", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in calc.c", "relation": "documents", "source": "concept:name", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in desktop_vnc.c", "relation": "documents", "source": "concept:name", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept name appears in sock5.c", "relation": "documents", "source": "concept:name", "target": "file:bof/test/sock5.c", "weight": 0.45}
@@ -371,12 +387,15 @@
 {"confidence": "INFERRED", "description": "concept name appears in whoami.c", "relation": "documents", "source": "concept:name", "target": "file:bof/whoami/whoami.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in COFFLoader3.c", "relation": "documents", "source": "concept:next", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in aes.c", "relation": "documents", "source": "concept:next", "target": "file:aes.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept next appears in blister_loader.c", "relation": "documents", "source": "concept:next", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in scan_shellcode.c", "relation": "documents", "source": "concept:next", "target": "file:bof/test/scan_shellcode.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in upload.c", "relation": "documents", "source": "concept:next", "target": "file:bof/test/upload.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in cJSON.c", "relation": "documents", "source": "concept:next", "target": "file:cJSON.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept next appears in cJSON.h", "relation": "documents", "source": "concept:next", "target": "file:cJSON.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept output appears in COFFLoader3.c", "relation": "documents", "source": "concept:output", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept output appears in beacon.h", "relation": "documents", "source": "concept:output", "target": "file:beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept output appears in beacon.h", "relation": "documents", "source": "concept:output", "target": "file:bof/blister_loader/beacon.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept output appears in blister_loader.c", "relation": "documents", "source": "concept:output", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept output appears in beacon.h", "relation": "documents", "source": "concept:output", "target": "file:bof/calc/beacon.h", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept output appears in desktop_vnc.c", "relation": "documents", "source": "concept:output", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept output appears in beacon.h", "relation": "documents", "source": "concept:output", "target": "file:bof/etw/beacon.h", "weight": 0.45}
@@ -397,6 +416,7 @@
 {"confidence": "INFERRED", "description": "proc consumes error", "relation": "depends_on", "source": "concept:proc", "target": "concept:error", "weight": 0.6}
 {"confidence": "INFERRED", "description": "proc consumes output", "relation": "depends_on", "source": "concept:proc", "target": "concept:output", "weight": 0.6}
 {"confidence": "INFERRED", "description": "concept proc appears in COFFLoader3.c", "relation": "documents", "source": "concept:proc", "target": "file:COFFLoader3.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept proc appears in blister_loader.c", "relation": "documents", "source": "concept:proc", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proc appears in calc.c", "relation": "documents", "source": "concept:proc", "target": "file:bof/calc/calc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proc appears in desktop_vnc.c", "relation": "documents", "source": "concept:proc", "target": "file:bof/desktop_vnc/desktop_vnc.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept proc appears in etw.c", "relation": "documents", "source": "concept:proc", "target": "file:bof/etw/etw.c", "weight": 0.45}
@@ -419,6 +439,7 @@
 {"confidence": "INFERRED", "description": "concept set appears in COFFLoader3.c", "relation": "documents", "source": "concept:set", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept set appears in aes.c", "relation": "documents", "source": "concept:set", "target": "file:aes.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept set appears in aes.h", "relation": "documents", "source": "concept:set", "target": "file:aes.h", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept set appears in beacon.c", "relation": "documents", "source": "concept:set", "target": "file:beacon.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept set appears in persist.c", "relation": "documents", "source": "concept:set", "target": "file:bof/test/persist.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept set appears in sock5.c", "relation": "documents", "source": "concept:set", "target": "file:bof/test/sock5.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept set appears in cJSON.h", "relation": "documents", "source": "concept:set", "target": "file:cJSON.h", "weight": 0.45}
@@ -448,6 +469,7 @@
 {"confidence": "INFERRED", "description": "concept usage appears in gen_module.sh", "relation": "documents", "source": "concept:usage", "target": "file:gen_module.sh", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept value appears in COFFLoader3.c", "relation": "documents", "source": "concept:value", "target": "file:COFFLoader3.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept value appears in aes.c", "relation": "documents", "source": "concept:value", "target": "file:aes.c", "weight": 0.45}
+{"confidence": "INFERRED", "description": "concept value appears in blister_loader.c", "relation": "documents", "source": "concept:value", "target": "file:bof/blister_loader/blister_loader.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept value appears in persist.c", "relation": "documents", "source": "concept:value", "target": "file:bof/test/persist.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept value appears in cJSON.c", "relation": "documents", "source": "concept:value", "target": "file:cJSON.c", "weight": 0.45}
 {"confidence": "INFERRED", "description": "concept value appears in cJSON.h", "relation": "documents", "source": "concept:value", "target": "file:cJSON.h", "weight": 0.45}
@@ -842,9 +864,9 @@
 {"confidence": "EXTRACTED", "description": "beacon.c imports aes.h", "relation": "resolved_imports", "source": "file:beacon.c", "target": "file:aes.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "beacon.c imports beacon.h", "relation": "resolved_imports", "source": "file:beacon.c", "target": "file:beacon.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "beacon.c imports cJSON.h", "relation": "resolved_imports", "source": "file:beacon.c", "target": "file:cJSON.h", "weight": 0.85}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct ArpScanArgs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ArpScanArgs@2213", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct ArpScanArgs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ArpScanArgs@2368", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro BOF_CAPTURE_MAX", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::BOF_CAPTURE_MAX@39", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function BeaconDataSerializeString", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::BeaconDataSerializeString@5622", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function BeaconDataSerializeString", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::BeaconDataSerializeString@5797", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro C2_HOST", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::C2_HOST@252", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro C2_PASS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::C2_PASS@255", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro C2_PATH", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::C2_PATH@258", "weight": 0.7}
@@ -856,35 +878,37 @@
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro CONFIG_PATH", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::CONFIG_PATH@257", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function CreateFileA_Unhooked", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::CreateFileA_Unhooked@726", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro DEBUG", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DEBUG@241", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function DecryptPacket", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DecryptPacket@3765", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function DownloadFromURL", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DownloadFromURL@5333", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function DownloadToBuffer", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DownloadToBuffer@5239", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function EarlyBirdInject", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::EarlyBirdInject@4583", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ExceptionFilter", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExceptionFilter@834", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ExecuteModule", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExecuteModule@1309", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ExecuteTLSCallbacks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExecuteTLSCallbacks@1203", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function DecryptPacket", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DecryptPacket@3920", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function DownloadFromURL", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DownloadFromURL@5508", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function DownloadToBuffer", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::DownloadToBuffer@5414", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function EarlyBirdInject", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::EarlyBirdInject@4738", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ExceptionFilter", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExceptionFilter@853", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ExecuteModule", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExecuteModule@1458", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ExecuteTLSCallbacks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExecuteTLSCallbacks@1352", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias ExitStatus", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ExitStatus@337", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro FILE_DIRECTORY_FILE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::FILE_DIRECTORY_FILE@197", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro FILE_NON_DIRECTORY_FILE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::FILE_NON_DIRECTORY_FILE@196", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro FILE_SYNCHRONOUS_IO_NONALERT", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::FILE_SYNCHRONOUS_IO_NONALERT@194", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function FileExistsA", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::FileExistsA@3163", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetC2Command", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetC2Command@5092", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetHostname", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetHostname@3895", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetIPs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetIPs@3861", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetJitteredSleep", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetJitteredSleep@2104", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetNtdllBase", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetNtdllBase@1701", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetProcessIdByName", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetProcessIdByName@1185", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetSyscallNumber", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetSyscallNumber@1152", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function FileExistsA", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::FileExistsA@3318", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetC2Command", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetC2Command@5267", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetHostname", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetHostname@4050", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetIPs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetIPs@4016", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetJitteredSleep", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetJitteredSleep@2259", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetNtdllBase", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetNtdllBase@1856", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetProcessIdByName", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetProcessIdByName@1334", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetSyscallNumber", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetSyscallNumber@1171", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function GetSyscallStub", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetSyscallStub@509", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetUsefulSoftware", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetUsefulSoftware@2109", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function GetUsername", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetUsername@3911", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function HellsGate", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::HellsGate@1164", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetUsefulSoftware", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetUsefulSoftware@2264", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function GetUsername", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::GetUsername@4066", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function HellDescent", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::HellDescent@1322", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function HellsGate", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::HellsGate@1300", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro IMAGE_DOS_SIGNATURE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::IMAGE_DOS_SIGNATURE@311", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro IMAGE_NT_OPTIONAL_HDR32_MAGIC", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::IMAGE_NT_OPTIONAL_HDR32_MAGIC@313", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro IMAGE_NT_OPTIONAL_HDR64_MAGIC", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::IMAGE_NT_OPTIONAL_HDR64_MAGIC@314", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro IMAGE_NT_SIGNATURE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::IMAGE_NT_SIGNATURE@312", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro INVALID_SOCKET", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::INVALID_SOCKET@307", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias InMemoryOrderLinks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::InMemoryOrderLinks@843", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias InMemoryOrderLinks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::InMemoryOrderLinks@862", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function InitializeTprtSyscalls", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::InitializeTprtSyscalls@1213", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function InitializeUnhookedSyscalls", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::InitializeUnhookedSyscalls@544", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro LC2_HOST", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LC2_HOST@253", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro LC2_PATH", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LC2_PATH@259", "weight": 0.7}
@@ -892,162 +916,196 @@
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct LazyDataType", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LazyDataType@378", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Length", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Length@168", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Length", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Length@174", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Length", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Length@854", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function LoadModuleFromURL", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LoadModuleFromURL@1354", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Length", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Length@873", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function LoadModuleFromURL", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LoadModuleFromURL@1503", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function LoadTprtModule", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::LoadTprtModule@1202", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro MALEABLE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MALEABLE@245", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro MAX_JITTER", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MAX_JITTER@250", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro MAX_RESPONSE_SIZE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MAX_RESPONSE_SIZE@243", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro MAX_RETRIES", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MAX_RETRIES@251", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro MIN_JITTER", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MIN_JITTER@249", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function MapDllNameToModule", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapDllNameToModule@1124", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function MapModuleToMemory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapModuleToMemory@1220", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function MapPEToMemory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapPEToMemory@3692", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function MapDllNameToModule", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapDllNameToModule@1143", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function MapModuleToMemory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapModuleToMemory@1369", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function MapPEToMemory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::MapPEToMemory@3847", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@151", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@157", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@873", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@881", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@892", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias NTSTATUS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NTSTATUS@900", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NT_SUCCESS@161", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NT_SUCCESS@877", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_UAS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_UAS@828", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_URLS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_URLS@821", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_USER_AGENTS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_USER_AGENTS@812", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro NT_SUCCESS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NT_SUCCESS@896", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_UAS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_UAS@847", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_URLS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_URLS@840", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro NUM_USER_AGENTS", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::NUM_USER_AGENTS@831", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro OBJ_CASE_INSENSITIVE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::OBJ_CASE_INSENSITIVE@192", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro PSAPI_VERSION", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PSAPI_VERSION@1", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct PacketEncryptionContext", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PacketEncryptionContext@906", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct PortResult", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortResult@920", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function PortScanner", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortScanner@4515", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct PacketEncryptionContext", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PacketEncryptionContext@925", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct PortResult", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortResult@939", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function PortScanner", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortScanner@4670", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct PortScannerArgs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortScannerArgs@371", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function PortScannerWrapper", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortScannerWrapper@4560", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function PortScannerWrapper", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::PortScannerWrapper@4715", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro ProcessBasicInformation", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ProcessBasicInformation@333", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct ProxyListener", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ProxyListener@386", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct ProxySession", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ProxySession@349", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct ProxyThreadData", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ProxyThreadData@357", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function RVAtoRawOffset", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::RVAtoRawOffset@503", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ReadFromProcess", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ReadFromProcess@2030", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Reserved1", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Reserved1@863", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ReadFromProcess", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ReadFromProcess@2185", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Reserved1", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Reserved1@882", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct ReverseArgs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ReverseArgs@366", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ReverseShell", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ReverseShell@1921", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ReverseShell", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ReverseShell@2076", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE@316", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro SECURITY_FLAG_IGNORE_INVALID_POLICY", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SECURITY_FLAG_IGNORE_INVALID_POLICY@319", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro SECURITY_FLAG_IGNORE_REVOCATION", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SECURITY_FLAG_IGNORE_REVOCATION@304", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro SLEEP_BASE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SLEEP_BASE@248", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro SYSCALL_ORIGIN_AUTO", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SYSCALL_ORIGIN_AUTO@1264", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro SYSCALL_ORIGIN_NTDLL", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SYSCALL_ORIGIN_NTDLL@1266", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro SYSCALL_ORIGIN_TPRT", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SYSCALL_ORIGIN_TPRT@1265", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro SYSCALL_STUB_SIZE", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SYSCALL_STUB_SIZE@449", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function SerializeBeaconString", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SerializeBeaconString@5613", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function SerializeBeaconString", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SerializeBeaconString@5788", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct SocksConn", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SocksConn@401", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct SocksListener", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::SocksListener@395", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines type_alias Status", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::Status@183", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro TIMEOUT", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::TIMEOUT@242", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro TPRT_MAX_SSN", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::TPRT_MAX_SSN@1190", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines macro TPRT_NAME_XOR", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::TPRT_NAME_XOR@1191", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function TprtStub", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::TprtStub@1258", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function TprtStubForCall", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::TprtStubForCall@1295", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro USER_AGENT", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::USER_AGENT@309", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro USER_AGENT_A", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::USER_AGENT_A@310", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function UTF8ToWide", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::UTF8ToWide@209", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function UploadFileToC2", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::UploadFileToC2@2970", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function UploadFileToC2", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::UploadFileToC2@3125", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro WIN32_LEAN_AND_MEAN", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::WIN32_LEAN_AND_MEAN@2", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function WriteProcessMemory_Unhooked", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::WriteProcessMemory_Unhooked@778", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function WriteProcessMemory_Unhooked", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::WriteProcessMemory_Unhooked@782", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro XOR_KEY", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::XOR_KEY@240", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct _IO_STATUS_BLOCK", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_IO_STATUS_BLOCK@184", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct _LDR_DATA_TABLE_ENTRY", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_LDR_DATA_TABLE_ENTRY@845", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct _LDR_DATA_TABLE_ENTRY", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_LDR_DATA_TABLE_ENTRY@864", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro _NTSTATUS_DEFINED", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_NTSTATUS_DEFINED@156", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct _OBJECT_ATTRIBUTES", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_OBJECT_ATTRIBUTES@175", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct _PEB", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PEB@864", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines struct _PEB_LDR_DATA", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PEB_LDR_DATA@855", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct _PEB", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PEB@883", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines struct _PEB_LDR_DATA", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PEB_LDR_DATA@874", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct _PROCESS_BASIC_INFORMATION", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PROCESS_BASIC_INFORMATION@339", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro _PROCESS_BASIC_INFORMATION_", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_PROCESS_BASIC_INFORMATION_@325", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro _SECURITY_PACKAGE_DEFINITION_", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_SECURITY_PACKAGE_DEFINITION_@322", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro _SP_LSA_MODE_INITIALIZE_DEFINED_", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_SP_LSA_MODE_INITIALIZE_DEFINED_@327", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines struct _UNICODE_STRING", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::_UNICODE_STRING@169", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __attribute__", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__attribute__@1169", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1013", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1021", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1026", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1031", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1036", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1046", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1098", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@996", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function anti_analysis", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::anti_analysis@1405", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function arp_scan_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::arp_scan_thread@2257", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function base64_decode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::base64_decode@2180", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function base64_encode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::base64_encode@2144", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __attribute__", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__attribute__@1306", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1015", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1032", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1040", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1045", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1050", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1055", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1065", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function __declspec", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::__declspec@1117", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function anti_analysis", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::anti_analysis@1554", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function arp_scan_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::arp_scan_thread@2412", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function base64_decode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::base64_decode@2335", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function base64_encode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::base64_encode@2299", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function bof_base64_decode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::bof_base64_decode@105", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function bof_capture_append", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::bof_capture_append@78", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function bof_capture_debug_line", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::bof_capture_debug_line@69", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function bof_capture_end", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::bof_capture_end@62", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function bof_capture_reset", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::bof_capture_reset@45", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function checkDebuggers", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::checkDebuggers@3630", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function cleanSystemLogs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::cleanSystemLogs@4238", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function cleanupProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::cleanupProxy@2656", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function compressDirectory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::compressDirectory@2956", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function create_suspended_process", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::create_suspended_process@4003", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function deleteFilesDelay", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::deleteFilesDelay@5447", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function discoverLocalHosts", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::discoverLocalHosts@2275", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function discover_worker", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::discover_worker@2339", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function downloadAndExecute", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::downloadAndExecute@3715", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function encrypt_data", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::encrypt_data@5364", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function ensurePersistence", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ensurePersistence@4275", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function exec_cmd", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::exec_cmd@5064", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function executeCommand", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeCommand@5461", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function executeLoader", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeLoader@1865", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function executeUACBypass", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeUACBypass@4411", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function extract_shellcode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::extract_shellcode@1820", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function getNetworkConfig", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::getNetworkConfig@2966", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function get_entry_point_rva", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_entry_point_rva@3967", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function get_image_size", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_image_size@3961", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function get_nt_headers", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_nt_headers@3946", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function get_remote_image_base", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_remote_image_base@4010", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function get_shell_cmd", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_shell_cmd@912", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function go", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::go@5630", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function handleAdversary", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleAdversary@5720", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function handleAtomic", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleAtomic@5470", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function handleDownload", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleDownload@5593", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function handleUpload", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleUpload@3142", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function hex_char_to_byte", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hex_char_to_byte@1851", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function hex_to_bytes", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hex_to_bytes@1858", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function hooked", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hooked@5653", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function initProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::initProxy@2347", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function init_aes_context", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::init_aes_context@4792", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function checkDebuggers", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::checkDebuggers@3785", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function cleanSystemLogs", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::cleanSystemLogs@4393", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function cleanupProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::cleanupProxy@2811", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function compressDirectory", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::compressDirectory@3111", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function create_suspended_process", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::create_suspended_process@4158", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function deleteFilesDelay", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::deleteFilesDelay@5622", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function discoverLocalHosts", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::discoverLocalHosts@2430", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function discover_worker", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::discover_worker@2494", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function downloadAndExecute", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::downloadAndExecute@3870", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function encrypt_data", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::encrypt_data@5539", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function ensurePersistence", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::ensurePersistence@4430", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function exec_cmd", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::exec_cmd@5239", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function executeCommand", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeCommand@5636", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function executeLoader", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeLoader@2020", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function executeUACBypass", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::executeUACBypass@4566", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function extract_shellcode", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::extract_shellcode@1975", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function getNetworkConfig", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::getNetworkConfig@3121", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function get_entry_point_rva", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_entry_point_rva@4122", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function get_image_size", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_image_size@4116", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function get_nt_headers", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_nt_headers@4101", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function get_remote_image_base", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_remote_image_base@4165", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function get_shell_cmd", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::get_shell_cmd@931", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function go", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::go@5805", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function handleAdversary", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleAdversary@5895", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function handleAtomic", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleAtomic@5645", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function handleDownload", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleDownload@5768", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function handleUpload", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::handleUpload@3297", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function hex_char_to_byte", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hex_char_to_byte@2006", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function hex_to_bytes", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hex_to_bytes@2013", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function hooked", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::hooked@5828", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function initProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::initProxy@2502", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function init_aes_context", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::init_aes_context@4967", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function init_client_id", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::init_client_id@275", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function isSandboxEnvironment", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isSandboxEnvironment@4336", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function isSensitiveFile", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isSensitiveFile@3240", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function isVMByMAC", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isVMByMAC@1749", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function isValidUUID", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isValidUUID@5422", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function is_64bit", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::is_64bit@3955", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function load_lazyconf", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::load_lazyconf@1429", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function main", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::main@6269", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function isSandboxEnvironment", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isSandboxEnvironment@4491", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function isSensitiveFile", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isSensitiveFile@3395", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function isVMByMAC", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isVMByMAC@1904", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function isValidUUID", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::isValidUUID@5597", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function is_64bit", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::is_64bit@4110", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function load_lazyconf", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::load_lazyconf@1584", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function main", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::main@6459", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines macro min", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::min@301", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function obfuscateFileTimestamp", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::obfuscateFileTimestamp@3416", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function obfuscateFileTimestamps", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::obfuscateFileTimestamps@3446", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function overWrite", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::overWrite@4131", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function patchAMSI", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::patchAMSI@3928", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function pe_buffer_to_virtual_image", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::pe_buffer_to_virtual_image@3973", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function proxy_accept_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::proxy_accept_thread@2449", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function proxy_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::proxy_thread@2378", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function relay_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::relay_thread@2357", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function restartClient", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::restartClient@3589", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function retry_http_request", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::retry_http_request@4810", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function scanPort", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::scanPort@4464", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function searchCredentials", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::searchCredentials@3287", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function selfDestruct", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::selfDestruct@3168", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function simulateLegitimateTraffic", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::simulateLegitimateTraffic@3510", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_accept_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_accept_thread@2860", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_client_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_client_thread@2730", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_read_full", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_read_full@2688", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_relay_pair", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_relay_pair@2712", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_write_full", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_write_full@2700", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function startProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::startProxy@2517", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function startSocks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::startSocks@2883", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function stopProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stopProxy@2604", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function stopSocks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stopSocks@2936", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function stristr", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stristr@3224", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function tcp_probe_alive", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::tcp_probe_alive@2220", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function tryPrivilegeEscalation", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::tryPrivilegeEscalation@4406", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function update_remote_entry_point", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::update_remote_entry_point@4104", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function obfuscateFileTimestamp", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::obfuscateFileTimestamp@3571", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function obfuscateFileTimestamps", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::obfuscateFileTimestamps@3601", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function overWrite", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::overWrite@4286", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function patchAMSI", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::patchAMSI@4083", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function pe_buffer_to_virtual_image", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::pe_buffer_to_virtual_image@4128", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function proxy_accept_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::proxy_accept_thread@2604", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function proxy_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::proxy_thread@2533", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function relay_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::relay_thread@2512", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function restartClient", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::restartClient@3744", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function retry_http_request", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::retry_http_request@4985", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function scanPort", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::scanPort@4619", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function searchCredentials", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::searchCredentials@3442", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function selfDestruct", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::selfDestruct@3323", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function set_syscall_origin", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::set_syscall_origin@1281", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function simulateLegitimateTraffic", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::simulateLegitimateTraffic@3665", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_accept_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_accept_thread@3015", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_client_thread", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_client_thread@2885", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_read_full", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_read_full@2843", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_relay_pair", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_relay_pair@2867", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function socks_write_full", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::socks_write_full@2855", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function startProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::startProxy@2672", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function startSocks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::startSocks@3038", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function stopProxy", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stopProxy@2759", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function stopSocks", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stopSocks@3091", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function stristr", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::stristr@3379", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function syscall_origin_effective", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::syscall_origin_effective@1276", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function syscall_origin_mode_name", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::syscall_origin_mode_name@1269", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function tcp_probe_alive", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::tcp_probe_alive@2375", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function tryPrivilegeEscalation", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::tryPrivilegeEscalation@4561", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function update_remote_entry_point", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::update_remote_entry_point@4259", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.c defines function valid_runtime_client_id", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::valid_runtime_client_id@264", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "beacon.c defines function xor_string", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::xor_string@1398", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.c defines function xor_string", "relation": "defines", "source": "file:beacon.c", "target": "sym:beacon.c::xor_string@1547", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h imports external windows.h", "relation": "imports", "source": "file:beacon.h", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "beacon.h defines macro BEACON_H", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::BEACON_H@21", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_ERROR@42", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::CALLBACK_OUTPUT@41", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h defines struct datap", "relation": "defines", "source": "file:beacon.h", "target": "sym:beacon.h::datap@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h imports external windows.h", "relation": "imports", "source": "file:bof/blister_loader/beacon.h", "target": "ext:windows.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro BEACON_H", "relation": "defines", "source": "file:bof/blister_loader/beacon.h", "target": "sym:bof/blister_loader/beacon.h::BEACON_H@21", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:bof/blister_loader/beacon.h", "target": "sym:bof/blister_loader/beacon.h::CALLBACK_ERROR@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:bof/blister_loader/beacon.h", "target": "sym:bof/blister_loader/beacon.h::CALLBACK_OUTPUT@41", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "beacon.h defines struct datap", "relation": "defines", "source": "file:bof/blister_loader/beacon.h", "target": "sym:bof/blister_loader/beacon.h::datap@25", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c imports external windows.h", "relation": "imports", "source": "file:bof/blister_loader/blister_loader.c", "target": "ext:windows.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "blister_loader.c imports beacon.h", "relation": "resolved_imports", "source": "file:bof/blister_loader/blister_loader.c", "target": "file:bof/blister_loader/beacon.h", "weight": 0.85}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::CALLBACK_ERROR@8", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines macro CALLBACK_OUTPUT", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::CALLBACK_OUTPUT@5", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines macro ERROR_SERVICE_ALREADY_RUNNING", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::ERROR_SERVICE_ALREADY_RUNNING@15", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines macro ERROR_SERVICE_EXISTS", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::ERROR_SERVICE_EXISTS@12", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines variable __imp_GetProcAddress", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::__imp_GetProcAddress@19", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines variable __imp_LoadLibraryA", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::__imp_LoadLibraryA@18", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function b64_value", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::b64_value@102", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function bl_contains", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::bl_contains@90", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function bl_copy", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::bl_copy@49", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function bl_eq_ci", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::bl_eq_ci@62", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function bl_starts_ci", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::bl_starts_ci@76", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function bl_strlen", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::bl_strlen@42", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function decode_b64_file", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::decode_b64_file@111", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function go", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::go@208", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function next_token", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::next_token@182", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "blister_loader.c defines function state_name", "relation": "defines", "source": "file:bof/blister_loader/blister_loader.c", "target": "sym:bof/blister_loader/blister_loader.c::state_name@195", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h imports external windows.h", "relation": "imports", "source": "file:bof/calc/beacon.h", "target": "ext:windows.h", "weight": 0.85}
 {"confidence": "EXTRACTED", "description": "beacon.h defines macro BEACON_H", "relation": "defines", "source": "file:bof/calc/beacon.h", "target": "sym:bof/calc/beacon.h::BEACON_H@21", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "beacon.h defines macro CALLBACK_ERROR", "relation": "defines", "source": "file:bof/calc/beacon.h", "target": "sym:bof/calc/beacon.h::CALLBACK_ERROR@42", "weight": 0.7}
@@ -1524,7 +1582,7 @@
 {"confidence": "EXTRACTED", "description": "cJSON.h defines type_alias cJSON_bool", "relation": "defines", "source": "file:cJSON.h", "target": "sym:cJSON.h::cJSON_bool@120", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "cJSON.h defines variable next", "relation": "defines", "source": "file:cJSON.h", "target": "sym:cJSON.h::next@27", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "cJSON.h defines function sensitive", "relation": "defines", "source": "file:cJSON.h", "target": "sym:cJSON.h::sensitive@249", "weight": 0.7}
-{"confidence": "EXTRACTED", "description": "gen_beacon.sh defines function crc32", "relation": "defines", "source": "file:gen_beacon.sh", "target": "sym:gen_beacon.sh::crc32@6653", "weight": 0.7}
+{"confidence": "EXTRACTED", "description": "gen_beacon.sh defines function crc32", "relation": "defines", "source": "file:gen_beacon.sh", "target": "sym:gen_beacon.sh::crc32@6849", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "gen_beacon.sh defines function show_help", "relation": "defines", "source": "file:gen_beacon.sh", "target": "sym:gen_beacon.sh::show_help@46", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "gen_beacon.sh defines function xor_string", "relation": "defines", "source": "file:gen_beacon.sh", "target": "sym:gen_beacon.sh::xor_string@231", "weight": 0.7}
 {"confidence": "EXTRACTED", "description": "gen_dll_rev.sh defines function usage", "relation": "defines", "source": "file:gen_dll_rev.sh", "target": "sym:gen_dll_rev.sh::usage@12", "weight": 0.7}

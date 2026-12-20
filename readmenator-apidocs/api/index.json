@@ -2,21 +2,21 @@
  "schema_version": 1,
  "format": "jsonl",
  "meta": {
-  "modules": 25,
-  "entities": 743,
+  "modules": 27,
+  "entities": 765,
   "languages": {
-   "c": 9,
-   "h": 7,
+   "c": 10,
+   "h": 8,
    "py": 2,
    "sh": 7
   },
   "kinds": {
-   "function": 228,
-   "macro": 169,
-   "module": 25,
-   "struct": 39,
+   "function": 234,
+   "macro": 180,
+   "module": 27,
+   "struct": 40,
    "type_alias": 16,
-   "variable": 266
+   "variable": 268
   },
   "truncated": false,
   "skipped_files": 17,
@@ -24,30 +24,30 @@
  },
  "coverage": {
   "overall": {
-   "documented": 104,
-   "total": 477,
-   "percent": 21.8
+   "documented": 108,
+   "total": 497,
+   "percent": 21.7
   },
   "by_kind": {
    "function": {
-    "documented": 65,
-    "total": 228,
-    "percent": 28.5
+    "documented": 67,
+    "total": 234,
+    "percent": 28.6
    },
    "macro": {
-    "documented": 20,
-    "total": 169,
-    "percent": 11.8
+    "documented": 22,
+    "total": 180,
+    "percent": 12.2
    },
    "module": {
     "documented": 10,
-    "total": 25,
-    "percent": 40.0
+    "total": 27,
+    "percent": 37.0
    },
    "struct": {
     "documented": 3,
-    "total": 39,
-    "percent": 7.7
+    "total": 40,
+    "percent": 7.5
    },
    "type_alias": {
     "documented": 6,
@@ -82,13 +82,23 @@
     "percent": 100.0
    },
    "beacon.c": {
-    "documented": 50,
-    "total": 188,
-    "percent": 26.6
+    "documented": 54,
+    "total": 198,
+    "percent": 27.3
    },
    "beacon.h": {
     "documented": 0,
     "total": 4,
+    "percent": 0.0
+   },
+   "bof/blister_loader/beacon.h": {
+    "documented": 0,
+    "total": 4,
+    "percent": 0.0
+   },
+   "bof/blister_loader/blister_loader.c": {
+    "documented": 0,
+    "total": 6,
     "percent": 0.0
    },
    "bof/calc/beacon.h": {
@@ -212,12 +222,22 @@
   {
    "uid": "beacon.c",
    "path": "modules/beacon.c.jsonl",
-   "entities": 188
+   "entities": 198
   },
   {
    "uid": "beacon.h",
    "path": "modules/beacon.h.jsonl",
    "entities": 4
+  },
+  {
+   "uid": "bof/blister_loader/beacon.h",
+   "path": "modules/bof.blister_loader.beacon.h.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "bof/blister_loader/blister_loader.c",
+   "path": "modules/bof.blister_loader.blister_loader.c.jsonl",
+   "entities": 8
   },
   {
    "uid": "bof/calc/beacon.h",
@@ -312,7 +332,7 @@
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 373
+  "total": 389
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

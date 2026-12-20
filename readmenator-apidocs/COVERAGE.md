@@ -1,6 +1,6 @@
 # Documentation Coverage
 
-Overall: **21.8%** (104 of 477 public modules, types, and callables). Data members are excluded from the ratio.
+Overall: **21.7%** (108 of 497 public modules, types, and callables). Data members are excluded from the ratio.
 
 [Back to index](index.md)
 
@@ -8,10 +8,10 @@ Overall: **21.8%** (104 of 477 public modules, types, and callables). Data membe
 
 | Kind | Documented | Total | Coverage |
 |---|---|---|---|
-| function | 65 | 228 | 28.5% |
-| macro | 20 | 169 | 11.8% |
-| module | 10 | 25 | 40.0% |
-| struct | 3 | 39 | 7.7% |
+| function | 67 | 234 | 28.6% |
+| macro | 22 | 180 | 12.2% |
+| module | 10 | 27 | 37.0% |
+| struct | 3 | 40 | 7.5% |
 | type_alias | 6 | 16 | 37.5% |
 
 ## By module (lowest first)
@@ -20,6 +20,8 @@ Overall: **21.8%** (104 of 477 public modules, types, and callables). Data membe
 |---|---|---|---|
 | [`COFFLoader.h`](modules/COFFLoader.h.md) | 0 | 1 | 0.0% |
 | [`beacon.h`](modules/beacon.h.md) | 0 | 4 | 0.0% |
+| [`bof/blister_loader/beacon.h`](modules/bof.blister_loader.beacon.h.md) | 0 | 4 | 0.0% |
+| [`bof/blister_loader/blister_loader.c`](modules/bof.blister_loader.blister_loader.c.md) | 0 | 6 | 0.0% |
 | [`bof/calc/beacon.h`](modules/bof.calc.beacon.h.md) | 0 | 4 | 0.0% |
 | [`bof/desktop_vnc/desktop_vnc.c`](modules/bof.desktop_vnc.desktop_vnc.c.md) | 0 | 18 | 0.0% |
 | [`bof/etw/beacon.h`](modules/bof.etw.beacon.h.md) | 0 | 4 | 0.0% |
@@ -32,7 +34,7 @@ Overall: **21.8%** (104 of 477 public modules, types, and callables). Data membe
 | [`cJSON.h`](modules/cJSON.h.md) | 8 | 37 | 21.6% |
 | [`stub.c`](modules/stub.c.md) | 7 | 30 | 23.3% |
 | [`aes.h`](modules/aes.h.md) | 5 | 21 | 23.8% |
-| [`beacon.c`](modules/beacon.c.md) | 50 | 188 | 26.6% |
+| [`beacon.c`](modules/beacon.c.md) | 54 | 198 | 27.3% |
 | [`aes.c`](modules/aes.c.md) | 8 | 24 | 33.3% |
 | [`bof/calc/calc.c`](modules/bof.calc.calc.c.md) | 1 | 2 | 50.0% |
 | [`bof/whoami/whoami.c`](modules/bof.whoami.whoami.c.md) | 1 | 2 | 50.0% |
@@ -48,7 +50,7 @@ Overall: **21.8%** (104 of 477 public modules, types, and callables). Data membe
 
 DOC001 undocumented public item, DOC002 parameter not documented, DOC003 documented parameter missing from the signature (stale doc), DOC004 return value not documented, DOC005 raised exception not documented.
 
-DOC001: 373
+DOC001: 389
 
 - DOC001 `COFFLoader.h:1` module COFFLoader.h is not documented
 - DOC001 `COFFLoader3.c:1` module COFFLoader3.c is not documented
@@ -163,91 +165,107 @@ DOC001: 373
 - DOC001 `beacon.c:386` struct ProxyListener is not documented
 - DOC001 `beacon.c:395` struct SocksListener is not documented
 - DOC001 `beacon.c:401` struct SocksConn is not documented
-- DOC001 `beacon.c:812` macro NUM_USER_AGENTS is not documented
-- DOC001 `beacon.c:821` macro NUM_URLS is not documented
-- DOC001 `beacon.c:828` macro NUM_UAS is not documented
-- DOC001 `beacon.c:845` struct _LDR_DATA_TABLE_ENTRY is not documented
-- DOC001 `beacon.c:854` type_alias Length is not documented
-- DOC001 `beacon.c:855` struct _PEB_LDR_DATA is not documented
-- DOC001 `beacon.c:863` type_alias Reserved1 is not documented
-- DOC001 `beacon.c:864` struct _PEB is not documented
-- DOC001 `beacon.c:877` macro NT_SUCCESS is not documented
-- DOC001 `beacon.c:881` type_alias NTSTATUS is not documented
-- DOC001 `beacon.c:906` struct PacketEncryptionContext is not documented
-- DOC001 `beacon.c:912` function get_shell_cmd is not documented
-- DOC001 `beacon.c:920` struct PortResult is not documented
-- DOC001 `beacon.c:996` function __declspec is not documented
-- DOC001 `beacon.c:1013` function __declspec is not documented
-- DOC001 `beacon.c:1021` function __declspec is not documented
-- DOC001 `beacon.c:1026` function __declspec is not documented
-- DOC001 `beacon.c:1031` function __declspec is not documented
-- DOC001 `beacon.c:1036` function __declspec is not documented
-- DOC001 `beacon.c:1046` function __declspec is not documented
-- DOC001 `beacon.c:1098` function __declspec is not documented
-- DOC001 `beacon.c:1152` function GetSyscallNumber is not documented
-- DOC001 `beacon.c:1164` function HellsGate is not documented
-- DOC001 `beacon.c:1169` function __attribute__ is not documented
-- DOC001 `beacon.c:1185` function GetProcessIdByName is not documented
-- DOC001 `beacon.c:1429` function load_lazyconf is not documented
-- DOC001 `beacon.c:1701` function GetNtdllBase is not documented
-- DOC001 `beacon.c:1749` function isVMByMAC is not documented
-- DOC001 `beacon.c:1858` function hex_to_bytes is not documented
-- DOC001 `beacon.c:2104` function GetJitteredSleep is not documented
-- DOC001 `beacon.c:2109` function GetUsefulSoftware is not documented
-- DOC001 `beacon.c:2144` function base64_encode is not documented
-- DOC001 `beacon.c:2180` function base64_decode is not documented
-- DOC001 `beacon.c:2213` struct ArpScanArgs is not documented
-- DOC001 `beacon.c:2257` function arp_scan_thread is not documented
-- DOC001 `beacon.c:2275` function discoverLocalHosts is not documented
-- DOC001 `beacon.c:2339` function discover_worker is not documented
-- DOC001 `beacon.c:2347` function initProxy is not documented
-- DOC001 `beacon.c:2517` function startProxy is not documented
-- DOC001 `beacon.c:2604` function stopProxy is not documented
-- DOC001 `beacon.c:2656` function cleanupProxy is not documented
-- DOC001 `beacon.c:2730` function socks_client_thread is not documented
-- DOC001 `beacon.c:2860` function socks_accept_thread is not documented
-- DOC001 `beacon.c:2883` function startSocks is not documented
-- DOC001 `beacon.c:2936` function stopSocks is not documented
-- DOC001 `beacon.c:2970` function UploadFileToC2 is not documented
-- DOC001 `beacon.c:3224` function stristr is not documented
-- DOC001 `beacon.c:3240` function isSensitiveFile is not documented
-- DOC001 `beacon.c:3287` function searchCredentials is not documented
-- DOC001 `beacon.c:3589` function restartClient is not documented
-- DOC001 `beacon.c:3630` function checkDebuggers is not documented
-- DOC001 `beacon.c:3692` function MapPEToMemory is not documented
-- DOC001 `beacon.c:3715` function downloadAndExecute is not documented
-- DOC001 `beacon.c:3765` function DecryptPacket is not documented
-- DOC001 `beacon.c:3861` function GetIPs is not documented
-- DOC001 `beacon.c:3895` function GetHostname is not documented
-- DOC001 `beacon.c:3911` function GetUsername is not documented
-- DOC001 `beacon.c:3928` function patchAMSI is not documented
-- DOC001 `beacon.c:3955` function is_64bit is not documented
-- DOC001 `beacon.c:3961` function get_image_size is not documented
-- DOC001 `beacon.c:3967` function get_entry_point_rva is not documented
-- DOC001 `beacon.c:3973` function pe_buffer_to_virtual_image is not documented
-- DOC001 `beacon.c:4003` function create_suspended_process is not documented
-- DOC001 `beacon.c:4010` function get_remote_image_base is not documented
-- DOC001 `beacon.c:4104` function update_remote_entry_point is not documented
-- DOC001 `beacon.c:4406` function tryPrivilegeEscalation is not documented
-- DOC001 `beacon.c:4411` function executeUACBypass is not documented
-- DOC001 `beacon.c:4464` function scanPort is not documented
-- DOC001 `beacon.c:4560` function PortScannerWrapper is not documented
-- DOC001 `beacon.c:4792` function init_aes_context is not documented
-- DOC001 `beacon.c:5239` function DownloadToBuffer is not documented
-- DOC001 `beacon.c:5333` function DownloadFromURL is not documented
-- DOC001 `beacon.c:5364` function encrypt_data is not documented
-- DOC001 `beacon.c:5422` function isValidUUID is not documented
-- DOC001 `beacon.c:5447` function deleteFilesDelay is not documented
-- DOC001 `beacon.c:5461` function executeCommand is not documented
-- DOC001 `beacon.c:5470` function handleAtomic is not documented
-- DOC001 `beacon.c:5613` function SerializeBeaconString is not documented
-- DOC001 `beacon.c:5622` function BeaconDataSerializeString is not documented
-- DOC001 `beacon.c:5630` function go is not documented
-- DOC001 `beacon.c:5653` function hooked is not documented
+- DOC001 `beacon.c:831` macro NUM_USER_AGENTS is not documented
+- DOC001 `beacon.c:840` macro NUM_URLS is not documented
+- DOC001 `beacon.c:847` macro NUM_UAS is not documented
+- DOC001 `beacon.c:864` struct _LDR_DATA_TABLE_ENTRY is not documented
+- DOC001 `beacon.c:873` type_alias Length is not documented
+- DOC001 `beacon.c:874` struct _PEB_LDR_DATA is not documented
+- DOC001 `beacon.c:882` type_alias Reserved1 is not documented
+- DOC001 `beacon.c:883` struct _PEB is not documented
+- DOC001 `beacon.c:896` macro NT_SUCCESS is not documented
+- DOC001 `beacon.c:900` type_alias NTSTATUS is not documented
+- DOC001 `beacon.c:925` struct PacketEncryptionContext is not documented
+- DOC001 `beacon.c:931` function get_shell_cmd is not documented
+- DOC001 `beacon.c:939` struct PortResult is not documented
+- DOC001 `beacon.c:1015` function __declspec is not documented
+- DOC001 `beacon.c:1032` function __declspec is not documented
+- DOC001 `beacon.c:1040` function __declspec is not documented
+- DOC001 `beacon.c:1045` function __declspec is not documented
+- DOC001 `beacon.c:1050` function __declspec is not documented
+- DOC001 `beacon.c:1055` function __declspec is not documented
+- DOC001 `beacon.c:1065` function __declspec is not documented
+- DOC001 `beacon.c:1117` function __declspec is not documented
+- DOC001 `beacon.c:1171` function GetSyscallNumber is not documented
+- DOC001 `beacon.c:1191` macro TPRT_NAME_XOR is not documented
+- DOC001 `beacon.c:1258` function TprtStub is not documented
+- DOC001 `beacon.c:1265` macro SYSCALL_ORIGIN_TPRT is not documented
+- DOC001 `beacon.c:1266` macro SYSCALL_ORIGIN_NTDLL is not documented
+- DOC001 `beacon.c:1281` function set_syscall_origin is not documented
+- DOC001 `beacon.c:1300` function HellsGate is not documented
+- DOC001 `beacon.c:1306` function __attribute__ is not documented
+- DOC001 `beacon.c:1322` function HellDescent is not documented
+- DOC001 `beacon.c:1334` function GetProcessIdByName is not documented
+- DOC001 `beacon.c:1584` function load_lazyconf is not documented
+- DOC001 `beacon.c:1856` function GetNtdllBase is not documented
+- DOC001 `beacon.c:1904` function isVMByMAC is not documented
+- DOC001 `beacon.c:2013` function hex_to_bytes is not documented
+- DOC001 `beacon.c:2259` function GetJitteredSleep is not documented
+- DOC001 `beacon.c:2264` function GetUsefulSoftware is not documented
+- DOC001 `beacon.c:2299` function base64_encode is not documented
+- DOC001 `beacon.c:2335` function base64_decode is not documented
+- DOC001 `beacon.c:2368` struct ArpScanArgs is not documented
+- DOC001 `beacon.c:2412` function arp_scan_thread is not documented
+- DOC001 `beacon.c:2430` function discoverLocalHosts is not documented
+- DOC001 `beacon.c:2494` function discover_worker is not documented
+- DOC001 `beacon.c:2502` function initProxy is not documented
+- DOC001 `beacon.c:2672` function startProxy is not documented
+- DOC001 `beacon.c:2759` function stopProxy is not documented
+- DOC001 `beacon.c:2811` function cleanupProxy is not documented
+- DOC001 `beacon.c:2885` function socks_client_thread is not documented
+- DOC001 `beacon.c:3015` function socks_accept_thread is not documented
+- DOC001 `beacon.c:3038` function startSocks is not documented
+- DOC001 `beacon.c:3091` function stopSocks is not documented
+- DOC001 `beacon.c:3125` function UploadFileToC2 is not documented
+- DOC001 `beacon.c:3379` function stristr is not documented
+- DOC001 `beacon.c:3395` function isSensitiveFile is not documented
+- DOC001 `beacon.c:3442` function searchCredentials is not documented
+- DOC001 `beacon.c:3744` function restartClient is not documented
+- DOC001 `beacon.c:3785` function checkDebuggers is not documented
+- DOC001 `beacon.c:3847` function MapPEToMemory is not documented
+- DOC001 `beacon.c:3870` function downloadAndExecute is not documented
+- DOC001 `beacon.c:3920` function DecryptPacket is not documented
+- DOC001 `beacon.c:4016` function GetIPs is not documented
+- DOC001 `beacon.c:4050` function GetHostname is not documented
+- DOC001 `beacon.c:4066` function GetUsername is not documented
+- DOC001 `beacon.c:4083` function patchAMSI is not documented
+- DOC001 `beacon.c:4110` function is_64bit is not documented
+- DOC001 `beacon.c:4116` function get_image_size is not documented
+- DOC001 `beacon.c:4122` function get_entry_point_rva is not documented
+- DOC001 `beacon.c:4128` function pe_buffer_to_virtual_image is not documented
+- DOC001 `beacon.c:4158` function create_suspended_process is not documented
+- DOC001 `beacon.c:4165` function get_remote_image_base is not documented
+- DOC001 `beacon.c:4259` function update_remote_entry_point is not documented
+- DOC001 `beacon.c:4561` function tryPrivilegeEscalation is not documented
+- DOC001 `beacon.c:4566` function executeUACBypass is not documented
+- DOC001 `beacon.c:4619` function scanPort is not documented
+- DOC001 `beacon.c:4715` function PortScannerWrapper is not documented
+- DOC001 `beacon.c:4967` function init_aes_context is not documented
+- DOC001 `beacon.c:5414` function DownloadToBuffer is not documented
+- DOC001 `beacon.c:5508` function DownloadFromURL is not documented
+- DOC001 `beacon.c:5539` function encrypt_data is not documented
+- DOC001 `beacon.c:5597` function isValidUUID is not documented
+- DOC001 `beacon.c:5622` function deleteFilesDelay is not documented
+- DOC001 `beacon.c:5636` function executeCommand is not documented
+- DOC001 `beacon.c:5645` function handleAtomic is not documented
+- DOC001 `beacon.c:5788` function SerializeBeaconString is not documented
+- DOC001 `beacon.c:5797` function BeaconDataSerializeString is not documented
+- DOC001 `beacon.c:5805` function go is not documented
+- DOC001 `beacon.c:5828` function hooked is not documented
 - DOC001 `beacon.h:1` module beacon.h is not documented
 - DOC001 `beacon.h:25` struct datap is not documented
 - DOC001 `beacon.h:41` macro CALLBACK_OUTPUT is not documented
 - DOC001 `beacon.h:42` macro CALLBACK_ERROR is not documented
+- DOC001 `bof/blister_loader/beacon.h:1` module bof/blister_loader/beacon.h is not documented
+- DOC001 `bof/blister_loader/beacon.h:25` struct datap is not documented
+- DOC001 `bof/blister_loader/beacon.h:41` macro CALLBACK_OUTPUT is not documented
+- DOC001 `bof/blister_loader/beacon.h:42` macro CALLBACK_ERROR is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:1` module bof/blister_loader/blister_loader.c is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:5` macro CALLBACK_OUTPUT is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:8` macro CALLBACK_ERROR is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:12` macro ERROR_SERVICE_EXISTS is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:15` macro ERROR_SERVICE_ALREADY_RUNNING is not documented
+- DOC001 `bof/blister_loader/blister_loader.c:208` function go is not documented
 - DOC001 `bof/calc/beacon.h:1` module bof/calc/beacon.h is not documented
 - DOC001 `bof/calc/beacon.h:25` struct datap is not documented
 - DOC001 `bof/calc/beacon.h:41` macro CALLBACK_OUTPUT is not documented
@@ -394,7 +412,7 @@ DOC001: 373
 - DOC001 `cJSON.h:132` macro CJSON_CIRCULAR_LIMIT is not documented
 - DOC001 `cJSON.h:249` function sensitive is not documented
 - DOC001 `cJSON.h:273` macro cJSON_SetNumberValue is not documented
-- DOC001 `gen_beacon.sh:6653` function crc32 is not documented
+- DOC001 `gen_beacon.sh:6849` function crc32 is not documented
 - DOC001 `generate_hashs.py:23` function djb2 is not documented
 - DOC001 `generate_hashs.py:223` function generate_coff_loader is not documented
 - DOC001 `generate_hashs.py:491` function generate_bof_test is not documented

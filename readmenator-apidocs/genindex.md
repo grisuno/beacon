@@ -74,11 +74,15 @@
 - [`C2_URL`](modules/stub.c.md#c2_url) macro in `stub.c`
 - [`C2_USER`](modules/beacon.c.md#c2_user) macro in `beacon.c`
 - [`CALLBACK_ERROR`](modules/beacon.h.md#callback_error) macro in `beacon.h`
+- [`CALLBACK_ERROR`](modules/bof.blister_loader.beacon.h.md#callback_error) macro in `bof/blister_loader/beacon.h`
+- [`CALLBACK_ERROR`](modules/bof.blister_loader.blister_loader.c.md#callback_error) macro in `bof/blister_loader/blister_loader.c`
 - [`CALLBACK_ERROR`](modules/bof.calc.beacon.h.md#callback_error) macro in `bof/calc/beacon.h`
 - [`CALLBACK_ERROR`](modules/bof.desktop_vnc.desktop_vnc.c.md#callback_error) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`CALLBACK_ERROR`](modules/bof.etw.beacon.h.md#callback_error) macro in `bof/etw/beacon.h`
 - [`CALLBACK_ERROR`](modules/bof.whoami.beacon.h.md#callback_error) macro in `bof/whoami/beacon.h`
 - [`CALLBACK_OUTPUT`](modules/beacon.h.md#callback_output) macro in `beacon.h`
+- [`CALLBACK_OUTPUT`](modules/bof.blister_loader.beacon.h.md#callback_output) macro in `bof/blister_loader/beacon.h`
+- [`CALLBACK_OUTPUT`](modules/bof.blister_loader.blister_loader.c.md#callback_output) macro in `bof/blister_loader/blister_loader.c`
 - [`CALLBACK_OUTPUT`](modules/bof.calc.beacon.h.md#callback_output) macro in `bof/calc/beacon.h`
 - [`CALLBACK_OUTPUT`](modules/bof.desktop_vnc.desktop_vnc.c.md#callback_output) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`CALLBACK_OUTPUT`](modules/bof.etw.beacon.h.md#callback_output) macro in `bof/etw/beacon.h`
@@ -214,6 +218,7 @@
 ## D
 
 - [`datap`](modules/beacon.h.md#datap) struct in `beacon.h`
+- [`datap`](modules/bof.blister_loader.beacon.h.md#datap) struct in `bof/blister_loader/beacon.h`
 - [`datap`](modules/bof.calc.beacon.h.md#datap) struct in `bof/calc/beacon.h`
 - [`datap`](modules/bof.etw.beacon.h.md#datap) struct in `bof/etw/beacon.h`
 - [`datap`](modules/bof.whoami.beacon.h.md#datap) struct in `bof/whoami/beacon.h`
@@ -252,6 +257,8 @@
 - [`encrypt_data`](modules/beacon.c.md#encrypt_data) function in `beacon.c`
 - [`ensurePersistence`](modules/beacon.c.md#ensurepersistence) function in `beacon.c`
 - [`error`](modules/cJSON.c.md#error) struct in `cJSON.c`
+- [`ERROR_SERVICE_ALREADY_RUNNING`](modules/bof.blister_loader.blister_loader.c.md#error_service_already_running) macro in `bof/blister_loader/blister_loader.c`
+- [`ERROR_SERVICE_EXISTS`](modules/bof.blister_loader.blister_loader.c.md#error_service_exists) macro in `bof/blister_loader/blister_loader.c`
 - [`exec_cmd`](modules/beacon.c.md#exec_cmd) function in `beacon.c`
 - [`executeCommand`](modules/beacon.c.md#executecommand) function in `beacon.c`
 - [`executeLoader`](modules/beacon.c.md#executeloader) function in `beacon.c`
@@ -303,6 +310,7 @@
 - [`GetUsefulSoftware`](modules/beacon.c.md#getusefulsoftware) function in `beacon.c`
 - [`GetUsername`](modules/beacon.c.md#getusername) function in `beacon.c`
 - [`go`](modules/beacon.c.md#go) function in `beacon.c`
+- [`go`](modules/bof.blister_loader.blister_loader.c.md#go) function in `bof/blister_loader/blister_loader.c`
 - [`go`](modules/bof.calc.calc.c.md#go) function in `bof/calc/calc.c`
 - [`go`](modules/bof.desktop_vnc.desktop_vnc.c.md#go) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`go`](modules/bof.etw.etw.c.md#go) function in `bof/etw/etw.c`
@@ -317,6 +325,7 @@
 - [`handleAtomic`](modules/beacon.c.md#handleatomic) function in `beacon.c`
 - [`handleDownload`](modules/beacon.c.md#handledownload) function in `beacon.c`
 - [`handleUpload`](modules/beacon.c.md#handleupload) function in `beacon.c`
+- [`HellDescent`](modules/beacon.c.md#helldescent) function in `beacon.c`
 - [`HellsGate`](modules/beacon.c.md#hellsgate) function in `beacon.c`
 - [`hex_char_to_byte`](modules/beacon.c.md#hex_char_to_byte) function in `beacon.c`
 - [`hex_to_bytes`](modules/beacon.c.md#hex_to_bytes) function in `beacon.c`
@@ -454,6 +463,7 @@
 - [`__imp_GetModuleInformation`](modules/COFFLoader3.c.md#__imp_getmoduleinformation) variable in `COFFLoader3.c`
 - [`__imp_GetNativeSystemInfo`](modules/COFFLoader3.c.md#__imp_getnativesysteminfo) variable in `COFFLoader3.c`
 - [`__imp_GetProcAddress`](modules/COFFLoader3.c.md#__imp_getprocaddress) variable in `COFFLoader3.c`
+- [`__imp_GetProcAddress`](modules/bof.blister_loader.blister_loader.c.md#__imp_getprocaddress) variable in `bof/blister_loader/blister_loader.c`
 - [`__imp_GetProcAddress`](modules/bof.calc.calc.c.md#__imp_getprocaddress) variable in `bof/calc/calc.c`
 - [`__imp_GetProcAddress`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_getprocaddress) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_GetProcAddress`](modules/bof.etw.etw.c.md#__imp_getprocaddress) variable in `bof/etw/etw.c`
@@ -493,6 +503,7 @@
 - [`__imp_listen`](modules/COFFLoader3.c.md#__imp_listen) variable in `COFFLoader3.c`
 - [`__imp_listen`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_listen) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_LoadLibraryA`](modules/COFFLoader3.c.md#__imp_loadlibrarya) variable in `COFFLoader3.c`
+- [`__imp_LoadLibraryA`](modules/bof.blister_loader.blister_loader.c.md#__imp_loadlibrarya) variable in `bof/blister_loader/blister_loader.c`
 - [`__imp_LoadLibraryA`](modules/bof.calc.calc.c.md#__imp_loadlibrarya) variable in `bof/calc/calc.c`
 - [`__imp_LoadLibraryA`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_loadlibrarya) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_LoadLibraryA`](modules/bof.whoami.whoami.c.md#__imp_loadlibrarya) variable in `bof/whoami/whoami.c`
@@ -608,6 +619,7 @@
 - [`__imp_WSAStartup`](modules/COFFLoader3.c.md#__imp_wsastartup) variable in `COFFLoader3.c`
 - [`__imp_WSAStartup`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_wsastartup) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`init_aes_context`](modules/beacon.c.md#init_aes_context) function in `beacon.c`
+- [`InitializeTprtSyscalls`](modules/beacon.c.md#initializetprtsyscalls) function in `beacon.c`
 - [`InitializeUnhookedSyscalls`](modules/beacon.c.md#initializeunhookedsyscalls) function in `beacon.c`
 - [`initProxy`](modules/beacon.c.md#initproxy) function in `beacon.c`
 - [`InMemoryOrderLinks`](modules/beacon.c.md#inmemoryorderlinks) type_alias in `beacon.c`
@@ -763,6 +775,7 @@
 - [`selfDestruct`](modules/stub.c.md#selfdestruct) function in `stub.c`
 - [`sensitive`](modules/cJSON.h.md#sensitive) function in `cJSON.h`
 - [`SerializeBeaconString`](modules/beacon.c.md#serializebeaconstring) function in `beacon.c`
+- [`set_syscall_origin`](modules/beacon.c.md#set_syscall_origin) function in `beacon.c`
 - [`short`](modules/bof.desktop_vnc.desktop_vnc.c.md#short) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`show_help`](modules/gen_beacon.sh.md#show_help) function in `gen_beacon.sh`
 - [`show_help`](modules/gen_module.sh.md#show_help) function in `gen_module.sh`
@@ -781,6 +794,9 @@
 - [`stopSocks`](modules/beacon.c.md#stopsocks) function in `beacon.c`
 - [`stristr`](modules/beacon.c.md#stristr) function in `beacon.c`
 - [`SymbolHash`](modules/COFFLoader3.c.md#symbolhash) struct in `COFFLoader3.c`
+- [`SYSCALL_ORIGIN_AUTO`](modules/beacon.c.md#syscall_origin_auto) macro in `beacon.c`
+- [`SYSCALL_ORIGIN_NTDLL`](modules/beacon.c.md#syscall_origin_ntdll) macro in `beacon.c`
+- [`SYSCALL_ORIGIN_TPRT`](modules/beacon.c.md#syscall_origin_tprt) macro in `beacon.c`
 - [`SYSCALL_STUB_SIZE`](modules/beacon.c.md#syscall_stub_size) macro in `beacon.c`
 
 <a id="t"></a>
@@ -788,6 +804,10 @@
 ## T
 
 - [`TIMEOUT`](modules/beacon.c.md#timeout) macro in `beacon.c`
+- [`TPRT_MAX_SSN`](modules/beacon.c.md#tprt_max_ssn) macro in `beacon.c`
+- [`TPRT_NAME_XOR`](modules/beacon.c.md#tprt_name_xor) macro in `beacon.c`
+- [`TprtStub`](modules/beacon.c.md#tprtstub) function in `beacon.c`
+- [`TprtStubForCall`](modules/beacon.c.md#tprtstubforcall) function in `beacon.c`
 - [`true`](modules/cJSON.c.md#true) macro in `cJSON.c`
 - [`tryPrivilegeEscalation`](modules/beacon.c.md#tryprivilegeescalation) function in `beacon.c`
 

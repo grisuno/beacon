@@ -97,7 +97,7 @@ extern void BeaconPrintf(int type, const char *fmt, ...);
 | `fmt` | `char *` |  |  |
 | `...` |  |  |  |
 
-*Called by:* [`RunCOFF`](COFFLoader3.c.md#runcoff), [`handle_relocation`](COFFLoader3.c.md#handle_relocation), [`__declspec`](beacon.c.md#__declspec), [`go`](bof.calc.calc.c.md#go), [`go`](#go), [`go`](bof.etw.etw.c.md#go), [`go`](bof.whoami.whoami.c.md#go)
+*Called by:* [`RunCOFF`](COFFLoader3.c.md#runcoff), [`handle_relocation`](COFFLoader3.c.md#handle_relocation), [`__declspec`](beacon.c.md#__declspec), [`go`](bof.blister_loader.blister_loader.c.md#go), [`go`](bof.calc.calc.c.md#go), [`go`](#go), [`go`](bof.etw.etw.c.md#go), [`go`](bof.whoami.whoami.c.md#go)
 
 ---
 

@@ -14,11 +14,11 @@ flowchart TB
         direction LR
         n_d_bof["bof<br/>1 files, 67 symbols<br/>Core / utility"]:::default
         n_d__root_["(root)<br/>9 files, 12 symbols<br/>Core / utility"]:::entry
-        n_c1["root<br/>6 files, 428 symbols<br/>Core / utility"]:::default
+        n_c1["root<br/>6 files, 441 symbols<br/>Core / utility"]:::default
     end
     subgraph lane_1["Tier 2 - foundation"]
         direction LR
-        n_c0["bof/test<br/>8 files, 291 symbols<br/>Core / utility"]:::default
+        n_c0["bof/test<br/>10 files, 311 symbols<br/>Core / utility"]:::default
     end
     n_c1 -->|"1"| n_c0
     n_d_bof ~~~ n_c0

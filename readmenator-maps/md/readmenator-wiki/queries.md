@@ -4,7 +4,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does beacon.h depend on, and what depends on it? (20 connections)
+### Q: What does beacon.h depend on, and what depends on it? (21 connections)
 
 - Status: unanswered
 
@@ -16,7 +16,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: How are the 24 files in 'bof/test' related to each other?
+### Q: How are the 26 files in 'bof/test' related to each other?
 
 - Status: unanswered
 
