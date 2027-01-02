@@ -618,11 +618,206 @@ static uint32_t djb2_hash(const char* str) {
     return hash;
 }
 
+// === BOF persistence: per-invocation pin registry and trampoline pool ===
+#define BOF_MAX_PINS 64
+#define BOF_TRAMPOLINE_SIZE 16
+#define BOF_TRAMPOLINE_PAGE_SIZE 4096
+#define BOF_MAX_TRAMPOLINE_PAGES 64
+
+typedef struct bof_invocation bof_invocation_t;
+
+typedef struct {
+    int in_use;
+    int ready;
+    uint32_t id;
+    bof_invocation_t* owner;
+    void** sections;
+    int section_count;
+    void* trampoline_pages[BOF_MAX_TRAMPOLINE_PAGES];
+    int trampoline_page_count;
+} bof_pin_entry_t;
+
+struct bof_invocation {
+    void** sections;
+    int section_count;
+    void* trampoline_pages[BOF_MAX_TRAMPOLINE_PAGES];
+    int trampoline_page_count;
+    unsigned char* trampoline_cursor;
+    size_t trampoline_remaining;
+    uint32_t pin_id;
+    int pinned;
+};
+
+static bof_pin_entry_t g_pins[BOF_MAX_PINS];
+static volatile LONG g_pin_lock_state = 0;
+static CRITICAL_SECTION g_pin_lock;
+static uint32_t g_next_pin_id = 1;
+static __thread bof_invocation_t* g_active_bof = NULL;
+
+static void bof_pin_lock(void) {
+    LONG state = InterlockedCompareExchange(&g_pin_lock_state, 1, 0);
+    if (state == 0) {
+        InitializeCriticalSection(&g_pin_lock);
+        InterlockedExchange(&g_pin_lock_state, 2);
+    } else {
+        while (InterlockedCompareExchange(&g_pin_lock_state, 2, 2) != 2) {
+            Sleep(0);
+        }
+    }
+    EnterCriticalSection(&g_pin_lock);
+}
+
+static void bof_pin_unlock(void) {
+    LeaveCriticalSection(&g_pin_lock);
+}
+
+static void bof_free_resources(void** sections, int section_count,
+                               void** pages, int page_count) {
+    if (sections) {
+        for (int i = 0; i < section_count; ++i) {
+            if (sections[i]) VirtualFree(sections[i], 0, MEM_RELEASE);
+        }
+        free(sections);
+    }
+    for (int i = 0; i < page_count; ++i) {
+        if (pages[i]) VirtualFree(pages[i], 0, MEM_RELEASE);
+    }
+}
+
+static int bof_pages_protect(void** pages, int page_count, DWORD protection) {
+    for (int i = 0; i < page_count; ++i) {
+        DWORD old = 0;
+        if (pages[i] && !VirtualProtect(pages[i], BOF_TRAMPOLINE_PAGE_SIZE, protection, &old)) {
+            return -1;
+        }
+    }
+    return 0;
+}
+
+static bof_pin_entry_t* bof_find_pin_locked(uint32_t id) {
+    if (id == 0) return NULL;
+    for (int i = 0; i < BOF_MAX_PINS; ++i) {
+        if (g_pins[i].in_use && g_pins[i].id == id) return &g_pins[i];
+    }
+    return NULL;
+}
+
 // Opt-in: a BOF that spawns a persistent thread calls BofPinSections()
-// so RunCOFF does not VirtualFree its sections when go() returns.
-static volatile LONG g_pin_sections = 0;
-void BofPinSections(void) {
-    InterlockedExchange(&g_pin_sections, 1);
+// so RunCOFF transfers its sections and trampoline pool to the pin instead
+// of VirtualFree'ing them when go() returns.
+uint32_t BofPinSections(void) {
+    bof_invocation_t* inv = g_active_bof;
+    if (!inv || !inv->sections) return 0;
+    if (inv->pinned && inv->pin_id != 0) return inv->pin_id;
+
+    bof_pin_lock();
+    bof_pin_entry_t* slot = NULL;
+    for (int i = 0; i < BOF_MAX_PINS; ++i) {
+        if (!g_pins[i].in_use) {
+            slot = &g_pins[i];
+            break;
+        }
+    }
+    if (!slot) {
+        bof_pin_unlock();
+        return 0;
+    }
+    uint32_t id = g_next_pin_id++;
+    if (id == 0) id = g_next_pin_id++;
+    memset(slot, 0, sizeof(*slot));
+    slot->in_use = 1;
+    slot->id = id;
+    slot->owner = inv;
+    slot->sections = inv->sections;
+    slot->section_count = inv->section_count;
+    slot->trampoline_page_count = inv->trampoline_page_count;
+    for (int i = 0; i < inv->trampoline_page_count; ++i) {
+        slot->trampoline_pages[i] = inv->trampoline_pages[i];
+    }
+    inv->pin_id = id;
+    inv->pinned = 1;
+    bof_pin_unlock();
+    return id;
+}
+
+// Release a pin. When called from the BOF invocation that owns the pin, the
+// resources are handed back to that invocation so RunCOFF's cleanup frees
+// them after the BOF returns (unmapping the BOF's own code mid-call would
+// crash). From any other thread the resources are freed immediately.
+void BofUnpinSections(uint32_t id) {
+    if (id == 0) return;
+    bof_invocation_t* inv = g_active_bof;
+    bof_pin_lock();
+    bof_pin_entry_t* entry = bof_find_pin_locked(id);
+    if (!entry) {
+        bof_pin_unlock();
+        return;
+    }
+    if (inv && entry->owner == inv) {
+        inv->sections = entry->sections;
+        inv->section_count = entry->section_count;
+        inv->trampoline_page_count = entry->trampoline_page_count;
+        for (int i = 0; i < entry->trampoline_page_count; ++i) {
+            inv->trampoline_pages[i] = entry->trampoline_pages[i];
+        }
+        inv->pinned = 0;
+        inv->pin_id = 0;
+        memset(entry, 0, sizeof(*entry));
+        bof_pin_unlock();
+        return;
+    }
+    void** sections = entry->sections;
+    int section_count = entry->section_count;
+    void* pages[BOF_MAX_TRAMPOLINE_PAGES];
+    int page_count = entry->trampoline_page_count;
+    memcpy(pages, entry->trampoline_pages, sizeof(pages));
+    memset(entry, 0, sizeof(*entry));
+    bof_pin_unlock();
+    bof_free_resources(sections, section_count, pages, page_count);
+}
+
+// Free all pinned resources for id and terminate the calling thread without
+// returning into the BOF's (now unmapped) sections.
+void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code) {
+    bof_invocation_t* inv = g_active_bof;
+    if (id != 0) {
+        for (;;) {
+            bof_pin_lock();
+            bof_pin_entry_t* entry = bof_find_pin_locked(id);
+            if (!entry) {
+                bof_pin_unlock();
+                break;
+            }
+            if (entry->owner && entry->owner == inv) {
+                // Same invocation: hand resources back for RunCOFF cleanup.
+                void** sections = entry->sections;
+                int section_count = entry->section_count;
+                void* pages[BOF_MAX_TRAMPOLINE_PAGES];
+                int page_count = entry->trampoline_page_count;
+                memcpy(pages, entry->trampoline_pages, sizeof(pages));
+                memset(entry, 0, sizeof(*entry));
+                bof_pin_unlock();
+                bof_free_resources(sections, section_count, pages, page_count);
+                break;
+            }
+            if (entry->owner != NULL) {
+                // RunCOFF still executing go(); wait until it releases the pin.
+                bof_pin_unlock();
+                Sleep(1);
+                continue;
+            }
+            void** sections = entry->sections;
+            int section_count = entry->section_count;
+            void* pages[BOF_MAX_TRAMPOLINE_PAGES];
+            int page_count = entry->trampoline_page_count;
+            memcpy(pages, entry->trampoline_pages, sizeof(pages));
+            memset(entry, 0, sizeof(*entry));
+            bof_pin_unlock();
+            bof_free_resources(sections, section_count, pages, page_count);
+            break;
+        }
+    }
+    ExitThread((DWORD)code);
 }
 
 // === Symbol table by hash ===
@@ -635,11 +830,15 @@ typedef struct {
 static SymbolHash g_symbol_table[] = {
     // === BOF persistence opt-in ===
     { 0x88572a8b, (void*)BofPinSections },                   // "BofPinSections"
+    { 0xa3fbc12e, (void*)BofUnpinSections },                 // "BofUnpinSections"
+    { 0xbf4bad4b, (void*)BofFreeSectionsAndExitThread },     // "BofFreeSectionsAndExitThread"
 
     // === Beacon functions ===
     { 0xE2494BA2, (void*)BeaconDataParse },                  // "BeaconDataParse"
-    { 0x1a2b3c4d, (void*)BeaconDataInt },                    // "BeaconDataInt"
-    { 0x5e6f7a8b, (void*)BeaconDataShort },                  // "BeaconDataShort"
+    { 0xAF1B1C5D, (void*)BeaconDataPtr },                    // "BeaconDataPtr"
+    { 0xAF1AFDD2, (void*)BeaconDataInt },                    // "BeaconDataInt"
+    { 0xE2835EF7, (void*)BeaconDataShort },                  // "BeaconDataShort"
+    { 0x22641D29, (void*)BeaconDataLength },                 // "BeaconDataLength"
     { 0x80D46722, (void*)BeaconDataExtract },                // "BeaconDataExtract"
     { 0x700d8660, (void*)BeaconPrintf },                     // "BeaconPrintf"
     { 0x36b7a083, (void*)BeaconPrintf },
@@ -897,35 +1096,48 @@ static SymbolHash g_symbol_table[] = {
 typedef void (__attribute__((ms_abi)) * bof_func_t)(char*, int);
 
 // === Trampolines ===
-static void* g_trampoline_page = NULL;
-static int   g_trampoline_offset = 0;
-
+// Stubs live in per-invocation RW pages while relocations are applied and
+// are flipped to RX before go() runs. Pinned invocations transfer the pages
+// to their pin entry so a background thread can keep calling through them.
 static void* create_trampoline(void* target) {
     if (!target) {
         BeaconPrintf(CALLBACK_ERROR, "[BOF] create_trampoline nulled target=NULL\n");
         return NULL;
     }
-
-    // Allocate executable memory for trampoline
-    void* trampoline = VirtualAlloc(NULL, 16, MEM_COMMIT | MEM_RESERVE, PAGE_EXECUTE_READWRITE);
-    if (!trampoline) {
-        BeaconPrintf(CALLBACK_ERROR, "[BOF] can't assign memory to trampoline\n");
+    bof_invocation_t* inv = g_active_bof;
+    if (!inv) {
+        BeaconPrintf(CALLBACK_ERROR, "[BOF] create_trampoline without active invocation\n");
         return NULL;
     }
-    
-    unsigned char* code = (unsigned char*)trampoline;
-    
-    // mov rax, target (48 B8 + 8 bytes address)
-    code[0] = 0x48; // REX.W prefix
-    code[1] = 0xB8; // MOV RAX, imm64
+    if (inv->trampoline_remaining < BOF_TRAMPOLINE_SIZE) {
+        if (inv->trampoline_page_count >= BOF_MAX_TRAMPOLINE_PAGES) {
+            BeaconPrintf(CALLBACK_ERROR, "[BOF] trampoline page limit reached\n");
+            return NULL;
+        }
+        void* page = VirtualAlloc(NULL, BOF_TRAMPOLINE_PAGE_SIZE,
+                                  MEM_COMMIT | MEM_RESERVE, PAGE_READWRITE);
+        if (!page) {
+            BeaconPrintf(CALLBACK_ERROR, "[BOF] can't assign memory to trampoline page\n");
+            return NULL;
+        }
+        inv->trampoline_pages[inv->trampoline_page_count++] = page;
+        inv->trampoline_cursor = (unsigned char*)page;
+        inv->trampoline_remaining = BOF_TRAMPOLINE_PAGE_SIZE;
+    }
+    unsigned char* code = inv->trampoline_cursor;
+    inv->trampoline_cursor += BOF_TRAMPOLINE_SIZE;
+    inv->trampoline_remaining -= BOF_TRAMPOLINE_SIZE;
+    memset(code, 0xCC, BOF_TRAMPOLINE_SIZE);
+
+    // mov rax, target (48 B8 + 8 bytes address); jmp rax (FF E0)
+    code[0] = 0x48;
+    code[1] = 0xB8;
     *(uint64_t*)(code + 2) = (uint64_t)target;
-    
-    // jmp rax (FF E0)
-    code[10] = 0xFF; // JMP
-    code[11] = 0xE0; // /4 rax
-    
-    BeaconPrintf(CALLBACK_OUTPUT, "[BOF] Trampoline created in %p -> %p \n", trampoline, target);
-    return trampoline;
+    code[10] = 0xFF;
+    code[11] = 0xE0;
+
+    BeaconPrintf(CALLBACK_OUTPUT, "[BOF] Trampoline created in %p -> %p \n", code, target);
+    return code;
 }
 BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, 
                       void** sections, const char* sym_name, void* base_addr) {
@@ -1100,7 +1312,8 @@ static void call_go_aligned(void* func, char* arg1, int arg2) {
 
 // === Cargador COFF  ===
 int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char* argumentdata, int argumentSize) {
-    g_pin_sections = 0;
+    bof_invocation_t invocation;
+    memset(&invocation, 0, sizeof(invocation));
     BeaconPrintf(CALLBACK_OUTPUT, "[DEBUG] Begining RunCOFF - coff_data=%p, filesize=%u \n", coff_data, filesize);
     if (filesize < sizeof(COFFHeader)) {
         BeaconPrintf(CALLBACK_ERROR, "[BOF][x] File too small\n");
@@ -1145,6 +1358,9 @@ int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesiz
         BeaconPrintf(CALLBACK_ERROR, "[BOF] calloc failed \n");
         return 1;
     }
+    invocation.sections = sections;
+    invocation.section_count = hdr->NumberOfSections;
+    g_active_bof = &invocation;
 
     // Load sections
     for (int i = 0; i < hdr->NumberOfSections; i++) {
@@ -1352,6 +1568,11 @@ int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesiz
         VirtualQuery((void*)((uintptr_t)&mbi & ~0xFFF), &mbi, sizeof(mbi));
         BeaconPrintf(CALLBACK_OUTPUT, "[DEBUG] stack: base=%p  size=%p  prot=%08X \n",
                     mbi.BaseAddress, mbi.RegionSize, mbi.Protect);
+        if (bof_pages_protect(invocation.trampoline_pages, invocation.trampoline_page_count,
+                              PAGE_EXECUTE_READ) != 0) {
+            BeaconPrintf(CALLBACK_ERROR, "[BOF] failed to protect trampolines RX\n");
+            goto cleanup;
+        }
         // ALIGNED call -- CRUCIAL for large BOFs!
         call_go_aligned(go, (char*)argumentdata, argumentSize);
 
@@ -1361,19 +1582,20 @@ int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesiz
     }
 
 cleanup:
-    if (!g_pin_sections) {
-        for (int i = 0; i < hdr->NumberOfSections; i++) {
-            if (sections[i]) VirtualFree(sections[i], 0, MEM_RELEASE);
+    if (invocation.pinned && invocation.pin_id != 0) {
+        bof_pin_lock();
+        bof_pin_entry_t* entry = bof_find_pin_locked(invocation.pin_id);
+        if (entry && entry->owner == &invocation) {
+            entry->owner = NULL;
+            entry->ready = 1;
         }
+        bof_pin_unlock();
+    } else {
+        bof_free_resources(sections, hdr->NumberOfSections,
+                           invocation.trampoline_pages,
+                           invocation.trampoline_page_count);
     }
-    g_pin_sections = 0;
-    free(sections);
-
-    if (g_trampoline_page) {
-        VirtualFree(g_trampoline_page, 0, MEM_RELEASE);
-        g_trampoline_page = NULL;
-        g_trampoline_offset = 0;
-    }
+    g_active_bof = NULL;
 
     BeaconPrintf(CALLBACK_OUTPUT, "[DEBUG] Exiting RunCOFF \n");
     return go ? 0 : 1;

@@ -23,5 +23,8 @@
 #include <windows.h>
 
 int RunCOFF(char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char* argumentdata, int argumentSize);
+uint32_t BofPinSections(void);
+void BofUnpinSections(uint32_t id);
+void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code);
 
 #endif
