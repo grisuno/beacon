@@ -1,30 +1,30 @@
 # Second Brain
 
-*Last synthesized: 2026-12-20 | 44 files | 3 concept pages | offline, zero tokens*
+*Last synthesized: 2027-01-01 | 75 files | 5 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `beacon.h`, `bof/test/beacon.h`, `beacon.c`. Architecturally it is 2 layers, dominant utility (26 files) across 3 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `beacon.h`, `params.h`, `beacon.c`. Architecturally it is 3 layers, dominant utility (55 files) across 5 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Surprising tissue lives between bof/test, root, orphans: 1 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between bof/test, lb2/mlkem, root: 3 extracted cross-community imports and 9 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
-Open work clusters around documentation (30% file coverage), 0 security findings, 0 taint paths, and 5 suggested exploration questions in `queries.md`.
+Open work clusters around documentation (29% file coverage), 0 security findings, 0 taint paths, and 5 suggested exploration questions in `queries.md`.
 
 ## Stats
 
 | Metric | Value |
 |--------|-------|
-| Files | 44 |
-| Symbols | 1023 |
-| Resolved imports | 26 |
+| Files | 75 |
+| Symbols | 1504 |
+| Resolved imports | 83 |
 | Languages | c, h, py, sh |
-| Communities | 3 |
-| Doc coverage | 30% (13/44 files) |
+| Communities | 5 |
+| Doc coverage | 29% (22/75 files) |
 | Security findings | 0 |
-| Estimated read cost | ~9641 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~23676 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -40,28 +40,33 @@ readmenator query "<question>" --target beacon
 ## Concept Wiki
 
 - [bof/test (26 files, cohesion 0.97)](./community_0_bof_test.md)
-- [root (6 files, cohesion 0.83)](./community_1_root.md)
-- [orphans (12 files, cohesion 0.00)](./community_2_orphans.md)
+- [lb2/mlkem (18 files, cohesion 0.84)](./community_1_lb2_mlkem.md)
+- [root (13 files, cohesion 0.81)](./community_2_root.md)
+- [lb2/common (4 files, cohesion 0.44)](./community_3_lb2_common.md)
+- [orphans (14 files, cohesion 0.00)](./community_4_orphans.md)
 
 ## God Nodes
 
 | File | Score |
 |------|-------|
 | `beacon.h` | 42.4 |
+| `lb2/mlkem/params.h` | 35.9 |
+| `beacon.c` | 32.0 |
 | `bof/test/beacon.h` | 30.4 |
-| `beacon.c` | 29.4 |
-| `COFFLoader3.c` | 27.9 |
-| `cJSON.c` | 14.5 |
+| `COFFLoader3.c` | 28.0 |
 
 ## Strongest Connections
 
-- 1 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 1 -> 0: bridges (strength 0.5, INFERRED)
-- 1 -> 0: bridges (strength 0.5, INFERRED)
-- 1 -> 0: bridges (strength 0.5, INFERRED)
-- 1 -> 0: bridges (strength 0.5, INFERRED)
-- 1 -> 0: bridges (strength 0.5, INFERRED)
-- 1 -> 2: shares_context (strength 0.5, INFERRED)
+- 2 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 4: shares_context (strength 0.5, INFERRED)
+- 2 -> 3: shares_context (strength 0.5, INFERRED)
+- 2 -> 4: shares_context (strength 0.5, INFERRED)
+- 3 -> 4: shares_context (strength 0.5, INFERRED)
+- 0 -> 1: bridges (strength 0.4, INFERRED)
+- 0 -> 3: bridges (strength 0.4, INFERRED)
+- 0 -> 1: bridges (strength 0.4, INFERRED)
 
 ## Navigation Tips
 

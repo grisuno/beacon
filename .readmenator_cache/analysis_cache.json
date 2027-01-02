@@ -6,40 +6,40 @@
         42.4
       ],
       [
+        "lb2/mlkem/params.h",
+        35.9
+      ],
+      [
+        "beacon.c",
+        32.0
+      ],
+      [
         "bof/test/beacon.h",
         30.4
       ],
       [
-        "beacon.c",
-        29.400000000000002
+        "COFFLoader3.c",
+        28.0
       ],
       [
-        "COFFLoader3.c",
-        27.900000000000002
+        "lb2/mlkem/poly.c",
+        15.5
+      ],
+      [
+        "lb2/mlkem/indcpa.c",
+        15.3
       ],
       [
         "cJSON.c",
         14.5
       ],
       [
-        "bof/test/sock5.c",
-        8.100000000000001
+        "lb2/lb2.c",
+        14.4
       ],
       [
-        "bof/test/upload.c",
-        8.100000000000001
-      ],
-      [
-        "cJSON.h",
-        7.7
-      ],
-      [
-        "bof/desktop_vnc/desktop_vnc.c",
-        6.7
-      ],
-      [
-        "aes.c",
-        6.3
+        "lb2/mlkem/poly.h",
+        13.7
       ]
     ],
     "communities": [
@@ -47,89 +47,134 @@
         "id": 0,
         "label": "bof/test",
         "file_ids": [
-          "bof/test/scan_shellcode.c",
-          "bof/test/winver.c",
-          "bof/blister_loader/blister_loader.c",
-          "bof/test/Test.c",
-          "bof/test/persist.c",
-          "bof/whoami/beacon.h",
-          "bof/test/beacon.h",
-          "bof/test/vncrelay.c",
-          "bof/test/upload.c",
-          "bof/blister_loader/beacon.h",
-          "bof/test/amsibypass.c",
-          "bof/etw/beacon.h",
-          "bof/etw/etw.c",
           "bof/test/shellcode.c",
-          "bof/whoami/whoami.c",
-          "bof/test/sock5.c",
           "bof/calc/beacon.h",
-          "bof/test/loadvnc.c",
-          "COFFLoader3.c",
-          "beacon.h",
-          "bof/test/disablelog.c",
-          "bof/test/getenv.c",
-          "bof/test/persistsvc.c",
-          "bof/test/uacbypass.c",
+          "bof/test/winver.c",
           "bof/calc/calc.c",
-          "bof/test/cmdwhoami.c"
+          "bof/whoami/whoami.c",
+          "bof/test/getenv.c",
+          "bof/test/persist.c",
+          "bof/test/amsibypass.c",
+          "bof/test/loadvnc.c",
+          "bof/test/persistsvc.c",
+          "bof/etw/beacon.h",
+          "bof/test/Test.c",
+          "bof/test/uacbypass.c",
+          "bof/test/beacon.h",
+          "beacon.h",
+          "bof/whoami/beacon.h",
+          "bof/test/sock5.c",
+          "COFFLoader3.c",
+          "bof/test/disablelog.c",
+          "bof/etw/etw.c",
+          "bof/test/cmdwhoami.c",
+          "bof/test/vncrelay.c",
+          "bof/blister_loader/blister_loader.c",
+          "bof/blister_loader/beacon.h",
+          "bof/test/scan_shellcode.c",
+          "bof/test/upload.c"
         ],
         "cohesion": 0.975,
         "size": 26
       },
       {
         "id": 1,
+        "label": "lb2/mlkem",
+        "file_ids": [
+          "lb2/mlkem/kem.c",
+          "lb2/mlkem/ntt.c",
+          "lb2/mlkem/poly.h",
+          "lb2/mlkem/polyvec.h",
+          "lb2/mlkem/reduce.h",
+          "lb2/mlkem/polyvec.c",
+          "lb2/mlkem/verify.c",
+          "lb2/mlkem/verify.h",
+          "lb2/mlkem/kem.h",
+          "lb2/mlkem/cbd.h",
+          "lb2/mlkem/indcpa.h",
+          "lb2/common/compat.h",
+          "lb2/mlkem/params.h",
+          "lb2/mlkem/poly.c",
+          "lb2/mlkem/indcpa.c",
+          "lb2/mlkem/reduce.c",
+          "lb2/mlkem/ntt.h",
+          "lb2/mlkem/cbd.c"
+        ],
+        "cohesion": 0.8444444444444444,
+        "size": 18
+      },
+      {
+        "id": 2,
         "label": "root",
         "file_ids": [
+          "aes.h",
+          "lb2/common/sha2.h",
+          "lb2/randombytes_impl.c",
+          "COFFLoader.h",
           "cJSON.c",
+          "lb2/common/randombytes.h",
           "beacon.c",
           "aes.c",
-          "aes.h",
           "cJSON.h",
-          "COFFLoader.h"
+          "lb2/lb2.c",
+          "lb2/lb2.h",
+          "lb2/mlkem/api.h",
+          "lb2/common/sha2.c"
         ],
-        "cohesion": 0.8333333333333334,
-        "size": 6
+        "cohesion": 0.8125,
+        "size": 13
+      },
+      {
+        "id": 3,
+        "label": "lb2/common",
+        "file_ids": [
+          "lb2/common/fips202.h",
+          "lb2/common/fips202.c",
+          "lb2/mlkem/symmetric.h",
+          "lb2/mlkem/symmetric-shake.c"
+        ],
+        "cohesion": 0.4444444444444444,
+        "size": 4
       }
     ],
     "surprising_connections": [
       [
-        "aes.c",
         "bof/blister_loader/beacon.h",
-        5,
-        "{0, 1}"
+        "lb2/common/compat.h",
+        10,
+        "{0, 1, 2}"
       ],
       [
-        "aes.c",
+        "bof/blister_loader/beacon.h",
+        "lb2/common/fips202.c",
+        10,
+        "{0, 1, 2, 3}"
+      ],
+      [
         "bof/calc/beacon.h",
-        5,
-        "{0, 1}"
+        "lb2/common/compat.h",
+        10,
+        "{0, 1, 2}"
       ],
       [
-        "aes.c",
+        "bof/calc/beacon.h",
+        "lb2/common/fips202.c",
+        10,
+        "{0, 1, 2, 3}"
+      ],
+      [
         "bof/etw/beacon.h",
-        5,
-        "{0, 1}"
-      ],
-      [
-        "aes.c",
-        "bof/test/beacon.h",
-        5,
-        "{0, 1}"
-      ],
-      [
-        "aes.c",
-        "bof/whoami/beacon.h",
-        5,
-        "{0, 1}"
+        "lb2/common/compat.h",
+        10,
+        "{0, 1, 2}"
       ]
     ],
     "suggested_questions": [
       "What does beacon.h depend on, and what depends on it? (21 connections)",
-      "What does beacon.h depend on, and what depends on it? (15 connections)",
-      "What does beacon.c depend on, and what depends on it? (4 connections)",
+      "What does params.h depend on, and what depends on it? (17 connections)",
+      "What does beacon.c depend on, and what depends on it? (5 connections)",
       "How are the 26 files in 'bof/test' related to each other?",
-      "Why are aes.c and beacon.h connected through 5 hops across 2 communities?"
+      "Why are beacon.h and compat.h connected through 10 hops across 3 communities?"
     ]
   },
   "layers": {
@@ -176,6 +221,37 @@
     "gen_module.sh": "utility",
     "generate_hashs.py": "utility",
     "install.sh": "utility",
+    "lb2/common/compat.h": "utility",
+    "lb2/common/fips202.c": "utility",
+    "lb2/common/fips202.h": "utility",
+    "lb2/common/randombytes.h": "utility",
+    "lb2/common/sha2.c": "utility",
+    "lb2/common/sha2.h": "utility",
+    "lb2/curve25519-donna.c": "utility",
+    "lb2/lb2.c": "utility",
+    "lb2/lb2.h": "utility",
+    "lb2/mlkem/api.h": "presentation",
+    "lb2/mlkem/cbd.c": "utility",
+    "lb2/mlkem/cbd.h": "utility",
+    "lb2/mlkem/indcpa.c": "utility",
+    "lb2/mlkem/indcpa.h": "utility",
+    "lb2/mlkem/kem.c": "utility",
+    "lb2/mlkem/kem.h": "utility",
+    "lb2/mlkem/ntt.c": "utility",
+    "lb2/mlkem/ntt.h": "utility",
+    "lb2/mlkem/params.h": "utility",
+    "lb2/mlkem/poly.c": "utility",
+    "lb2/mlkem/poly.h": "utility",
+    "lb2/mlkem/polyvec.c": "utility",
+    "lb2/mlkem/polyvec.h": "utility",
+    "lb2/mlkem/reduce.c": "utility",
+    "lb2/mlkem/reduce.h": "utility",
+    "lb2/mlkem/symmetric-shake.c": "utility",
+    "lb2/mlkem/symmetric.h": "utility",
+    "lb2/mlkem/verify.c": "utility",
+    "lb2/mlkem/verify.h": "utility",
+    "lb2/randombytes_impl.c": "utility",
+    "render_template.py": "presentation",
     "stub.c": "testing"
   },
   "security": {

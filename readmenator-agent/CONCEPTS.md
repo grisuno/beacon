@@ -2,119 +2,119 @@
 
 Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
 
-- `bof` | files=28 | mentions=39 | `beacon.c`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/etw/etw.c`, `bof/test/Test.c`, `bof/test/amsibypass.c`
-- `get` | files=22 | mentions=103 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`
-- `imp` | files=20 | mentions=309 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/getenv.c`, `bof/test/loadvnc.c`
+- `lb2` | files=31 | mentions=87 | `beacon.c`, `lb2/common/compat.h`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/randombytes.h`, `lb2/common/sha2.c`, `lb2/common/sha2.h`, `lb2/curve25519-donna.c`, `lb2/lb2.c`, `lb2/lb2.h`
+- `bof` | files=29 | mentions=41 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/etw/etw.c`, `bof/test/Test.c`
+- `output` | files=23 | mentions=241 | `COFFLoader3.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/test/sock5.c`, `bof/whoami/beacon.h`
+- `pqclean` | files=23 | mentions=170 | `lb2/common/compat.h`, `lb2/common/randombytes.h`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h`, `lb2/mlkem/kem.c`, `lb2/mlkem/kem.h`, `lb2/mlkem/ntt.c`
+- `get` | files=23 | mentions=106 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`
+- `clean` | files=21 | mentions=163 | `beacon.c`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h`, `lb2/mlkem/kem.c`, `lb2/mlkem/kem.h`, `lb2/mlkem/ntt.c`, `lb2/mlkem/ntt.h`
+- `bytes` | files=21 | mentions=110 | `aes.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c`, `gen_beacon.sh`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/randombytes.h`, `lb2/common/sha2.c`
+- `mlkem` | files=21 | mentions=23 | `lb2/lb2.h`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h`, `lb2/mlkem/kem.c`, `lb2/mlkem/kem.h`, `lb2/mlkem/ntt.c`, `lb2/mlkem/ntt.h`
+- `imp` | files=20 | mentions=310 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/getenv.c`, `bof/test/loadvnc.c`
+- `mlkem768` | files=20 | mentions=162 | `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h`, `lb2/mlkem/kem.c`, `lb2/mlkem/kem.h`, `lb2/mlkem/ntt.c`, `lb2/mlkem/ntt.h`, `lb2/mlkem/params.h`
+- `load` | files=19 | mentions=24 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`
+- `name` | files=18 | mentions=89 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `bof/whoami/whoami.c`, `lb2/common/fips202.c`, `lb2/mlkem/cbd.c`
 - `address` | files=18 | mentions=18 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`
-- `load` | files=16 | mentions=20 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`
+- `const` | files=16 | mentions=169 | `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.c`, `lb2/curve25519-donna.c`, `lb2/lb2.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`
+- `function` | files=16 | mentions=63 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/uacbypass.c`, `bof/test/upload.c`, `bof/test/vncrelay.c`
 - `proc` | files=16 | mentions=17 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`
+- `key` | files=15 | mentions=73 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/persist.c`, `bof/test/upload.c`, `gen_key.sh`, `gen_module.sh`, `lb2/lb2.c`
 - `library` | files=15 | mentions=17 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/amsibypass.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c`
-- `beacon` | files=13 | mentions=44 | `COFFLoader3.c`, `app.py`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/etw/etw.c`, `bof/test/beacon.h`
-- `function` | files=13 | mentions=35 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/uacbypass.c`, `bof/test/upload.c`, `bof/test/vncrelay.c`
+- `input` | files=14 | mentions=172 | `cJSON.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/curve25519-donna.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`
+- `beacon` | files=14 | mentions=46 | `COFFLoader3.c`, `app.py`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/etw/etw.c`, `bof/test/beacon.h`
 - `handle` | files=13 | mentions=29 | `COFFLoader3.c`, `beacon.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`
-- `output` | files=12 | mentions=40 | `COFFLoader3.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/test/sock5.c`, `bof/whoami/beacon.h`
-- `error` | files=12 | mentions=19 | `COFFLoader3.c`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/test/sock5.c`
-- `close` | files=11 | mentions=18 | `COFFLoader3.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persist.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`, `bof/test/uacbypass.c`
-- `key` | files=10 | mentions=27 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/persist.c`, `bof/test/upload.c`, `gen_key.sh`, `gen_module.sh`, `stub.c`
+- `error` | files=13 | mentions=18 | `COFFLoader3.c`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/test/sock5.c`
+- `pointer` | files=12 | mentions=161 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`
+- `size` | files=12 | mentions=113 | `COFFLoader3.c`, `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/lb2.c`, `lb2/mlkem/symmetric-shake.c`
+- `close` | files=12 | mentions=20 | `COFFLoader3.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c`, `bof/test/loadvnc.c`, `bof/test/persist.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`, `bof/test/uacbypass.c`
+- `uint8` | files=11 | mentions=182 | `bof/test/upload.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/symmetric-shake.c`
+- `arguments` | files=11 | mentions=72 | `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/reduce.c`, `lb2/mlkem/symmetric-shake.c`
+- `array` | files=11 | mentions=65 | `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`
+- `define` | files=11 | mentions=34 | `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`, `lb2/common/compat.h`, `lb2/common/randombytes.h`, `lb2/common/sha2.h`, `lb2/curve25519-donna.c`
+- `description` | files=10 | mentions=70 | `lb2/common/fips202.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/reduce.c`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/verify.c`
+- `length` | files=10 | mentions=51 | `beacon.c`, `bof/test/sock5.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/verify.c`, `stub.c`
+- `copy` | files=10 | mentions=42 | `COFFLoader3.c`, `app.py`, `bof/blister_loader/blister_loader.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/shellcode.c`, `cJSON.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/mlkem/verify.c`
+- `byte` | files=10 | mentions=36 | `COFFLoader3.c`, `beacon.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/verify.c`
+- `number` | files=10 | mentions=30 | `aes.c`, `beacon.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/symmetric-shake.c`
+- `gen` | files=10 | mentions=21 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `gen_beacon.sh`, `gen_dll.sh`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh`, `gen_module.sh`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h`
 - `imports` | files=10 | mentions=11 | `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/sock5.c`, `bof/test/uacbypass.c`, `bof/test/upload.c`, `bof/test/vncrelay.c`, `bof/whoami/whoami.c`, `generate_hashs.py`
+- `ctx` | files=9 | mentions=155 | `aes.c`, `aes.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/upload.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.c`, `lb2/common/sha2.h`, `lb2/mlkem/symmetric.h`
+- `free` | files=9 | mentions=59 | `COFFLoader3.c`, `app.py`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c`, `cJSON.c`, `lb2/common/fips202.h`, `lb2/common/sha2.c`, `lb2/common/sha2.h`
+- `value` | files=9 | mentions=30 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/persist.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/kem.c`
 - `callback` | files=9 | mentions=19 | `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/test/sock5.c`, `bof/whoami/beacon.h`
+- `first` | files=9 | mentions=19 | `COFFLoader3.c`, `aes.c`, `bof/test/scan_shellcode.c`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/verify.c`
 - `direct` | files=9 | mentions=10 | `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/sock5.c`, `bof/test/uacbypass.c`, `bof/test/upload.c`, `bof/test/vncrelay.c`, `bof/whoami/whoami.c`
+- `state` | files=8 | mentions=222 | `aes.c`, `bof/blister_loader/blister_loader.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.c`, `lb2/common/sha2.h`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/symmetric.h`
+- `public` | files=8 | mentions=106 | `app.py`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/common/sha2.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/symmetric-shake.c`
+- `buffer` | files=8 | mentions=97 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c`, `lb2/mlkem/indcpa.c`
+- `kyber` | files=8 | mentions=74 | `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/params.h`, `lb2/mlkem/poly.c`, `lb2/mlkem/polyvec.c`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/symmetric.h`
 - `module` | files=8 | mentions=23 | `COFFLoader3.c`, `beacon.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/disablelog.c`, `bof/whoami/whoami.c`, `gen_module.sh`
-- `name` | files=8 | mentions=22 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `bof/whoami/whoami.c`
+- `not` | files=8 | mentions=23 | `aes.c`, `app.py`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/curve25519-donna.c`, `stub.c`
+- `version` | files=8 | mentions=22 | `COFFLoader3.c`, `app.py`, `beacon.c`, `bof/test/sock5.c`, `bof/test/winver.c`, `cJSON.c`, `cJSON.h`, `lb2/lb2.h`
 - `virtual` | files=8 | mentions=17 | `COFFLoader3.c`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/shellcode.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c`
-- `buffer` | files=7 | mentions=94 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c`
-- `set` | files=7 | mentions=43 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/persist.c`, `bof/test/sock5.c`, `cJSON.h`
-- `size` | files=7 | mentions=26 | `COFFLoader3.c`, `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c`, `stub.c`
-- `version` | files=7 | mentions=21 | `COFFLoader3.c`, `app.py`, `beacon.c`, `bof/test/sock5.c`, `bof/test/winver.c`, `cJSON.c`, `cJSON.h`
-- `gen` | files=7 | mentions=16 | `COFFLoader3.c`, `gen_beacon.sh`, `gen_dll.sh`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh`, `gen_module.sh`
-- `next` | files=7 | mentions=11 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/scan_shellcode.c`, `bof/test/upload.c`, `cJSON.c`, `cJSON.h`
-- `copy` | files=7 | mentions=9 | `COFFLoader3.c`, `app.py`, `bof/blister_loader/blister_loader.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/shellcode.c`, `cJSON.c`
-- `lean` | files=7 | mentions=8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`, `bof/test/upload.c`
-- `mean` | files=7 | mentions=8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`, `bof/test/upload.c`
-- `win32` | files=7 | mentions=8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c`, `bof/test/sock5.c`, `bof/test/upload.c`
-- `string` | files=6 | mentions=43 | `COFFLoader3.c`, `beacon.c`, `cJSON.c`, `cJSON.h`, `gen_beacon.sh`, `stub.c`
-- `define` | files=6 | mentions=26 | `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`
-- `value` | files=6 | mentions=23 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/persist.c`, `cJSON.c`, `cJSON.h`
-- `free` | files=6 | mentions=20 | `COFFLoader3.c`, `app.py`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c`, `cJSON.c`
-- `memory` | files=6 | mentions=17 | `COFFLoader3.c`, `beacon.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/shellcode.c`, `stub.c`
-- `bytes` | files=6 | mentions=10 | `aes.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c`, `gen_beacon.sh`
-- `table` | files=6 | mentions=8 | `COFFLoader3.c`, `beacon.c`, `bof/test/make_table.c`, `bof/test/uacbypass.c`, `generate_hashs.py`, `stub.c`
-- `datap` | files=6 | mentions=6 | `beacon.h`, `bof/blister_loader/beacon.h`, `bof/calc/beacon.h`, `bof/etw/beacon.h`, `bof/test/beacon.h`, `bof/whoami/beacon.h`
-- `create` | files=5 | mentions=25 | `COFFLoader3.c`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/scan_shellcode.c`, `cJSON.c`
-- `process` | files=5 | mentions=22 | `COFFLoader3.c`, `beacon.c`, `bof/test/disablelog.c`, `bof/test/scan_shellcode.c`, `cJSON.c`
-- `data` | files=5 | mentions=18 | `COFFLoader3.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `stub.c`
-- `dll` | files=5 | mentions=14 | `beacon.c`, `gen_dll.sh`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_module.sh`
-- `xor` | files=5 | mentions=14 | `aes.c`, `beacon.c`, `gen_beacon.sh`, `gen_module.sh`, `stub.c`
-- `port` | files=5 | mentions=12 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `stub.c`
-- `alloc` | files=5 | mentions=10 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/shellcode.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c`
-- `max` | files=5 | mentions=10 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `cJSON.c`, `stub.c`
-- `command` | files=5 | mentions=8 | `COFFLoader3.c`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/uacbypass.c`, `gen_module.sh`
-- `usage` | files=5 | mentions=8 | `beacon.c`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh`, `gen_module.sh`
-- `encrypt` | files=5 | mentions=7 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/upload.c`
-- `default` | files=5 | mentions=6 | `bof/desktop_vnc/desktop_vnc.c`, `cJSON.c`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh`
 
 ## Verb Edges
 
-- `bof` --consumes--> `beacon` (strength 1.00)
-- `bof` --depends_on--> `beacon` (strength 1.00)
-- `bof` --consumes--> `callback` (strength 1.00)
-- `bof` --depends_on--> `callback` (strength 1.00)
-- `bof` --consumes--> `datap` (strength 1.00)
-- `bof` --depends_on--> `datap` (strength 1.00)
-- `bof` --consumes--> `error` (strength 1.00)
-- `bof` --depends_on--> `error` (strength 1.00)
-- `bof` --consumes--> `output` (strength 1.00)
-- `bof` --depends_on--> `output` (strength 1.00)
-- `imp` --consumes--> `beacon` (strength 0.95)
-- `imp` --depends_on--> `beacon` (strength 0.95)
-- `imp` --consumes--> `callback` (strength 0.95)
-- `imp` --depends_on--> `callback` (strength 0.95)
-- `imp` --consumes--> `datap` (strength 0.95)
-- `imp` --depends_on--> `datap` (strength 0.95)
-- `imp` --consumes--> `error` (strength 0.95)
-- `imp` --depends_on--> `error` (strength 0.95)
-- `imp` --consumes--> `output` (strength 0.95)
-- `imp` --depends_on--> `output` (strength 0.95)
-- `get` --consumes--> `beacon` (strength 0.90)
-- `get` --depends_on--> `beacon` (strength 0.90)
-- `get` --consumes--> `callback` (strength 0.90)
-- `get` --depends_on--> `callback` (strength 0.90)
-- `get` --consumes--> `datap` (strength 0.90)
-- `get` --depends_on--> `datap` (strength 0.90)
-- `get` --consumes--> `error` (strength 0.90)
-- `get` --depends_on--> `error` (strength 0.90)
-- `get` --consumes--> `output` (strength 0.90)
-- `get` --depends_on--> `output` (strength 0.90)
-- `imp` --depends_on--> `bof` (strength 0.90)
-- `address` --consumes--> `beacon` (strength 0.80)
-- `address` --depends_on--> `beacon` (strength 0.80)
-- `address` --consumes--> `callback` (strength 0.80)
-- `address` --depends_on--> `callback` (strength 0.80)
-- `address` --consumes--> `datap` (strength 0.80)
-- `address` --depends_on--> `datap` (strength 0.80)
-- `address` --consumes--> `error` (strength 0.80)
-- `address` --depends_on--> `error` (strength 0.80)
-- `address` --consumes--> `output` (strength 0.80)
-- `address` --depends_on--> `output` (strength 0.80)
-- `get` --depends_on--> `bof` (strength 0.80)
-- `load` --consumes--> `beacon` (strength 0.75)
-- `load` --depends_on--> `beacon` (strength 0.75)
-- `load` --consumes--> `callback` (strength 0.75)
-- `load` --depends_on--> `callback` (strength 0.75)
-- `load` --consumes--> `datap` (strength 0.75)
-- `load` --depends_on--> `datap` (strength 0.75)
-- `load` --consumes--> `error` (strength 0.75)
-- `load` --depends_on--> `error` (strength 0.75)
+- `clean` --depends_on--> `lb2` (strength 1.00)
+- `lb2` --depends_on--> `pqclean` (strength 1.00)
+- `pqclean` --depends_on--> `lb2` (strength 1.00)
+- `mlkem` --depends_on--> `lb2` (strength 0.98)
+- `mlkem768` --depends_on--> `lb2` (strength 0.98)
+- `clean` --depends_on--> `pqclean` (strength 0.94)
+- `lb2` --depends_on--> `mlkem` (strength 0.94)
+- `mlkem` --depends_on--> `pqclean` (strength 0.94)
+- `mlkem768` --depends_on--> `pqclean` (strength 0.94)
+- `clean` --depends_on--> `mlkem` (strength 0.90)
+- `lb2` --depends_on--> `clean` (strength 0.90)
+- `lb2` --depends_on--> `mlkem768` (strength 0.90)
+- `clean` --depends_on--> `mlkem768` (strength 0.88)
+- `mlkem` --depends_on--> `clean` (strength 0.88)
+- `mlkem` --depends_on--> `mlkem768` (strength 0.88)
+- `mlkem768` --depends_on--> `clean` (strength 0.88)
+- `mlkem768` --depends_on--> `mlkem` (strength 0.88)
+- `pqclean` --depends_on--> `clean` (strength 0.88)
+- `pqclean` --depends_on--> `mlkem` (strength 0.88)
+- `pqclean` --depends_on--> `mlkem768` (strength 0.88)
+- `const` --depends_on--> `lb2` (strength 0.80)
+- `name` --depends_on--> `lb2` (strength 0.76)
+- `arguments` --depends_on--> `lb2` (strength 0.73)
+- `description` --depends_on--> `lb2` (strength 0.73)
+- `input` --depends_on--> `lb2` (strength 0.73)
+- `arguments` --depends_on--> `pqclean` (strength 0.69)
+- `const` --depends_on--> `pqclean` (strength 0.69)
+- `description` --depends_on--> `pqclean` (strength 0.69)
+- `input` --depends_on--> `pqclean` (strength 0.69)
+- `name` --depends_on--> `pqclean` (strength 0.69)
+- `output` --depends_on--> `lb2` (strength 0.69)
+- `pointer` --depends_on--> `lb2` (strength 0.69)
+- `name` --depends_on--> `mlkem` (strength 0.65)
+- `output` --depends_on--> `pqclean` (strength 0.65)
+- `pointer` --depends_on--> `pqclean` (strength 0.65)
+- `arguments` --depends_on--> `clean` (strength 0.63)
+- `arguments` --depends_on--> `mlkem` (strength 0.63)
+- `arguments` --depends_on--> `mlkem768` (strength 0.63)
+- `bytes` --depends_on--> `lb2` (strength 0.63)
+- `const` --depends_on--> `mlkem` (strength 0.63)
+- `description` --depends_on--> `clean` (strength 0.63)
+- `description` --depends_on--> `mlkem` (strength 0.63)
+- `description` --depends_on--> `mlkem768` (strength 0.63)
+- `input` --depends_on--> `clean` (strength 0.63)
+- `input` --depends_on--> `mlkem` (strength 0.63)
+- `input` --depends_on--> `mlkem768` (strength 0.63)
+- `kyber` --depends_on--> `lb2` (strength 0.63)
+- `name` --depends_on--> `clean` (strength 0.63)
+- `name` --depends_on--> `mlkem768` (strength 0.63)
+- `uint8` --depends_on--> `lb2` (strength 0.63)
 
 ## Dialectic
 
-- Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 28 files with 16 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 29 files with 17 shared (Jaccard 0.57); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 12 files with 10 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 13 files with 11 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 22 files with 18 shared (Jaccard 0.82); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 16 files with 11 shared (Jaccard 0.48); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 23 files with 18 shared (Jaccard 0.78); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `handle` pulls 13 files with 13 shared (Jaccard 0.72); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `imp` pulls 20 files with 16 shared (Jaccard 0.73); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.47); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `lean` pulls 7 files with 7 shared (Jaccard 0.39); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `library` pulls 15 files with 15 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `load` pulls 19 files with 16 shared (Jaccard 0.76); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

@@ -1,0 +1,250 @@
+# Subsystem: common
+
+## lb2/common/compat.h
+- Doc: This file serves to solve compatibility issues between different
+- Layer: utility
+- Language: h
+- Symbols:
+  - `__attribute__` (function, line 13) `typedef float __m256_u __attribute__ ((__vector_size__ (32), __may_alias__, __aligned__ (1)));`
+  - `PQCLEAN_COMMON_COMPAT_H` (macro, line 2) `#define PQCLEAN_COMMON_COMPAT_H`
+  - `UNALIGNED_VECTOR_POLYFILL_GCC` (macro, line 12) `#define UNALIGNED_VECTOR_POLYFILL_GCC`
+  - `__m256_u` (macro, line 34) `#define __m256_u`
+  - `__m256d_u` (macro, line 35) `#define __m256d_u`
+  - `__m256i_u` (macro, line 36) `#define __m256i_u`
+  - `PQCLEAN_VLA` (macro, line 52) `# define PQCLEAN_VLA(__t,__x,__s)`
+  - `PQCLEAN_VLA` (macro, line 54) `# define PQCLEAN_VLA(__t,__x,__s)`
+  - `PQCLEAN_PREVENT_BRANCH_HACK` (macro, line 68) `# define PQCLEAN_PREVENT_BRANCH_HACK(b)`
+  - `PQCLEAN_PREVENT_BRANCH_HACK` (macro, line 70) `# define PQCLEAN_PREVENT_BRANCH_HACK(b)`
+- Imported by: `lb2/mlkem/verify.c`
+
+## lb2/common/fips202.c
+- Doc: Based on the public domain implementation in
+- Layer: utility
+- Language: c
+- Symbols:
+  - `load64` (function, line 27) `static uint64_t load64(const uint8_t *x)`
+  - `store64` (function, line 44) `static void store64(uint8_t *x, uint64_t u)`
+  - `KeccakF1600_StatePermute` (function, line 73) `static void KeccakF1600_StatePermute(uint64_t *state)`
+  - `keccak_absorb` (function, line 349) `static void keccak_absorb(uint64_t *s, uint32_t r, const uint8_t *m,
+                          si...`
+  - `squeezed` (function, line 391) `*                                                squeezed (written to h)
+ *              - uint64...`
+  - `keccak_inc_init` (function, line 417) `static void keccak_inc_init(uint64_t *s_inc)`
+  - `keccak_inc_absorb` (function, line 440) `static void keccak_inc_absorb(uint64_t *s_inc, uint32_t r, const uint8_t *m,
+                    ...`
+  - `keccak_inc_finalize` (function, line 477) `static void keccak_inc_finalize(uint64_t *s_inc, uint32_t r, uint8_t p)`
+  - `keccak_inc_squeeze` (function, line 498) `static void keccak_inc_squeeze(uint8_t *h, size_t outlen,
+                               uint64_t...`
+  - `shake128_inc_init` (function, line 525) `void shake128_inc_init(shake128incctx *state)`
+  - `shake128_inc_absorb` (function, line 533) `void shake128_inc_absorb(shake128incctx *state, const uint8_t *input, size_t inlen)`
+  - `shake128_inc_finalize` (function, line 537) `void shake128_inc_finalize(shake128incctx *state)`
+  - `shake128_inc_squeeze` (function, line 541) `void shake128_inc_squeeze(uint8_t *output, size_t outlen, shake128incctx *state)`
+  - `shake128_inc_ctx_clone` (function, line 545) `void shake128_inc_ctx_clone(shake128incctx *dest, const shake128incctx *src)`
+  - `shake128_inc_ctx_release` (function, line 553) `void shake128_inc_ctx_release(shake128incctx *state)`
+  - `shake256_inc_init` (function, line 557) `void shake256_inc_init(shake256incctx *state)`
+  - `shake256_inc_absorb` (function, line 565) `void shake256_inc_absorb(shake256incctx *state, const uint8_t *input, size_t inlen)`
+  - `shake256_inc_finalize` (function, line 569) `void shake256_inc_finalize(shake256incctx *state)`
+  - `shake256_inc_squeeze` (function, line 573) `void shake256_inc_squeeze(uint8_t *output, size_t outlen, shake256incctx *state)`
+  - `shake256_inc_ctx_clone` (function, line 577) `void shake256_inc_ctx_clone(shake256incctx *dest, const shake256incctx *src)`
+  - `shake256_inc_ctx_release` (function, line 585) `void shake256_inc_ctx_release(shake256incctx *state)`
+  - `shake128_absorb` (function, line 600) `void shake128_absorb(shake128ctx *state, const uint8_t *input, size_t inlen)`
+  - `shake128_squeezeblocks` (function, line 620) `void shake128_squeezeblocks(uint8_t *output, size_t nblocks, shake128ctx *state)`
+  - `shake128_ctx_clone` (function, line 624) `void shake128_ctx_clone(shake128ctx *dest, const shake128ctx *src)`
+  - `shake128_ctx_release` (function, line 633) `void shake128_ctx_release(shake128ctx *state)`
+  - `shake256_absorb` (function, line 648) `void shake256_absorb(shake256ctx *state, const uint8_t *input, size_t inlen)`
+  - `shake256_squeezeblocks` (function, line 668) `void shake256_squeezeblocks(uint8_t *output, size_t nblocks, shake256ctx *state)`
+  - `shake256_ctx_clone` (function, line 672) `void shake256_ctx_clone(shake256ctx *dest, const shake256ctx *src)`
+  - `shake256_ctx_release` (function, line 681) `void shake256_ctx_release(shake256ctx *state)`
+  - `shake128` (function, line 695) `void shake128(uint8_t *output, size_t outlen,
+              const uint8_t *input, size_t inlen)`
+  - `shake256` (function, line 726) `void shake256(uint8_t *output, size_t outlen,
+              const uint8_t *input, size_t inlen)`
+  - `sha3_256_inc_init` (function, line 747) `void sha3_256_inc_init(sha3_256incctx *state)`
+  - `sha3_256_inc_ctx_clone` (function, line 755) `void sha3_256_inc_ctx_clone(sha3_256incctx *dest, const sha3_256incctx *src)`
+  - `sha3_256_inc_ctx_release` (function, line 763) `void sha3_256_inc_ctx_release(sha3_256incctx *state)`
+  - `sha3_256_inc_absorb` (function, line 767) `void sha3_256_inc_absorb(sha3_256incctx *state, const uint8_t *input, size_t inlen)`
+  - `sha3_256_inc_finalize` (function, line 771) `void sha3_256_inc_finalize(uint8_t *output, sha3_256incctx *state)`
+  - `sha3_256` (function, line 793) `void sha3_256(uint8_t *output, const uint8_t *input, size_t inlen)`
+  - `sha3_384_inc_init` (function, line 808) `void sha3_384_inc_init(sha3_384incctx *state)`
+  - `sha3_384_inc_ctx_clone` (function, line 816) `void sha3_384_inc_ctx_clone(sha3_384incctx *dest, const sha3_384incctx *src)`
+  - `sha3_384_inc_absorb` (function, line 824) `void sha3_384_inc_absorb(sha3_384incctx *state, const uint8_t *input, size_t inlen)`
+  - `sha3_384_inc_ctx_release` (function, line 828) `void sha3_384_inc_ctx_release(sha3_384incctx *state)`
+  - `sha3_384_inc_finalize` (function, line 832) `void sha3_384_inc_finalize(uint8_t *output, sha3_384incctx *state)`
+  - `sha3_384` (function, line 854) `void sha3_384(uint8_t *output, const uint8_t *input, size_t inlen)`
+  - `sha3_512_inc_init` (function, line 869) `void sha3_512_inc_init(sha3_512incctx *state)`
+  - `sha3_512_inc_ctx_clone` (function, line 877) `void sha3_512_inc_ctx_clone(sha3_512incctx *dest, const sha3_512incctx *src)`
+  - `sha3_512_inc_absorb` (function, line 885) `void sha3_512_inc_absorb(sha3_512incctx *state, const uint8_t *input, size_t inlen)`
+  - `sha3_512_inc_ctx_release` (function, line 889) `void sha3_512_inc_ctx_release(sha3_512incctx *state)`
+  - `sha3_512_inc_finalize` (function, line 893) `void sha3_512_inc_finalize(uint8_t *output, sha3_512incctx *state)`
+  - `sha3_512` (function, line 915) `void sha3_512(uint8_t *output, const uint8_t *input, size_t inlen)`
+  - `NROUNDS` (macro, line 15) `#define NROUNDS`
+  - `ROL` (macro, line 16) `#define ROL(a, offset)`
+- Depends on: `lb2/common/fips202.h`
+
+## lb2/common/fips202.h
+- Doc: Context for incremental API
+- Layer: utility
+- Language: h
+- Symbols:
+  - `shake128incctx` (struct, line 17)
+  - `shake128ctx` (struct, line 22)
+  - `shake256incctx` (struct, line 27)
+  - `shake256ctx` (struct, line 32)
+  - `sha3_256incctx` (struct, line 37)
+  - `sha3_384incctx` (struct, line 42)
+  - `sha3_512incctx` (struct, line 47)
+  - `shake128_absorb` (function, line 56) `void shake128_absorb(shake128ctx *state, const uint8_t *input, size_t inlen);`
+  - `shake128_squeezeblocks` (function, line 61) `void shake128_squeezeblocks(uint8_t *output, size_t nblocks, shake128ctx *state);`
+  - `shake128_ctx_release` (function, line 63) `void shake128_ctx_release(shake128ctx *state);`
+  - `shake128_ctx_clone` (function, line 65) `void shake128_ctx_clone(shake128ctx *dest, const shake128ctx *src);`
+  - `shake128_inc_init` (function, line 68) `void shake128_inc_init(shake128incctx *state);`
+  - `shake128_inc_absorb` (function, line 73) `void shake128_inc_absorb(shake128incctx *state, const uint8_t *input, size_t inlen);`
+  - `shake128_inc_finalize` (function, line 75) `void shake128_inc_finalize(shake128incctx *state);`
+  - `shake128_inc_squeeze` (function, line 80) `void shake128_inc_squeeze(uint8_t *output, size_t outlen, shake128incctx *state);`
+  - `shake128_inc_ctx_clone` (function, line 82) `void shake128_inc_ctx_clone(shake128incctx *dest, const shake128incctx *src);`
+  - `shake128_inc_ctx_release` (function, line 84) `void shake128_inc_ctx_release(shake128incctx *state);`
+  - `shake256_absorb` (function, line 91) `void shake256_absorb(shake256ctx *state, const uint8_t *input, size_t inlen);`
+  - `shake256_squeezeblocks` (function, line 96) `void shake256_squeezeblocks(uint8_t *output, size_t nblocks, shake256ctx *state);`
+  - `shake256_ctx_release` (function, line 98) `void shake256_ctx_release(shake256ctx *state);`
+  - `shake256_ctx_clone` (function, line 100) `void shake256_ctx_clone(shake256ctx *dest, const shake256ctx *src);`
+  - `shake256_inc_init` (function, line 103) `void shake256_inc_init(shake256incctx *state);`
+  - `shake256_inc_absorb` (function, line 104) `void shake256_inc_absorb(shake256incctx *state, const uint8_t *input, size_t inlen);`
+  - `shake256_inc_finalize` (function, line 106) `void shake256_inc_finalize(shake256incctx *state);`
+  - `shake256_inc_squeeze` (function, line 111) `void shake256_inc_squeeze(uint8_t *output, size_t outlen, shake256incctx *state);`
+  - `shake256_inc_ctx_clone` (function, line 113) `void shake256_inc_ctx_clone(shake256incctx *dest, const shake256incctx *src);`
+  - `shake256_inc_ctx_release` (function, line 115) `void shake256_inc_ctx_release(shake256incctx *state);`
+  - `shake128` (function, line 118) `void shake128(uint8_t *output, size_t outlen, const uint8_t *input, size_t inlen);`
+  - `shake256` (function, line 122) `void shake256(uint8_t *output, size_t outlen, const uint8_t *input, size_t inlen);`
+  - `sha3_256_inc_init` (function, line 126) `void sha3_256_inc_init(sha3_256incctx *state);`
+  - `sha3_256_inc_absorb` (function, line 128) `void sha3_256_inc_absorb(sha3_256incctx *state, const uint8_t *input, size_t inlen);`
+  - `sha3_256_inc_finalize` (function, line 130) `void sha3_256_inc_finalize(uint8_t *output, sha3_256incctx *state);`
+  - `sha3_256_inc_ctx_clone` (function, line 132) `void sha3_256_inc_ctx_clone(sha3_256incctx *dest, const sha3_256incctx *src);`
+  - `sha3_256_inc_ctx_release` (function, line 134) `void sha3_256_inc_ctx_release(sha3_256incctx *state);`
+  - `sha3_256` (function, line 136) `void sha3_256(uint8_t *output, const uint8_t *input, size_t inlen);`
+  - `sha3_384_inc_init` (function, line 139) `void sha3_384_inc_init(sha3_384incctx *state);`
+  - `sha3_384_inc_absorb` (function, line 141) `void sha3_384_inc_absorb(sha3_384incctx *state, const uint8_t *input, size_t inlen);`
+  - `sha3_384_inc_finalize` (function, line 143) `void sha3_384_inc_finalize(uint8_t *output, sha3_384incctx *state);`
+  - `sha3_384_inc_ctx_clone` (function, line 145) `void sha3_384_inc_ctx_clone(sha3_384incctx *dest, const sha3_384incctx *src);`
+  - `sha3_384_inc_ctx_release` (function, line 147) `void sha3_384_inc_ctx_release(sha3_384incctx *state);`
+  - `sha3_384` (function, line 150) `void sha3_384(uint8_t *output, const uint8_t *input, size_t inlen);`
+  - `sha3_512_inc_init` (function, line 153) `void sha3_512_inc_init(sha3_512incctx *state);`
+  - `sha3_512_inc_absorb` (function, line 155) `void sha3_512_inc_absorb(sha3_512incctx *state, const uint8_t *input, size_t inlen);`
+  - `sha3_512_inc_finalize` (function, line 157) `void sha3_512_inc_finalize(uint8_t *output, sha3_512incctx *state);`
+  - `sha3_512_inc_ctx_clone` (function, line 159) `void sha3_512_inc_ctx_clone(sha3_512incctx *dest, const sha3_512incctx *src);`
+  - `sha3_512_inc_ctx_release` (function, line 161) `void sha3_512_inc_ctx_release(sha3_512incctx *state);`
+  - `sha3_512` (function, line 164) `void sha3_512(uint8_t *output, const uint8_t *input, size_t inlen);`
+  - `FIPS202_H` (macro, line 2) `#define FIPS202_H`
+  - `SHAKE128_RATE` (macro, line 7) `#define SHAKE128_RATE`
+  - `SHAKE256_RATE` (macro, line 8) `#define SHAKE256_RATE`
+  - `SHA3_256_RATE` (macro, line 9) `#define SHA3_256_RATE`
+  - `SHA3_384_RATE` (macro, line 10) `#define SHA3_384_RATE`
+  - `SHA3_512_RATE` (macro, line 11) `#define SHA3_512_RATE`
+  - `PQC_SHAKEINCCTX_BYTES` (macro, line 13) `#define PQC_SHAKEINCCTX_BYTES`
+  - `PQC_SHAKECTX_BYTES` (macro, line 14) `#define PQC_SHAKECTX_BYTES`
+- Imported by: `lb2/common/fips202.c`, `lb2/mlkem/symmetric-shake.c`, `lb2/mlkem/symmetric.h`
+
+## lb2/common/randombytes.h
+- Doc: randombytes: Write `n` bytes of high quality random bytes to `buf`  define randombytes...
+- Layer: utility
+- Language: h
+- Symbols:
+  - `randombytes` (function, line 21) `int randombytes(uint8_t *output, size_t n);`
+  - `PQCLEAN_RANDOMBYTES_H` (macro, line 2) `#define PQCLEAN_RANDOMBYTES_H`
+  - `randombytes` (macro, line 20) `#define randombytes`
+- Imported by: `lb2/lb2.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/randombytes_impl.c`
+
+## lb2/common/sha2.c
+- Doc: Based on the public domain implementation in
+- Layer: utility
+- Language: c
+- Symbols:
+  - `load_bigendian_32` (function, line 12) `static uint32_t load_bigendian_32(const uint8_t *x)`
+  - `load_bigendian_64` (function, line 17) `static uint64_t load_bigendian_64(const uint8_t *x)`
+  - `store_bigendian_32` (function, line 24) `static void store_bigendian_32(uint8_t *x, uint64_t u)`
+  - `store_bigendian_64` (function, line 34) `static void store_bigendian_64(uint8_t *x, uint64_t u)`
+  - `crypto_hashblocks_sha256` (function, line 132) `static size_t crypto_hashblocks_sha256(uint8_t *statebytes,
+                                     ...`
+  - `crypto_hashblocks_sha512` (function, line 289) `static size_t crypto_hashblocks_sha512(uint8_t *statebytes,
+                                     ...`
+  - `sha224_inc_init` (function, line 497) `void sha224_inc_init(sha224ctx *state)`
+  - `sha256_inc_init` (function, line 510) `void sha256_inc_init(sha256ctx *state)`
+  - `sha384_inc_init` (function, line 523) `void sha384_inc_init(sha384ctx *state)`
+  - `sha512_inc_init` (function, line 536) `void sha512_inc_init(sha512ctx *state)`
+  - `sha224_inc_ctx_clone` (function, line 549) `void sha224_inc_ctx_clone(sha224ctx *stateout, const sha224ctx *statein)`
+  - `sha256_inc_ctx_clone` (function, line 557) `void sha256_inc_ctx_clone(sha256ctx *stateout, const sha256ctx *statein)`
+  - `sha384_inc_ctx_clone` (function, line 565) `void sha384_inc_ctx_clone(sha384ctx *stateout, const sha384ctx *statein)`
+  - `sha512_inc_ctx_clone` (function, line 573) `void sha512_inc_ctx_clone(sha512ctx *stateout, const sha512ctx *statein)`
+  - `sha224_inc_ctx_release` (function, line 582) `void sha224_inc_ctx_release(sha224ctx *state)`
+  - `sha256_inc_ctx_release` (function, line 587) `void sha256_inc_ctx_release(sha256ctx *state)`
+  - `sha384_inc_ctx_release` (function, line 592) `void sha384_inc_ctx_release(sha384ctx *state)`
+  - `sha512_inc_ctx_release` (function, line 597) `void sha512_inc_ctx_release(sha512ctx *state)`
+  - `sha256_inc_blocks` (function, line 601) `void sha256_inc_blocks(sha256ctx *state, const uint8_t *in, size_t inblocks)`
+  - `sha224_inc_blocks` (function, line 610) `void sha224_inc_blocks(sha224ctx *state, const uint8_t *in, size_t inblocks)`
+  - `sha512_inc_blocks` (function, line 614) `void sha512_inc_blocks(sha512ctx *state, const uint8_t *in, size_t inblocks)`
+  - `sha384_inc_blocks` (function, line 623) `void sha384_inc_blocks(sha384ctx *state, const uint8_t *in, size_t inblocks)`
+  - `sha256_inc_finalize` (function, line 627) `void sha256_inc_finalize(uint8_t *out, sha256ctx *state, const uint8_t *in, size_t inlen)`
+  - `sha224_inc_finalize` (function, line 675) `void sha224_inc_finalize(uint8_t *out, sha224ctx *state, const uint8_t *in, size_t inlen)`
+  - `sha512_inc_finalize` (function, line 684) `void sha512_inc_finalize(uint8_t *out, sha512ctx *state, const uint8_t *in, size_t inlen)`
+  - `sha384_inc_finalize` (function, line 734) `void sha384_inc_finalize(uint8_t *out, sha384ctx *state, const uint8_t *in, size_t inlen)`
+  - `sha224` (function, line 743) `void sha224(uint8_t *out, const uint8_t *in, size_t inlen)`
+  - `sha256` (function, line 750) `void sha256(uint8_t *out, const uint8_t *in, size_t inlen)`
+  - `sha384` (function, line 757) `void sha384(uint8_t *out, const uint8_t *in, size_t inlen)`
+  - `sha512` (function, line 764) `void sha512(uint8_t *out, const uint8_t *in, size_t inlen)`
+  - `SHR` (macro, line 52) `#define SHR(x, c)`
+  - `ROTR_32` (macro, line 53) `#define ROTR_32(x, c)`
+  - `ROTR_64` (macro, line 54) `#define ROTR_64(x, c)`
+  - `Ch` (macro, line 56) `#define Ch(x, y, z)`
+  - `Maj` (macro, line 57) `#define Maj(x, y, z)`
+  - `Sigma0_32` (macro, line 59) `#define Sigma0_32(x)`
+  - `Sigma1_32` (macro, line 60) `#define Sigma1_32(x)`
+  - `sigma0_32` (macro, line 61) `#define sigma0_32(x)`
+  - `sigma1_32` (macro, line 62) `#define sigma1_32(x)`
+  - `Sigma0_64` (macro, line 64) `#define Sigma0_64(x)`
+  - `Sigma1_64` (macro, line 65) `#define Sigma1_64(x)`
+  - `sigma0_64` (macro, line 66) `#define sigma0_64(x)`
+  - `sigma1_64` (macro, line 67) `#define sigma1_64(x)`
+  - `M_32` (macro, line 69) `#define M_32(w0, w14, w9, w1)`
+  - `M_64` (macro, line 70) `#define M_64(w0, w14, w9, w1)`
+  - `EXPAND_32` (macro, line 72) `#define EXPAND_32`
+  - `EXPAND_64` (macro, line 90) `#define EXPAND_64`
+  - `F_32` (macro, line 108) `#define F_32(w, k)`
+  - `F_64` (macro, line 120) `#define F_64(w, k)`
+- Depends on: `lb2/common/sha2.h`
+
+## lb2/common/sha2.h
+- Doc: The incremental API allows hashing of individual input blocks; these blocks
+- Layer: utility
+- Language: h
+- Symbols:
+  - `sha224ctx` (struct, line 13)
+  - `sha256ctx` (struct, line 18)
+  - `sha384ctx` (struct, line 24)
+  - `sha512ctx` (struct, line 29)
+  - `sha224_inc_init` (function, line 40) `void sha224_inc_init(sha224ctx *state);`
+  - `sha224_inc_ctx_clone` (function, line 45) `void sha224_inc_ctx_clone(sha224ctx *stateout, const sha224ctx *statein);`
+  - `sha224_inc_blocks` (function, line 50) `void sha224_inc_blocks(sha224ctx *state, const uint8_t *in, size_t inblocks);`
+  - `sha224_inc_finalize` (function, line 59) `void sha224_inc_finalize(uint8_t *out, sha224ctx *state, const uint8_t *in, size_t inlen);`
+  - `sha224_inc_ctx_release` (function, line 64) `void sha224_inc_ctx_release(sha224ctx *state);`
+  - `sha224` (function, line 69) `void sha224(uint8_t *out, const uint8_t *in, size_t inlen);`
+  - `sha256_inc_init` (function, line 76) `void sha256_inc_init(sha256ctx *state);`
+  - `sha256_inc_ctx_clone` (function, line 81) `void sha256_inc_ctx_clone(sha256ctx *stateout, const sha256ctx *statein);`
+  - `sha256_inc_blocks` (function, line 86) `void sha256_inc_blocks(sha256ctx *state, const uint8_t *in, size_t inblocks);`
+  - `sha256_inc_finalize` (function, line 93) `void sha256_inc_finalize(uint8_t *out, sha256ctx *state, const uint8_t *in, size_t inlen);`
+  - `sha256_inc_ctx_release` (function, line 98) `void sha256_inc_ctx_release(sha256ctx *state);`
+  - `sha256` (function, line 103) `void sha256(uint8_t *out, const uint8_t *in, size_t inlen);`
+  - `sha384_inc_init` (function, line 110) `void sha384_inc_init(sha384ctx *state);`
+  - `sha384_inc_ctx_clone` (function, line 115) `void sha384_inc_ctx_clone(sha384ctx *stateout, const sha384ctx *statein);`
+  - `sha384_inc_blocks` (function, line 120) `void sha384_inc_blocks(sha384ctx *state, const uint8_t *in, size_t inblocks);`
+  - `sha384_inc_finalize` (function, line 127) `void sha384_inc_finalize(uint8_t *out, sha384ctx *state, const uint8_t *in, size_t inlen);`
+  - `sha384_inc_ctx_release` (function, line 132) `void sha384_inc_ctx_release(sha384ctx *state);`
+  - `sha384` (function, line 137) `void sha384(uint8_t *out, const uint8_t *in, size_t inlen);`
+  - `sha512_inc_init` (function, line 144) `void sha512_inc_init(sha512ctx *state);`
+  - `sha512_inc_ctx_clone` (function, line 149) `void sha512_inc_ctx_clone(sha512ctx *stateout, const sha512ctx *statein);`
+  - `sha512_inc_blocks` (function, line 154) `void sha512_inc_blocks(sha512ctx *state, const uint8_t *in, size_t inblocks);`
+  - `sha512_inc_finalize` (function, line 161) `void sha512_inc_finalize(uint8_t *out, sha512ctx *state, const uint8_t *in, size_t inlen);`
+  - `sha512_inc_ctx_release` (function, line 166) `void sha512_inc_ctx_release(sha512ctx *state);`
+  - `sha512` (function, line 171) `void sha512(uint8_t *out, const uint8_t *in, size_t inlen);`
+  - `SHA2_H` (macro, line 2) `#define SHA2_H`
+  - `PQC_SHA256CTX_BYTES` (macro, line 11) `#define PQC_SHA256CTX_BYTES`
+  - `PQC_SHA512CTX_BYTES` (macro, line 22) `#define PQC_SHA512CTX_BYTES`
+- Imported by: `lb2/common/sha2.c`, `lb2/lb2.c`

@@ -618,6 +618,13 @@ static uint32_t djb2_hash(const char* str) {
     return hash;
 }
 
+// Opt-in: a BOF that spawns a persistent thread calls BofPinSections()
+// so RunCOFF does not VirtualFree its sections when go() returns.
+static volatile LONG g_pin_sections = 0;
+void BofPinSections(void) {
+    InterlockedExchange(&g_pin_sections, 1);
+}
+
 // === Symbol table by hash ===
 typedef struct {
     uint32_t hash;
@@ -626,6 +633,9 @@ typedef struct {
 
 // === Symbol table by hash (djb2)
 static SymbolHash g_symbol_table[] = {
+    // === BOF persistence opt-in ===
+    { 0x88572a8b, (void*)BofPinSections },                   // "BofPinSections"
+
     // === Beacon functions ===
     { 0xE2494BA2, (void*)BeaconDataParse },                  // "BeaconDataParse"
     { 0x1a2b3c4d, (void*)BeaconDataInt },                    // "BeaconDataInt"
@@ -1090,6 +1100,7 @@ static void call_go_aligned(void* func, char* arg1, int arg2) {
 
 // === Cargador COFF  ===
 int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char* argumentdata, int argumentSize) {
+    g_pin_sections = 0;
     BeaconPrintf(CALLBACK_OUTPUT, "[DEBUG] Begining RunCOFF - coff_data=%p, filesize=%u \n", coff_data, filesize);
     if (filesize < sizeof(COFFHeader)) {
         BeaconPrintf(CALLBACK_ERROR, "[BOF][x] File too small\n");
@@ -1350,9 +1361,12 @@ int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesiz
     }
 
 cleanup:
-    for (int i = 0; i < hdr->NumberOfSections; i++) {
-        if (sections[i]) VirtualFree(sections[i], 0, MEM_RELEASE);
+    if (!g_pin_sections) {
+        for (int i = 0; i < hdr->NumberOfSections; i++) {
+            if (sections[i]) VirtualFree(sections[i], 0, MEM_RELEASE);
+        }
     }
+    g_pin_sections = 0;
     free(sections);
 
     if (g_trampoline_page) {

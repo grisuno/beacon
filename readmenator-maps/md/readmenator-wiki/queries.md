@@ -8,11 +8,11 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: What does beacon.h depend on, and what depends on it? (15 connections)
+### Q: What does params.h depend on, and what depends on it? (17 connections)
 
 - Status: unanswered
 
-### Q: What does beacon.c depend on, and what depends on it? (4 connections)
+### Q: What does beacon.c depend on, and what depends on it? (5 connections)
 
 - Status: unanswered
 
@@ -20,7 +20,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: Why are aes.c and beacon.h connected through 5 hops across 2 communities?
+### Q: Why are beacon.h and compat.h connected through 10 hops across 3 communities?
 
 - Status: unanswered
 

@@ -16,15 +16,16 @@ Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md), [KB_root_p3.md]
   - `COFFSection` (struct, line 566)
   - `COFFRelocation` (struct, line 579)
   - `COFFHeader` (struct, line 600)
-  - `SymbolHash` (struct, line 622)
+  - `SymbolHash` (struct, line 629)
   - `djb2_hash` (function, line 612) `static uint32_t djb2_hash(const char* str)`
-  - `create_trampoline` (function, line 893) `static void* create_trampoline(void* target)`
-  - `handle_relocation` (function, line 920) `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, 
+  - `BofPinSections` (function, line 624) `void BofPinSections(void)`
+  - `create_trampoline` (function, line 903) `static void* create_trampoline(void* target)`
+  - `handle_relocation` (function, line 930) `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, 
                     ...`
-  - `get_symbol_name` (function, line 1060) `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)`
-  - `__attribute__` (function, line 1083) `__attribute__((noinline))
+  - `get_symbol_name` (function, line 1070) `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)`
+  - `__attribute__` (function, line 1093) `__attribute__((noinline))
 static void call_go_aligned(void* func, char* arg1, int arg2)`
-  - `RunCOFF` (function, line 1092) `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...`
+  - `RunCOFF` (function, line 1102) `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...`
   - `COFF` (function, line 6) `* * PURPOSE * This module implements a custom COFF (Common Object File Format) loader * designed specifically for...`
   - `__imp_BeaconPrintf` (variable, line 312) `extern PVOID __imp_BeaconPrintf;`
   - `__imp_BeaconOutput` (variable, line 313) `extern PVOID __imp_BeaconOutput;`
@@ -352,7 +353,7 @@ static void call_go_aligned(void* func, char* arg1, int arg2)`
   - `AES_keyExpSize` (macro, line 27) `#define AES_keyExpSize`
   - `AES_KEYLEN` (macro, line 29) `#define AES_KEYLEN`
   - `AES_keyExpSize` (macro, line 30) `#define AES_keyExpSize`
-- Imported by: `aes.c`, `beacon.c`
+- Imported by: `aes.c`, `beacon.c`, `lb2/lb2.c`
 
 ## app.py
 - Doc: This file is part of Black Basalt Beacon.

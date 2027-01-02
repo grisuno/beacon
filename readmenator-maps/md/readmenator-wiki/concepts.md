@@ -4,121 +4,121 @@ Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verb
 
 | Concept | Files | Mentions | Top Files |
 |---------|-------|----------|-----------|
-| `bof` | 28 | 39 | `beacon.c`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/calc/calc.c` |
-| `get` | 22 | 103 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c` |
-| `imp` | 20 | 309 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c` |
+| `lb2` | 31 | 87 | `beacon.c`, `lb2/common/compat.h`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/randombytes.h` |
+| `bof` | 29 | 41 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h` |
+| `output` | 23 | 241 | `COFFLoader3.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h` |
+| `pqclean` | 23 | 170 | `lb2/common/compat.h`, `lb2/common/randombytes.h`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h` |
+| `get` | 23 | 106 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c` |
+| `clean` | 21 | 163 | `beacon.c`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c` |
+| `bytes` | 21 | 110 | `aes.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c` |
+| `mlkem` | 21 | 23 | `lb2/lb2.h`, `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c` |
+| `imp` | 20 | 310 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c` |
+| `mlkem768` | 20 | 162 | `lb2/mlkem/api.h`, `lb2/mlkem/cbd.c`, `lb2/mlkem/cbd.h`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/indcpa.h` |
+| `load` | 19 | 24 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c` |
+| `name` | 18 | 89 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c` |
 | `address` | 18 | 18 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c` |
-| `load` | 16 | 20 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c` |
+| `const` | 16 | 169 | `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/common/fips202.h` |
+| `function` | 16 | 63 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/calc/calc.c`, `bof/test/amsibypass.c` |
 | `proc` | 16 | 17 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c` |
+| `key` | 15 | 73 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c` |
 | `library` | 15 | 17 | `COFFLoader3.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/amsibypass.c` |
-| `beacon` | 13 | 44 | `COFFLoader3.c`, `app.py`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h` |
-| `function` | 13 | 35 | `COFFLoader3.c`, `aes.c`, `beacon.c`, `bof/calc/calc.c`, `bof/test/amsibypass.c` |
+| `input` | 14 | 172 | `cJSON.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/curve25519-donna.c` |
+| `beacon` | 14 | 46 | `COFFLoader3.c`, `app.py`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h` |
 | `handle` | 13 | 29 | `COFFLoader3.c`, `beacon.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c` |
-| `output` | 12 | 40 | `COFFLoader3.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h` |
-| `error` | 12 | 19 | `COFFLoader3.c`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c` |
-| `close` | 11 | 18 | `COFFLoader3.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c` |
-| `key` | 10 | 27 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c` |
+| `error` | 13 | 18 | `COFFLoader3.c`, `beacon.c`, `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c` |
+| `pointer` | 12 | 161 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/cbd.c` |
+| `size` | 12 | 113 | `COFFLoader3.c`, `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c` |
+| `close` | 12 | 20 | `COFFLoader3.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/cmdwhoami.c`, `bof/test/disablelog.c` |
+| `uint8` | 11 | 182 | `bof/test/upload.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.h`, `lb2/mlkem/cbd.c` |
+| `arguments` | 11 | 72 | `lb2/common/fips202.c`, `lb2/curve25519-donna.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c` |
+| `array` | 11 | 65 | `bof/test/sock5.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c` |
+| `define` | 11 | 34 | `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c` |
+| `description` | 10 | 70 | `lb2/common/fips202.c`, `lb2/mlkem/cbd.c`, `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c` |
+| `length` | 10 | 51 | `beacon.c`, `bof/test/sock5.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/indcpa.c` |
+| `copy` | 10 | 42 | `COFFLoader3.c`, `app.py`, `bof/blister_loader/blister_loader.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c` |
+| `byte` | 10 | 36 | `COFFLoader3.c`, `beacon.c`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/mlkem/cbd.c` |
+| `number` | 10 | 30 | `aes.c`, `beacon.c`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c` |
+| `gen` | 10 | 21 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `gen_beacon.sh`, `gen_dll.sh`, `gen_dll_rev.sh` |
 | `imports` | 10 | 11 | `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/sock5.c` |
+| `ctx` | 9 | 155 | `aes.c`, `aes.h`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/upload.c`, `lb2/common/fips202.c` |
+| `free` | 9 | 59 | `COFFLoader3.c`, `app.py`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c` |
+| `value` | 9 | 30 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/persist.c`, `cJSON.c` |
 | `callback` | 9 | 19 | `beacon.h`, `bof/blister_loader/beacon.h`, `bof/blister_loader/blister_loader.c`, `bof/calc/beacon.h`, `bof/desktop_vnc/desktop_vnc.c` |
+| `first` | 9 | 19 | `COFFLoader3.c`, `aes.c`, `bof/test/scan_shellcode.c`, `lb2/common/fips202.c`, `lb2/curve25519-donna.c` |
 | `direct` | 9 | 10 | `bof/calc/calc.c`, `bof/test/amsibypass.c`, `bof/test/loadvnc.c`, `bof/test/persistsvc.c`, `bof/test/sock5.c` |
+| `state` | 8 | 222 | `aes.c`, `bof/blister_loader/blister_loader.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h`, `lb2/common/sha2.c` |
+| `public` | 8 | 106 | `app.py`, `cJSON.c`, `cJSON.h`, `lb2/common/fips202.c`, `lb2/common/sha2.c` |
+| `buffer` | 8 | 97 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/sock5.c` |
+| `kyber` | 8 | 74 | `lb2/mlkem/indcpa.c`, `lb2/mlkem/kem.c`, `lb2/mlkem/ntt.c`, `lb2/mlkem/params.h`, `lb2/mlkem/poly.c` |
 | `module` | 8 | 23 | `COFFLoader3.c`, `beacon.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c` |
-| `name` | 8 | 22 | `COFFLoader3.c`, `beacon.c`, `bof/blister_loader/blister_loader.c`, `bof/calc/calc.c`, `bof/desktop_vnc/desktop_vnc.c` |
+| `not` | 8 | 23 | `aes.c`, `app.py`, `cJSON.c`, `lb2/common/fips202.c`, `lb2/common/fips202.h` |
+| `version` | 8 | 22 | `COFFLoader3.c`, `app.py`, `beacon.c`, `bof/test/sock5.c`, `bof/test/winver.c` |
 | `virtual` | 8 | 17 | `COFFLoader3.c`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c` |
-| `buffer` | 7 | 94 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/sock5.c` |
-| `set` | 7 | 43 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/persist.c` |
-| `size` | 7 | 26 | `COFFLoader3.c`, `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c` |
-| `version` | 7 | 21 | `COFFLoader3.c`, `app.py`, `beacon.c`, `bof/test/sock5.c`, `bof/test/winver.c` |
-| `gen` | 7 | 16 | `COFFLoader3.c`, `gen_beacon.sh`, `gen_dll.sh`, `gen_dll_rev.sh`, `gen_dll_ss.sh` |
-| `next` | 7 | 11 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/scan_shellcode.c`, `bof/test/upload.c` |
-| `copy` | 7 | 9 | `COFFLoader3.c`, `app.py`, `bof/blister_loader/blister_loader.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c` |
-| `lean` | 7 | 8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c` |
-| `mean` | 7 | 8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c` |
-| `win32` | 7 | 8 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/disablelog.c`, `bof/test/persistsvc.c`, `bof/test/scan_shellcode.c` |
-| `string` | 6 | 43 | `COFFLoader3.c`, `beacon.c`, `cJSON.c`, `cJSON.h`, `gen_beacon.sh` |
-| `define` | 6 | 26 | `aes.h`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/sock5.c`, `cJSON.c` |
-| `value` | 6 | 23 | `COFFLoader3.c`, `aes.c`, `bof/blister_loader/blister_loader.c`, `bof/test/persist.c`, `cJSON.c` |
-| `free` | 6 | 20 | `COFFLoader3.c`, `app.py`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c` |
-| `memory` | 6 | 17 | `COFFLoader3.c`, `beacon.c`, `bof/etw/etw.c`, `bof/test/amsibypass.c`, `bof/test/shellcode.c` |
-| `bytes` | 6 | 10 | `aes.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `cJSON.c` |
-| `table` | 6 | 8 | `COFFLoader3.c`, `beacon.c`, `bof/test/make_table.c`, `bof/test/uacbypass.c`, `generate_hashs.py` |
-| `datap` | 6 | 6 | `beacon.h`, `bof/blister_loader/beacon.h`, `bof/calc/beacon.h`, `bof/etw/beacon.h`, `bof/test/beacon.h` |
-| `create` | 5 | 25 | `COFFLoader3.c`, `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/scan_shellcode.c`, `cJSON.c` |
-| `process` | 5 | 22 | `COFFLoader3.c`, `beacon.c`, `bof/test/disablelog.c`, `bof/test/scan_shellcode.c`, `cJSON.c` |
-| `data` | 5 | 18 | `COFFLoader3.c`, `beacon.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `stub.c` |
-| `dll` | 5 | 14 | `beacon.c`, `gen_dll.sh`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_module.sh` |
-| `xor` | 5 | 14 | `aes.c`, `beacon.c`, `gen_beacon.sh`, `gen_module.sh`, `stub.c` |
-| `port` | 5 | 12 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `bof/test/upload.c`, `stub.c` |
-| `alloc` | 5 | 10 | `COFFLoader3.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/shellcode.c`, `bof/test/sock5.c`, `bof/test/vncrelay.c` |
-| `max` | 5 | 10 | `beacon.c`, `bof/desktop_vnc/desktop_vnc.c`, `bof/test/sock5.c`, `cJSON.c`, `stub.c` |
-| `command` | 5 | 8 | `COFFLoader3.c`, `beacon.c`, `bof/test/loadvnc.c`, `bof/test/uacbypass.c`, `gen_module.sh` |
-| `usage` | 5 | 8 | `beacon.c`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh`, `gen_module.sh` |
-| `encrypt` | 5 | 7 | `COFFLoader3.c`, `aes.c`, `aes.h`, `beacon.c`, `bof/test/upload.c` |
-| `default` | 5 | 6 | `bof/desktop_vnc/desktop_vnc.c`, `cJSON.c`, `gen_dll_rev.sh`, `gen_dll_ss.sh`, `gen_key.sh` |
 
 ## Verb Edges
 
 | Source | Verb | Target | Strength |
 |--------|------|--------|----------|
-| `bof` | `consumes` | `beacon` | 1.00 |
-| `bof` | `depends_on` | `beacon` | 1.00 |
-| `bof` | `consumes` | `callback` | 1.00 |
-| `bof` | `depends_on` | `callback` | 1.00 |
-| `bof` | `consumes` | `datap` | 1.00 |
-| `bof` | `depends_on` | `datap` | 1.00 |
-| `bof` | `consumes` | `error` | 1.00 |
-| `bof` | `depends_on` | `error` | 1.00 |
-| `bof` | `consumes` | `output` | 1.00 |
-| `bof` | `depends_on` | `output` | 1.00 |
-| `imp` | `consumes` | `beacon` | 0.95 |
-| `imp` | `depends_on` | `beacon` | 0.95 |
-| `imp` | `consumes` | `callback` | 0.95 |
-| `imp` | `depends_on` | `callback` | 0.95 |
-| `imp` | `consumes` | `datap` | 0.95 |
-| `imp` | `depends_on` | `datap` | 0.95 |
-| `imp` | `consumes` | `error` | 0.95 |
-| `imp` | `depends_on` | `error` | 0.95 |
-| `imp` | `consumes` | `output` | 0.95 |
-| `imp` | `depends_on` | `output` | 0.95 |
-| `get` | `consumes` | `beacon` | 0.90 |
-| `get` | `depends_on` | `beacon` | 0.90 |
-| `get` | `consumes` | `callback` | 0.90 |
-| `get` | `depends_on` | `callback` | 0.90 |
-| `get` | `consumes` | `datap` | 0.90 |
-| `get` | `depends_on` | `datap` | 0.90 |
-| `get` | `consumes` | `error` | 0.90 |
-| `get` | `depends_on` | `error` | 0.90 |
-| `get` | `consumes` | `output` | 0.90 |
-| `get` | `depends_on` | `output` | 0.90 |
-| `imp` | `depends_on` | `bof` | 0.90 |
-| `address` | `consumes` | `beacon` | 0.80 |
-| `address` | `depends_on` | `beacon` | 0.80 |
-| `address` | `consumes` | `callback` | 0.80 |
-| `address` | `depends_on` | `callback` | 0.80 |
-| `address` | `consumes` | `datap` | 0.80 |
-| `address` | `depends_on` | `datap` | 0.80 |
-| `address` | `consumes` | `error` | 0.80 |
-| `address` | `depends_on` | `error` | 0.80 |
-| `address` | `consumes` | `output` | 0.80 |
-| `address` | `depends_on` | `output` | 0.80 |
-| `get` | `depends_on` | `bof` | 0.80 |
-| `load` | `consumes` | `beacon` | 0.75 |
-| `load` | `depends_on` | `beacon` | 0.75 |
-| `load` | `consumes` | `callback` | 0.75 |
-| `load` | `depends_on` | `callback` | 0.75 |
-| `load` | `consumes` | `datap` | 0.75 |
-| `load` | `depends_on` | `datap` | 0.75 |
-| `load` | `consumes` | `error` | 0.75 |
-| `load` | `depends_on` | `error` | 0.75 |
+| `clean` | `depends_on` | `lb2` | 1.00 |
+| `lb2` | `depends_on` | `pqclean` | 1.00 |
+| `pqclean` | `depends_on` | `lb2` | 1.00 |
+| `mlkem` | `depends_on` | `lb2` | 0.98 |
+| `mlkem768` | `depends_on` | `lb2` | 0.98 |
+| `clean` | `depends_on` | `pqclean` | 0.94 |
+| `lb2` | `depends_on` | `mlkem` | 0.94 |
+| `mlkem` | `depends_on` | `pqclean` | 0.94 |
+| `mlkem768` | `depends_on` | `pqclean` | 0.94 |
+| `clean` | `depends_on` | `mlkem` | 0.90 |
+| `lb2` | `depends_on` | `clean` | 0.90 |
+| `lb2` | `depends_on` | `mlkem768` | 0.90 |
+| `clean` | `depends_on` | `mlkem768` | 0.88 |
+| `mlkem` | `depends_on` | `clean` | 0.88 |
+| `mlkem` | `depends_on` | `mlkem768` | 0.88 |
+| `mlkem768` | `depends_on` | `clean` | 0.88 |
+| `mlkem768` | `depends_on` | `mlkem` | 0.88 |
+| `pqclean` | `depends_on` | `clean` | 0.88 |
+| `pqclean` | `depends_on` | `mlkem` | 0.88 |
+| `pqclean` | `depends_on` | `mlkem768` | 0.88 |
+| `const` | `depends_on` | `lb2` | 0.80 |
+| `name` | `depends_on` | `lb2` | 0.76 |
+| `arguments` | `depends_on` | `lb2` | 0.73 |
+| `description` | `depends_on` | `lb2` | 0.73 |
+| `input` | `depends_on` | `lb2` | 0.73 |
+| `arguments` | `depends_on` | `pqclean` | 0.69 |
+| `const` | `depends_on` | `pqclean` | 0.69 |
+| `description` | `depends_on` | `pqclean` | 0.69 |
+| `input` | `depends_on` | `pqclean` | 0.69 |
+| `name` | `depends_on` | `pqclean` | 0.69 |
+| `output` | `depends_on` | `lb2` | 0.69 |
+| `pointer` | `depends_on` | `lb2` | 0.69 |
+| `name` | `depends_on` | `mlkem` | 0.65 |
+| `output` | `depends_on` | `pqclean` | 0.65 |
+| `pointer` | `depends_on` | `pqclean` | 0.65 |
+| `arguments` | `depends_on` | `clean` | 0.63 |
+| `arguments` | `depends_on` | `mlkem` | 0.63 |
+| `arguments` | `depends_on` | `mlkem768` | 0.63 |
+| `bytes` | `depends_on` | `lb2` | 0.63 |
+| `const` | `depends_on` | `mlkem` | 0.63 |
+| `description` | `depends_on` | `clean` | 0.63 |
+| `description` | `depends_on` | `mlkem` | 0.63 |
+| `description` | `depends_on` | `mlkem768` | 0.63 |
+| `input` | `depends_on` | `clean` | 0.63 |
+| `input` | `depends_on` | `mlkem` | 0.63 |
+| `input` | `depends_on` | `mlkem768` | 0.63 |
+| `kyber` | `depends_on` | `lb2` | 0.63 |
+| `name` | `depends_on` | `clean` | 0.63 |
+| `name` | `depends_on` | `mlkem768` | 0.63 |
+| `uint8` | `depends_on` | `lb2` | 0.63 |
 
 ## Dialectic Prompts
 
-- Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 28 files with 16 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 29 files with 17 shared (Jaccard 0.57); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 12 files with 10 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 13 files with 11 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 22 files with 18 shared (Jaccard 0.82); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 16 files with 11 shared (Jaccard 0.48); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 23 files with 18 shared (Jaccard 0.78); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `handle` pulls 13 files with 13 shared (Jaccard 0.72); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `imp` pulls 20 files with 16 shared (Jaccard 0.73); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.47); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
-- Thesis: `address` centralizes 18 files; Antithesis: `lean` pulls 7 files with 7 shared (Jaccard 0.39); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
 - Thesis: `address` centralizes 18 files; Antithesis: `library` pulls 15 files with 15 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `address` centralizes 18 files; Antithesis: `load` pulls 19 files with 16 shared (Jaccard 0.76); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

@@ -1,8 +1,47 @@
 {
   "concepts": [
     {
+      "name": "lb2",
+      "files": [
+        "beacon.c",
+        "lb2/common/compat.h",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/randombytes.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "lb2/lb2.c",
+        "lb2/lb2.h",
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/cbd.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/ntt.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/poly.h",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/polyvec.h",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/reduce.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h",
+        "lb2/mlkem/verify.c",
+        "lb2/mlkem/verify.h",
+        "lb2/randombytes_impl.c"
+      ],
+      "mentions": 87,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "bof",
       "files": [
+        "COFFLoader3.c",
         "beacon.c",
         "bof/blister_loader/beacon.h",
         "bof/blister_loader/blister_loader.c",
@@ -32,7 +71,67 @@
         "bof/whoami/whoami.c",
         "generate_hashs.py"
       ],
-      "mentions": 39,
+      "mentions": 41,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "output",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.h",
+        "bof/blister_loader/beacon.h",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/beacon.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/etw/beacon.h",
+        "bof/test/beacon.h",
+        "bof/test/sock5.c",
+        "bof/whoami/beacon.h",
+        "cJSON.c",
+        "gen_module.sh",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 241,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "pqclean",
+      "files": [
+        "lb2/common/compat.h",
+        "lb2/common/randombytes.h",
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/cbd.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/ntt.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/poly.h",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/polyvec.h",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/reduce.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h",
+        "lb2/mlkem/verify.c",
+        "lb2/mlkem/verify.h",
+        "lb2/randombytes_impl.c"
+      ],
+      "mentions": 170,
       "confidence": "EXTRACTED"
     },
     {
@@ -59,9 +158,94 @@
         "bof/test/winver.c",
         "bof/whoami/whoami.c",
         "cJSON.c",
+        "lb2/lb2.c",
         "stub.c"
       ],
-      "mentions": 103,
+      "mentions": 106,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "clean",
+      "files": [
+        "beacon.c",
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/cbd.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/ntt.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/poly.h",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/polyvec.h",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/reduce.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h",
+        "lb2/mlkem/verify.c",
+        "lb2/mlkem/verify.h"
+      ],
+      "mentions": 163,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "bytes",
+      "files": [
+        "aes.c",
+        "beacon.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "cJSON.c",
+        "gen_beacon.sh",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/randombytes.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h",
+        "lb2/lb2.h",
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 110,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "mlkem",
+      "files": [
+        "lb2/lb2.h",
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/cbd.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/ntt.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/poly.h",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/polyvec.h",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/reduce.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h",
+        "lb2/mlkem/verify.c",
+        "lb2/mlkem/verify.h"
+      ],
+      "mentions": 23,
       "confidence": "EXTRACTED"
     },
     {
@@ -88,7 +272,85 @@
         "bof/test/winver.c",
         "bof/whoami/whoami.c"
       ],
-      "mentions": 309,
+      "mentions": 310,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "mlkem768",
+      "files": [
+        "lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/cbd.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/kem.h",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/ntt.h",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/poly.h",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/polyvec.h",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/reduce.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h",
+        "lb2/mlkem/verify.c",
+        "lb2/mlkem/verify.h"
+      ],
+      "mentions": 162,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "load",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/amsibypass.c",
+        "bof/test/cmdwhoami.c",
+        "bof/test/disablelog.c",
+        "bof/test/loadvnc.c",
+        "bof/test/persistsvc.c",
+        "bof/test/scan_shellcode.c",
+        "bof/test/sock5.c",
+        "bof/test/uacbypass.c",
+        "bof/test/upload.c",
+        "bof/test/vncrelay.c",
+        "bof/whoami/whoami.c",
+        "lb2/common/fips202.c",
+        "lb2/common/sha2.c",
+        "lb2/mlkem/cbd.c"
+      ],
+      "mentions": 24,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "name",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/calc/calc.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "bof/whoami/whoami.c",
+        "lb2/common/fips202.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 89,
       "confidence": "EXTRACTED"
     },
     {
@@ -117,26 +379,49 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "load",
+      "name": "const",
+      "files": [
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.c",
+        "lb2/curve25519-donna.c",
+        "lb2/lb2.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 169,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "function",
       "files": [
         "COFFLoader3.c",
+        "aes.c",
         "beacon.c",
-        "bof/blister_loader/blister_loader.c",
         "bof/calc/calc.c",
-        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/amsibypass.c",
-        "bof/test/cmdwhoami.c",
-        "bof/test/disablelog.c",
         "bof/test/loadvnc.c",
         "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
         "bof/test/uacbypass.c",
         "bof/test/upload.c",
         "bof/test/vncrelay.c",
-        "bof/whoami/whoami.c"
+        "bof/whoami/whoami.c",
+        "cJSON.c",
+        "gen_module.sh",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.h",
+        "lb2/mlkem/indcpa.c"
       ],
-      "mentions": 20,
+      "mentions": 63,
       "confidence": "EXTRACTED"
     },
     {
@@ -163,6 +448,28 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "key",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "aes.h",
+        "beacon.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/persist.c",
+        "bof/test/upload.c",
+        "gen_key.sh",
+        "gen_module.sh",
+        "lb2/lb2.c",
+        "lb2/lb2.h",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "stub.c"
+      ],
+      "mentions": 73,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "library",
       "files": [
         "COFFLoader3.c",
@@ -185,6 +492,27 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "input",
+      "files": [
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 172,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "beacon",
       "files": [
         "COFFLoader3.c",
@@ -199,29 +527,10 @@
         "bof/test/beacon.h",
         "bof/test/sock5.c",
         "bof/whoami/beacon.h",
-        "gen_beacon.sh"
+        "gen_beacon.sh",
+        "render_template.py"
       ],
-      "mentions": 44,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "function",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "beacon.c",
-        "bof/calc/calc.c",
-        "bof/test/amsibypass.c",
-        "bof/test/loadvnc.c",
-        "bof/test/persistsvc.c",
-        "bof/test/uacbypass.c",
-        "bof/test/upload.c",
-        "bof/test/vncrelay.c",
-        "bof/whoami/whoami.c",
-        "cJSON.c",
-        "gen_module.sh"
-      ],
-      "mentions": 35,
+      "mentions": 46,
       "confidence": "EXTRACTED"
     },
     {
@@ -245,25 +554,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "output",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.h",
-        "bof/blister_loader/beacon.h",
-        "bof/blister_loader/blister_loader.c",
-        "bof/calc/beacon.h",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/test/sock5.c",
-        "bof/whoami/beacon.h",
-        "cJSON.c",
-        "gen_module.sh"
-      ],
-      "mentions": 40,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "error",
       "files": [
         "COFFLoader3.c",
@@ -277,9 +567,48 @@
         "bof/test/beacon.h",
         "bof/test/sock5.c",
         "bof/whoami/beacon.h",
-        "cJSON.c"
+        "cJSON.c",
+        "lb2/curve25519-donna.c"
       ],
-      "mentions": 19,
+      "mentions": 18,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "pointer",
+      "files": [
+        "COFFLoader3.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 161,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "size",
+      "files": [
+        "COFFLoader3.c",
+        "aes.h",
+        "beacon.c",
+        "bof/test/loadvnc.c",
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/lb2.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c",
+        "stub.c"
+      ],
+      "mentions": 113,
       "confidence": "EXTRACTED"
     },
     {
@@ -295,26 +624,184 @@
         "bof/test/scan_shellcode.c",
         "bof/test/sock5.c",
         "bof/test/uacbypass.c",
-        "bof/test/vncrelay.c"
+        "bof/test/vncrelay.c",
+        "lb2/mlkem/poly.c"
       ],
-      "mentions": 18,
+      "mentions": 20,
       "confidence": "EXTRACTED"
     },
     {
-      "name": "key",
+      "name": "uint8",
       "files": [
-        "COFFLoader3.c",
-        "aes.c",
+        "bof/test/upload.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.h",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 182,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "arguments",
+      "files": [
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 72,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "array",
+      "files": [
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 65,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "define",
+      "files": [
         "aes.h",
         "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/persist.c",
-        "bof/test/upload.c",
-        "gen_key.sh",
-        "gen_module.sh",
+        "bof/test/loadvnc.c",
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/compat.h",
+        "lb2/common/randombytes.h",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/symmetric.h"
+      ],
+      "mentions": 34,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "description",
+      "files": [
+        "lb2/common/fips202.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 70,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "length",
+      "files": [
+        "beacon.c",
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c",
         "stub.c"
       ],
-      "mentions": 27,
+      "mentions": 51,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "copy",
+      "files": [
+        "COFFLoader3.c",
+        "app.py",
+        "bof/blister_loader/blister_loader.c",
+        "bof/etw/etw.c",
+        "bof/test/amsibypass.c",
+        "bof/test/shellcode.c",
+        "cJSON.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.h",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 42,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "byte",
+      "files": [
+        "COFFLoader3.c",
+        "beacon.c",
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 36,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "number",
+      "files": [
+        "aes.c",
+        "beacon.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/symmetric-shake.c"
+      ],
+      "mentions": 30,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "gen",
+      "files": [
+        "COFFLoader3.c",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "gen_beacon.sh",
+        "gen_dll.sh",
+        "gen_dll_rev.sh",
+        "gen_dll_ss.sh",
+        "gen_key.sh",
+        "gen_module.sh",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/indcpa.h"
+      ],
+      "mentions": 21,
       "confidence": "EXTRACTED"
     },
     {
@@ -335,6 +822,54 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "ctx",
+      "files": [
+        "aes.c",
+        "aes.h",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/upload.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h",
+        "lb2/mlkem/symmetric.h"
+      ],
+      "mentions": 155,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "free",
+      "files": [
+        "COFFLoader3.c",
+        "app.py",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/vncrelay.c",
+        "cJSON.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h"
+      ],
+      "mentions": 59,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "value",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "bof/blister_loader/blister_loader.c",
+        "bof/test/persist.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/kem.c"
+      ],
+      "mentions": 30,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "callback",
       "files": [
         "beacon.h",
@@ -346,6 +881,22 @@
         "bof/test/beacon.h",
         "bof/test/sock5.c",
         "bof/whoami/beacon.h"
+      ],
+      "mentions": 19,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "first",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "bof/test/scan_shellcode.c",
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/verify.c"
       ],
       "mentions": 19,
       "confidence": "EXTRACTED"
@@ -367,6 +918,66 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "state",
+      "files": [
+        "aes.c",
+        "bof/blister_loader/blister_loader.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h"
+      ],
+      "mentions": 222,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "public",
+      "files": [
+        "app.py",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/fips202.c",
+        "lb2/common/sha2.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/symmetric-shake.c"
+      ],
+      "mentions": 106,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "buffer",
+      "files": [
+        "COFFLoader3.c",
+        "aes.c",
+        "aes.h",
+        "beacon.c",
+        "bof/test/sock5.c",
+        "bof/test/upload.c",
+        "cJSON.c",
+        "lb2/mlkem/indcpa.c"
+      ],
+      "mentions": 97,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "kyber",
+      "files": [
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/params.h",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c",
+        "lb2/mlkem/symmetric-shake.c",
+        "lb2/mlkem/symmetric.h"
+      ],
+      "mentions": 74,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "module",
       "files": [
         "COFFLoader3.c",
@@ -382,16 +993,31 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "name",
+      "name": "not",
+      "files": [
+        "aes.c",
+        "app.py",
+        "cJSON.c",
+        "lb2/common/fips202.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "stub.c"
+      ],
+      "mentions": 23,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "version",
       "files": [
         "COFFLoader3.c",
+        "app.py",
         "beacon.c",
-        "bof/blister_loader/blister_loader.c",
-        "bof/calc/calc.c",
-        "bof/desktop_vnc/desktop_vnc.c",
         "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "bof/whoami/whoami.c"
+        "bof/test/winver.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/lb2.h"
       ],
       "mentions": 22,
       "confidence": "EXTRACTED"
@@ -410,2308 +1036,1920 @@
       ],
       "mentions": 17,
       "confidence": "EXTRACTED"
-    },
-    {
-      "name": "buffer",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "cJSON.c"
-      ],
-      "mentions": 94,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "set",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/persist.c",
-        "bof/test/sock5.c",
-        "cJSON.h"
-      ],
-      "mentions": 43,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "size",
-      "files": [
-        "COFFLoader3.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/loadvnc.c",
-        "bof/test/sock5.c",
-        "cJSON.c",
-        "stub.c"
-      ],
-      "mentions": 26,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "version",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "bof/test/winver.c",
-        "cJSON.c",
-        "cJSON.h"
-      ],
-      "mentions": 21,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "gen",
-      "files": [
-        "COFFLoader3.c",
-        "gen_beacon.sh",
-        "gen_dll.sh",
-        "gen_dll_rev.sh",
-        "gen_dll_ss.sh",
-        "gen_key.sh",
-        "gen_module.sh"
-      ],
-      "mentions": 16,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "next",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "bof/blister_loader/blister_loader.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/upload.c",
-        "cJSON.c",
-        "cJSON.h"
-      ],
-      "mentions": 11,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "copy",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "bof/blister_loader/blister_loader.c",
-        "bof/etw/etw.c",
-        "bof/test/amsibypass.c",
-        "bof/test/shellcode.c",
-        "cJSON.c"
-      ],
-      "mentions": 9,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "lean",
-      "files": [
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "mean",
-      "files": [
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "win32",
-      "files": [
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/disablelog.c",
-        "bof/test/persistsvc.c",
-        "bof/test/scan_shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "string",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "cJSON.c",
-        "cJSON.h",
-        "gen_beacon.sh",
-        "stub.c"
-      ],
-      "mentions": 43,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "define",
-      "files": [
-        "aes.h",
-        "beacon.c",
-        "bof/test/loadvnc.c",
-        "bof/test/sock5.c",
-        "cJSON.c",
-        "cJSON.h"
-      ],
-      "mentions": 26,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "value",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "bof/blister_loader/blister_loader.c",
-        "bof/test/persist.c",
-        "cJSON.c",
-        "cJSON.h"
-      ],
-      "mentions": 23,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "free",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/sock5.c",
-        "bof/test/vncrelay.c",
-        "cJSON.c"
-      ],
-      "mentions": 20,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "memory",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/etw/etw.c",
-        "bof/test/amsibypass.c",
-        "bof/test/shellcode.c",
-        "stub.c"
-      ],
-      "mentions": 17,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "bytes",
-      "files": [
-        "aes.c",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "cJSON.c",
-        "gen_beacon.sh"
-      ],
-      "mentions": 10,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "table",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/make_table.c",
-        "bof/test/uacbypass.c",
-        "generate_hashs.py",
-        "stub.c"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "datap",
-      "files": [
-        "beacon.h",
-        "bof/blister_loader/beacon.h",
-        "bof/calc/beacon.h",
-        "bof/etw/beacon.h",
-        "bof/test/beacon.h",
-        "bof/whoami/beacon.h"
-      ],
-      "mentions": 6,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "create",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/scan_shellcode.c",
-        "cJSON.c"
-      ],
-      "mentions": 25,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "process",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/disablelog.c",
-        "bof/test/scan_shellcode.c",
-        "cJSON.c"
-      ],
-      "mentions": 22,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "data",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "stub.c"
-      ],
-      "mentions": 18,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "dll",
-      "files": [
-        "beacon.c",
-        "gen_dll.sh",
-        "gen_dll_rev.sh",
-        "gen_dll_ss.sh",
-        "gen_module.sh"
-      ],
-      "mentions": 14,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "xor",
-      "files": [
-        "aes.c",
-        "beacon.c",
-        "gen_beacon.sh",
-        "gen_module.sh",
-        "stub.c"
-      ],
-      "mentions": 14,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "port",
-      "files": [
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/sock5.c",
-        "bof/test/upload.c",
-        "stub.c"
-      ],
-      "mentions": 12,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "alloc",
-      "files": [
-        "COFFLoader3.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/vncrelay.c"
-      ],
-      "mentions": 10,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "max",
-      "files": [
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/sock5.c",
-        "cJSON.c",
-        "stub.c"
-      ],
-      "mentions": 10,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "command",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/test/loadvnc.c",
-        "bof/test/uacbypass.c",
-        "gen_module.sh"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "usage",
-      "files": [
-        "beacon.c",
-        "gen_dll_rev.sh",
-        "gen_dll_ss.sh",
-        "gen_key.sh",
-        "gen_module.sh"
-      ],
-      "mentions": 8,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "encrypt",
-      "files": [
-        "COFFLoader3.c",
-        "aes.c",
-        "aes.h",
-        "beacon.c",
-        "bof/test/upload.c"
-      ],
-      "mentions": 7,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "default",
-      "files": [
-        "bof/desktop_vnc/desktop_vnc.c",
-        "cJSON.c",
-        "gen_dll_rev.sh",
-        "gen_dll_ss.sh",
-        "gen_key.sh"
-      ],
-      "mentions": 6,
-      "confidence": "EXTRACTED"
     }
   ],
   "relations": [
     {
-      "source": "bof",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 1.0,
-      "confidence": "INFERRED",
-      "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/Test.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "bof",
-      "target": "beacon",
+      "source": "clean",
+      "target": "lb2",
       "verb": "depends_on",
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/Test.c->bof/test/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h"
       ]
     },
     {
-      "source": "bof",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 1.0,
-      "confidence": "INFERRED",
-      "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/Test.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "bof",
-      "target": "callback",
+      "source": "lb2",
+      "target": "pqclean",
       "verb": "depends_on",
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/Test.c->bof/test/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h"
       ]
     },
     {
-      "source": "bof",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 1.0,
-      "confidence": "INFERRED",
-      "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/Test.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "bof",
-      "target": "datap",
+      "source": "pqclean",
+      "target": "lb2",
       "verb": "depends_on",
       "strength": 1.0,
       "confidence": "INFERRED",
       "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/Test.c->bof/test/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "bof",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 1.0,
-      "confidence": "INFERRED",
-      "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/Test.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "bof",
-      "target": "error",
+      "source": "mlkem",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.98,
       "confidence": "INFERRED",
       "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/Test.c->bof/test/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "bof",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 1.0,
-      "confidence": "INFERRED",
-      "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/Test.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "bof",
-      "target": "output",
+      "source": "mlkem768",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 1.0,
+      "strength": 0.98,
       "confidence": "INFERRED",
       "evidence": [
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/Test.c->bof/test/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
-      ]
-    },
-    {
-      "source": "imp",
-      "target": "beacon",
+      "source": "clean",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.95,
+      "strength": 0.94,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
-      ]
-    },
-    {
-      "source": "imp",
-      "target": "callback",
+      "source": "lb2",
+      "target": "mlkem",
       "verb": "depends_on",
-      "strength": 0.95,
+      "strength": 0.94,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "beacon.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
-      ]
-    },
-    {
-      "source": "imp",
-      "target": "datap",
+      "source": "mlkem",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.95,
+      "strength": 0.94,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
-      ]
-    },
-    {
-      "source": "imp",
-      "target": "error",
+      "source": "mlkem768",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.95,
+      "strength": 0.94,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h"
-      ]
-    },
-    {
-      "source": "imp",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.95,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.9,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "beacon",
+      "source": "clean",
+      "target": "mlkem",
       "verb": "depends_on",
       "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "get",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.9,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "callback",
+      "source": "lb2",
+      "target": "clean",
       "verb": "depends_on",
       "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "get",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.9,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "datap",
+      "source": "lb2",
+      "target": "mlkem768",
       "verb": "depends_on",
       "strength": 0.9,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "get",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.9,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "error",
+      "source": "clean",
+      "target": "mlkem768",
       "verb": "depends_on",
-      "strength": 0.9,
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "get",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.9,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/getenv.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "get",
-      "target": "output",
+      "source": "mlkem",
+      "target": "clean",
       "verb": "depends_on",
-      "strength": 0.9,
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "imp",
-      "target": "bof",
+      "source": "mlkem",
+      "target": "mlkem768",
       "verb": "depends_on",
-      "strength": 0.9,
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "address",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.8,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "beacon",
+      "source": "mlkem768",
+      "target": "clean",
       "verb": "depends_on",
-      "strength": 0.8,
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "address",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.8,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "callback",
+      "source": "mlkem768",
+      "target": "mlkem",
       "verb": "depends_on",
-      "strength": 0.8,
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "address",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.8,
+      "source": "pqclean",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.88,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "address",
-      "target": "datap",
+      "source": "pqclean",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.88,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "pqclean",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.88,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "const",
+      "target": "lb2",
       "verb": "depends_on",
       "strength": 0.8,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/common/sha2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h"
       ]
     },
     {
-      "source": "address",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.8,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "error",
+      "source": "name",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.8,
+      "strength": 0.76,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "address",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.8,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "output",
+      "source": "arguments",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.8,
+      "strength": 0.73,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "get",
-      "target": "bof",
+      "source": "description",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.8,
+      "strength": 0.73,
       "confidence": "INFERRED",
       "evidence": [
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/getenv.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "load",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "load",
-      "target": "beacon",
+      "source": "input",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.73,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "load",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "load",
-      "target": "callback",
+      "source": "arguments",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
       ]
     },
     {
-      "source": "load",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "load",
-      "target": "datap",
+      "source": "const",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
-      "source": "load",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "load",
-      "target": "error",
+      "source": "description",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
       ]
     },
     {
-      "source": "load",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "load",
-      "target": "output",
+      "source": "input",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
       ]
     },
     {
-      "source": "proc",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "beacon",
+      "source": "name",
+      "target": "pqclean",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
       ]
     },
     {
-      "source": "proc",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "callback",
+      "source": "output",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "proc",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "datap",
+      "source": "pointer",
+      "target": "lb2",
       "verb": "depends_on",
-      "strength": 0.75,
+      "strength": 0.69,
       "confidence": "INFERRED",
       "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
       ]
     },
     {
-      "source": "proc",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.75,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "address",
-      "target": "bof",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "callback",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "datap",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/amsibypass.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "proc",
-      "target": "bof",
-      "verb": "depends_on",
-      "strength": 0.7,
-      "confidence": "INFERRED",
-      "evidence": [
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "library",
-      "target": "bof",
+      "source": "name",
+      "target": "mlkem",
       "verb": "depends_on",
       "strength": 0.65,
       "confidence": "INFERRED",
       "evidence": [
-        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h"
       ]
     },
     {
-      "source": "load",
-      "target": "bof",
+      "source": "output",
+      "target": "pqclean",
       "verb": "depends_on",
       "strength": 0.65,
       "confidence": "INFERRED",
       "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "pointer",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "arguments",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "arguments",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "arguments",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "bytes",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/common/sha2.c->lb2/common/sha2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h"
+      ]
+    },
+    {
+      "source": "const",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "description",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "description",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "description",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "input",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "input",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "input",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "kyber",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "name",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "name",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "uint8",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.63,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "const",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.61,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h"
+      ]
+    },
+    {
+      "source": "const",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.61,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h"
+      ]
+    },
+    {
+      "source": "lb2",
+      "target": "bytes",
+      "verb": "depends_on",
+      "strength": 0.61,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/common/sha2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "kyber",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "output",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "output",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "output",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "pointer",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "pointer",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "pointer",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "uint8",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.57,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.55,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "bytes",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.55,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "kyber",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.55,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "kyber",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.55,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "kyber",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.55,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
+      "source": "byte",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
+      ]
+    },
+    {
+      "source": "uint8",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "uint8",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "uint8",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "bytes",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.51,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "bytes",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "bytes",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h"
+      ]
+    },
+    {
+      "source": "length",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.49,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h"
+      ]
+    },
+    {
+      "source": "byte",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.47,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h"
+      ]
+    },
+    {
+      "source": "clean",
+      "target": "bytes",
+      "verb": "depends_on",
+      "strength": 0.47,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "pqclean",
+      "target": "bytes",
+      "verb": "depends_on",
+      "strength": 0.47,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "byte",
+      "target": "mlkem",
+      "verb": "depends_on",
+      "strength": 0.45,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h"
+      ]
+    },
+    {
+      "source": "mlkem",
+      "target": "bytes",
+      "verb": "depends_on",
+      "strength": 0.45,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "mlkem768",
+      "target": "bytes",
+      "verb": "depends_on",
+      "strength": 0.45,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/kem.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "number",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.45,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/ntt.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "beacon",
+      "verb": "consumes",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/Test.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/getenv.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "beacon",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
         "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/Test.c->bof/test/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
         "bof/test/cmdwhoami.c->bof/test/beacon.h",
         "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
+        "bof/test/getenv.c->bof/test/beacon.h"
       ]
     },
     {
-      "source": "handle",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
+      "source": "bof",
       "target": "callback",
       "verb": "consumes",
-      "strength": 0.6,
+      "strength": 0.43,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
         "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "callback",
-      "verb": "depends_on",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "datap",
-      "verb": "depends_on",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/etw/etw.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h"
-      ]
-    },
-    {
-      "source": "handle",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.6,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/etw/etw.c->bof/etw/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "beacon",
-      "verb": "depends_on",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "callback",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "callback",
-      "verb": "depends_on",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "datap",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "datap",
-      "verb": "depends_on",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "error",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "error",
-      "verb": "depends_on",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "output",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
-        "bof/test/cmdwhoami.c->beacon.h",
-        "bof/test/disablelog.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persist.c->beacon.h",
-        "bof/test/scan_shellcode.c->beacon.h",
-        "bof/test/sock5.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h"
-      ]
-    },
-    {
-      "source": "close",
-      "target": "output",
-      "verb": "depends_on",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "bof/calc/calc.c->bof/calc/beacon.h",
-        "bof/test/cmdwhoami.c->bof/test/beacon.h",
-        "bof/test/disablelog.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persist.c->bof/test/beacon.h",
-        "bof/test/scan_shellcode.c->bof/test/beacon.h",
-        "bof/test/sock5.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h"
-      ]
-    },
-    {
-      "source": "function",
-      "target": "beacon",
-      "verb": "consumes",
-      "strength": 0.5,
-      "confidence": "INFERRED",
-      "evidence": [
-        "COFFLoader3.c->beacon.h",
-        "beacon.c->beacon.h",
-        "bof/calc/calc.c->beacon.h",
+        "bof/test/Test.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/upload.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h",
-        "bof/whoami/whoami.c->beacon.h"
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/getenv.c->beacon.h"
       ]
     },
     {
-      "source": "function",
-      "target": "beacon",
+      "source": "bof",
+      "target": "callback",
       "verb": "depends_on",
-      "strength": 0.5,
+      "strength": 0.43,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/Test.c->bof/test/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/upload.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h",
-        "bof/whoami/whoami.c->bof/whoami/beacon.h"
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/getenv.c->bof/test/beacon.h"
       ]
     },
     {
-      "source": "function",
-      "target": "callback",
+      "source": "bof",
+      "target": "error",
       "verb": "consumes",
-      "strength": 0.5,
+      "strength": 0.43,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
         "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/Test.c->beacon.h",
         "bof/test/amsibypass.c->beacon.h",
-        "bof/test/loadvnc.c->beacon.h",
-        "bof/test/persistsvc.c->beacon.h",
-        "bof/test/uacbypass.c->beacon.h",
-        "bof/test/upload.c->beacon.h",
-        "bof/test/vncrelay.c->beacon.h",
-        "bof/whoami/whoami.c->beacon.h"
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/getenv.c->beacon.h"
       ]
     },
     {
-      "source": "function",
-      "target": "callback",
+      "source": "bof",
+      "target": "error",
       "verb": "depends_on",
-      "strength": 0.5,
+      "strength": 0.43,
       "confidence": "INFERRED",
       "evidence": [
         "COFFLoader3.c->beacon.h",
         "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
         "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/Test.c->bof/test/beacon.h",
         "bof/test/amsibypass.c->bof/test/beacon.h",
-        "bof/test/loadvnc.c->bof/test/beacon.h",
-        "bof/test/persistsvc.c->bof/test/beacon.h",
-        "bof/test/uacbypass.c->bof/test/beacon.h",
-        "bof/test/upload.c->bof/test/beacon.h",
-        "bof/test/vncrelay.c->bof/test/beacon.h",
-        "bof/whoami/whoami.c->bof/whoami/beacon.h"
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/getenv.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "output",
+      "verb": "consumes",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->beacon.h",
+        "bof/calc/calc.c->beacon.h",
+        "bof/etw/etw.c->beacon.h",
+        "bof/test/Test.c->beacon.h",
+        "bof/test/amsibypass.c->beacon.h",
+        "bof/test/cmdwhoami.c->beacon.h",
+        "bof/test/disablelog.c->beacon.h",
+        "bof/test/getenv.c->beacon.h"
+      ]
+    },
+    {
+      "source": "bof",
+      "target": "output",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "COFFLoader3.c->beacon.h",
+        "beacon.c->beacon.h",
+        "bof/blister_loader/blister_loader.c->bof/blister_loader/beacon.h",
+        "bof/calc/calc.c->bof/calc/beacon.h",
+        "bof/etw/etw.c->bof/etw/beacon.h",
+        "bof/test/Test.c->bof/test/beacon.h",
+        "bof/test/amsibypass.c->bof/test/beacon.h",
+        "bof/test/cmdwhoami.c->bof/test/beacon.h",
+        "bof/test/disablelog.c->bof/test/beacon.h",
+        "bof/test/getenv.c->bof/test/beacon.h"
+      ]
+    },
+    {
+      "source": "byte",
+      "target": "clean",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/ntt.h"
+      ]
+    },
+    {
+      "source": "byte",
+      "target": "mlkem768",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/ntt.h"
+      ]
+    },
+    {
+      "source": "clean",
+      "target": "kyber",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.h->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "key",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "beacon.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h"
+      ]
+    },
+    {
+      "source": "lb2",
+      "target": "kyber",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.h->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "length",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/poly.c->lb2/mlkem/params.h"
+      ]
+    },
+    {
+      "source": "mlkem",
+      "target": "kyber",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
+        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.c->lb2/mlkem/params.h",
+        "lb2/mlkem/ntt.h->lb2/mlkem/params.h"
       ]
     }
   ],
   "dialectic": [
-    "Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 28 files with 16 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
-    "Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 11 files with 10 shared (Jaccard 0.53); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 29 files with 17 shared (Jaccard 0.57); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 12 files with 10 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 13 files with 11 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 22 files with 18 shared (Jaccard 0.82); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 16 files with 11 shared (Jaccard 0.48); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `get` pulls 23 files with 18 shared (Jaccard 0.78); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `handle` pulls 13 files with 13 shared (Jaccard 0.72); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `imp` pulls 20 files with 16 shared (Jaccard 0.73); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `imports` pulls 10 files with 9 shared (Jaccard 0.47); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 18 files; Antithesis: `lean` pulls 7 files with 7 shared (Jaccard 0.39); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
-    "Thesis: `address` centralizes 18 files; Antithesis: `library` pulls 15 files with 15 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+    "Thesis: `address` centralizes 18 files; Antithesis: `library` pulls 15 files with 15 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `load` pulls 19 files with 16 shared (Jaccard 0.76); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
   ]
 }

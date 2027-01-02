@@ -20,11 +20,10 @@ Previous: [KB_root_p2.md](KB_root_p2.md)
   - `anti_analysis` (function, line 168) `BOOL anti_analysis()`
   - `xor_data` (function, line 204) `void xor_data(unsigned char* data, size_t len)`
   - `verify_stage_sha256` (function, line 210) `static BOOL verify_stage_sha256(const unsigned char* data, size_t len)`
-  - `base64_decode` (function, line 234) `BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)`
-  - `download_payload` (function, line 244) `HGLOBAL download_payload()`
-  - `main` (function, line 328) `int main()`
-  - `CryptHashData` (function, line 217) `&& CryptHashData(hHash, data, (DWORD)len, 0) && CryptGetHashParam(hHash, HP_HASHVAL, digest, &digest_len, 0);`
-  - `CryptStringToBinaryA` (function, line 238) `return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);`
+  - `base64_decode` (function, line 236) `BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)`
+  - `download_payload` (function, line 246) `HGLOBAL download_payload()`
+  - `main` (function, line 330) `int main()`
+  - `CryptStringToBinaryA` (function, line 240) `return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);`
   - `C2_URL` (macro, line 12) `#define C2_URL`
   - `C2_HOST_A` (macro, line 13) `#define C2_HOST_A`
   - `C2_PORT` (macro, line 14) `#define C2_PORT`

@@ -8,6 +8,7 @@
 - `beacon.c` -> `aes.h`
 - `beacon.c` -> `beacon.h`
 - `beacon.c` -> `cJSON.h`
+- `beacon.c` -> `lb2/lb2.h`
 - `bof/blister_loader/blister_loader.c` -> `bof/blister_loader/beacon.h`
 - `bof/calc/calc.c` -> `bof/calc/beacon.h`
 - `bof/etw/etw.c` -> `bof/etw/beacon.h`
@@ -28,6 +29,62 @@
 - `bof/test/winver.c` -> `bof/test/beacon.h`
 - `bof/whoami/whoami.c` -> `bof/whoami/beacon.h`
 - `cJSON.c` -> `cJSON.h`
+- `lb2/common/fips202.c` -> `lb2/common/fips202.h`
+- `lb2/common/sha2.c` -> `lb2/common/sha2.h`
+- `lb2/lb2.c` -> `aes.h`
+- `lb2/lb2.c` -> `lb2/common/randombytes.h`
+- `lb2/lb2.c` -> `lb2/common/sha2.h`
+- `lb2/lb2.c` -> `lb2/lb2.h`
+- `lb2/lb2.c` -> `lb2/mlkem/api.h`
+- `lb2/mlkem/cbd.c` -> `lb2/mlkem/cbd.h`
+- `lb2/mlkem/cbd.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/cbd.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/cbd.h` -> `lb2/mlkem/poly.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/common/randombytes.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/indcpa.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/ntt.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/poly.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/polyvec.h`
+- `lb2/mlkem/indcpa.c` -> `lb2/mlkem/symmetric.h`
+- `lb2/mlkem/indcpa.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/indcpa.h` -> `lb2/mlkem/polyvec.h`
+- `lb2/mlkem/kem.c` -> `lb2/common/randombytes.h`
+- `lb2/mlkem/kem.c` -> `lb2/mlkem/indcpa.h`
+- `lb2/mlkem/kem.c` -> `lb2/mlkem/kem.h`
+- `lb2/mlkem/kem.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/kem.c` -> `lb2/mlkem/symmetric.h`
+- `lb2/mlkem/kem.c` -> `lb2/mlkem/verify.h`
+- `lb2/mlkem/kem.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/ntt.c` -> `lb2/mlkem/ntt.h`
+- `lb2/mlkem/ntt.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/ntt.c` -> `lb2/mlkem/reduce.h`
+- `lb2/mlkem/ntt.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/cbd.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/ntt.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/poly.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/reduce.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/symmetric.h`
+- `lb2/mlkem/poly.c` -> `lb2/mlkem/verify.h`
+- `lb2/mlkem/poly.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/polyvec.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/polyvec.c` -> `lb2/mlkem/poly.h`
+- `lb2/mlkem/polyvec.c` -> `lb2/mlkem/polyvec.h`
+- `lb2/mlkem/polyvec.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/polyvec.h` -> `lb2/mlkem/poly.h`
+- `lb2/mlkem/reduce.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/reduce.c` -> `lb2/mlkem/reduce.h`
+- `lb2/mlkem/reduce.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/symmetric-shake.c` -> `lb2/common/fips202.h`
+- `lb2/mlkem/symmetric-shake.c` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/symmetric-shake.c` -> `lb2/mlkem/symmetric.h`
+- `lb2/mlkem/symmetric.h` -> `lb2/common/fips202.h`
+- `lb2/mlkem/symmetric.h` -> `lb2/mlkem/params.h`
+- `lb2/mlkem/verify.c` -> `lb2/common/compat.h`
+- `lb2/mlkem/verify.c` -> `lb2/mlkem/verify.h`
+- `lb2/mlkem/verify.h` -> `lb2/mlkem/params.h`
+- `lb2/randombytes_impl.c` -> `lb2/common/randombytes.h`
 
 ## External Imports
 
@@ -66,4 +123,34 @@
 - `cJSON.c` -> ctype.h, float.h, limits.h, locale.h, math.h, stdio.h, stdlib.h, string.h
 - `cJSON.h` -> stddef.h
 - `generate_hashs.py` -> argparse, pygments, pygments.formatters, pygments.lexers, re, sys
+- `lb2/common/compat.h` -> malloc.h
+- `lb2/common/fips202.c` -> stddef.h, stdint.h, stdlib.h, string.h
+- `lb2/common/fips202.h` -> stddef.h, stdint.h
+- `lb2/common/randombytes.h` -> crtdefs.h, stdint.h, unistd.h
+- `lb2/common/sha2.c` -> stddef.h, stdint.h, stdlib.h, string.h
+- `lb2/common/sha2.h` -> stddef.h, stdint.h
+- `lb2/curve25519-donna.c` -> stdint.h, string.h
+- `lb2/lb2.c` -> stdio.h, stdlib.h, string.h
+- `lb2/lb2.h` -> stddef.h, stdint.h
+- `lb2/mlkem/api.h` -> stdint.h
+- `lb2/mlkem/cbd.c` -> stdint.h
+- `lb2/mlkem/cbd.h` -> stdint.h
+- `lb2/mlkem/indcpa.c` -> stddef.h, stdint.h, string.h
+- `lb2/mlkem/indcpa.h` -> stdint.h
+- `lb2/mlkem/kem.c` -> stddef.h, stdint.h, string.h
+- `lb2/mlkem/kem.h` -> stdint.h
+- `lb2/mlkem/ntt.c` -> stdint.h
+- `lb2/mlkem/ntt.h` -> stdint.h
+- `lb2/mlkem/poly.c` -> stdint.h
+- `lb2/mlkem/poly.h` -> stdint.h
+- `lb2/mlkem/polyvec.c` -> stdint.h
+- `lb2/mlkem/polyvec.h` -> stdint.h
+- `lb2/mlkem/reduce.c` -> stdint.h
+- `lb2/mlkem/reduce.h` -> stdint.h
+- `lb2/mlkem/symmetric-shake.c` -> stddef.h, stdint.h, string.h
+- `lb2/mlkem/symmetric.h` -> stddef.h, stdint.h
+- `lb2/mlkem/verify.c` -> stddef.h, stdint.h
+- `lb2/mlkem/verify.h` -> stddef.h, stdint.h
+- `lb2/randombytes_impl.c` -> bcrypt.h, errno.h, fcntl.h, stddef.h, stdint.h, stdio.h, stdlib.h, sys/random.h, unistd.h, windows.h
+- `render_template.py` -> __future__, os, pathlib, re, sys
 - `stub.c` -> process.h, stdio.h, stdlib.h, wincrypt.h, windows.h, winhttp.h

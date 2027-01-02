@@ -1,12 +1,12 @@
 # `stub.c`
 
-> Source: [stub.c:1](../../stub.c#L1) | language `c` | coverage 23.3% | [API index](../index.md)
+> Source: [stub.c:1](../../stub.c#L1) | language `c` | coverage 24.1% | [API index](../index.md)
 
 ## Contents
 
 - **Structs:** [`_UNICODE_STRING`](#_unicode_string), [`_LDR_DATA_TABLE_ENTRY`](#_ldr_data_table_entry), [`_PEB_LDR_DATA`](#_peb_ldr_data), [`_PEB`](#_peb)
 - **Type Aliases:** [`Length`](#length), [`InMemoryOrderLinks`](#inmemoryorderlinks), [`Length`](#length), [`Reserved1`](#reserved1)
-- **Functions:** [`selfDestruct`](#selfdestruct), [`GetNtdllBase`](#getntdllbase), [`anti_analysis`](#anti_analysis), [`xor_data`](#xor_data), [`CryptHashData`](#crypthashdata), [`base64_decode`](#base64_decode), [`CryptStringToBinaryA`](#cryptstringtobinarya), [`download_payload`](#download_payload), [`main`](#main)
+- **Functions:** [`selfDestruct`](#selfdestruct), [`GetNtdllBase`](#getntdllbase), [`anti_analysis`](#anti_analysis), [`xor_data`](#xor_data), [`base64_decode`](#base64_decode), [`CryptStringToBinaryA`](#cryptstringtobinarya), [`download_payload`](#download_payload), [`main`](#main)
 - **Macros:** [`C2_URL`](#c2_url), [`C2_HOST_A`](#c2_host_a), [`C2_PORT`](#c2_port), [`C2_PATH`](#c2_path), [`XOR_KEY`](#xor_key), [`MAX_PAYLOAD_SIZE`](#max_payload_size), [`STAGE_SHA256`](#stage_sha256), [`AA_SKIP_DEBUGGER`](#aa_skip_debugger), [`AA_SKIP_BIOS`](#aa_skip_bios), [`AA_SKIP_UPTIME`](#aa_skip_uptime), [`AA_SKIP_RAM`](#aa_skip_ram), [`AA_JITTER_SLEEP`](#aa_jitter_sleep)
 
 ## Type Diagram
@@ -226,32 +226,11 @@ void xor_data(unsigned char* data, size_t len)
 
 ---
 
-<a id="crypthashdata"></a>
-
-### `CryptHashData`
-
-`function` | [stub.c:217](../../stub.c#L217)
-
-```c
-&& CryptHashData(hHash, data, (DWORD)len, 0) && CryptGetHashParam(hHash, HP_HASHVAL, digest, &digest_len, 0);
-```
-
-**Parameters**
-
-| Name | Type | Default | Description |
-|---|---|---|---|
-| `len` | `(DWORD)` |  |  |
-| `0` |  |  |  |
-
-**Returns:** `&&`
-
----
-
 <a id="base64_decode"></a>
 
 ### `base64_decode`
 
-`function` | [stub.c:234](../../stub.c#L234)
+`function` | [stub.c:236](../../stub.c#L236)
 
 ```c
 BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_len)
@@ -278,7 +257,7 @@ BOOL base64_decode(LPCSTR input, DWORD input_len, BYTE** output, DWORD* output_l
 
 ### `CryptStringToBinaryA`
 
-`function` | [stub.c:238](../../stub.c#L238)
+`function` | [stub.c:240](../../stub.c#L240)
 
 ```c
 return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *output, output_len, NULL, NULL);
@@ -300,7 +279,7 @@ return *output && CryptStringToBinaryA(input, input_len, CRYPT_STRING_BASE64, *o
 
 ### `download_payload`
 
-`function` | [stub.c:244](../../stub.c#L244)
+`function` | [stub.c:246](../../stub.c#L246)
 
 ```c
 HGLOBAL download_payload()
@@ -320,7 +299,7 @@ Session 0 safe.
 
 ### `main`
 
-`function` | [stub.c:328](../../stub.c#L328)
+`function` | [stub.c:330](../../stub.c#L330)
 
 ```c
 int main()

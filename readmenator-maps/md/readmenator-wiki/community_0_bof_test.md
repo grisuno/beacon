@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 26 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (259 symbols).
+This community groups 26 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (260 symbols).
 
 ## Files
 
@@ -27,7 +27,7 @@ This community groups 26 file(s) rooted at `bof/test` with dominant language c (
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| `COFFLoader3.c` | c | utility | 259 | no |
+| `COFFLoader3.c` | c | utility | 260 | no |
 | `beacon.h` | h | utility | 4 | no |
 
 ### `bof/blister_loader` (2 files)
@@ -101,12 +101,12 @@ This community groups 26 file(s) rooted at `bof/test` with dominant language c (
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/blister_loader/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/calc/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/etw/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/test/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/whoami/beacon.h in 5 hops.
+- [EXTRACTED] depends_on community 2 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
+- [INFERRED] bridges community 0 <-> 1 (strength 0.4): Inferred cross-community bridge: bof/blister_loader/beacon.h reaches lb2/common/compat.h in 10 hops.
+- [INFERRED] bridges community 0 <-> 3 (strength 0.4): Inferred cross-community bridge: bof/blister_loader/beacon.h reaches lb2/common/fips202.c in 10 hops.
+- [INFERRED] bridges community 0 <-> 1 (strength 0.4): Inferred cross-community bridge: bof/calc/beacon.h reaches lb2/common/compat.h in 10 hops.
+- [INFERRED] bridges community 0 <-> 3 (strength 0.4): Inferred cross-community bridge: bof/calc/beacon.h reaches lb2/common/fips202.c in 10 hops.
+- [INFERRED] bridges community 0 <-> 1 (strength 0.4): Inferred cross-community bridge: bof/etw/beacon.h reaches lb2/common/compat.h in 10 hops.
 
 ## Risks
 

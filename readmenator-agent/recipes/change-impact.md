@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: `aes.h` (2 dependents)
+Riskiest file: `lb2/mlkem/params.h` (18 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

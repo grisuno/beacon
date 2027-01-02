@@ -1,46 +1,53 @@
 # beacon
 
-> Static analysis knowledge base for beacon: 2 communities, 44 files, 114 imports, 4 languages, 1023 symbols.
+> Static analysis knowledge base for beacon: 4 communities, 75 files, 237 imports, 4 languages, 1504 symbols.
 
 Generated offline by readmenator (zero LLM tokens). Start with the wiki index for the big picture, then the agent INDEX for file lookup.
 
 ## Wiki
 
-- [readmenator-wiki/index.md](md/readmenator-wiki/index.md): The codebase centres on beacon.h, bof/test/beacon.h, beacon.c. Architecturally it is 2 layers, dominant utility (26 files) across 3 import-based communities....
-- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: beacon | 2026-12-20 | offline, deterministic
+- [readmenator-wiki/index.md](md/readmenator-wiki/index.md): The codebase centres on beacon.h, params.h, beacon.c. Architecturally it is 3 layers, dominant utility (55 files) across 5 import-based communities. Recorded...
+- [readmenator-wiki/REPORT.md](md/readmenator-wiki/REPORT.md): Project: beacon | 2027-01-01 | offline, deterministic
 - [readmenator-wiki/community_0_bof_test.md](md/readmenator-wiki/community_0_bof_test.md): Community 0 | 26 files | cohesion 0.97
-- [readmenator-wiki/community_1_root.md](md/readmenator-wiki/community_1_root.md): Community 1 | 6 files | cohesion 0.83
-- [readmenator-wiki/community_2_orphans.md](md/readmenator-wiki/community_2_orphans.md): Community 2 | 12 files | cohesion 0.00
+- [readmenator-wiki/community_1_lb2_mlkem.md](md/readmenator-wiki/community_1_lb2_mlkem.md): Community 1 | 18 files | cohesion 0.84
+- [readmenator-wiki/community_2_root.md](md/readmenator-wiki/community_2_root.md): Community 2 | 13 files | cohesion 0.81
+- [readmenator-wiki/community_3_lb2_common.md](md/readmenator-wiki/community_3_lb2_common.md): Community 3 | 4 files | cohesion 0.44
+- [readmenator-wiki/community_4_orphans.md](md/readmenator-wiki/community_4_orphans.md): Community 4 | 14 files | cohesion 0.00
 - [readmenator-wiki/concepts.md](md/readmenator-wiki/concepts.md): Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
 - [readmenator-wiki/queries.md](md/readmenator-wiki/queries.md): Log each answered question here so the wiki compounds. Format: question, answer, cited files.
 
 ## GraphRAG
 
-- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 1155 | Relationships: 1643 | Communities: 3 | Themes: 2 | Text units: 1023
+- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 1675 | Relationships: 2530 | Communities: 5 | Themes: 3 | Text units: 1513
 
 ## Agent Docs
 
 - [readmenator-agent/INDEX.md](md/readmenator-agent/INDEX.md)
 - [readmenator-agent/GOTCHAS.md](md/readmenator-agent/GOTCHAS.md): These files have the most connections. Changes here have high blast radius.
 - [readmenator-agent/API.md](md/readmenator-agent/API.md): COFF (function) COFFLoader3.c:6 PURPOSE This module implements a custom COFF (Common Object File Format) loader designed specifically for...
+- [readmenator-agent/API_p2.md](md/readmenator-agent/API_p2.md): Imported by: lb2/common/fips202.c, lb2/mlkem/symmetric-shake.c, lb2/mlkem/symmetric.h
 - [readmenator-agent/ARCHITECTURE.md](md/readmenator-agent/ARCHITECTURE.md): COFFLoader3.c -> beacon.h
 - [readmenator-agent/CONCEPTS.md](md/readmenator-agent/CONCEPTS.md): Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
 - [readmenator-agent/KB_blister_loader.md](md/readmenator-agent/KB_blister_loader.md): BEACONH (macro, line 21) #define BEACONH
 - [readmenator-agent/KB_calc.md](md/readmenator-agent/KB_calc.md): BEACONH (macro, line 21) #define BEACONH
+- [readmenator-agent/KB_common.md](md/readmenator-agent/KB_common.md): Doc: This file serves to solve compatibility issues between different
 - [readmenator-agent/KB_etw.md](md/readmenator-agent/KB_etw.md): BEACONH (macro, line 21) #define BEACONH
-- [readmenator-agent/KB_misc.md](md/readmenator-agent/KB_misc.md): vncctxt (struct, line 126)
+- [readmenator-agent/KB_lb2.md](md/readmenator-agent/KB_lb2.md): Doc: Copyright 2008, Google Inc.
+- [readmenator-agent/KB_misc.md](md/readmenator-agent/KB_misc.md): vncctxt (struct, line 128)
+- [readmenator-agent/KB_mlkem.md](md/readmenator-agent/KB_mlkem.md): PQCLEANMLKEM768CLEANcryptokemkeypair (function, line 12) int PQCLEANMLKEM768CLEANcryptokemkeypair(uint8t pk, uint8t sk);
 - [readmenator-agent/KB_root.md](md/readmenator-agent/KB_root.md): COFFLOADERH (macro, line 21) #define COFFLOADERH
-- [readmenator-agent/KB_root_p2.md](md/readmenator-agent/KB_root_p2.md): Doc: bofbase64decode: The C2 /bof/ endpoint serves base64(obj) + CRLF (the upstream wire format...
+- [readmenator-agent/KB_root_p2.md](md/readmenator-agent/KB_root_p2.md): Doc: lb2httprespt: LazyBeacon/2 hybrid post-quantum transport (X25519 + ML-KEM-768 + AES-256-GCM).
 - [readmenator-agent/KB_root_p3.md](md/readmenator-agent/KB_root_p3.md): Doc: === CONFIGURATION === === STRUCTURES AND HELLGATE (for analysis evasion only) ===
 - [readmenator-agent/KB_test.md](md/readmenator-agent/KB_test.md): go (function, line 3) void go(char args, int alen)
 - [readmenator-agent/KB_whoami.md](md/readmenator-agent/KB_whoami.md): BEACONH (macro, line 21) #define BEACONH
-- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 44 files at commit d2a4aaa56609. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
+- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 75 files at commit deae330456ec. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
 - [readmenator-agent/SECURITY.md](md/readmenator-agent/SECURITY.md)
 - [readmenator-agent/SYMBOLS.md](md/readmenator-agent/SYMBOLS.md)
 - [readmenator-agent/SYMBOLS_p2.md](md/readmenator-agent/SYMBOLS_p2.md)
 - [readmenator-agent/SYMBOLS_p3.md](md/readmenator-agent/SYMBOLS_p3.md)
+- [readmenator-agent/SYMBOLS_p4.md](md/readmenator-agent/SYMBOLS_p4.md)
 - [readmenator-agent/recipes/add-function.md](md/readmenator-agent/recipes/add-function.md): Find the target file by purpose: grep -in '<topic>' readmenator-agent/INDEX.md
-- [readmenator-agent/recipes/change-impact.md](md/readmenator-agent/recipes/change-impact.md): Riskiest file: aes.h (2 dependents)
+- [readmenator-agent/recipes/change-impact.md](md/readmenator-agent/recipes/change-impact.md): Riskiest file: lb2/mlkem/params.h (18 dependents)
 - [readmenator-agent/recipes/fix-cycle.md](md/readmenator-agent/recipes/fix-cycle.md): Read cycles: grep -A5 'Dependency Cycles' readmenator-agent/GOTCHAS.md
 - [readmenator-agent/recipes/fix-security.md](md/readmenator-agent/recipes/fix-security.md): Read findings: grep -n '<file>' readmenator-agent/SECURITY.md
 - [readmenator-agent/recipes/reduce-complexity.md](md/readmenator-agent/recipes/reduce-complexity.md): Target hotspot: beacon.c
@@ -51,7 +58,8 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 - [README.md](md/README.md): GitHub Repository: https://github.com/grisuno/beacon
 - [SECURITY.md](md/SECURITY.md): Use this section to tell people about which versions of your project are
 - [readmenator-diagrams/bof_test.md](md/readmenator-diagrams/bof_test.md): bof/test groups 26 files (c, h) around BEACONH, datap, CALLBACKOUTPUT, CALLBACKERROR, BEACONH. SymbolHash: === Symbol table by hash ===
-- [readmenator-diagrams/overview.md](md/readmenator-diagrams/overview.md): Static architecture map of 44 files (c, h, py, sh) in 2 components: bof/test, root. Structure is extracted statically without LLM calls; component prose may be...
+- [readmenator-diagrams/overview.md](md/readmenator-diagrams/overview.md): Static architecture map of 75 files (c, h, py, sh) in 4 components: bof/test, lb2/mlkem, root, lb2/common. Structure is extracted statically without LLM calls...
+- [readmenator-diagrams/root.md](md/readmenator-diagrams/root.md): root groups 13 files (c, h) around PQCLEANRANDOMBYTESH, randombytes, randombytes, AESH, CBC. tiny-AES-c (https://github.com/kokke/tiny-AES-c)
 
 ## Optional
 

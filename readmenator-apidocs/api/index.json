@@ -2,21 +2,21 @@
  "schema_version": 1,
  "format": "jsonl",
  "meta": {
-  "modules": 27,
-  "entities": 765,
+  "modules": 58,
+  "entities": 1187,
   "languages": {
-   "c": 10,
-   "h": 8,
-   "py": 2,
+   "c": 24,
+   "h": 24,
+   "py": 3,
    "sh": 7
   },
   "kinds": {
-   "function": 234,
-   "macro": 180,
-   "module": 27,
-   "struct": 40,
-   "type_alias": 16,
-   "variable": 268
+   "function": 503,
+   "macro": 277,
+   "module": 58,
+   "struct": 59,
+   "type_alias": 20,
+   "variable": 270
   },
   "truncated": false,
   "skipped_files": 17,
@@ -24,35 +24,35 @@
  },
  "coverage": {
   "overall": {
-   "documented": 108,
-   "total": 497,
-   "percent": 21.7
+   "documented": 313,
+   "total": 917,
+   "percent": 34.1
   },
   "by_kind": {
    "function": {
-    "documented": 67,
-    "total": 234,
-    "percent": 28.6
+    "documented": 240,
+    "total": 503,
+    "percent": 47.7
    },
    "macro": {
-    "documented": 22,
-    "total": 180,
-    "percent": 12.2
+    "documented": 31,
+    "total": 277,
+    "percent": 11.2
    },
    "module": {
-    "documented": 10,
-    "total": 27,
-    "percent": 37.0
+    "documented": 19,
+    "total": 58,
+    "percent": 32.8
    },
    "struct": {
-    "documented": 3,
-    "total": 40,
-    "percent": 7.5
+    "documented": 16,
+    "total": 59,
+    "percent": 27.1
    },
    "type_alias": {
-    "documented": 6,
-    "total": 16,
-    "percent": 37.5
+    "documented": 7,
+    "total": 20,
+    "percent": 35.0
    }
   },
   "by_module": {
@@ -62,9 +62,9 @@
     "percent": 0.0
    },
    "COFFLoader3.c": {
-    "documented": 3,
-    "total": 26,
-    "percent": 11.5
+    "documented": 4,
+    "total": 27,
+    "percent": 14.8
    },
    "aes.c": {
     "documented": 8,
@@ -83,8 +83,8 @@
    },
    "beacon.c": {
     "documented": 54,
-    "total": 198,
-    "percent": 27.3
+    "total": 200,
+    "percent": 27.0
    },
    "beacon.h": {
     "documented": 0,
@@ -113,7 +113,7 @@
    },
    "bof/desktop_vnc/desktop_vnc.c": {
     "documented": 0,
-    "total": 18,
+    "total": 19,
     "percent": 0.0
    },
    "bof/etw/beacon.h": {
@@ -186,10 +186,165 @@
     "total": 1,
     "percent": 0.0
    },
+   "lb2/common/compat.h": {
+    "documented": 8,
+    "total": 10,
+    "percent": 80.0
+   },
+   "lb2/common/fips202.c": {
+    "documented": 40,
+    "total": 44,
+    "percent": 90.9
+   },
+   "lb2/common/fips202.h": {
+    "documented": 46,
+    "total": 55,
+    "percent": 83.6
+   },
+   "lb2/common/randombytes.h": {
+    "documented": 2,
+    "total": 3,
+    "percent": 66.7
+   },
+   "lb2/common/sha2.c": {
+    "documented": 25,
+    "total": 44,
+    "percent": 56.8
+   },
+   "lb2/common/sha2.h": {
+    "documented": 29,
+    "total": 31,
+    "percent": 93.5
+   },
+   "lb2/curve25519-donna.c": {
+    "documented": 2,
+    "total": 16,
+    "percent": 12.5
+   },
+   "lb2/lb2.c": {
+    "documented": 0,
+    "total": 16,
+    "percent": 0.0
+   },
+   "lb2/lb2.h": {
+    "documented": 0,
+    "total": 33,
+    "percent": 0.0
+   },
+   "lb2/mlkem/api.h": {
+    "documented": 0,
+    "total": 9,
+    "percent": 0.0
+   },
+   "lb2/mlkem/cbd.c": {
+    "documented": 0,
+    "total": 3,
+    "percent": 0.0
+   },
+   "lb2/mlkem/cbd.h": {
+    "documented": 0,
+    "total": 3,
+    "percent": 0.0
+   },
+   "lb2/mlkem/indcpa.c": {
+    "documented": 3,
+    "total": 7,
+    "percent": 42.9
+   },
+   "lb2/mlkem/indcpa.h": {
+    "documented": 0,
+    "total": 5,
+    "percent": 0.0
+   },
+   "lb2/mlkem/kem.c": {
+    "documented": 5,
+    "total": 6,
+    "percent": 83.3
+   },
+   "lb2/mlkem/kem.h": {
+    "documented": 0,
+    "total": 11,
+    "percent": 0.0
+   },
+   "lb2/mlkem/ntt.c": {
+    "documented": 4,
+    "total": 6,
+    "percent": 66.7
+   },
+   "lb2/mlkem/ntt.h": {
+    "documented": 0,
+    "total": 4,
+    "percent": 0.0
+   },
+   "lb2/mlkem/params.h": {
+    "documented": 3,
+    "total": 19,
+    "percent": 15.8
+   },
+   "lb2/mlkem/poly.c": {
+    "documented": 15,
+    "total": 16,
+    "percent": 93.8
+   },
+   "lb2/mlkem/poly.h": {
+    "documented": 1,
+    "total": 17,
+    "percent": 5.9
+   },
+   "lb2/mlkem/polyvec.c": {
+    "documented": 9,
+    "total": 10,
+    "percent": 90.0
+   },
+   "lb2/mlkem/polyvec.h": {
+    "documented": 0,
+    "total": 11,
+    "percent": 0.0
+   },
+   "lb2/mlkem/reduce.c": {
+    "documented": 2,
+    "total": 3,
+    "percent": 66.7
+   },
+   "lb2/mlkem/reduce.h": {
+    "documented": 0,
+    "total": 5,
+    "percent": 0.0
+   },
+   "lb2/mlkem/symmetric-shake.c": {
+    "documented": 3,
+    "total": 4,
+    "percent": 75.0
+   },
+   "lb2/mlkem/symmetric.h": {
+    "documented": 1,
+    "total": 13,
+    "percent": 7.7
+   },
+   "lb2/mlkem/verify.c": {
+    "documented": 3,
+    "total": 4,
+    "percent": 75.0
+   },
+   "lb2/mlkem/verify.h": {
+    "documented": 0,
+    "total": 4,
+    "percent": 0.0
+   },
+   "lb2/randombytes_impl.c": {
+    "documented": 0,
+    "total": 2,
+    "percent": 0.0
+   },
+   "render_template.py": {
+    "documented": 3,
+    "total": 3,
+    "percent": 100.0
+   },
    "stub.c": {
     "documented": 7,
-    "total": 30,
-    "percent": 23.3
+    "total": 29,
+    "percent": 24.1
    }
   }
  },
@@ -202,7 +357,7 @@
   {
    "uid": "COFFLoader3.c",
    "path": "modules/COFFLoader3.c.jsonl",
-   "entities": 257
+   "entities": 258
   },
   {
    "uid": "aes.c",
@@ -222,7 +377,7 @@
   {
    "uid": "beacon.c",
    "path": "modules/beacon.c.jsonl",
-   "entities": 198
+   "entities": 200
   },
   {
    "uid": "beacon.h",
@@ -252,7 +407,7 @@
   {
    "uid": "bof/desktop_vnc/desktop_vnc.c",
    "path": "modules/bof.desktop_vnc.desktop_vnc.c.jsonl",
-   "entities": 39
+   "entities": 41
   },
   {
    "uid": "bof/etw/beacon.h",
@@ -325,14 +480,169 @@
    "entities": 1
   },
   {
+   "uid": "lb2/common/compat.h",
+   "path": "modules/lb2.common.compat.h.jsonl",
+   "entities": 10
+  },
+  {
+   "uid": "lb2/common/fips202.c",
+   "path": "modules/lb2.common.fips202.c.jsonl",
+   "entities": 44
+  },
+  {
+   "uid": "lb2/common/fips202.h",
+   "path": "modules/lb2.common.fips202.h.jsonl",
+   "entities": 55
+  },
+  {
+   "uid": "lb2/common/randombytes.h",
+   "path": "modules/lb2.common.randombytes.h.jsonl",
+   "entities": 3
+  },
+  {
+   "uid": "lb2/common/sha2.c",
+   "path": "modules/lb2.common.sha2.c.jsonl",
+   "entities": 44
+  },
+  {
+   "uid": "lb2/common/sha2.h",
+   "path": "modules/lb2.common.sha2.h.jsonl",
+   "entities": 31
+  },
+  {
+   "uid": "lb2/curve25519-donna.c",
+   "path": "modules/lb2.curve25519-donna.c.jsonl",
+   "entities": 16
+  },
+  {
+   "uid": "lb2/lb2.c",
+   "path": "modules/lb2.lb2.c.jsonl",
+   "entities": 16
+  },
+  {
+   "uid": "lb2/lb2.h",
+   "path": "modules/lb2.lb2.h.jsonl",
+   "entities": 33
+  },
+  {
+   "uid": "lb2/mlkem/api.h",
+   "path": "modules/lb2.mlkem.api.h.jsonl",
+   "entities": 9
+  },
+  {
+   "uid": "lb2/mlkem/cbd.c",
+   "path": "modules/lb2.mlkem.cbd.c.jsonl",
+   "entities": 3
+  },
+  {
+   "uid": "lb2/mlkem/cbd.h",
+   "path": "modules/lb2.mlkem.cbd.h.jsonl",
+   "entities": 3
+  },
+  {
+   "uid": "lb2/mlkem/indcpa.c",
+   "path": "modules/lb2.mlkem.indcpa.c.jsonl",
+   "entities": 7
+  },
+  {
+   "uid": "lb2/mlkem/indcpa.h",
+   "path": "modules/lb2.mlkem.indcpa.h.jsonl",
+   "entities": 5
+  },
+  {
+   "uid": "lb2/mlkem/kem.c",
+   "path": "modules/lb2.mlkem.kem.c.jsonl",
+   "entities": 6
+  },
+  {
+   "uid": "lb2/mlkem/kem.h",
+   "path": "modules/lb2.mlkem.kem.h.jsonl",
+   "entities": 11
+  },
+  {
+   "uid": "lb2/mlkem/ntt.c",
+   "path": "modules/lb2.mlkem.ntt.c.jsonl",
+   "entities": 6
+  },
+  {
+   "uid": "lb2/mlkem/ntt.h",
+   "path": "modules/lb2.mlkem.ntt.h.jsonl",
+   "entities": 5
+  },
+  {
+   "uid": "lb2/mlkem/params.h",
+   "path": "modules/lb2.mlkem.params.h.jsonl",
+   "entities": 19
+  },
+  {
+   "uid": "lb2/mlkem/poly.c",
+   "path": "modules/lb2.mlkem.poly.c.jsonl",
+   "entities": 16
+  },
+  {
+   "uid": "lb2/mlkem/poly.h",
+   "path": "modules/lb2.mlkem.poly.h.jsonl",
+   "entities": 17
+  },
+  {
+   "uid": "lb2/mlkem/polyvec.c",
+   "path": "modules/lb2.mlkem.polyvec.c.jsonl",
+   "entities": 10
+  },
+  {
+   "uid": "lb2/mlkem/polyvec.h",
+   "path": "modules/lb2.mlkem.polyvec.h.jsonl",
+   "entities": 11
+  },
+  {
+   "uid": "lb2/mlkem/reduce.c",
+   "path": "modules/lb2.mlkem.reduce.c.jsonl",
+   "entities": 3
+  },
+  {
+   "uid": "lb2/mlkem/reduce.h",
+   "path": "modules/lb2.mlkem.reduce.h.jsonl",
+   "entities": 5
+  },
+  {
+   "uid": "lb2/mlkem/symmetric-shake.c",
+   "path": "modules/lb2.mlkem.symmetric-shake.c.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "lb2/mlkem/symmetric.h",
+   "path": "modules/lb2.mlkem.symmetric.h.jsonl",
+   "entities": 13
+  },
+  {
+   "uid": "lb2/mlkem/verify.c",
+   "path": "modules/lb2.mlkem.verify.c.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "lb2/mlkem/verify.h",
+   "path": "modules/lb2.mlkem.verify.h.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "lb2/randombytes_impl.c",
+   "path": "modules/lb2.randombytes_impl.c.jsonl",
+   "entities": 2
+  },
+  {
+   "uid": "render_template.py",
+   "path": "modules/render_template.py.jsonl",
+   "entities": 3
+  },
+  {
    "uid": "stub.c",
    "path": "modules/stub.c.jsonl",
-   "entities": 30
+   "entities": 29
   }
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 389
+  "total": 604
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

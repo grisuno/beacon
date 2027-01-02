@@ -1,10 +1,10 @@
 # root
 
-*Community 1 | 6 files | cohesion 0.83*
+*Community 2 | 13 files | cohesion 0.81*
 
 ## Definition
 
-This community groups 6 file(s) rooted at `root` with dominant language h (cohesion 0.83). Central symbols: `AES256`, `AES_BLOCKLEN`, `AES_CBC_decrypt_buffer`, `AES_CBC_encrypt_buffer`, `AES_CTR_xcrypt_buffer`, `AES_ECB_decrypt`, `AES_ECB_encrypt`, `AES_KEYLEN`. Core file: `beacon.c` (214 symbols). Documented purpose: tiny-AES-c (https://github.com/kokke/tiny-AES-c).
+This community groups 13 file(s) rooted at `root` with dominant language h (cohesion 0.81). Central symbols: `AES256`, `AES_BLOCKLEN`, `AES_CBC_decrypt_buffer`, `AES_CBC_encrypt_buffer`, `AES_CTR_xcrypt_buffer`, `AES_ECB_decrypt`, `AES_ECB_encrypt`, `AES_KEYLEN`. Core file: `beacon.c` (220 symbols). Documented purpose: tiny-AES-c (https://github.com/kokke/tiny-AES-c).
 
 ## Files
 
@@ -13,9 +13,16 @@ This community groups 6 file(s) rooted at `root` with dominant language h (cohes
 | `COFFLoader.h` | h | utility | 1 | no |
 | `aes.c` | c | utility | 43 | yes |
 | `aes.h` | h | utility | 21 | yes |
-| `beacon.c` | c | utility | 214 | no |
+| `beacon.c` | c | utility | 220 | no |
 | `cJSON.c` | c | utility | 125 | no |
 | `cJSON.h` | h | utility | 37 | no |
+| `lb2/common/randombytes.h` | h | utility | 3 | no |
+| `lb2/common/sha2.c` | c | utility | 49 | yes |
+| `lb2/common/sha2.h` | h | utility | 31 | yes |
+| `lb2/lb2.c` | c | utility | 44 | no |
+| `lb2/lb2.h` | h | utility | 33 | no |
+| `lb2/mlkem/api.h` | h | presentation | 9 | no |
+| `lb2/randombytes_impl.c` | c | utility | 1 | no |
 
 ## Key Symbols
 
@@ -52,38 +59,37 @@ This community groups 6 file(s) rooted at `root` with dominant language h (cohes
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 5
-- Cross-boundary resolved imports (EXTRACTED): 1
+- Internal resolved imports (EXTRACTED): 13
+- Cross-boundary resolved imports (EXTRACTED): 3
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/blister_loader/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/calc/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/etw/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/test/beacon.h in 5 hops.
-- [INFERRED] bridges community 1 <-> 0 (strength 0.5): Inferred cross-community bridge: aes.c reaches bof/whoami/beacon.h in 5 hops.
-- [INFERRED] shares_context community 1 <-> 2 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (root) and community 2 (orphans).
+- [EXTRACTED] depends_on community 2 <-> 0 (strength 0.9): Extracted import edge crosses communities: beacon.c imports beacon.h.
+- [EXTRACTED] depends_on community 1 <-> 2 (strength 0.9): Extracted import edge crosses communities: lb2/mlkem/indcpa.c imports lb2/common/randombytes.h.
+- [INFERRED] shares_context community 2 <-> 3 (strength 0.5): Inferred shared context (language h and layer utility) with no import path between community 2 (root) and community 3 (lb2/common).
+- [INFERRED] shares_context community 2 <-> 4 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (root) and community 4 (orphans).
 
 ## Risks
 
-- [dataflow UNCHECKED_ALLOC] `beacon.c:1977` `extract_shellcode` `sc`: Result of allocator stored in `sc` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2101` `ReverseShell` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2378` `tcp_probe_alive` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2537` `proxy_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2717` `startProxy` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:2979` `socks_client_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:3062` `startSocks` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- [dataflow DEAD_STORE] `beacon.c:4579` `executeUACBypass` `maliciousCmd`: `maliciousCmd` assigned at line 4579 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] `beacon.c:4630` `scanPort` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:1992` `extract_shellcode` `sc`: Result of allocator stored in `sc` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2116` `ReverseShell` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2393` `tcp_probe_alive` `s`: Result of allocator stored in `s` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2552` `proxy_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2732` `startProxy` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:2994` `socks_client_thread` `server`: Result of allocator stored in `server` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:3077` `startSocks` `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- [dataflow DEAD_STORE] `beacon.c:4594` `executeUACBypass` `maliciousCmd`: `maliciousCmd` assigned at line 4594 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `beacon.c:4645` `scanPort` `s`: Result of allocator stored in `s` is never checked against NULL.
 - [dataflow DEAD_STORE] `cJSON.c:1654` `print_array` `output_pointer`: `output_pointer` assigned at line 1654 but never read afterwards.
 - [dataflow DEAD_STORE] `cJSON.c:1887` `print_object` `output_pointer`: `output_pointer` assigned at line 1887 but never read afterwards.
+- [dataflow DEAD_STORE] `lb2/lb2.c:304` `derive_session_keys` `o`: `o` assigned at line 304 but never read afterwards.
+- [dataflow DEAD_STORE] `lb2/lb2.c:321` `derive_session_keys` `io`: `io` assigned at line 321 but never read afterwards.
 
 ## Open Questions
 
-- Why do 4 file(s) lack file-level docs (e.g. `COFFLoader.h`)? What purpose do they serve?
+- Why do 9 file(s) lack file-level docs (e.g. `COFFLoader.h`)? What purpose do they serve?
 - What would break if the most connected file in root changed?
-- Should root be split, given cohesion 0.83?
+- Should root be split, given cohesion 0.81?
 
 ## Sources
 
@@ -93,3 +99,10 @@ This community groups 6 file(s) rooted at `root` with dominant language h (cohes
 - `beacon.c`
 - `cJSON.c`
 - `cJSON.h`
+- `lb2/common/randombytes.h`
+- `lb2/common/sha2.c`
+- `lb2/common/sha2.h`
+- `lb2/lb2.c`
+- `lb2/lb2.h`
+- `lb2/mlkem/api.h`
+- `lb2/randombytes_impl.c`

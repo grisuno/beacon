@@ -2,7 +2,7 @@
 
 [Back to index](index.md)
 
-[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x)
+[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x)
 
 <a id="a"></a>
 
@@ -45,6 +45,7 @@
 - [`ArpScanArgs`](modules/beacon.c.md#arpscanargs) struct in `beacon.c`
 - [`__attribute__`](modules/COFFLoader3.c.md#__attribute__) function in `COFFLoader3.c`
 - [`__attribute__`](modules/beacon.c.md#__attribute__) function in `beacon.c`
+- [`__attribute__`](modules/lb2.common.compat.h.md#__attribute__) function in `lb2/common/compat.h`
 
 <a id="b"></a>
 
@@ -57,6 +58,8 @@
 - [`BeaconPrintf`](modules/bof.desktop_vnc.desktop_vnc.c.md#beaconprintf) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`BLOCKLEN`](modules/aes.c.md#blocklen) macro in `aes.c`
 - [`BOF_CAPTURE_MAX`](modules/beacon.c.md#bof_capture_max) macro in `beacon.c`
+- [`BofPinSections`](modules/COFFLoader3.c.md#bofpinsections) function in `COFFLoader3.c`
+- [`BofPinSections`](modules/bof.desktop_vnc.desktop_vnc.c.md#bofpinsections) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`buffer_at_offset`](modules/cJSON.c.md#buffer_at_offset) macro in `cJSON.c`
 
 <a id="c"></a>
@@ -91,6 +94,8 @@
 - [`can_read`](modules/cJSON.c.md#can_read) macro in `cJSON.c`
 - [`cannot_access_at_index`](modules/cJSON.c.md#cannot_access_at_index) macro in `cJSON.c`
 - [`CBC`](modules/aes.h.md#cbc) macro in `aes.h`
+- [`Ch`](modules/lb2.common.sha2.c.md#ch) macro in `lb2/common/sha2.c`
+- [`char`](modules/bof.desktop_vnc.desktop_vnc.c.md#char) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`CHECK_ERROR`](modules/beacon.c.md#check_error) macro in `beacon.c`
 - [`checkDebuggers`](modules/beacon.c.md#checkdebuggers) function in `beacon.c`
 - [`cJSON`](modules/cJSON.h.md#cjson) struct in `cJSON.h`
@@ -208,10 +213,12 @@
 - [`crc32`](modules/gen_beacon.sh.md#crc32) function in `gen_beacon.sh`
 - [`create_suspended_process`](modules/beacon.c.md#create_suspended_process) function in `beacon.c`
 - [`CreateFileA_Unhooked`](modules/beacon.c.md#createfilea_unhooked) function in `beacon.c`
+- [`crecip`](modules/lb2.curve25519-donna.c.md#crecip) function in `lb2/curve25519-donna.c`
 - [`_CRT_SECURE_NO_DEPRECATE`](modules/cJSON.c.md#_crt_secure_no_deprecate) macro in `cJSON.c`
-- [`CryptHashData`](modules/stub.c.md#crypthashdata) function in `stub.c`
 - [`CryptStringToBinaryA`](modules/stub.c.md#cryptstringtobinarya) function in `stub.c`
 - [`CTR`](modules/aes.h.md#ctr) macro in `aes.h`
+- [`curve25519_donna`](modules/lb2.curve25519-donna.c.md#curve25519_donna) function in `lb2/curve25519-donna.c`
+- [`curve25519_donna`](modules/lb2.lb2.c.md#curve25519_donna) function in `lb2/lb2.c`
 
 <a id="d"></a>
 
@@ -236,6 +243,8 @@
 - [`desktop`](modules/bof.desktop_vnc.desktop_vnc.c.md#desktop) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`discover_worker`](modules/beacon.c.md#discover_worker) function in `beacon.c`
 - [`discoverLocalHosts`](modules/beacon.c.md#discoverlocalhosts) function in `beacon.c`
+- [`div_by_2_25`](modules/lb2.curve25519-donna.c.md#div_by_2_25) function in `lb2/curve25519-donna.c`
+- [`div_by_2_26`](modules/lb2.curve25519-donna.c.md#div_by_2_26) function in `lb2/curve25519-donna.c`
 - [`djb2`](modules/generate_hashs.py.md#djb2) function in `generate_hashs`
 - [`download_payload`](modules/stub.c.md#download_payload) function in `stub.c`
 - [`downloadAndExecute`](modules/beacon.c.md#downloadandexecute) function in `beacon.c`
@@ -244,7 +253,6 @@
 - [`DVNC_CHUNK`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_chunk) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`DVNC_DEFAULT_PORT`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_default_port) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`DVNC_DEFAULT_SCALE`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_default_scale) macro in `bof/desktop_vnc/desktop_vnc.c`
-- [`DVNC_EVENT_NAME`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_event_name) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`DVNC_MAX_B64`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_max_b64) macro in `bof/desktop_vnc/desktop_vnc.c`
 - [`DVNC_POLL_MS`](modules/bof.desktop_vnc.desktop_vnc.c.md#dvnc_poll_ms) macro in `bof/desktop_vnc/desktop_vnc.c`
 
@@ -266,18 +274,28 @@
 - [`ExecuteTLSCallbacks`](modules/beacon.c.md#executetlscallbacks) function in `beacon.c`
 - [`executeUACBypass`](modules/beacon.c.md#executeuacbypass) function in `beacon.c`
 - [`ExitStatus`](modules/beacon.c.md#exitstatus) type_alias in `beacon.c`
+- [`EXPAND_32`](modules/lb2.common.sha2.c.md#expand_32) macro in `lb2/common/sha2.c`
+- [`EXPAND_64`](modules/lb2.common.sha2.c.md#expand_64) macro in `lb2/common/sha2.c`
 - [`extract_shellcode`](modules/beacon.c.md#extract_shellcode) function in `beacon.c`
 
 <a id="f"></a>
 
 ## F
 
+- [`F`](modules/lb2.curve25519-donna.c.md#f) macro in `lb2/curve25519-donna.c`
+- [`F`](modules/lb2.curve25519-donna.c.md#f) macro in `lb2/curve25519-donna.c`
+- [`F_32`](modules/lb2.common.sha2.c.md#f_32) macro in `lb2/common/sha2.c`
+- [`F_64`](modules/lb2.common.sha2.c.md#f_64) macro in `lb2/common/sha2.c`
 - [`false`](modules/cJSON.c.md#false) macro in `cJSON.c`
+- [`fcontract`](modules/lb2.curve25519-donna.c.md#fcontract) function in `lb2/curve25519-donna.c`
+- [`fexpand`](modules/lb2.curve25519-donna.c.md#fexpand) function in `lb2/curve25519-donna.c`
 - [`FILE_DIRECTORY_FILE`](modules/beacon.c.md#file_directory_file) macro in `beacon.c`
 - [`FILE_NON_DIRECTORY_FILE`](modules/beacon.c.md#file_non_directory_file) macro in `beacon.c`
 - [`FILE_SYNCHRONOUS_IO_NONALERT`](modules/beacon.c.md#file_synchronous_io_nonalert) macro in `beacon.c`
 - [`FileExistsA`](modules/beacon.c.md#fileexistsa) function in `beacon.c`
 - [`FIONBIO_IOCTL`](modules/bof.desktop_vnc.desktop_vnc.c.md#fionbio_ioctl) macro in `bof/desktop_vnc/desktop_vnc.c`
+- [`fmul`](modules/lb2.curve25519-donna.c.md#fmul) function in `lb2/curve25519-donna.c`
+- [`fsquare`](modules/lb2.curve25519-donna.c.md#fsquare) function in `lb2/curve25519-donna.c`
 
 <a id="g"></a>
 
@@ -288,6 +306,9 @@
 - [`g_pNtProtectVirtualMemoryUnhooked`](modules/COFFLoader3.c.md#g_pntprotectvirtualmemoryunhooked) variable in `COFFLoader3.c`
 - [`g_pNtResumeThreadUnhooked`](modules/COFFLoader3.c.md#g_pntresumethreadunhooked) variable in `COFFLoader3.c`
 - [`g_pNtWriteVirtualMemoryUnhooked`](modules/COFFLoader3.c.md#g_pntwritevirtualmemoryunhooked) variable in `COFFLoader3.c`
+- [`gen_a`](modules/lb2.mlkem.indcpa.c.md#gen_a) macro in `lb2/mlkem/indcpa.c`
+- [`gen_at`](modules/lb2.mlkem.indcpa.c.md#gen_at) macro in `lb2/mlkem/indcpa.c`
+- [`GEN_MATRIX_NBLOCKS`](modules/lb2.mlkem.indcpa.c.md#gen_matrix_nblocks) macro in `lb2/mlkem/indcpa.c`
 - [`generate_bof_test`](modules/generate_hashs.py.md#generate_bof_test) function in `generate_hashs`
 - [`generate_coff_loader`](modules/generate_hashs.py.md#generate_coff_loader) function in `generate_hashs`
 - [`get_entry_point_rva`](modules/beacon.c.md#get_entry_point_rva) function in `beacon.c`
@@ -325,6 +346,8 @@
 - [`handleAtomic`](modules/beacon.c.md#handleatomic) function in `beacon.c`
 - [`handleDownload`](modules/beacon.c.md#handledownload) function in `beacon.c`
 - [`handleUpload`](modules/beacon.c.md#handleupload) function in `beacon.c`
+- [`hash_g`](modules/lb2.mlkem.symmetric.h.md#hash_g) macro in `lb2/mlkem/symmetric.h`
+- [`hash_h`](modules/lb2.mlkem.symmetric.h.md#hash_h) macro in `lb2/mlkem/symmetric.h`
 - [`HellDescent`](modules/beacon.c.md#helldescent) function in `beacon.c`
 - [`HellsGate`](modules/beacon.c.md#hellsgate) function in `beacon.c`
 - [`hex_char_to_byte`](modules/beacon.c.md#hex_char_to_byte) function in `beacon.c`
@@ -439,6 +462,7 @@
 - [`__imp_GetConsoleWindow`](modules/COFFLoader3.c.md#__imp_getconsolewindow) variable in `COFFLoader3.c`
 - [`__imp_GetCurrentProcess`](modules/COFFLoader3.c.md#__imp_getcurrentprocess) variable in `COFFLoader3.c`
 - [`__imp_GetCurrentProcessId`](modules/COFFLoader3.c.md#__imp_getcurrentprocessid) variable in `COFFLoader3.c`
+- [`__imp_GetCurrentProcessId`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_getcurrentprocessid) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`__imp_GetCurrentThreadId`](modules/COFFLoader3.c.md#__imp_getcurrentthreadid) variable in `COFFLoader3.c`
 - [`__imp_GetDesktopWindow`](modules/COFFLoader3.c.md#__imp_getdesktopwindow) variable in `COFFLoader3.c`
 - [`__imp_GetEnvironmentVariableA`](modules/COFFLoader3.c.md#__imp_getenvironmentvariablea) variable in `COFFLoader3.c`
@@ -619,9 +643,11 @@
 - [`__imp_WSAStartup`](modules/COFFLoader3.c.md#__imp_wsastartup) variable in `COFFLoader3.c`
 - [`__imp_WSAStartup`](modules/bof.desktop_vnc.desktop_vnc.c.md#__imp_wsastartup) variable in `bof/desktop_vnc/desktop_vnc.c`
 - [`init_aes_context`](modules/beacon.c.md#init_aes_context) function in `beacon.c`
+- [`init_ntt`](modules/lb2.mlkem.ntt.c.md#init_ntt) function in `lb2/mlkem/ntt.c`
 - [`InitializeTprtSyscalls`](modules/beacon.c.md#initializetprtsyscalls) function in `beacon.c`
 - [`InitializeUnhookedSyscalls`](modules/beacon.c.md#initializeunhookedsyscalls) function in `beacon.c`
 - [`initProxy`](modules/beacon.c.md#initproxy) function in `beacon.c`
+- [`inline`](modules/lb2.curve25519-donna.c.md#inline) macro in `lb2/curve25519-donna.c`
 - [`InMemoryOrderLinks`](modules/beacon.c.md#inmemoryorderlinks) type_alias in `beacon.c`
 - [`InMemoryOrderLinks`](modules/stub.c.md#inmemoryorderlinks) type_alias in `stub.c`
 - [`internal_free`](modules/cJSON.c.md#internal_free) macro in `cJSON.c`
@@ -643,12 +669,78 @@
 ## K
 
 - [`KEYLEN_256`](modules/aes.c.md#keylen_256) macro in `aes.c`
+- [`KYBER_CIPHERTEXTBYTES`](modules/lb2.mlkem.params.h.md#kyber_ciphertextbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_ETA1`](modules/lb2.mlkem.params.h.md#kyber_eta1) macro in `lb2/mlkem/params.h`
+- [`KYBER_ETA2`](modules/lb2.mlkem.params.h.md#kyber_eta2) macro in `lb2/mlkem/params.h`
+- [`KYBER_INDCPA_BYTES`](modules/lb2.mlkem.params.h.md#kyber_indcpa_bytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_INDCPA_MSGBYTES`](modules/lb2.mlkem.params.h.md#kyber_indcpa_msgbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_INDCPA_PUBLICKEYBYTES`](modules/lb2.mlkem.params.h.md#kyber_indcpa_publickeybytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_INDCPA_SECRETKEYBYTES`](modules/lb2.mlkem.params.h.md#kyber_indcpa_secretkeybytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_K`](modules/lb2.mlkem.params.h.md#kyber_k) macro in `lb2/mlkem/params.h`
+- [`KYBER_N`](modules/lb2.mlkem.params.h.md#kyber_n) macro in `lb2/mlkem/params.h`
+- [`KYBER_POLYBYTES`](modules/lb2.mlkem.params.h.md#kyber_polybytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_POLYCOMPRESSEDBYTES`](modules/lb2.mlkem.params.h.md#kyber_polycompressedbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_POLYVECBYTES`](modules/lb2.mlkem.params.h.md#kyber_polyvecbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_POLYVECCOMPRESSEDBYTES`](modules/lb2.mlkem.params.h.md#kyber_polyveccompressedbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_PUBLICKEYBYTES`](modules/lb2.mlkem.params.h.md#kyber_publickeybytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_Q`](modules/lb2.mlkem.params.h.md#kyber_q) macro in `lb2/mlkem/params.h`
+- [`KYBER_ROOT_OF_UNITY`](modules/lb2.mlkem.ntt.c.md#kyber_root_of_unity) macro in `lb2/mlkem/ntt.c`
+- [`KYBER_SECRETKEYBYTES`](modules/lb2.mlkem.params.h.md#kyber_secretkeybytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_SSBYTES`](modules/lb2.mlkem.params.h.md#kyber_ssbytes) macro in `lb2/mlkem/params.h`
+- [`KYBER_SYMBYTES`](modules/lb2.mlkem.params.h.md#kyber_symbytes) macro in `lb2/mlkem/params.h`
 
 <a id="l"></a>
 
 ## L
 
 - [`LazyDataType`](modules/beacon.c.md#lazydatatype) struct in `beacon.c`
+- [`lb2_client_finish`](modules/lb2.lb2.c.md#lb2_client_finish) function in `lb2/lb2.c`
+- [`lb2_client_finish`](modules/lb2.lb2.h.md#lb2_client_finish) function in `lb2/lb2.h`
+- [`lb2_client_hello`](modules/lb2.lb2.c.md#lb2_client_hello) function in `lb2/lb2.c`
+- [`lb2_client_hello`](modules/lb2.lb2.h.md#lb2_client_hello) function in `lb2/lb2.h`
+- [`lb2_client_init`](modules/lb2.lb2.c.md#lb2_client_init) function in `lb2/lb2.c`
+- [`lb2_client_init`](modules/lb2.lb2.h.md#lb2_client_init) function in `lb2/lb2.h`
+- [`lb2_client_t`](modules/lb2.lb2.h.md#lb2_client_t) struct in `lb2/lb2.h`
+- [`LB2_HEADER_BYTES`](modules/lb2.lb2.h.md#lb2_header_bytes) macro in `lb2/lb2.h`
+- [`lb2_http_resp_t`](modules/beacon.c.md#lb2_http_resp_t) struct in `beacon.c`
+- [`lb2_json_field`](modules/lb2.lb2.c.md#lb2_json_field) function in `lb2/lb2.c`
+- [`lb2_json_field`](modules/lb2.lb2.h.md#lb2_json_field) function in `lb2/lb2.h`
+- [`LB2_KEM_SUITE`](modules/lb2.lb2.h.md#lb2_kem_suite) macro in `lb2/lb2.h`
+- [`LB2_KEY_BYTES`](modules/lb2.lb2.h.md#lb2_key_bytes) macro in `lb2/lb2.h`
+- [`LB2_MAGIC`](modules/lb2.lb2.h.md#lb2_magic) macro in `lb2/lb2.h`
+- [`LB2_MAX_FRAME`](modules/lb2.lb2.h.md#lb2_max_frame) macro in `lb2/lb2.h`
+- [`LB2_MLKEM_CT_BYTES`](modules/lb2.lb2.h.md#lb2_mlkem_ct_bytes) macro in `lb2/lb2.h`
+- [`LB2_MLKEM_PK_BYTES`](modules/lb2.lb2.h.md#lb2_mlkem_pk_bytes) macro in `lb2/lb2.h`
+- [`LB2_MLKEM_SK_BYTES`](modules/lb2.lb2.h.md#lb2_mlkem_sk_bytes) macro in `lb2/lb2.h`
+- [`lb2_open`](modules/lb2.lb2.c.md#lb2_open) function in `lb2/lb2.c`
+- [`lb2_open`](modules/lb2.lb2.h.md#lb2_open) function in `lb2/lb2.h`
+- [`LB2_PROTOCOL_ID`](modules/lb2.lb2.h.md#lb2_protocol_id) macro in `lb2/lb2.h`
+- [`lb2_random_counter`](modules/lb2.lb2.c.md#lb2_random_counter) function in `lb2/lb2.c`
+- [`lb2_random_counter`](modules/lb2.lb2.h.md#lb2_random_counter) function in `lb2/lb2.h`
+- [`lb2_ratchet_advance`](modules/lb2.lb2.c.md#lb2_ratchet_advance) function in `lb2/lb2.c`
+- [`lb2_ratchet_advance`](modules/lb2.lb2.h.md#lb2_ratchet_advance) function in `lb2/lb2.h`
+- [`lb2_ratchet_for_session`](modules/lb2.lb2.c.md#lb2_ratchet_for_session) function in `lb2/lb2.c`
+- [`lb2_ratchet_for_session`](modules/lb2.lb2.h.md#lb2_ratchet_for_session) function in `lb2/lb2.h`
+- [`lb2_ratchet_init`](modules/lb2.lb2.c.md#lb2_ratchet_init) function in `lb2/lb2.c`
+- [`lb2_ratchet_init`](modules/lb2.lb2.h.md#lb2_ratchet_init) function in `lb2/lb2.h`
+- [`LB2_RATCHET_MAX_SKIPPED`](modules/lb2.lb2.h.md#lb2_ratchet_max_skipped) macro in `lb2/lb2.h`
+- [`lb2_ratchet_open`](modules/lb2.lb2.c.md#lb2_ratchet_open) function in `lb2/lb2.c`
+- [`lb2_ratchet_open`](modules/lb2.lb2.h.md#lb2_ratchet_open) function in `lb2/lb2.h`
+- [`lb2_ratchet_seal`](modules/lb2.lb2.c.md#lb2_ratchet_seal) function in `lb2/lb2.c`
+- [`lb2_ratchet_seal`](modules/lb2.lb2.h.md#lb2_ratchet_seal) function in `lb2/lb2.h`
+- [`lb2_ratchet_skipped_t`](modules/lb2.lb2.h.md#lb2_ratchet_skipped_t) struct in `lb2/lb2.h`
+- [`lb2_ratchet_t`](modules/lb2.lb2.h.md#lb2_ratchet_t) struct in `lb2/lb2.h`
+- [`lb2_replay_init`](modules/lb2.lb2.c.md#lb2_replay_init) function in `lb2/lb2.c`
+- [`lb2_replay_init`](modules/lb2.lb2.h.md#lb2_replay_init) function in `lb2/lb2.h`
+- [`lb2_replay_t`](modules/lb2.lb2.h.md#lb2_replay_t) struct in `lb2/lb2.h`
+- [`LB2_REPLAY_WINDOW`](modules/lb2.lb2.h.md#lb2_replay_window) macro in `lb2/lb2.h`
+- [`lb2_seal`](modules/lb2.lb2.c.md#lb2_seal) function in `lb2/lb2.c`
+- [`lb2_seal`](modules/lb2.lb2.h.md#lb2_seal) function in `lb2/lb2.h`
+- [`lb2_session_id_valid`](modules/lb2.lb2.c.md#lb2_session_id_valid) function in `lb2/lb2.c`
+- [`lb2_session_id_valid`](modules/lb2.lb2.h.md#lb2_session_id_valid) function in `lb2/lb2.h`
+- [`lb2_session_keys_t`](modules/lb2.lb2.h.md#lb2_session_keys_t) struct in `lb2/lb2.h`
+- [`LB2_TAG_BYTES`](modules/lb2.lb2.h.md#lb2_tag_bytes) macro in `lb2/lb2.h`
+- [`LB2_VERSION`](modules/lb2.lb2.h.md#lb2_version) macro in `lb2/lb2.h`
 - [`LC2_HOST`](modules/beacon.c.md#lc2_host) macro in `beacon.c`
 - [`LC2_PATH`](modules/beacon.c.md#lc2_path) macro in `beacon.c`
 - [`LCLIENT_ID`](modules/beacon.c.md#lclient_id) macro in `beacon.c`
@@ -659,6 +751,7 @@
 - [`Length`](modules/beacon.c.md#length) type_alias in `beacon.c`
 - [`Length`](modules/stub.c.md#length) type_alias in `stub.c`
 - [`Length`](modules/stub.c.md#length) type_alias in `stub.c`
+- [`limb`](modules/lb2.curve25519-donna.c.md#limb) type_alias in `lb2/curve25519-donna.c`
 - [`load_lazyconf`](modules/beacon.c.md#load_lazyconf) function in `beacon.c`
 - [`LoadModuleFromURL`](modules/beacon.c.md#loadmodulefromurl) function in `beacon.c`
 - [`long`](modules/bof.desktop_vnc.desktop_vnc.c.md#long) function in `bof/desktop_vnc/desktop_vnc.c`
@@ -667,19 +760,28 @@
 
 ## M
 
+- [`__m256_u`](modules/lb2.common.compat.h.md#__m256_u) macro in `lb2/common/compat.h`
+- [`__m256d_u`](modules/lb2.common.compat.h.md#__m256d_u) macro in `lb2/common/compat.h`
+- [`__m256i_u`](modules/lb2.common.compat.h.md#__m256i_u) macro in `lb2/common/compat.h`
+- [`M_32`](modules/lb2.common.sha2.c.md#m_32) macro in `lb2/common/sha2.c`
+- [`M_64`](modules/lb2.common.sha2.c.md#m_64) macro in `lb2/common/sha2.c`
 - [`main`](modules/beacon.c.md#main) function in `beacon.c`
 - [`main`](modules/generate_hashs.py.md#main) function in `generate_hashs`
+- [`main`](modules/render_template.py.md#main) function in `render_template`
 - [`main`](modules/stub.c.md#main) function in `stub.c`
+- [`Maj`](modules/lb2.common.sha2.c.md#maj) macro in `lb2/common/sha2.c`
 - [`MALEABLE`](modules/beacon.c.md#maleable) macro in `beacon.c`
 - [`MapDllNameToModule`](modules/beacon.c.md#mapdllnametomodule) function in `beacon.c`
 - [`MapModuleToMemory`](modules/beacon.c.md#mapmoduletomemory) function in `beacon.c`
 - [`MapPEToMemory`](modules/beacon.c.md#mappetomemory) function in `beacon.c`
+- [`MAX_DOWNLOAD_SIZE`](modules/beacon.c.md#max_download_size) macro in `beacon.c`
 - [`MAX_JITTER`](modules/beacon.c.md#max_jitter) macro in `beacon.c`
 - [`MAX_PAYLOAD_SIZE`](modules/stub.c.md#max_payload_size) macro in `stub.c`
 - [`MAX_RESPONSE_SIZE`](modules/beacon.c.md#max_response_size) macro in `beacon.c`
 - [`MAX_RETRIES`](modules/beacon.c.md#max_retries) macro in `beacon.c`
 - [`min`](modules/beacon.c.md#min) macro in `beacon.c`
 - [`MIN_JITTER`](modules/beacon.c.md#min_jitter) macro in `beacon.c`
+- [`MONT`](modules/lb2.mlkem.reduce.h.md#mont) macro in `lb2/mlkem/reduce.h`
 - [`Multiply`](modules/aes.c.md#multiply) macro in `aes.c`
 - [`MULTIPLY_AS_A_FUNCTION`](modules/aes.c.md#multiply_as_a_function) macro in `aes.c`
 
@@ -698,6 +800,7 @@
 - [`Nr`](modules/aes.c.md#nr) macro in `aes.c`
 - [`Nr`](modules/aes.c.md#nr) macro in `aes.c`
 - [`Nr`](modules/aes.c.md#nr) macro in `aes.c`
+- [`NROUNDS`](modules/lb2.common.fips202.c.md#nrounds) macro in `lb2/common/fips202.c`
 - [`NT_SUCCESS`](modules/beacon.c.md#nt_success) macro in `beacon.c`
 - [`NT_SUCCESS`](modules/beacon.c.md#nt_success) macro in `beacon.c`
 - [`NTSTATUS`](modules/beacon.c.md#ntstatus) type_alias in `beacon.c`
@@ -730,10 +833,127 @@
 - [`_PEB`](modules/stub.c.md#_peb) struct in `stub.c`
 - [`_PEB_LDR_DATA`](modules/beacon.c.md#_peb_ldr_data) struct in `beacon.c`
 - [`_PEB_LDR_DATA`](modules/stub.c.md#_peb_ldr_data) struct in `stub.c`
+- [`poly`](modules/lb2.mlkem.poly.h.md#poly) struct in `lb2/mlkem/poly.h`
+- [`polyvec`](modules/lb2.mlkem.polyvec.h.md#polyvec) struct in `lb2/mlkem/polyvec.h`
 - [`PortResult`](modules/beacon.c.md#portresult) struct in `beacon.c`
 - [`PortScanner`](modules/beacon.c.md#portscanner) function in `beacon.c`
 - [`PortScannerArgs`](modules/beacon.c.md#portscannerargs) struct in `beacon.c`
 - [`PortScannerWrapper`](modules/beacon.c.md#portscannerwrapper) function in `beacon.c`
+- [`PQC_SHA256CTX_BYTES`](modules/lb2.common.sha2.h.md#pqc_sha256ctx_bytes) macro in `lb2/common/sha2.h`
+- [`PQC_SHA512CTX_BYTES`](modules/lb2.common.sha2.h.md#pqc_sha512ctx_bytes) macro in `lb2/common/sha2.h`
+- [`PQC_SHAKECTX_BYTES`](modules/lb2.common.fips202.h.md#pqc_shakectx_bytes) macro in `lb2/common/fips202.h`
+- [`PQC_SHAKEINCCTX_BYTES`](modules/lb2.common.fips202.h.md#pqc_shakeincctx_bytes) macro in `lb2/common/fips202.h`
+- [`PQCLEAN_MLKEM768_CLEAN_barrett_reduce`](modules/lb2.mlkem.reduce.c.md#pqclean_mlkem768_clean_barrett_reduce) function in `lb2/mlkem/reduce.c`
+- [`PQCLEAN_MLKEM768_CLEAN_barrett_reduce`](modules/lb2.mlkem.reduce.h.md#pqclean_mlkem768_clean_barrett_reduce) function in `lb2/mlkem/reduce.h`
+- [`PQCLEAN_MLKEM768_CLEAN_basemul`](modules/lb2.mlkem.ntt.c.md#pqclean_mlkem768_clean_basemul) function in `lb2/mlkem/ntt.c`
+- [`PQCLEAN_MLKEM768_CLEAN_basemul`](modules/lb2.mlkem.ntt.h.md#pqclean_mlkem768_clean_basemul) function in `lb2/mlkem/ntt.h`
+- [`PQCLEAN_MLKEM768_CLEAN_cmov`](modules/lb2.mlkem.verify.c.md#pqclean_mlkem768_clean_cmov) function in `lb2/mlkem/verify.c`
+- [`PQCLEAN_MLKEM768_CLEAN_cmov`](modules/lb2.mlkem.verify.h.md#pqclean_mlkem768_clean_cmov) function in `lb2/mlkem/verify.h`
+- [`PQCLEAN_MLKEM768_CLEAN_cmov_int16`](modules/lb2.mlkem.verify.c.md#pqclean_mlkem768_clean_cmov_int16) function in `lb2/mlkem/verify.c`
+- [`PQCLEAN_MLKEM768_CLEAN_cmov_int16`](modules/lb2.mlkem.verify.h.md#pqclean_mlkem768_clean_cmov_int16) function in `lb2/mlkem/verify.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_ALGNAME`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_algname) macro in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_ALGNAME`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_algname) macro in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_bytes) macro in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_bytes) macro in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_CIPHERTEXTBYTES`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_ciphertextbytes) macro in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_CIPHERTEXTBYTES`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_ciphertextbytes) macro in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_dec`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_kem_dec) function in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_dec`](modules/lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_dec) function in `lb2/mlkem/kem.c`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_dec`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_kem_dec) function in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_kem_enc) function in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc`](modules/lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_enc) function in `lb2/mlkem/kem.c`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_kem_enc) function in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc_derand`](modules/lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_enc_derand) function in `lb2/mlkem/kem.c`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc_derand`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_kem_enc_derand) function in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_kem_keypair) function in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair`](modules/lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_keypair) function in `lb2/mlkem/kem.c`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_kem_keypair) function in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair_derand`](modules/lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_keypair_derand) function in `lb2/mlkem/kem.c`
+- [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair_derand`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_kem_keypair_derand) function in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_PUBLICKEYBYTES`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_publickeybytes) macro in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_PUBLICKEYBYTES`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_publickeybytes) macro in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_SECRETKEYBYTES`](modules/lb2.mlkem.api.h.md#pqclean_mlkem768_clean_crypto_secretkeybytes) macro in `lb2/mlkem/api.h`
+- [`PQCLEAN_MLKEM768_CLEAN_CRYPTO_SECRETKEYBYTES`](modules/lb2.mlkem.kem.h.md#pqclean_mlkem768_clean_crypto_secretkeybytes) macro in `lb2/mlkem/kem.h`
+- [`PQCLEAN_MLKEM768_CLEAN_gen_matrix`](modules/lb2.mlkem.indcpa.h.md#pqclean_mlkem768_clean_gen_matrix) function in `lb2/mlkem/indcpa.h`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_dec`](modules/lb2.mlkem.indcpa.c.md#pqclean_mlkem768_clean_indcpa_dec) function in `lb2/mlkem/indcpa.c`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_dec`](modules/lb2.mlkem.indcpa.h.md#pqclean_mlkem768_clean_indcpa_dec) function in `lb2/mlkem/indcpa.h`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_enc`](modules/lb2.mlkem.indcpa.c.md#pqclean_mlkem768_clean_indcpa_enc) function in `lb2/mlkem/indcpa.c`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_enc`](modules/lb2.mlkem.indcpa.h.md#pqclean_mlkem768_clean_indcpa_enc) function in `lb2/mlkem/indcpa.h`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_keypair_derand`](modules/lb2.mlkem.indcpa.c.md#pqclean_mlkem768_clean_indcpa_keypair_derand) function in `lb2/mlkem/indcpa.c`
+- [`PQCLEAN_MLKEM768_CLEAN_indcpa_keypair_derand`](modules/lb2.mlkem.indcpa.h.md#pqclean_mlkem768_clean_indcpa_keypair_derand) function in `lb2/mlkem/indcpa.h`
+- [`PQCLEAN_MLKEM768_CLEAN_invntt`](modules/lb2.mlkem.ntt.c.md#pqclean_mlkem768_clean_invntt) function in `lb2/mlkem/ntt.c`
+- [`PQCLEAN_MLKEM768_CLEAN_invntt`](modules/lb2.mlkem.ntt.h.md#pqclean_mlkem768_clean_invntt) function in `lb2/mlkem/ntt.h`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb`](modules/lb2.mlkem.symmetric-shake.c.md#pqclean_mlkem768_clean_kyber_shake128_absorb) function in `lb2/mlkem/symmetric-shake.c`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb`](modules/lb2.mlkem.symmetric.h.md#pqclean_mlkem768_clean_kyber_shake128_absorb) function in `lb2/mlkem/symmetric.h`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf`](modules/lb2.mlkem.symmetric-shake.c.md#pqclean_mlkem768_clean_kyber_shake256_prf) function in `lb2/mlkem/symmetric-shake.c`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf`](modules/lb2.mlkem.symmetric.h.md#pqclean_mlkem768_clean_kyber_shake256_prf) function in `lb2/mlkem/symmetric.h`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf`](modules/lb2.mlkem.symmetric-shake.c.md#pqclean_mlkem768_clean_kyber_shake256_rkprf) function in `lb2/mlkem/symmetric-shake.c`
+- [`PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf`](modules/lb2.mlkem.symmetric.h.md#pqclean_mlkem768_clean_kyber_shake256_rkprf) function in `lb2/mlkem/symmetric.h`
+- [`PQCLEAN_MLKEM768_CLEAN_montgomery_reduce`](modules/lb2.mlkem.reduce.c.md#pqclean_mlkem768_clean_montgomery_reduce) function in `lb2/mlkem/reduce.c`
+- [`PQCLEAN_MLKEM768_CLEAN_montgomery_reduce`](modules/lb2.mlkem.reduce.h.md#pqclean_mlkem768_clean_montgomery_reduce) function in `lb2/mlkem/reduce.h`
+- [`PQCLEAN_MLKEM768_CLEAN_ntt`](modules/lb2.mlkem.ntt.c.md#pqclean_mlkem768_clean_ntt) function in `lb2/mlkem/ntt.c`
+- [`PQCLEAN_MLKEM768_CLEAN_ntt`](modules/lb2.mlkem.ntt.h.md#pqclean_mlkem768_clean_ntt) function in `lb2/mlkem/ntt.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_add`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_add) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_add`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_add) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_basemul_montgomery`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_basemul_montgomery) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_basemul_montgomery`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_basemul_montgomery) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_cbd_eta1`](modules/lb2.mlkem.cbd.c.md#pqclean_mlkem768_clean_poly_cbd_eta1) function in `lb2/mlkem/cbd.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_cbd_eta1`](modules/lb2.mlkem.cbd.h.md#pqclean_mlkem768_clean_poly_cbd_eta1) function in `lb2/mlkem/cbd.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_cbd_eta2`](modules/lb2.mlkem.cbd.c.md#pqclean_mlkem768_clean_poly_cbd_eta2) function in `lb2/mlkem/cbd.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_cbd_eta2`](modules/lb2.mlkem.cbd.h.md#pqclean_mlkem768_clean_poly_cbd_eta2) function in `lb2/mlkem/cbd.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_compress`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_compress) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_compress`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_compress) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_decompress`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_decompress) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_decompress`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_decompress) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_frombytes`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_frombytes) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_frombytes`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_frombytes) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_frommsg`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_frommsg) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_frommsg`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_frommsg) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_getnoise_eta1`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_getnoise_eta1) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_getnoise_eta1`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_getnoise_eta1) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_getnoise_eta2`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_getnoise_eta2) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_getnoise_eta2`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_getnoise_eta2) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_invntt_tomont`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_invntt_tomont) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_invntt_tomont`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_invntt_tomont) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_ntt`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_ntt) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_ntt`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_ntt) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_reduce`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_reduce) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_reduce`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_reduce) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_sub`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_sub) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_sub`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_sub) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tobytes`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_tobytes) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tobytes`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_tobytes) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tomont`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_tomont) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tomont`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_tomont) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tomsg`](modules/lb2.mlkem.poly.c.md#pqclean_mlkem768_clean_poly_tomsg) function in `lb2/mlkem/poly.c`
+- [`PQCLEAN_MLKEM768_CLEAN_poly_tomsg`](modules/lb2.mlkem.poly.h.md#pqclean_mlkem768_clean_poly_tomsg) function in `lb2/mlkem/poly.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_add`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_add) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_add`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_add) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_basemul_acc_montgomery`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_basemul_acc_montgomery) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_basemul_acc_montgomery`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_basemul_acc_montgomery) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_compress`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_compress) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_compress`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_compress) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_decompress`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_decompress) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_decompress`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_decompress) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_frombytes`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_frombytes) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_frombytes`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_frombytes) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_invntt_tomont) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_invntt_tomont) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_ntt`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_ntt) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_ntt`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_ntt) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_reduce`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_reduce) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_reduce`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_reduce) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes`](modules/lb2.mlkem.polyvec.c.md#pqclean_mlkem768_clean_polyvec_tobytes) function in `lb2/mlkem/polyvec.c`
+- [`PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes`](modules/lb2.mlkem.polyvec.h.md#pqclean_mlkem768_clean_polyvec_tobytes) function in `lb2/mlkem/polyvec.h`
+- [`PQCLEAN_MLKEM768_CLEAN_verify`](modules/lb2.mlkem.verify.c.md#pqclean_mlkem768_clean_verify) function in `lb2/mlkem/verify.c`
+- [`PQCLEAN_MLKEM768_CLEAN_verify`](modules/lb2.mlkem.verify.h.md#pqclean_mlkem768_clean_verify) function in `lb2/mlkem/verify.h`
+- [`PQCLEAN_MLKEM768_CLEAN_zetas`](modules/lb2.mlkem.ntt.h.md#pqclean_mlkem768_clean_zetas) variable in `lb2/mlkem/ntt.h`
+- [`PQCLEAN_PREVENT_BRANCH_HACK`](modules/lb2.common.compat.h.md#pqclean_prevent_branch_hack) macro in `lb2/common/compat.h`
+- [`PQCLEAN_PREVENT_BRANCH_HACK`](modules/lb2.common.compat.h.md#pqclean_prevent_branch_hack) macro in `lb2/common/compat.h`
+- [`PQCLEAN_randombytes`](modules/lb2.randombytes_impl.c.md#pqclean_randombytes) function in `lb2/randombytes_impl.c`
+- [`PQCLEAN_VLA`](modules/lb2.common.compat.h.md#pqclean_vla) macro in `lb2/common/compat.h`
+- [`PQCLEAN_VLA`](modules/lb2.common.compat.h.md#pqclean_vla) macro in `lb2/common/compat.h`
+- [`prf`](modules/lb2.mlkem.symmetric.h.md#prf) macro in `lb2/mlkem/symmetric.h`
 - [`printbuffer`](modules/cJSON.c.md#printbuffer) struct in `cJSON.c`
 - [`_PROCESS_BASIC_INFORMATION`](modules/beacon.c.md#_process_basic_information) struct in `beacon.c`
 - [`_PROCESS_BASIC_INFORMATION_`](modules/beacon.c.md#_process_basic_information_) macro in `beacon.c`
@@ -745,12 +965,21 @@
 - [`ProxyThreadData`](modules/beacon.c.md#proxythreaddata) struct in `beacon.c`
 - [`PSAPI_VERSION`](modules/beacon.c.md#psapi_version) macro in `beacon.c`
 
+<a id="q"></a>
+
+## Q
+
+- [`QINV`](modules/lb2.mlkem.reduce.h.md#qinv) macro in `lb2/mlkem/reduce.h`
+
 <a id="r"></a>
 
 ## R
 
+- [`randombytes`](modules/lb2.common.randombytes.h.md#randombytes) macro in `lb2/common/randombytes.h`
+- [`randombytes`](modules/lb2.common.randombytes.h.md#randombytes) function in `lb2/common/randombytes.h`
 - [`ReadFromProcess`](modules/beacon.c.md#readfromprocess) function in `beacon.c`
 - [`relay_thread`](modules/beacon.c.md#relay_thread) function in `beacon.c`
+- [`render`](modules/render_template.py.md#render) function in `render_template`
 - [`Reserved1`](modules/beacon.c.md#reserved1) type_alias in `beacon.c`
 - [`Reserved1`](modules/stub.c.md#reserved1) type_alias in `stub.c`
 - [`restartClient`](modules/beacon.c.md#restartclient) function in `beacon.c`
@@ -758,6 +987,10 @@
 - [`ReverseArgs`](modules/beacon.c.md#reverseargs) struct in `beacon.c`
 - [`ReverseShell`](modules/beacon.c.md#reverseshell) function in `beacon.c`
 - [`RKLENGTH`](modules/aes.c.md#rklength) macro in `aes.c`
+- [`rkprf`](modules/lb2.mlkem.symmetric.h.md#rkprf) macro in `lb2/mlkem/symmetric.h`
+- [`ROL`](modules/lb2.common.fips202.c.md#rol) macro in `lb2/common/fips202.c`
+- [`ROTR_32`](modules/lb2.common.sha2.c.md#rotr_32) macro in `lb2/common/sha2.c`
+- [`ROTR_64`](modules/lb2.common.sha2.c.md#rotr_64) macro in `lb2/common/sha2.c`
 - [`RunCOFF`](modules/COFFLoader3.c.md#runcoff) function in `COFFLoader3.c`
 - [`RVAtoRawOffset`](modules/beacon.c.md#rvatorawoffset) function in `beacon.c`
 
@@ -765,6 +998,7 @@
 
 ## S
 
+- [`s32`](modules/lb2.curve25519-donna.c.md#s32) type_alias in `lb2/curve25519-donna.c`
 - [`scanPort`](modules/beacon.c.md#scanport) function in `beacon.c`
 - [`searchCredentials`](modules/beacon.c.md#searchcredentials) function in `beacon.c`
 - [`SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`](modules/beacon.c.md#security_flag_ignore_cert_wrong_usage) macro in `beacon.c`
@@ -776,15 +1010,169 @@
 - [`sensitive`](modules/cJSON.h.md#sensitive) function in `cJSON.h`
 - [`SerializeBeaconString`](modules/beacon.c.md#serializebeaconstring) function in `beacon.c`
 - [`set_syscall_origin`](modules/beacon.c.md#set_syscall_origin) function in `beacon.c`
+- [`sha224`](modules/lb2.common.sha2.c.md#sha224) function in `lb2/common/sha2.c`
+- [`sha224`](modules/lb2.common.sha2.h.md#sha224) function in `lb2/common/sha2.h`
+- [`sha224_inc_blocks`](modules/lb2.common.sha2.c.md#sha224_inc_blocks) function in `lb2/common/sha2.c`
+- [`sha224_inc_blocks`](modules/lb2.common.sha2.h.md#sha224_inc_blocks) function in `lb2/common/sha2.h`
+- [`sha224_inc_ctx_clone`](modules/lb2.common.sha2.c.md#sha224_inc_ctx_clone) function in `lb2/common/sha2.c`
+- [`sha224_inc_ctx_clone`](modules/lb2.common.sha2.h.md#sha224_inc_ctx_clone) function in `lb2/common/sha2.h`
+- [`sha224_inc_ctx_release`](modules/lb2.common.sha2.c.md#sha224_inc_ctx_release) function in `lb2/common/sha2.c`
+- [`sha224_inc_ctx_release`](modules/lb2.common.sha2.h.md#sha224_inc_ctx_release) function in `lb2/common/sha2.h`
+- [`sha224_inc_finalize`](modules/lb2.common.sha2.c.md#sha224_inc_finalize) function in `lb2/common/sha2.c`
+- [`sha224_inc_finalize`](modules/lb2.common.sha2.h.md#sha224_inc_finalize) function in `lb2/common/sha2.h`
+- [`sha224_inc_init`](modules/lb2.common.sha2.c.md#sha224_inc_init) function in `lb2/common/sha2.c`
+- [`sha224_inc_init`](modules/lb2.common.sha2.h.md#sha224_inc_init) function in `lb2/common/sha2.h`
+- [`sha224ctx`](modules/lb2.common.sha2.h.md#sha224ctx) struct in `lb2/common/sha2.h`
+- [`sha256`](modules/lb2.common.sha2.c.md#sha256) function in `lb2/common/sha2.c`
+- [`sha256`](modules/lb2.common.sha2.h.md#sha256) function in `lb2/common/sha2.h`
+- [`sha256_inc_blocks`](modules/lb2.common.sha2.c.md#sha256_inc_blocks) function in `lb2/common/sha2.c`
+- [`sha256_inc_blocks`](modules/lb2.common.sha2.h.md#sha256_inc_blocks) function in `lb2/common/sha2.h`
+- [`sha256_inc_ctx_clone`](modules/lb2.common.sha2.c.md#sha256_inc_ctx_clone) function in `lb2/common/sha2.c`
+- [`sha256_inc_ctx_clone`](modules/lb2.common.sha2.h.md#sha256_inc_ctx_clone) function in `lb2/common/sha2.h`
+- [`sha256_inc_ctx_release`](modules/lb2.common.sha2.c.md#sha256_inc_ctx_release) function in `lb2/common/sha2.c`
+- [`sha256_inc_ctx_release`](modules/lb2.common.sha2.h.md#sha256_inc_ctx_release) function in `lb2/common/sha2.h`
+- [`sha256_inc_finalize`](modules/lb2.common.sha2.c.md#sha256_inc_finalize) function in `lb2/common/sha2.c`
+- [`sha256_inc_finalize`](modules/lb2.common.sha2.h.md#sha256_inc_finalize) function in `lb2/common/sha2.h`
+- [`sha256_inc_init`](modules/lb2.common.sha2.c.md#sha256_inc_init) function in `lb2/common/sha2.c`
+- [`sha256_inc_init`](modules/lb2.common.sha2.h.md#sha256_inc_init) function in `lb2/common/sha2.h`
+- [`sha256ctx`](modules/lb2.common.sha2.h.md#sha256ctx) struct in `lb2/common/sha2.h`
+- [`sha384`](modules/lb2.common.sha2.c.md#sha384) function in `lb2/common/sha2.c`
+- [`sha384`](modules/lb2.common.sha2.h.md#sha384) function in `lb2/common/sha2.h`
+- [`sha384_inc_blocks`](modules/lb2.common.sha2.c.md#sha384_inc_blocks) function in `lb2/common/sha2.c`
+- [`sha384_inc_blocks`](modules/lb2.common.sha2.h.md#sha384_inc_blocks) function in `lb2/common/sha2.h`
+- [`sha384_inc_ctx_clone`](modules/lb2.common.sha2.c.md#sha384_inc_ctx_clone) function in `lb2/common/sha2.c`
+- [`sha384_inc_ctx_clone`](modules/lb2.common.sha2.h.md#sha384_inc_ctx_clone) function in `lb2/common/sha2.h`
+- [`sha384_inc_ctx_release`](modules/lb2.common.sha2.c.md#sha384_inc_ctx_release) function in `lb2/common/sha2.c`
+- [`sha384_inc_ctx_release`](modules/lb2.common.sha2.h.md#sha384_inc_ctx_release) function in `lb2/common/sha2.h`
+- [`sha384_inc_finalize`](modules/lb2.common.sha2.c.md#sha384_inc_finalize) function in `lb2/common/sha2.c`
+- [`sha384_inc_finalize`](modules/lb2.common.sha2.h.md#sha384_inc_finalize) function in `lb2/common/sha2.h`
+- [`sha384_inc_init`](modules/lb2.common.sha2.c.md#sha384_inc_init) function in `lb2/common/sha2.c`
+- [`sha384_inc_init`](modules/lb2.common.sha2.h.md#sha384_inc_init) function in `lb2/common/sha2.h`
+- [`sha384ctx`](modules/lb2.common.sha2.h.md#sha384ctx) struct in `lb2/common/sha2.h`
+- [`sha3_256`](modules/lb2.common.fips202.c.md#sha3_256) function in `lb2/common/fips202.c`
+- [`sha3_256`](modules/lb2.common.fips202.h.md#sha3_256) function in `lb2/common/fips202.h`
+- [`sha3_256_inc_absorb`](modules/lb2.common.fips202.c.md#sha3_256_inc_absorb) function in `lb2/common/fips202.c`
+- [`sha3_256_inc_absorb`](modules/lb2.common.fips202.h.md#sha3_256_inc_absorb) function in `lb2/common/fips202.h`
+- [`sha3_256_inc_ctx_clone`](modules/lb2.common.fips202.c.md#sha3_256_inc_ctx_clone) function in `lb2/common/fips202.c`
+- [`sha3_256_inc_ctx_clone`](modules/lb2.common.fips202.h.md#sha3_256_inc_ctx_clone) function in `lb2/common/fips202.h`
+- [`sha3_256_inc_ctx_release`](modules/lb2.common.fips202.c.md#sha3_256_inc_ctx_release) function in `lb2/common/fips202.c`
+- [`sha3_256_inc_ctx_release`](modules/lb2.common.fips202.h.md#sha3_256_inc_ctx_release) function in `lb2/common/fips202.h`
+- [`sha3_256_inc_finalize`](modules/lb2.common.fips202.c.md#sha3_256_inc_finalize) function in `lb2/common/fips202.c`
+- [`sha3_256_inc_finalize`](modules/lb2.common.fips202.h.md#sha3_256_inc_finalize) function in `lb2/common/fips202.h`
+- [`sha3_256_inc_init`](modules/lb2.common.fips202.c.md#sha3_256_inc_init) function in `lb2/common/fips202.c`
+- [`sha3_256_inc_init`](modules/lb2.common.fips202.h.md#sha3_256_inc_init) function in `lb2/common/fips202.h`
+- [`SHA3_256_RATE`](modules/lb2.common.fips202.h.md#sha3_256_rate) macro in `lb2/common/fips202.h`
+- [`sha3_256incctx`](modules/lb2.common.fips202.h.md#sha3_256incctx) struct in `lb2/common/fips202.h`
+- [`sha3_384`](modules/lb2.common.fips202.c.md#sha3_384) function in `lb2/common/fips202.c`
+- [`sha3_384`](modules/lb2.common.fips202.h.md#sha3_384) function in `lb2/common/fips202.h`
+- [`sha3_384_inc_absorb`](modules/lb2.common.fips202.c.md#sha3_384_inc_absorb) function in `lb2/common/fips202.c`
+- [`sha3_384_inc_absorb`](modules/lb2.common.fips202.h.md#sha3_384_inc_absorb) function in `lb2/common/fips202.h`
+- [`sha3_384_inc_ctx_clone`](modules/lb2.common.fips202.c.md#sha3_384_inc_ctx_clone) function in `lb2/common/fips202.c`
+- [`sha3_384_inc_ctx_clone`](modules/lb2.common.fips202.h.md#sha3_384_inc_ctx_clone) function in `lb2/common/fips202.h`
+- [`sha3_384_inc_ctx_release`](modules/lb2.common.fips202.c.md#sha3_384_inc_ctx_release) function in `lb2/common/fips202.c`
+- [`sha3_384_inc_ctx_release`](modules/lb2.common.fips202.h.md#sha3_384_inc_ctx_release) function in `lb2/common/fips202.h`
+- [`sha3_384_inc_finalize`](modules/lb2.common.fips202.c.md#sha3_384_inc_finalize) function in `lb2/common/fips202.c`
+- [`sha3_384_inc_finalize`](modules/lb2.common.fips202.h.md#sha3_384_inc_finalize) function in `lb2/common/fips202.h`
+- [`sha3_384_inc_init`](modules/lb2.common.fips202.c.md#sha3_384_inc_init) function in `lb2/common/fips202.c`
+- [`sha3_384_inc_init`](modules/lb2.common.fips202.h.md#sha3_384_inc_init) function in `lb2/common/fips202.h`
+- [`SHA3_384_RATE`](modules/lb2.common.fips202.h.md#sha3_384_rate) macro in `lb2/common/fips202.h`
+- [`sha3_384incctx`](modules/lb2.common.fips202.h.md#sha3_384incctx) struct in `lb2/common/fips202.h`
+- [`sha3_512`](modules/lb2.common.fips202.c.md#sha3_512) function in `lb2/common/fips202.c`
+- [`sha3_512`](modules/lb2.common.fips202.h.md#sha3_512) function in `lb2/common/fips202.h`
+- [`sha3_512_inc_absorb`](modules/lb2.common.fips202.c.md#sha3_512_inc_absorb) function in `lb2/common/fips202.c`
+- [`sha3_512_inc_absorb`](modules/lb2.common.fips202.h.md#sha3_512_inc_absorb) function in `lb2/common/fips202.h`
+- [`sha3_512_inc_ctx_clone`](modules/lb2.common.fips202.c.md#sha3_512_inc_ctx_clone) function in `lb2/common/fips202.c`
+- [`sha3_512_inc_ctx_clone`](modules/lb2.common.fips202.h.md#sha3_512_inc_ctx_clone) function in `lb2/common/fips202.h`
+- [`sha3_512_inc_ctx_release`](modules/lb2.common.fips202.c.md#sha3_512_inc_ctx_release) function in `lb2/common/fips202.c`
+- [`sha3_512_inc_ctx_release`](modules/lb2.common.fips202.h.md#sha3_512_inc_ctx_release) function in `lb2/common/fips202.h`
+- [`sha3_512_inc_finalize`](modules/lb2.common.fips202.c.md#sha3_512_inc_finalize) function in `lb2/common/fips202.c`
+- [`sha3_512_inc_finalize`](modules/lb2.common.fips202.h.md#sha3_512_inc_finalize) function in `lb2/common/fips202.h`
+- [`sha3_512_inc_init`](modules/lb2.common.fips202.c.md#sha3_512_inc_init) function in `lb2/common/fips202.c`
+- [`sha3_512_inc_init`](modules/lb2.common.fips202.h.md#sha3_512_inc_init) function in `lb2/common/fips202.h`
+- [`SHA3_512_RATE`](modules/lb2.common.fips202.h.md#sha3_512_rate) macro in `lb2/common/fips202.h`
+- [`sha3_512incctx`](modules/lb2.common.fips202.h.md#sha3_512incctx) struct in `lb2/common/fips202.h`
+- [`sha512`](modules/lb2.common.sha2.c.md#sha512) function in `lb2/common/sha2.c`
+- [`sha512`](modules/lb2.common.sha2.h.md#sha512) function in `lb2/common/sha2.h`
+- [`sha512_inc_blocks`](modules/lb2.common.sha2.c.md#sha512_inc_blocks) function in `lb2/common/sha2.c`
+- [`sha512_inc_blocks`](modules/lb2.common.sha2.h.md#sha512_inc_blocks) function in `lb2/common/sha2.h`
+- [`sha512_inc_ctx_clone`](modules/lb2.common.sha2.c.md#sha512_inc_ctx_clone) function in `lb2/common/sha2.c`
+- [`sha512_inc_ctx_clone`](modules/lb2.common.sha2.h.md#sha512_inc_ctx_clone) function in `lb2/common/sha2.h`
+- [`sha512_inc_ctx_release`](modules/lb2.common.sha2.c.md#sha512_inc_ctx_release) function in `lb2/common/sha2.c`
+- [`sha512_inc_ctx_release`](modules/lb2.common.sha2.h.md#sha512_inc_ctx_release) function in `lb2/common/sha2.h`
+- [`sha512_inc_finalize`](modules/lb2.common.sha2.c.md#sha512_inc_finalize) function in `lb2/common/sha2.c`
+- [`sha512_inc_finalize`](modules/lb2.common.sha2.h.md#sha512_inc_finalize) function in `lb2/common/sha2.h`
+- [`sha512_inc_init`](modules/lb2.common.sha2.c.md#sha512_inc_init) function in `lb2/common/sha2.c`
+- [`sha512_inc_init`](modules/lb2.common.sha2.h.md#sha512_inc_init) function in `lb2/common/sha2.h`
+- [`sha512ctx`](modules/lb2.common.sha2.h.md#sha512ctx) struct in `lb2/common/sha2.h`
+- [`shake128`](modules/lb2.common.fips202.c.md#shake128) function in `lb2/common/fips202.c`
+- [`shake128`](modules/lb2.common.fips202.h.md#shake128) function in `lb2/common/fips202.h`
+- [`shake128_absorb`](modules/lb2.common.fips202.c.md#shake128_absorb) function in `lb2/common/fips202.c`
+- [`shake128_absorb`](modules/lb2.common.fips202.h.md#shake128_absorb) function in `lb2/common/fips202.h`
+- [`shake128_ctx_clone`](modules/lb2.common.fips202.c.md#shake128_ctx_clone) function in `lb2/common/fips202.c`
+- [`shake128_ctx_clone`](modules/lb2.common.fips202.h.md#shake128_ctx_clone) function in `lb2/common/fips202.h`
+- [`shake128_ctx_release`](modules/lb2.common.fips202.c.md#shake128_ctx_release) function in `lb2/common/fips202.c`
+- [`shake128_ctx_release`](modules/lb2.common.fips202.h.md#shake128_ctx_release) function in `lb2/common/fips202.h`
+- [`shake128_inc_absorb`](modules/lb2.common.fips202.c.md#shake128_inc_absorb) function in `lb2/common/fips202.c`
+- [`shake128_inc_absorb`](modules/lb2.common.fips202.h.md#shake128_inc_absorb) function in `lb2/common/fips202.h`
+- [`shake128_inc_ctx_clone`](modules/lb2.common.fips202.c.md#shake128_inc_ctx_clone) function in `lb2/common/fips202.c`
+- [`shake128_inc_ctx_clone`](modules/lb2.common.fips202.h.md#shake128_inc_ctx_clone) function in `lb2/common/fips202.h`
+- [`shake128_inc_ctx_release`](modules/lb2.common.fips202.c.md#shake128_inc_ctx_release) function in `lb2/common/fips202.c`
+- [`shake128_inc_ctx_release`](modules/lb2.common.fips202.h.md#shake128_inc_ctx_release) function in `lb2/common/fips202.h`
+- [`shake128_inc_finalize`](modules/lb2.common.fips202.c.md#shake128_inc_finalize) function in `lb2/common/fips202.c`
+- [`shake128_inc_finalize`](modules/lb2.common.fips202.h.md#shake128_inc_finalize) function in `lb2/common/fips202.h`
+- [`shake128_inc_init`](modules/lb2.common.fips202.c.md#shake128_inc_init) function in `lb2/common/fips202.c`
+- [`shake128_inc_init`](modules/lb2.common.fips202.h.md#shake128_inc_init) function in `lb2/common/fips202.h`
+- [`shake128_inc_squeeze`](modules/lb2.common.fips202.c.md#shake128_inc_squeeze) function in `lb2/common/fips202.c`
+- [`shake128_inc_squeeze`](modules/lb2.common.fips202.h.md#shake128_inc_squeeze) function in `lb2/common/fips202.h`
+- [`SHAKE128_RATE`](modules/lb2.common.fips202.h.md#shake128_rate) macro in `lb2/common/fips202.h`
+- [`shake128_squeezeblocks`](modules/lb2.common.fips202.c.md#shake128_squeezeblocks) function in `lb2/common/fips202.c`
+- [`shake128_squeezeblocks`](modules/lb2.common.fips202.h.md#shake128_squeezeblocks) function in `lb2/common/fips202.h`
+- [`shake128ctx`](modules/lb2.common.fips202.h.md#shake128ctx) struct in `lb2/common/fips202.h`
+- [`shake128incctx`](modules/lb2.common.fips202.h.md#shake128incctx) struct in `lb2/common/fips202.h`
+- [`shake256`](modules/lb2.common.fips202.c.md#shake256) function in `lb2/common/fips202.c`
+- [`shake256`](modules/lb2.common.fips202.h.md#shake256) function in `lb2/common/fips202.h`
+- [`shake256_absorb`](modules/lb2.common.fips202.c.md#shake256_absorb) function in `lb2/common/fips202.c`
+- [`shake256_absorb`](modules/lb2.common.fips202.h.md#shake256_absorb) function in `lb2/common/fips202.h`
+- [`shake256_ctx_clone`](modules/lb2.common.fips202.c.md#shake256_ctx_clone) function in `lb2/common/fips202.c`
+- [`shake256_ctx_clone`](modules/lb2.common.fips202.h.md#shake256_ctx_clone) function in `lb2/common/fips202.h`
+- [`shake256_ctx_release`](modules/lb2.common.fips202.c.md#shake256_ctx_release) function in `lb2/common/fips202.c`
+- [`shake256_ctx_release`](modules/lb2.common.fips202.h.md#shake256_ctx_release) function in `lb2/common/fips202.h`
+- [`shake256_inc_absorb`](modules/lb2.common.fips202.c.md#shake256_inc_absorb) function in `lb2/common/fips202.c`
+- [`shake256_inc_absorb`](modules/lb2.common.fips202.h.md#shake256_inc_absorb) function in `lb2/common/fips202.h`
+- [`shake256_inc_ctx_clone`](modules/lb2.common.fips202.c.md#shake256_inc_ctx_clone) function in `lb2/common/fips202.c`
+- [`shake256_inc_ctx_clone`](modules/lb2.common.fips202.h.md#shake256_inc_ctx_clone) function in `lb2/common/fips202.h`
+- [`shake256_inc_ctx_release`](modules/lb2.common.fips202.c.md#shake256_inc_ctx_release) function in `lb2/common/fips202.c`
+- [`shake256_inc_ctx_release`](modules/lb2.common.fips202.h.md#shake256_inc_ctx_release) function in `lb2/common/fips202.h`
+- [`shake256_inc_finalize`](modules/lb2.common.fips202.c.md#shake256_inc_finalize) function in `lb2/common/fips202.c`
+- [`shake256_inc_finalize`](modules/lb2.common.fips202.h.md#shake256_inc_finalize) function in `lb2/common/fips202.h`
+- [`shake256_inc_init`](modules/lb2.common.fips202.c.md#shake256_inc_init) function in `lb2/common/fips202.c`
+- [`shake256_inc_init`](modules/lb2.common.fips202.h.md#shake256_inc_init) function in `lb2/common/fips202.h`
+- [`shake256_inc_squeeze`](modules/lb2.common.fips202.c.md#shake256_inc_squeeze) function in `lb2/common/fips202.c`
+- [`shake256_inc_squeeze`](modules/lb2.common.fips202.h.md#shake256_inc_squeeze) function in `lb2/common/fips202.h`
+- [`SHAKE256_RATE`](modules/lb2.common.fips202.h.md#shake256_rate) macro in `lb2/common/fips202.h`
+- [`shake256_squeezeblocks`](modules/lb2.common.fips202.c.md#shake256_squeezeblocks) function in `lb2/common/fips202.c`
+- [`shake256_squeezeblocks`](modules/lb2.common.fips202.h.md#shake256_squeezeblocks) function in `lb2/common/fips202.h`
+- [`shake256ctx`](modules/lb2.common.fips202.h.md#shake256ctx) struct in `lb2/common/fips202.h`
+- [`shake256incctx`](modules/lb2.common.fips202.h.md#shake256incctx) struct in `lb2/common/fips202.h`
 - [`short`](modules/bof.desktop_vnc.desktop_vnc.c.md#short) function in `bof/desktop_vnc/desktop_vnc.c`
 - [`show_help`](modules/gen_beacon.sh.md#show_help) function in `gen_beacon.sh`
 - [`show_help`](modules/gen_module.sh.md#show_help) function in `gen_module.sh`
+- [`SHR`](modules/lb2.common.sha2.c.md#shr) macro in `lb2/common/sha2.c`
+- [`Sigma0_32`](modules/lb2.common.sha2.c.md#sigma0_32) macro in `lb2/common/sha2.c`
+- [`sigma0_32`](modules/lb2.common.sha2.c.md#sigma0_32) macro in `lb2/common/sha2.c`
+- [`Sigma0_64`](modules/lb2.common.sha2.c.md#sigma0_64) macro in `lb2/common/sha2.c`
+- [`sigma0_64`](modules/lb2.common.sha2.c.md#sigma0_64) macro in `lb2/common/sha2.c`
+- [`Sigma1_32`](modules/lb2.common.sha2.c.md#sigma1_32) macro in `lb2/common/sha2.c`
+- [`sigma1_32`](modules/lb2.common.sha2.c.md#sigma1_32) macro in `lb2/common/sha2.c`
+- [`Sigma1_64`](modules/lb2.common.sha2.c.md#sigma1_64) macro in `lb2/common/sha2.c`
+- [`sigma1_64`](modules/lb2.common.sha2.c.md#sigma1_64) macro in `lb2/common/sha2.c`
 - [`simulateLegitimateTraffic`](modules/beacon.c.md#simulatelegitimatetraffic) function in `beacon.c`
 - [`SLEEP_BASE`](modules/beacon.c.md#sleep_base) macro in `beacon.c`
 - [`socks_accept_thread`](modules/beacon.c.md#socks_accept_thread) function in `beacon.c`
 - [`socks_client_thread`](modules/beacon.c.md#socks_client_thread) function in `beacon.c`
 - [`SocksConn`](modules/beacon.c.md#socksconn) struct in `beacon.c`
 - [`SocksListener`](modules/beacon.c.md#sockslistener) struct in `beacon.c`
+- [`squeezed`](modules/lb2.common.fips202.c.md#squeezed) function in `lb2/common/fips202.c`
 - [`STAGE_SHA256`](modules/stub.c.md#stage_sha256) macro in `stub.c`
 - [`startProxy`](modules/beacon.c.md#startproxy) function in `beacon.c`
 - [`startSocks`](modules/beacon.c.md#startsocks) function in `beacon.c`
@@ -793,6 +1181,7 @@
 - [`stopProxy`](modules/beacon.c.md#stopproxy) function in `beacon.c`
 - [`stopSocks`](modules/beacon.c.md#stopsocks) function in `beacon.c`
 - [`stristr`](modules/beacon.c.md#stristr) function in `beacon.c`
+- [`swap_conditional`](modules/lb2.curve25519-donna.c.md#swap_conditional) function in `lb2/curve25519-donna.c`
 - [`SymbolHash`](modules/COFFLoader3.c.md#symbolhash) struct in `COFFLoader3.c`
 - [`SYSCALL_ORIGIN_AUTO`](modules/beacon.c.md#syscall_origin_auto) macro in `beacon.c`
 - [`SYSCALL_ORIGIN_NTDLL`](modules/beacon.c.md#syscall_origin_ntdll) macro in `beacon.c`
@@ -815,6 +1204,8 @@
 
 ## U
 
+- [`u8`](modules/lb2.curve25519-donna.c.md#u8) type_alias in `lb2/curve25519-donna.c`
+- [`UNALIGNED_VECTOR_POLYFILL_GCC`](modules/lb2.common.compat.h.md#unaligned_vector_polyfill_gcc) macro in `lb2/common/compat.h`
 - [`_UNICODE_STRING`](modules/beacon.c.md#_unicode_string) struct in `beacon.c`
 - [`_UNICODE_STRING`](modules/stub.c.md#_unicode_string) struct in `stub.c`
 - [`update_remote_entry_point`](modules/beacon.c.md#update_remote_entry_point) function in `beacon.c`
@@ -845,6 +1236,11 @@
 
 ## X
 
+- [`xof_absorb`](modules/lb2.mlkem.symmetric.h.md#xof_absorb) macro in `lb2/mlkem/symmetric.h`
+- [`XOF_BLOCKBYTES`](modules/lb2.mlkem.symmetric.h.md#xof_blockbytes) macro in `lb2/mlkem/symmetric.h`
+- [`xof_ctx_release`](modules/lb2.mlkem.symmetric.h.md#xof_ctx_release) macro in `lb2/mlkem/symmetric.h`
+- [`xof_squeezeblocks`](modules/lb2.mlkem.symmetric.h.md#xof_squeezeblocks) macro in `lb2/mlkem/symmetric.h`
+- [`xof_state`](modules/lb2.mlkem.symmetric.h.md#xof_state) type_alias in `lb2/mlkem/symmetric.h`
 - [`xor_data`](modules/stub.c.md#xor_data) function in `stub.c`
 - [`XOR_KEY`](modules/beacon.c.md#xor_key) macro in `beacon.c`
 - [`XOR_KEY`](modules/stub.c.md#xor_key) macro in `stub.c`

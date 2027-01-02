@@ -28,7 +28,7 @@ show_help()
 
 ### `xor_string`
 
-`function` | [gen_beacon.sh:231](../../gen_beacon.sh#L231)
+`function` | [gen_beacon.sh:236](../../gen_beacon.sh#L236)
 
 ```bash
 xor_string()
@@ -42,7 +42,7 @@ xor_string()
 
 ### `crc32`
 
-`function` | [gen_beacon.sh:6849](../../gen_beacon.sh#L6849)
+`function` | [gen_beacon.sh:306](../../gen_beacon.sh#L306)
 
 ```bash
 crc32()

@@ -4,24 +4,38 @@
 
 ## Architecture Overview
 
-4 components stacked in 2 dependency tiers (weighted Eades-Lin-Smyth ordering: arrows point from dependent to dependency, top to bottom). Labels are import counts, thick arrows the top quartile; 0 transitively implied edges are omitted. Dashed red arrows are upward dependencies: the smallest set of imports that closes every cycle and breaks the layering. Cyan components hold entry points. Interactive version: `readmenator-apidocs/index.html#/flows`.
+7 components stacked in 3 dependency tiers (weighted Eades-Lin-Smyth ordering: arrows point from dependent to dependency, top to bottom). Labels are import counts, thick arrows the top quartile; 0 transitively implied edges are omitted. Dashed red arrows are upward dependencies: the smallest set of imports that closes every cycle and breaks the layering. Cyan components hold entry points. Interactive version: `readmenator-apidocs/index.html#/flows`.
+
+Upward dependencies to fix first: `lb2/common` -> `lb2/mlkem` (2 imports)
 
 ```mermaid
 flowchart TB
+    classDef cycle fill:#1f1530,stroke:#f472b6,color:#fce7f3,stroke-width:2px;
     classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
     subgraph lane_0["Tier 1 - entry / orchestration"]
         direction LR
-        n_d_bof["bof<br/>1 files, 67 symbols<br/>Core / utility"]:::default
-        n_d__root_["(root)<br/>9 files, 12 symbols<br/>Core / utility"]:::entry
-        n_c1["root<br/>6 files, 441 symbols<br/>Core / utility"]:::default
+        n_c1["lb2/mlkem<br/>18 files, 147 symbols<br/>Core / utility"]:::cycle
+        n_d_lb2["lb2<br/>1 files, 25 symbols<br/>Core / utility"]:::default
+        n_d_bof["bof<br/>1 files, 74 symbols<br/>Core / utility"]:::default
+        n_d__root_["(root)<br/>10 files, 16 symbols<br/>Core / utility"]:::entry
     end
-    subgraph lane_1["Tier 2 - foundation"]
+    subgraph lane_1["Tier 2"]
         direction LR
-        n_c0["bof/test<br/>10 files, 311 symbols<br/>Core / utility"]:::default
+        n_c3["lb2/common<br/>4 files, 122 symbols<br/>Core / utility"]:::cycle
+        n_c2["root<br/>13 files, 617 symbols<br/>Core / utility"]:::default
     end
-    n_c1 -->|"1"| n_c0
-    n_d_bof ~~~ n_c0
+    subgraph lane_2["Tier 3 - foundation"]
+        direction LR
+        n_c0["bof/test<br/>10 files, 312 symbols<br/>Core / utility"]:::default
+    end
+    n_c1 ==>|"2"| n_c2
+    n_c1 ==>|"3"| n_c3
+    n_c2 -->|"1"| n_c0
+    n_c1 <-.-|"2 upward"| n_c3
+    linkStyle 3 stroke:#f87171,stroke-width:2px;
+    n_c1 ~~~ n_c3
+    n_c3 ~~~ n_c0
 ```
 
 ---
@@ -46,7 +60,7 @@ flowchart LR
 
 ### `stub.main`
 
-`stub.c:328`, score 11: `main` in a compiled-language file; entry-style name `main`.
+`stub.c:330`, score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -54,12 +68,12 @@ Call tree:
 flowchart LR
     classDef default fill:#111827,stroke:#38bdf8,color:#e5e7eb;
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
-    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:328"]:::entry
+    n_stub_c__main["stub.main<br/>=== MAIN ===<br/>stub.c:330"]:::entry
     n_stub_c__anti_analysis["stub.anti_analysis<br/>stub.c:168"]:::default
     n_stub_c__aa_flag["stub.aa_flag<br/>stub.c:158"]:::default
-    n_stub_c__download_payload["stub.download_payload<br/>=== DESCARGA === WinHttp (not WinInet): WinIn...<br/>stub.c:244"]:::default
-    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:234"]:::default
-    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:238"]:::default
+    n_stub_c__download_payload["stub.download_payload<br/>=== DESCARGA === WinHttp (not WinInet): WinIn...<br/>stub.c:246"]:::default
+    n_stub_c__base64_decode["stub.base64_decode<br/>stub.c:236"]:::default
+    n_stub_c__CryptStringToBinaryA["stub.CryptStringToBinaryA<br/>stub.c:240"]:::default
     n_stub_c__xor_data["stub.xor_data<br/>=== XOR + BASE64 ===<br/>stub.c:204"]:::default
     n_stub_c__verify_stage_sha256["stub.verify_stage_sha256<br/>stub.c:210"]:::default
     n_stub_c__selfDestruct["stub.selfDestruct<br/>stub.c:56"]:::default
