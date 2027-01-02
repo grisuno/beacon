@@ -4,14 +4,14 @@
 
 ## Definition
 
-This community groups 14 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `AA_JITTER_SLEEP`, `AA_SKIP_BIOS`, `AA_SKIP_DEBUGGER`, `AA_SKIP_RAM`, `AA_SKIP_UPTIME`, `BeaconPrintf`, `BofPinSections`, `C2_HOST_A`. Core file: `bof/desktop_vnc/desktop_vnc.c` (74 symbols). Documented purpose: This file is part of Black Basalt Beacon.  Black Basalt Beacon is free software: you can redistribute it and/or modify it under the terms of the GNU General Pub.
+This community groups 14 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `AA_JITTER_SLEEP`, `AA_SKIP_BIOS`, `AA_SKIP_DEBUGGER`, `AA_SKIP_RAM`, `AA_SKIP_UPTIME`, `BeaconPrintf`, `BofFreeSectionsAndExitThread`, `BofPinSections`. Core file: `bof/desktop_vnc/desktop_vnc.c` (76 symbols). Documented purpose: This file is part of Black Basalt Beacon.  Black Basalt Beacon is free software: you can redistribute it and/or modify it under the terms of the GNU General Pub.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | `app.py` | py | utility | 0 | yes |
-| `bof/desktop_vnc/desktop_vnc.c` | c | utility | 74 | no |
+| `bof/desktop_vnc/desktop_vnc.c` | c | utility | 76 | no |
 | `bof/test/make_table.c` | c | testing | 2 | no |
 | `gen_beacon.sh` | sh | utility | 3 | yes |
 | `gen_dll.sh` | sh | utility | 0 | yes |
@@ -38,25 +38,25 @@ This community groups 14 file(s) rooted at `root` with dominant language sh (coh
 - `DVNC_POLL_MS` (macro, `bof/desktop_vnc/desktop_vnc.c:41`) `#define DVNC_POLL_MS`
 - `FIONBIO_IOCTL` (macro, `bof/desktop_vnc/desktop_vnc.c:42`) `#define FIONBIO_IOCTL`
 - `BeaconPrintf` (function, `bof/desktop_vnc/desktop_vnc.c:45`) `extern void BeaconPrintf(int type, const char *fmt, ...);`
-- `BofPinSections` (function, `bof/desktop_vnc/desktop_vnc.c:46`) `extern void BofPinSections(void);`
-- `__imp_WSAStartup` (variable, `bof/desktop_vnc/desktop_vnc.c:48`) `extern void *__imp_WSAStartup;`
-- `__imp_WSASocketA` (variable, `bof/desktop_vnc/desktop_vnc.c:49`) `extern void *__imp_WSASocketA;`
-- `__imp_bind` (variable, `bof/desktop_vnc/desktop_vnc.c:50`) `extern void *__imp_bind;`
-- `__imp_listen` (variable, `bof/desktop_vnc/desktop_vnc.c:51`) `extern void *__imp_listen;`
-- `__imp_accept` (variable, `bof/desktop_vnc/desktop_vnc.c:52`) `extern void *__imp_accept;`
-- `__imp_send` (variable, `bof/desktop_vnc/desktop_vnc.c:53`) `extern void *__imp_send;`
-- `__imp_recv` (variable, `bof/desktop_vnc/desktop_vnc.c:54`) `extern void *__imp_recv;`
-- `__imp_closesocket` (variable, `bof/desktop_vnc/desktop_vnc.c:55`) `extern void *__imp_closesocket;`
-- `__imp_htons` (variable, `bof/desktop_vnc/desktop_vnc.c:56`) `extern void *__imp_htons;`
-- `__imp_htonl` (variable, `bof/desktop_vnc/desktop_vnc.c:57`) `extern void *__imp_htonl;`
-- `__imp_select` (variable, `bof/desktop_vnc/desktop_vnc.c:58`) `extern void *__imp_select;`
-- `__imp_ioctlsocket` (variable, `bof/desktop_vnc/desktop_vnc.c:59`) `extern void *__imp_ioctlsocket;`
-- `__imp_LoadLibraryA` (variable, `bof/desktop_vnc/desktop_vnc.c:60`) `extern void *__imp_LoadLibraryA;`
-- `__imp_GetModuleHandleA` (variable, `bof/desktop_vnc/desktop_vnc.c:61`) `extern void *__imp_GetModuleHandleA;`
-- `__imp_GetProcAddress` (variable, `bof/desktop_vnc/desktop_vnc.c:62`) `extern void *__imp_GetProcAddress;`
-- `__imp_VirtualAlloc` (variable, `bof/desktop_vnc/desktop_vnc.c:63`) `extern void *__imp_VirtualAlloc;`
-- `__imp_VirtualFree` (variable, `bof/desktop_vnc/desktop_vnc.c:64`) `extern void *__imp_VirtualFree;`
-- `__imp_CreateThread` (variable, `bof/desktop_vnc/desktop_vnc.c:65`) `extern void *__imp_CreateThread;`
+- `BofPinSections` (function, `bof/desktop_vnc/desktop_vnc.c:46`) `extern unsigned int BofPinSections(void);`
+- `BofUnpinSections` (function, `bof/desktop_vnc/desktop_vnc.c:47`) `extern void BofUnpinSections(unsigned int id);`
+- `BofFreeSectionsAndExitThread` (function, `bof/desktop_vnc/desktop_vnc.c:48`) `extern void BofFreeSectionsAndExitThread(unsigned int id, unsigned int code);`
+- `__imp_WSAStartup` (variable, `bof/desktop_vnc/desktop_vnc.c:50`) `extern void *__imp_WSAStartup;`
+- `__imp_WSASocketA` (variable, `bof/desktop_vnc/desktop_vnc.c:51`) `extern void *__imp_WSASocketA;`
+- `__imp_bind` (variable, `bof/desktop_vnc/desktop_vnc.c:52`) `extern void *__imp_bind;`
+- `__imp_listen` (variable, `bof/desktop_vnc/desktop_vnc.c:53`) `extern void *__imp_listen;`
+- `__imp_accept` (variable, `bof/desktop_vnc/desktop_vnc.c:54`) `extern void *__imp_accept;`
+- `__imp_send` (variable, `bof/desktop_vnc/desktop_vnc.c:55`) `extern void *__imp_send;`
+- `__imp_recv` (variable, `bof/desktop_vnc/desktop_vnc.c:56`) `extern void *__imp_recv;`
+- `__imp_closesocket` (variable, `bof/desktop_vnc/desktop_vnc.c:57`) `extern void *__imp_closesocket;`
+- `__imp_htons` (variable, `bof/desktop_vnc/desktop_vnc.c:58`) `extern void *__imp_htons;`
+- `__imp_htonl` (variable, `bof/desktop_vnc/desktop_vnc.c:59`) `extern void *__imp_htonl;`
+- `__imp_select` (variable, `bof/desktop_vnc/desktop_vnc.c:60`) `extern void *__imp_select;`
+- `__imp_ioctlsocket` (variable, `bof/desktop_vnc/desktop_vnc.c:61`) `extern void *__imp_ioctlsocket;`
+- `__imp_LoadLibraryA` (variable, `bof/desktop_vnc/desktop_vnc.c:62`) `extern void *__imp_LoadLibraryA;`
+- `__imp_GetModuleHandleA` (variable, `bof/desktop_vnc/desktop_vnc.c:63`) `extern void *__imp_GetModuleHandleA;`
+- `__imp_GetProcAddress` (variable, `bof/desktop_vnc/desktop_vnc.c:64`) `extern void *__imp_GetProcAddress;`
+- `__imp_VirtualAlloc` (variable, `bof/desktop_vnc/desktop_vnc.c:65`) `extern void *__imp_VirtualAlloc;`
 
 ## Internal vs External Edges
 
@@ -71,9 +71,9 @@ This community groups 14 file(s) rooted at `root` with dominant language sh (coh
 
 ## Risks
 
-- [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:674` `random_challenge` `adv`: `adv` assigned at line 674 but never read afterwards.
-- [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:975` `serve_client` `do_ioctl`: `do_ioctl` assigned at line 975 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:200` `show_help` `aa`: Result of allocator stored in `aa` is never checked against NULL.
+- [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:677` `random_challenge` `adv`: `adv` assigned at line 677 but never read afterwards.
+- [dataflow DEAD_STORE] `bof/desktop_vnc/desktop_vnc.c:978` `serve_client` `do_ioctl`: `do_ioctl` assigned at line 978 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] `gen_beacon.sh:206` `show_help` `aa`: Result of allocator stored in `aa` is never checked against NULL.
 
 ## Open Questions
 

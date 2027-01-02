@@ -6,12 +6,12 @@ These files have the most connections. Changes here have high blast radius.
 
 - `beacon.h` (score: 42.40, imported by 2 files)
 - `lb2/mlkem/params.h` (score: 35.90, imported by 17 files)
-- `beacon.c` (score: 32.00)
-- `COFFLoader3.c` (score: 28.00)
+- `beacon.c` (score: 32.40)
+- `COFFLoader3.c` (score: 29.40)
+- `lb2/lb2.c` (score: 15.70)
 - `lb2/mlkem/poly.c` (score: 15.50)
 - `lb2/mlkem/indcpa.c` (score: 15.30)
 - `cJSON.c` (score: 14.50)
-- `lb2/lb2.c` (score: 14.40)
 - `lb2/mlkem/poly.h` (score: 13.70, imported by 5 files)
 
 ## Blast Radius (change impact)
@@ -36,7 +36,7 @@ Editing these files can break the listed number of dependents. Run their tests a
 - `beacon.h` -- complexity: 0.0, centrality: 0.7, combined: 0.4
 - `cJSON.c` -- complexity: 0.5, centrality: 0.3, combined: 0.4
 - `lb2/mlkem/params.h` -- complexity: 0.1, centrality: 0.5, combined: 0.3
-- `lb2/mlkem/indcpa.c` -- complexity: 0.1, centrality: 0.5, combined: 0.3
+- `lb2/mlkem/indcpa.c` -- complexity: 0.0, centrality: 0.5, combined: 0.3
 - `lb2/lb2.c` -- complexity: 0.2, centrality: 0.4, combined: 0.3
 - `lb2/mlkem/poly.c` -- complexity: 0.1, centrality: 0.4, combined: 0.3
 - `lb2/mlkem/kem.c` -- complexity: 0.0, centrality: 0.4, combined: 0.3
@@ -44,13 +44,13 @@ Editing these files can break the listed number of dependents. Run their tests a
 
 ## Dataflow Issues (INFERRED, review each lead)
 
-- `beacon.c:1992` `extract_shellcode` [UNCHECKED_ALLOC] `sc`: Result of allocator stored in `sc` is never checked against NULL.
-- `beacon.c:2116` `ReverseShell` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
-- `beacon.c:2393` `tcp_probe_alive` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
-- `beacon.c:2552` `proxy_thread` [UNCHECKED_ALLOC] `server`: Result of allocator stored in `server` is never checked against NULL.
-- `beacon.c:2732` `startProxy` [UNCHECKED_ALLOC] `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- `beacon.c:2994` `socks_client_thread` [UNCHECKED_ALLOC] `server`: Result of allocator stored in `server` is never checked against NULL.
-- `beacon.c:3077` `startSocks` [UNCHECKED_ALLOC] `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
-- `beacon.c:4594` `executeUACBypass` [DEAD_STORE] `maliciousCmd`: `maliciousCmd` assigned at line 4594 but never read afterwards.
-- `beacon.c:4645` `scanPort` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
-- `bof/desktop_vnc/desktop_vnc.c:674` `random_challenge` [DEAD_STORE] `adv`: `adv` assigned at line 674 but never read afterwards.
+- `beacon.c:1995` `extract_shellcode` [UNCHECKED_ALLOC] `sc`: Result of allocator stored in `sc` is never checked against NULL.
+- `beacon.c:2119` `ReverseShell` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
+- `beacon.c:2396` `tcp_probe_alive` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
+- `beacon.c:2555` `proxy_thread` [UNCHECKED_ALLOC] `server`: Result of allocator stored in `server` is never checked against NULL.
+- `beacon.c:2735` `startProxy` [UNCHECKED_ALLOC] `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- `beacon.c:2997` `socks_client_thread` [UNCHECKED_ALLOC] `server`: Result of allocator stored in `server` is never checked against NULL.
+- `beacon.c:3080` `startSocks` [UNCHECKED_ALLOC] `listenSock`: Result of allocator stored in `listenSock` is never checked against NULL.
+- `beacon.c:4601` `executeUACBypass` [DEAD_STORE] `maliciousCmd`: `maliciousCmd` assigned at line 4601 but never read afterwards.
+- `beacon.c:4652` `scanPort` [UNCHECKED_ALLOC] `s`: Result of allocator stored in `s` is never checked against NULL.
+- `bof/desktop_vnc/desktop_vnc.c:677` `random_challenge` [DEAD_STORE] `adv`: `adv` assigned at line 677 but never read afterwards.

@@ -4,71 +4,73 @@
 - Layer: utility
 - Language: c
 - Symbols:
-  - `api_t` (struct, line 105)
-  - `vnc_ctx_t` (struct, line 128)
-  - `heap_get` (function, line 145) `static void *heap_get(SIZE_T size)`
-  - `heap_drop` (function, line 151) `static void heap_drop(void *ptr)`
-  - `memzero` (function, line 157) `static void memzero(void *dst, SIZE_T len)`
-  - `close_handle` (function, line 164) `static void close_handle(HANDLE handle)`
-  - `rows_differ` (function, line 170) `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
-  - `load_module` (function, line 180) `static void *load_module(const char *name)`
-  - `proc_addr` (function, line 185) `static void *proc_addr(void *module, const char *name)`
-  - `fill_api` (function, line 192) `static void fill_api(api_t *api)`
-  - `b64_encode` (function, line 219) `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
-  - `emit_b64` (function, line 250) `static void emit_b64(const unsigned char *data, int len, const char *header)`
-  - `rle_gray` (function, line 281) `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
-  - `append_str` (function, line 298) `static void append_str(char **cursor, const char *text)`
-  - `append_int` (function, line 304) `static void append_int(char **cursor, int value)`
-  - `parse_tokens` (function, line 322) `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
-  - `token_int` (function, line 341) `static int token_int(const char *token, int fallback)`
-  - `go_snap` (function, line 358) `static void go_snap(const char *args)`
-  - `rgb565_capture` (function, line 506) `static void rgb565_capture(vnc_ctx_t *ctx)`
-  - `sock_send_all` (function, line 563) `static int sock_send_all(SOCKET sock, const char *data, int len)`
-  - `sock_recv_fill` (function, line 576) `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
-  - `put_u16` (function, line 589) `static void put_u16(char *dst, int value)`
-  - `put_u32` (function, line 595) `static void put_u32(char *dst, int value)`
-  - `bitrev8` (function, line 603) `static unsigned char bitrev8(unsigned char b)`
-  - `make_event_name` (function, line 611) `static void make_event_name(char *out, int cap)`
-  - `vnc_des_encrypt` (function, line 626) `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...`
-  - `random_challenge` (function, line 672) `static void random_challenge(unsigned char out[16])`
-  - `gen_password` (function, line 687) `static void gen_password(char out[9])`
-  - `rfb_handshake` (function, line 700) `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
-  - `send_framebuffer_update` (function, line 775) `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
-  - `rfb_pointer_event` (function, line 838) `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
-  - `rfb_key_event` (function, line 868) `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
-  - `serve_client` (function, line 967) `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
-  - `vnc_server_thread` (function, line 1060) `static DWORD WINAPI vnc_server_thread(void *arg)`
-  - `go_serve` (function, line 1107) `static void go_serve(const char *args)`
-  - `go_stop` (function, line 1252) `static void go_stop(void)`
-  - `go` (function, line 1275) `void go(char *args, int alen)`
+  - `api_t` (struct, line 107)
+  - `vnc_ctx_t` (struct, line 130)
+  - `heap_get` (function, line 148) `static void *heap_get(SIZE_T size)`
+  - `heap_drop` (function, line 154) `static void heap_drop(void *ptr)`
+  - `memzero` (function, line 160) `static void memzero(void *dst, SIZE_T len)`
+  - `close_handle` (function, line 167) `static void close_handle(HANDLE handle)`
+  - `rows_differ` (function, line 173) `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
+  - `load_module` (function, line 183) `static void *load_module(const char *name)`
+  - `proc_addr` (function, line 188) `static void *proc_addr(void *module, const char *name)`
+  - `fill_api` (function, line 195) `static void fill_api(api_t *api)`
+  - `b64_encode` (function, line 222) `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
+  - `emit_b64` (function, line 253) `static void emit_b64(const unsigned char *data, int len, const char *header)`
+  - `rle_gray` (function, line 284) `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
+  - `append_str` (function, line 301) `static void append_str(char **cursor, const char *text)`
+  - `append_int` (function, line 307) `static void append_int(char **cursor, int value)`
+  - `parse_tokens` (function, line 325) `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
+  - `token_int` (function, line 344) `static int token_int(const char *token, int fallback)`
+  - `go_snap` (function, line 361) `static void go_snap(const char *args)`
+  - `rgb565_capture` (function, line 509) `static void rgb565_capture(vnc_ctx_t *ctx)`
+  - `sock_send_all` (function, line 566) `static int sock_send_all(SOCKET sock, const char *data, int len)`
+  - `sock_recv_fill` (function, line 579) `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
+  - `put_u16` (function, line 592) `static void put_u16(char *dst, int value)`
+  - `put_u32` (function, line 598) `static void put_u32(char *dst, int value)`
+  - `bitrev8` (function, line 606) `static unsigned char bitrev8(unsigned char b)`
+  - `make_event_name` (function, line 614) `static void make_event_name(char *out, int cap)`
+  - `vnc_des_encrypt` (function, line 629) `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...`
+  - `random_challenge` (function, line 675) `static void random_challenge(unsigned char out[16])`
+  - `gen_password` (function, line 690) `static void gen_password(char out[9])`
+  - `rfb_handshake` (function, line 703) `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
+  - `send_framebuffer_update` (function, line 778) `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
+  - `rfb_pointer_event` (function, line 841) `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
+  - `rfb_key_event` (function, line 871) `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
+  - `serve_client` (function, line 970) `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
+  - `vnc_server_thread` (function, line 1063) `static DWORD WINAPI vnc_server_thread(void *arg)`
+  - `go_serve` (function, line 1113) `static void go_serve(const char *args)`
+  - `go_stop` (function, line 1268) `static void go_stop(void)`
+  - `go` (function, line 1291) `void go(char *args, int alen)`
   - `desktop` (function, line 13) `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mouse + keyboard * injection, a...`
   - `BeaconPrintf` (function, line 45) `extern void BeaconPrintf(int type, const char *fmt, ...);`
-  - `BofPinSections` (function, line 46) `extern void BofPinSections(void);`
-  - `short` (function, line 79) `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
-  - `long` (function, line 80) `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
-  - `char` (function, line 675) `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);`
-  - `__imp_WSAStartup` (variable, line 48) `extern void *__imp_WSAStartup;`
-  - `__imp_WSASocketA` (variable, line 49) `extern void *__imp_WSASocketA;`
-  - `__imp_bind` (variable, line 50) `extern void *__imp_bind;`
-  - `__imp_listen` (variable, line 51) `extern void *__imp_listen;`
-  - `__imp_accept` (variable, line 52) `extern void *__imp_accept;`
-  - `__imp_send` (variable, line 53) `extern void *__imp_send;`
-  - `__imp_recv` (variable, line 54) `extern void *__imp_recv;`
-  - `__imp_closesocket` (variable, line 55) `extern void *__imp_closesocket;`
-  - `__imp_htons` (variable, line 56) `extern void *__imp_htons;`
-  - `__imp_htonl` (variable, line 57) `extern void *__imp_htonl;`
-  - `__imp_select` (variable, line 58) `extern void *__imp_select;`
-  - `__imp_ioctlsocket` (variable, line 59) `extern void *__imp_ioctlsocket;`
-  - `__imp_LoadLibraryA` (variable, line 60) `extern void *__imp_LoadLibraryA;`
-  - `__imp_GetModuleHandleA` (variable, line 61) `extern void *__imp_GetModuleHandleA;`
-  - `__imp_GetProcAddress` (variable, line 62) `extern void *__imp_GetProcAddress;`
-  - `__imp_VirtualAlloc` (variable, line 63) `extern void *__imp_VirtualAlloc;`
-  - `__imp_VirtualFree` (variable, line 64) `extern void *__imp_VirtualFree;`
-  - `__imp_CreateThread` (variable, line 65) `extern void *__imp_CreateThread;`
-  - `__imp_Sleep` (variable, line 66) `extern void *__imp_Sleep;`
-  - `__imp_CloseHandle` (variable, line 67) `extern void *__imp_CloseHandle;`
-  - `__imp_GetTickCount64` (variable, line 68) `extern void *__imp_GetTickCount64;`
-  - `__imp_GetCurrentProcessId` (variable, line 69) `extern void *__imp_GetCurrentProcessId;`
+  - `BofPinSections` (function, line 46) `extern unsigned int BofPinSections(void);`
+  - `BofUnpinSections` (function, line 47) `extern void BofUnpinSections(unsigned int id);`
+  - `BofFreeSectionsAndExitThread` (function, line 48) `extern void BofFreeSectionsAndExitThread(unsigned int id, unsigned int code);`
+  - `short` (function, line 81) `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
+  - `long` (function, line 82) `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
+  - `char` (function, line 678) `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);`
+  - `__imp_WSAStartup` (variable, line 50) `extern void *__imp_WSAStartup;`
+  - `__imp_WSASocketA` (variable, line 51) `extern void *__imp_WSASocketA;`
+  - `__imp_bind` (variable, line 52) `extern void *__imp_bind;`
+  - `__imp_listen` (variable, line 53) `extern void *__imp_listen;`
+  - `__imp_accept` (variable, line 54) `extern void *__imp_accept;`
+  - `__imp_send` (variable, line 55) `extern void *__imp_send;`
+  - `__imp_recv` (variable, line 56) `extern void *__imp_recv;`
+  - `__imp_closesocket` (variable, line 57) `extern void *__imp_closesocket;`
+  - `__imp_htons` (variable, line 58) `extern void *__imp_htons;`
+  - `__imp_htonl` (variable, line 59) `extern void *__imp_htonl;`
+  - `__imp_select` (variable, line 60) `extern void *__imp_select;`
+  - `__imp_ioctlsocket` (variable, line 61) `extern void *__imp_ioctlsocket;`
+  - `__imp_LoadLibraryA` (variable, line 62) `extern void *__imp_LoadLibraryA;`
+  - `__imp_GetModuleHandleA` (variable, line 63) `extern void *__imp_GetModuleHandleA;`
+  - `__imp_GetProcAddress` (variable, line 64) `extern void *__imp_GetProcAddress;`
+  - `__imp_VirtualAlloc` (variable, line 65) `extern void *__imp_VirtualAlloc;`
+  - `__imp_VirtualFree` (variable, line 66) `extern void *__imp_VirtualFree;`
+  - `__imp_CreateThread` (variable, line 67) `extern void *__imp_CreateThread;`
+  - `__imp_Sleep` (variable, line 68) `extern void *__imp_Sleep;`
+  - `__imp_CloseHandle` (variable, line 69) `extern void *__imp_CloseHandle;`
+  - `__imp_GetTickCount64` (variable, line 70) `extern void *__imp_GetTickCount64;`
+  - `__imp_GetCurrentProcessId` (variable, line 71) `extern void *__imp_GetCurrentProcessId;`
   - `WIN32_LEAN_AND_MEAN` (macro, line 30) `#define WIN32_LEAN_AND_MEAN`
   - `CALLBACK_OUTPUT` (macro, line 34) `#define CALLBACK_OUTPUT`
   - `CALLBACK_ERROR` (macro, line 35) `#define CALLBACK_ERROR`

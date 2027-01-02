@@ -9,179 +9,182 @@ Previous: [KB_root.md](KB_root.md)
   - `_UNICODE_STRING` (struct, line 171)
   - `_OBJECT_ATTRIBUTES` (struct, line 177)
   - `_IO_STATUS_BLOCK` (struct, line 186)
-  - `_PROCESS_BASIC_INFORMATION` (struct, line 348)
-  - `_LDR_DATA_TABLE_ENTRY` (struct, line 872)
-  - `_PEB_LDR_DATA` (struct, line 882)
-  - `_PEB` (struct, line 891)
-  - `ProxySession` (struct, line 358)
-  - `ProxyThreadData` (struct, line 366)
-  - `ReverseArgs` (struct, line 375)
-  - `PortScannerArgs` (struct, line 380)
-  - `LazyDataType` (struct, line 387)
-  - `ProxyListener` (struct, line 395)
-  - `SocksListener` (struct, line 404)
-  - `SocksConn` (struct, line 410)
-  - `PacketEncryptionContext` (struct, line 933)
-  - `PortResult` (struct, line 947)
-  - `ArpScanArgs` (struct, line 2383)
-  - `lb2_http_resp_t` (struct, line 5290)
+  - `_PROCESS_BASIC_INFORMATION` (struct, line 349)
+  - `_LDR_DATA_TABLE_ENTRY` (struct, line 873)
+  - `_PEB_LDR_DATA` (struct, line 883)
+  - `_PEB` (struct, line 892)
+  - `ProxySession` (struct, line 359)
+  - `ProxyThreadData` (struct, line 367)
+  - `ReverseArgs` (struct, line 376)
+  - `PortScannerArgs` (struct, line 381)
+  - `LazyDataType` (struct, line 388)
+  - `ProxyListener` (struct, line 396)
+  - `SocksListener` (struct, line 405)
+  - `SocksConn` (struct, line 411)
+  - `PacketEncryptionContext` (struct, line 934)
+  - `PortResult` (struct, line 948)
+  - `ArpScanArgs` (struct, line 2386)
+  - `lb2_http_resp_t` (struct, line 5299)
   - `NTSTATUS` (type_alias, line 153) `typedef LONG NTSTATUS;`
   - `NTSTATUS` (type_alias, line 159) `typedef LONG NTSTATUS;`
   - `Length` (type_alias, line 170) `typedef struct _UNICODE_STRING { USHORT Length;`
   - `Length` (type_alias, line 176) `typedef struct _OBJECT_ATTRIBUTES { ULONG Length;`
   - `Status` (type_alias, line 185) `typedef struct _IO_STATUS_BLOCK { union { NTSTATUS Status;`
-  - `ExitStatus` (type_alias, line 346) `typedef struct _PROCESS_BASIC_INFORMATION { LONG ExitStatus;`
-  - `InMemoryOrderLinks` (type_alias, line 870) `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;`
-  - `Length` (type_alias, line 881) `typedef struct _PEB_LDR_DATA { DWORD Length;`
-  - `Reserved1` (type_alias, line 890) `typedef struct _PEB { BYTE Reserved1[2];`
-  - `NTSTATUS` (type_alias, line 900) `typedef LONG NTSTATUS;`
-  - `NTSTATUS` (type_alias, line 908) `typedef LONG NTSTATUS;`
+  - `ExitStatus` (type_alias, line 347) `typedef struct _PROCESS_BASIC_INFORMATION { LONG ExitStatus;`
+  - `InMemoryOrderLinks` (type_alias, line 871) `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;`
+  - `Length` (type_alias, line 882) `typedef struct _PEB_LDR_DATA { DWORD Length;`
+  - `Reserved1` (type_alias, line 891) `typedef struct _PEB { BYTE Reserved1[2];`
+  - `NTSTATUS` (type_alias, line 901) `typedef LONG NTSTATUS;`
+  - `NTSTATUS` (type_alias, line 909) `typedef LONG NTSTATUS;`
   - `bof_capture_reset` (function, line 47) `static void bof_capture_reset(void)`
   - `bof_capture_end` (function, line 64) `static void bof_capture_end(void)`
   - `bof_capture_debug_line` (function, line 71) `static BOOL bof_capture_debug_line(const char *data, DWORD remaining)`
   - `bof_capture_append` (function, line 80) `static void bof_capture_append(const char *data, DWORD len)`
   - `bof_base64_decode` (function, line 107) `static unsigned char *bof_base64_decode(const unsigned char *src, DWORD src_len, DWORD *out_len)`
   - `UTF8ToWide` (function, line 211) `WCHAR* UTF8ToWide(const char* utf8)`
-  - `valid_runtime_client_id` (function, line 267) `static BOOL valid_runtime_client_id(const char* value)`
-  - `init_client_id` (function, line 278) `static void init_client_id(void)`
-  - `RVAtoRawOffset` (function, line 511) `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)`
-  - `GetSyscallStub` (function, line 517) `BOOL GetSyscallStub(
+  - `valid_runtime_client_id` (function, line 268) `static BOOL valid_runtime_client_id(const char* value)`
+  - `init_client_id` (function, line 279) `static void init_client_id(void)`
+  - `RVAtoRawOffset` (function, line 512) `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)`
+  - `GetSyscallStub` (function, line 518) `BOOL GetSyscallStub(
     LPCSTR functionName,
     PIMAGE_EXPORT_DIRECTORY exportDirectory,
     LP...`
-  - `InitializeUnhookedSyscalls` (function, line 552) `BOOL InitializeUnhookedSyscalls()`
-  - `CreateFileA_Unhooked` (function, line 734) `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...`
-  - `WriteProcessMemory_Unhooked` (function, line 790) `BOOL WriteProcessMemory_Unhooked(
+  - `InitializeUnhookedSyscalls` (function, line 553) `BOOL InitializeUnhookedSyscalls()`
+  - `CreateFileA_Unhooked` (function, line 735) `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...`
+  - `WriteProcessMemory_Unhooked` (function, line 791) `BOOL WriteProcessMemory_Unhooked(
     HANDLE hProcess,
     LPVOID lpBaseAddress,
     LPCVOID lpBu...`
-  - `ExceptionFilter` (function, line 861) `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
-  - `get_shell_cmd` (function, line 939) `const char* get_shell_cmd()`
-  - `__declspec` (function, line 1023) `__declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size)`
-  - `__declspec` (function, line 1040) `__declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)`
-  - `__declspec` (function, line 1048) `__declspec(dllexport) int BeaconDataInt(datap * parser)`
-  - `__declspec` (function, line 1053) `__declspec(dllexport) short BeaconDataShort(datap * parser)`
-  - `__declspec` (function, line 1058) `__declspec(dllexport) int BeaconDataLength(datap * parser)`
-  - `__declspec` (function, line 1063) `__declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)`
-  - `__declspec` (function, line 1073) `__declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)`
-  - `__declspec` (function, line 1125) `__declspec(dllexport) void BeaconOutput(int type, const char * data, int len)`
-  - `MapDllNameToModule` (function, line 1151) `HMODULE MapDllNameToModule(char* dllName)`
-  - `GetSyscallNumber` (function, line 1179) `DWORD GetSyscallNumber(PVOID func_addr)`
-  - `LoadTprtModule` (function, line 1210) `static HMODULE LoadTprtModule()`
-  - `InitializeTprtSyscalls` (function, line 1221) `BOOL InitializeTprtSyscalls()`
-  - `TprtStub` (function, line 1266) `PVOID TprtStub(DWORD ssn)`
-  - `syscall_origin_mode_name` (function, line 1277) `static const char* syscall_origin_mode_name(DWORD mode)`
-  - `syscall_origin_effective` (function, line 1284) `static const char* syscall_origin_effective()`
-  - `set_syscall_origin` (function, line 1289) `BOOL set_syscall_origin(const char* name)`
-  - `TprtStubForCall` (function, line 1303) `PVOID TprtStubForCall(DWORD ssn)`
-  - `HellsGate` (function, line 1308) `DWORD HellsGate(DWORD ssn)`
-  - `__attribute__` (function, line 1314) `__attribute__((naked))
+  - `ExceptionFilter` (function, line 862) `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
+  - `get_shell_cmd` (function, line 940) `const char* get_shell_cmd()`
+  - `__declspec` (function, line 1024) `__declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size)`
+  - `__declspec` (function, line 1041) `__declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)`
+  - `__declspec` (function, line 1049) `__declspec(dllexport) int BeaconDataInt(datap * parser)`
+  - `__declspec` (function, line 1054) `__declspec(dllexport) short BeaconDataShort(datap * parser)`
+  - `__declspec` (function, line 1059) `__declspec(dllexport) int BeaconDataLength(datap * parser)`
+  - `__declspec` (function, line 1064) `__declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)`
+  - `__declspec` (function, line 1074) `__declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)`
+  - `__declspec` (function, line 1126) `__declspec(dllexport) void BeaconOutput(int type, const char * data, int len)`
+  - `MapDllNameToModule` (function, line 1152) `HMODULE MapDllNameToModule(char* dllName)`
+  - `GetSyscallNumber` (function, line 1180) `DWORD GetSyscallNumber(PVOID func_addr)`
+  - `LoadTprtModule` (function, line 1211) `static HMODULE LoadTprtModule()`
+  - `InitializeTprtSyscalls` (function, line 1222) `BOOL InitializeTprtSyscalls()`
+  - `TprtStub` (function, line 1267) `PVOID TprtStub(DWORD ssn)`
+  - `syscall_origin_mode_name` (function, line 1278) `static const char* syscall_origin_mode_name(DWORD mode)`
+  - `syscall_origin_effective` (function, line 1285) `static const char* syscall_origin_effective()`
+  - `set_syscall_origin` (function, line 1290) `BOOL set_syscall_origin(const char* name)`
+  - `TprtStubForCall` (function, line 1304) `PVOID TprtStubForCall(DWORD ssn)`
+  - `HellsGate` (function, line 1309) `DWORD HellsGate(DWORD ssn)`
+  - `__attribute__` (function, line 1315) `__attribute__((naked))
 NTSTATUS HellDescentRaw(
     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
    ...`
-  - `HellDescent` (function, line 1330) `NTSTATUS HellDescent(
+  - `HellDescent` (function, line 1331) `NTSTATUS HellDescent(
     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
     DWORD64 arg4, DWORD64 arg...`
-  - `GetProcessIdByName` (function, line 1342) `DWORD GetProcessIdByName(const char* processName)`
-  - `ExecuteTLSCallbacks` (function, line 1360) `void ExecuteTLSCallbacks(PVOID moduleBase)`
-  - `MapModuleToMemory` (function, line 1377) `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)`
-  - `ExecuteModule` (function, line 1466) `BOOL ExecuteModule(PVOID moduleBase)`
-  - `LoadModuleFromURL` (function, line 1511) `BOOL LoadModuleFromURL(const char* url)`
-  - `xor_string` (function, line 1555) `void xor_string(char* data, size_t len, char key)`
-  - `anti_analysis` (function, line 1562) `BOOL anti_analysis()`
-  - `load_lazyconf` (function, line 1592) `BOOL load_lazyconf()`
-  - `GetNtdllBase` (function, line 1871) `HMODULE GetNtdllBase()`
-  - `isVMByMAC` (function, line 1919) `BOOL isVMByMAC()`
-  - `extract_shellcode` (function, line 1990) `int extract_shellcode(const char* input, size_t len, unsigned char** out)`
-  - `hex_char_to_byte` (function, line 2021) `BYTE hex_char_to_byte(char c)`
-  - `hex_to_bytes` (function, line 2028) `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
-  - `executeLoader` (function, line 2035) `void executeLoader(void *arg)`
-  - `ReverseShell` (function, line 2091) `void __cdecl ReverseShell(void* arg)`
-  - `ReadFromProcess` (function, line 2200) `DWORD WINAPI ReadFromProcess(LPVOID lpParam)`
-  - `GetJitteredSleep` (function, line 2274) `DWORD GetJitteredSleep(DWORD base_ms)`
-  - `GetUsefulSoftware` (function, line 2279) `char* GetUsefulSoftware()`
-  - `base64_encode` (function, line 2314) `char* base64_encode(const unsigned char* data, size_t inputLen)`
-  - `base64_decode` (function, line 2350) `char* base64_decode(const char* input, size_t* out_len)`
-  - `tcp_probe_alive` (function, line 2390) `static int tcp_probe_alive(const char* ip)`
-  - `arp_scan_thread` (function, line 2427) `void WINAPI arp_scan_thread(void* param)`
-  - `discoverLocalHosts` (function, line 2445) `void discoverLocalHosts()`
-  - `discover_worker` (function, line 2509) `void WINAPI discover_worker(void* param)`
-  - `initProxy` (function, line 2517) `void initProxy()`
-  - `relay_thread` (function, line 2527) `void WINAPI relay_thread(void* param)`
-  - `proxy_thread` (function, line 2548) `void WINAPI proxy_thread(void* param)`
-  - `proxy_accept_thread` (function, line 2619) `void WINAPI proxy_accept_thread(void* param)`
-  - `startProxy` (function, line 2687) `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
-  - `stopProxy` (function, line 2774) `BOOL stopProxy(const char* listenAddr)`
-  - `cleanupProxy` (function, line 2826) `void cleanupProxy()`
-  - `socks_read_full` (function, line 2858) `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)`
-  - `socks_write_full` (function, line 2870) `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
-  - `socks_relay_pair` (function, line 2882) `static void socks_relay_pair(SOCKET client, SOCKET server)`
-  - `socks_client_thread` (function, line 2900) `void WINAPI socks_client_thread(void* param)`
-  - `socks_accept_thread` (function, line 3030) `void WINAPI socks_accept_thread(void* param)`
-  - `startSocks` (function, line 3053) `BOOL startSocks(int listenPort)`
-  - `stopSocks` (function, line 3106) `BOOL stopSocks(int listenPort)`
-  - `compressDirectory` (function, line 3126) `BOOL compressDirectory(const char* dirPath)`
-  - `getNetworkConfig` (function, line 3136) `char* getNetworkConfig()`
-  - `UploadFileToC2` (function, line 3140) `BOOL UploadFileToC2(const char* url, const char* filePath)`
-  - `handleUpload` (function, line 3312) `BOOL handleUpload(const char* command)`
-  - `FileExistsA` (function, line 3333) `BOOL FileExistsA(const char* filePath)`
-  - `selfDestruct` (function, line 3338) `void selfDestruct()`
-  - `stristr` (function, line 3394) `char* stristr(const char* str, const char* pattern)`
-  - `isSensitiveFile` (function, line 3410) `int isSensitiveFile(const char* filename)`
-  - `searchCredentials` (function, line 3457) `char* searchCredentials(const char* basePath)`
-  - `obfuscateFileTimestamp` (function, line 3586) `BOOL obfuscateFileTimestamp(const char* filepath)`
-  - `obfuscateFileTimestamps` (function, line 3616) `void obfuscateFileTimestamps(const char* basePath, int depth)`
-  - `simulateLegitimateTraffic` (function, line 3680) `void simulateLegitimateTraffic(void* param)`
-  - `restartClient` (function, line 3759) `void restartClient()`
-  - `checkDebuggers` (function, line 3800) `BOOL checkDebuggers()`
-  - `MapPEToMemory` (function, line 3862) `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
-  - `downloadAndExecute` (function, line 3885) `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
-  - `DecryptPacket` (function, line 3935) `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
-  - `GetIPs` (function, line 4031) `char* GetIPs()`
-  - `GetHostname` (function, line 4065) `char* GetHostname()`
-  - `GetUsername` (function, line 4081) `char* GetUsername()`
-  - `patchAMSI` (function, line 4098) `BOOL patchAMSI(void)`
-  - `get_nt_headers` (function, line 4116) `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
-  - `is_64bit` (function, line 4125) `BOOL is_64bit(BYTE* buffer)`
-  - `get_image_size` (function, line 4131) `DWORD get_image_size(BYTE* buffer)`
-  - `get_entry_point_rva` (function, line 4137) `DWORD get_entry_point_rva(BYTE* buffer)`
-  - `pe_buffer_to_virtual_image` (function, line 4143) `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
-  - `create_suspended_process` (function, line 4173) `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
-  - `get_remote_image_base` (function, line 4180) `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
-  - `update_remote_entry_point` (function, line 4274) `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
-  - `overWrite` (function, line 4301) `void overWrite(const char* targetPath, const char* payloadPath)`
-  - `cleanSystemLogs` (function, line 4408) `void cleanSystemLogs()`
-  - `ensurePersistence` (function, line 4445) `BOOL ensurePersistence()`
-  - `isSandboxEnvironment` (function, line 4506) `BOOL isSandboxEnvironment()`
-  - `tryPrivilegeEscalation` (function, line 4576) `void tryPrivilegeEscalation()`
-  - `executeUACBypass` (function, line 4581) `BOOL executeUACBypass(const char* payloadPath)`
-  - `scanPort` (function, line 4634) `void scanPort(void* arg)`
-  - `PortScanner` (function, line 4685) `void PortScanner(char* targetIP, int* ports, int numPorts)`
-  - `PortScannerWrapper` (function, line 4730) `void PortScannerWrapper(void* arg)`
-  - `EarlyBirdInject` (function, line 4753) `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)`
-  - `init_aes_context` (function, line 4982) `PacketEncryptionContext* init_aes_context(const char* key_hex)`
-  - `retry_http_request` (function, line 5000) `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
-  - `exec_cmd` (function, line 5261) `char* exec_cmd(const char* cmd)`
-  - `lb2_http_request` (function, line 5303) `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,
+  - `GetProcessIdByName` (function, line 1343) `DWORD GetProcessIdByName(const char* processName)`
+  - `ExecuteTLSCallbacks` (function, line 1361) `void ExecuteTLSCallbacks(PVOID moduleBase)`
+  - `MapModuleToMemory` (function, line 1378) `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)`
+  - `ExecuteModule` (function, line 1467) `BOOL ExecuteModule(PVOID moduleBase)`
+  - `LoadModuleFromURL` (function, line 1512) `BOOL LoadModuleFromURL(const char* url)`
+  - `xor_string` (function, line 1556) `void xor_string(char* data, size_t len, char key)`
+  - `anti_analysis` (function, line 1563) `BOOL anti_analysis()`
+  - `load_lazyconf` (function, line 1593) `BOOL load_lazyconf()`
+  - `GetNtdllBase` (function, line 1874) `HMODULE GetNtdllBase()`
+  - `isVMByMAC` (function, line 1922) `BOOL isVMByMAC()`
+  - `extract_shellcode` (function, line 1993) `int extract_shellcode(const char* input, size_t len, unsigned char** out)`
+  - `hex_char_to_byte` (function, line 2024) `BYTE hex_char_to_byte(char c)`
+  - `hex_to_bytes` (function, line 2031) `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
+  - `executeLoader` (function, line 2038) `void executeLoader(void *arg)`
+  - `ReverseShell` (function, line 2094) `void __cdecl ReverseShell(void* arg)`
+  - `ReadFromProcess` (function, line 2203) `DWORD WINAPI ReadFromProcess(LPVOID lpParam)`
+  - `GetJitteredSleep` (function, line 2277) `DWORD GetJitteredSleep(DWORD base_ms)`
+  - `GetUsefulSoftware` (function, line 2282) `char* GetUsefulSoftware()`
+  - `base64_encode` (function, line 2317) `char* base64_encode(const unsigned char* data, size_t inputLen)`
+  - `base64_decode` (function, line 2353) `char* base64_decode(const char* input, size_t* out_len)`
+  - `tcp_probe_alive` (function, line 2393) `static int tcp_probe_alive(const char* ip)`
+  - `arp_scan_thread` (function, line 2430) `void WINAPI arp_scan_thread(void* param)`
+  - `discoverLocalHosts` (function, line 2448) `void discoverLocalHosts()`
+  - `discover_worker` (function, line 2512) `void WINAPI discover_worker(void* param)`
+  - `initProxy` (function, line 2520) `void initProxy()`
+  - `relay_thread` (function, line 2530) `void WINAPI relay_thread(void* param)`
+  - `proxy_thread` (function, line 2551) `void WINAPI proxy_thread(void* param)`
+  - `proxy_accept_thread` (function, line 2622) `void WINAPI proxy_accept_thread(void* param)`
+  - `startProxy` (function, line 2690) `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
+  - `stopProxy` (function, line 2777) `BOOL stopProxy(const char* listenAddr)`
+  - `cleanupProxy` (function, line 2829) `void cleanupProxy()`
+  - `socks_read_full` (function, line 2861) `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)`
+  - `socks_write_full` (function, line 2873) `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
+  - `socks_relay_pair` (function, line 2885) `static void socks_relay_pair(SOCKET client, SOCKET server)`
+  - `socks_client_thread` (function, line 2903) `void WINAPI socks_client_thread(void* param)`
+  - `socks_accept_thread` (function, line 3033) `void WINAPI socks_accept_thread(void* param)`
+  - `startSocks` (function, line 3056) `BOOL startSocks(int listenPort)`
+  - `stopSocks` (function, line 3109) `BOOL stopSocks(int listenPort)`
+  - `compressDirectory` (function, line 3129) `BOOL compressDirectory(const char* dirPath)`
+  - `getNetworkConfig` (function, line 3139) `char* getNetworkConfig()`
+  - `UploadFileToC2` (function, line 3143) `BOOL UploadFileToC2(const char* url, const char* filePath)`
+  - `handleUpload` (function, line 3317) `BOOL handleUpload(const char* command)`
+  - `FileExistsA` (function, line 3338) `BOOL FileExistsA(const char* filePath)`
+  - `selfDestruct` (function, line 3343) `void selfDestruct()`
+  - `stristr` (function, line 3399) `char* stristr(const char* str, const char* pattern)`
+  - `isSensitiveFile` (function, line 3415) `int isSensitiveFile(const char* filename)`
+  - `searchCredentials` (function, line 3462) `char* searchCredentials(const char* basePath)`
+  - `obfuscateFileTimestamp` (function, line 3591) `BOOL obfuscateFileTimestamp(const char* filepath)`
+  - `obfuscateFileTimestamps` (function, line 3621) `void obfuscateFileTimestamps(const char* basePath, int depth)`
+  - `simulateLegitimateTraffic` (function, line 3685) `void simulateLegitimateTraffic(void* param)`
+  - `restartClient` (function, line 3766) `void restartClient()`
+  - `checkDebuggers` (function, line 3807) `BOOL checkDebuggers()`
+  - `MapPEToMemory` (function, line 3869) `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
+  - `downloadAndExecute` (function, line 3892) `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
+  - `DecryptPacket` (function, line 3942) `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
+  - `GetIPs` (function, line 4038) `char* GetIPs()`
+  - `GetHostname` (function, line 4072) `char* GetHostname()`
+  - `GetUsername` (function, line 4088) `char* GetUsername()`
+  - `patchAMSI` (function, line 4105) `BOOL patchAMSI(void)`
+  - `get_nt_headers` (function, line 4123) `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
+  - `is_64bit` (function, line 4132) `BOOL is_64bit(BYTE* buffer)`
+  - `get_image_size` (function, line 4138) `DWORD get_image_size(BYTE* buffer)`
+  - `get_entry_point_rva` (function, line 4144) `DWORD get_entry_point_rva(BYTE* buffer)`
+  - `pe_buffer_to_virtual_image` (function, line 4150) `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
+  - `create_suspended_process` (function, line 4180) `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
+  - `get_remote_image_base` (function, line 4187) `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
+  - `update_remote_entry_point` (function, line 4281) `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
+  - `overWrite` (function, line 4308) `void overWrite(const char* targetPath, const char* payloadPath)`
+  - `cleanSystemLogs` (function, line 4415) `void cleanSystemLogs()`
+  - `ensurePersistence` (function, line 4452) `BOOL ensurePersistence()`
+  - `isSandboxEnvironment` (function, line 4513) `BOOL isSandboxEnvironment()`
+  - `tryPrivilegeEscalation` (function, line 4583) `void tryPrivilegeEscalation()`
+  - `executeUACBypass` (function, line 4588) `BOOL executeUACBypass(const char* payloadPath)`
+  - `scanPort` (function, line 4641) `void scanPort(void* arg)`
+  - `PortScanner` (function, line 4692) `void PortScanner(char* targetIP, int* ports, int numPorts)`
+  - `PortScannerWrapper` (function, line 4737) `void PortScannerWrapper(void* arg)`
+  - `EarlyBirdInject` (function, line 4760) `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)`
+  - `init_aes_context` (function, line 4989) `PacketEncryptionContext* init_aes_context(const char* key_hex)`
+  - `retry_http_request` (function, line 5007) `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
+  - `exec_cmd` (function, line 5270) `char* exec_cmd(const char* cmd)`
+  - `lb2_hex_nibble` (function, line 5312) `static int lb2_hex_nibble(char c)`
+  - `lb2_parse_pinned_pubkey` (function, line 5319) `static int lb2_parse_pinned_pubkey(const char *hex, uint8_t out[32])`
+  - `lb2_reset_session` (function, line 5334) `static void lb2_reset_session(void)`
+  - `lb2_http_request` (function, line 5343) `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,
                     ...`
-  - `lb2_ensure_session` (function, line 5406) `static int lb2_ensure_session(void)`
-  - `lb2_get_remote_command` (function, line 5442) `static char *lb2_get_remote_command(void)`
-  - `lb2_send_report` (function, line 5461) `static int lb2_send_report(const char *json_str)`
-  - `GetC2Command` (function, line 5480) `char* GetC2Command(const char* host, const char* path)`
-  - `DownloadToBuffer` (function, line 5486) `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
-  - `DownloadFromURL` (function, line 5585) `BOOL DownloadFromURL(const char* url, const char* filepath)`
-  - `encrypt_data` (function, line 5616) `char* encrypt_data(const char* data)`
-  - `isValidUUID` (function, line 5621) `BOOL isValidUUID(const char* uuid)`
-  - `deleteFilesDelay` (function, line 5646) `void deleteFilesDelay(void* arg)`
-  - `executeCommand` (function, line 5660) `void executeCommand(void* cmdPtr)`
-  - `handleAtomic` (function, line 5669) `void handleAtomic(char* command)`
-  - `handleDownload` (function, line 5792) `BOOL handleDownload(const char* command)`
-  - `SerializeBeaconString` (function, line 5812) `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
-  - `BeaconDataSerializeString` (function, line 5821) `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
-  - `go` (function, line 5829) `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
-  - `hooked` (function, line 5852) `int hooked()`
-  - `handleAdversary` (function, line 5919) `void handleAdversary(char* command)`
-  - `main` (function, line 6474) `int main()`
+  - `lb2_ensure_session` (function, line 5448) `static int lb2_ensure_session(void)`
+  - `lb2_get_remote_command` (function, line 5487) `static char *lb2_get_remote_command(void)`
+  - `lb2_send_report` (function, line 5520) `static int lb2_send_report(const char *json_str)`
+  - `GetC2Command` (function, line 5541) `char* GetC2Command(const char* host, const char* path)`
+  - `DownloadToBuffer` (function, line 5547) `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
+  - `DownloadFromURL` (function, line 5648) `BOOL DownloadFromURL(const char* url, const char* filepath)`
+  - `encrypt_data` (function, line 5679) `char* encrypt_data(const char* data)`
+  - `isValidUUID` (function, line 5684) `BOOL isValidUUID(const char* uuid)`
+  - `deleteFilesDelay` (function, line 5709) `void deleteFilesDelay(void* arg)`
+  - `executeCommand` (function, line 5723) `void executeCommand(void* cmdPtr)`
+  - `handleAtomic` (function, line 5732) `void handleAtomic(char* command)`
+  - `handleDownload` (function, line 5855) `BOOL handleDownload(const char* command)`
+  - `SerializeBeaconString` (function, line 5875) `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
+  - `BeaconDataSerializeString` (function, line 5884) `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
+  - `go` (function, line 5892) `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
+  - `hooked` (function, line 5915) `int hooked()`
+  - `handleAdversary` (function, line 5982) `void handleAdversary(char* command)`
+  - `main` (function, line 6537) `int main()`
   - `PSAPI_VERSION` (macro, line 1) `#define PSAPI_VERSION`
   - `WIN32_LEAN_AND_MEAN` (macro, line 2) `#define WIN32_LEAN_AND_MEAN`
   - `BOF_CAPTURE_MAX` (macro, line 41) `#define BOF_CAPTURE_MAX`
@@ -197,47 +200,48 @@ NTSTATUS HellDescentRaw(
   - `MAX_RESPONSE_SIZE` (macro, line 245) `#define MAX_RESPONSE_SIZE`
   - `MAX_DOWNLOAD_SIZE` (macro, line 246) `#define MAX_DOWNLOAD_SIZE`
   - `C2_URL` (macro, line 247) `#define C2_URL`
-  - `MALEABLE` (macro, line 248) `#define MALEABLE`
-  - `CLIENT_ID` (macro, line 249) `#define CLIENT_ID`
-  - `LCLIENT_ID` (macro, line 250) `#define LCLIENT_ID`
-  - `SLEEP_BASE` (macro, line 251) `#define SLEEP_BASE`
-  - `MIN_JITTER` (macro, line 252) `#define MIN_JITTER`
-  - `MAX_JITTER` (macro, line 253) `#define MAX_JITTER`
-  - `MAX_RETRIES` (macro, line 254) `#define MAX_RETRIES`
-  - `C2_HOST` (macro, line 255) `#define C2_HOST`
-  - `LC2_HOST` (macro, line 256) `#define LC2_HOST`
-  - `C2_USER` (macro, line 257) `#define C2_USER`
-  - `C2_PASS` (macro, line 258) `#define C2_PASS`
-  - `C2_PORT` (macro, line 259) `#define C2_PORT`
-  - `CONFIG_PATH` (macro, line 260) `#define CONFIG_PATH`
-  - `C2_PATH` (macro, line 261) `#define C2_PATH`
-  - `LC2_PATH` (macro, line 262) `#define LC2_PATH`
-  - `min` (macro, line 304) `#define min(a,b)`
-  - `SECURITY_FLAG_IGNORE_REVOCATION` (macro, line 307) `#define SECURITY_FLAG_IGNORE_REVOCATION`
-  - `INVALID_SOCKET` (macro, line 310) `#define INVALID_SOCKET`
-  - `USER_AGENT` (macro, line 312) `#define USER_AGENT`
-  - `USER_AGENT_A` (macro, line 313) `#define USER_AGENT_A`
-  - `IMAGE_DOS_SIGNATURE` (macro, line 314) `#define IMAGE_DOS_SIGNATURE`
-  - `IMAGE_NT_SIGNATURE` (macro, line 315) `#define IMAGE_NT_SIGNATURE`
-  - `IMAGE_NT_OPTIONAL_HDR32_MAGIC` (macro, line 316) `#define IMAGE_NT_OPTIONAL_HDR32_MAGIC`
-  - `IMAGE_NT_OPTIONAL_HDR64_MAGIC` (macro, line 317) `#define IMAGE_NT_OPTIONAL_HDR64_MAGIC`
-  - `SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` (macro, line 319) `#define SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`
-  - `SECURITY_FLAG_IGNORE_INVALID_POLICY` (macro, line 322) `#define SECURITY_FLAG_IGNORE_INVALID_POLICY`
-  - `_SECURITY_PACKAGE_DEFINITION_` (macro, line 325) `#define _SECURITY_PACKAGE_DEFINITION_`
-  - `_PROCESS_BASIC_INFORMATION_` (macro, line 328) `#define _PROCESS_BASIC_INFORMATION_`
-  - `_SP_LSA_MODE_INITIALIZE_DEFINED_` (macro, line 330) `#define _SP_LSA_MODE_INITIALIZE_DEFINED_`
-  - `ProcessBasicInformation` (macro, line 336) `#define ProcessBasicInformation`
-  - `CHECK_ERROR` (macro, line 339) `#define CHECK_ERROR(cond, msg)`
-  - `SYSCALL_STUB_SIZE` (macro, line 457) `#define SYSCALL_STUB_SIZE`
-  - `NUM_USER_AGENTS` (macro, line 839) `#define NUM_USER_AGENTS`
-  - `NUM_URLS` (macro, line 848) `#define NUM_URLS`
-  - `NUM_UAS` (macro, line 855) `#define NUM_UAS`
-  - `NT_SUCCESS` (macro, line 904) `#define NT_SUCCESS(Status)`
-  - `TPRT_MAX_SSN` (macro, line 1198) `#define TPRT_MAX_SSN`
-  - `TPRT_NAME_XOR` (macro, line 1199) `#define TPRT_NAME_XOR`
-  - `SYSCALL_ORIGIN_AUTO` (macro, line 1272) `#define SYSCALL_ORIGIN_AUTO`
-  - `SYSCALL_ORIGIN_TPRT` (macro, line 1273) `#define SYSCALL_ORIGIN_TPRT`
-  - `SYSCALL_ORIGIN_NTDLL` (macro, line 1274) `#define SYSCALL_ORIGIN_NTDLL`
+  - `LB2_SERVER_PUBKEY_HEX` (macro, line 248) `#define LB2_SERVER_PUBKEY_HEX`
+  - `MALEABLE` (macro, line 249) `#define MALEABLE`
+  - `CLIENT_ID` (macro, line 250) `#define CLIENT_ID`
+  - `LCLIENT_ID` (macro, line 251) `#define LCLIENT_ID`
+  - `SLEEP_BASE` (macro, line 252) `#define SLEEP_BASE`
+  - `MIN_JITTER` (macro, line 253) `#define MIN_JITTER`
+  - `MAX_JITTER` (macro, line 254) `#define MAX_JITTER`
+  - `MAX_RETRIES` (macro, line 255) `#define MAX_RETRIES`
+  - `C2_HOST` (macro, line 256) `#define C2_HOST`
+  - `LC2_HOST` (macro, line 257) `#define LC2_HOST`
+  - `C2_USER` (macro, line 258) `#define C2_USER`
+  - `C2_PASS` (macro, line 259) `#define C2_PASS`
+  - `C2_PORT` (macro, line 260) `#define C2_PORT`
+  - `CONFIG_PATH` (macro, line 261) `#define CONFIG_PATH`
+  - `C2_PATH` (macro, line 262) `#define C2_PATH`
+  - `LC2_PATH` (macro, line 263) `#define LC2_PATH`
+  - `min` (macro, line 305) `#define min(a,b)`
+  - `SECURITY_FLAG_IGNORE_REVOCATION` (macro, line 308) `#define SECURITY_FLAG_IGNORE_REVOCATION`
+  - `INVALID_SOCKET` (macro, line 311) `#define INVALID_SOCKET`
+  - `USER_AGENT` (macro, line 313) `#define USER_AGENT`
+  - `USER_AGENT_A` (macro, line 314) `#define USER_AGENT_A`
+  - `IMAGE_DOS_SIGNATURE` (macro, line 315) `#define IMAGE_DOS_SIGNATURE`
+  - `IMAGE_NT_SIGNATURE` (macro, line 316) `#define IMAGE_NT_SIGNATURE`
+  - `IMAGE_NT_OPTIONAL_HDR32_MAGIC` (macro, line 317) `#define IMAGE_NT_OPTIONAL_HDR32_MAGIC`
+  - `IMAGE_NT_OPTIONAL_HDR64_MAGIC` (macro, line 318) `#define IMAGE_NT_OPTIONAL_HDR64_MAGIC`
+  - `SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` (macro, line 320) `#define SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE`
+  - `SECURITY_FLAG_IGNORE_INVALID_POLICY` (macro, line 323) `#define SECURITY_FLAG_IGNORE_INVALID_POLICY`
+  - `_SECURITY_PACKAGE_DEFINITION_` (macro, line 326) `#define _SECURITY_PACKAGE_DEFINITION_`
+  - `_PROCESS_BASIC_INFORMATION_` (macro, line 329) `#define _PROCESS_BASIC_INFORMATION_`
+  - `_SP_LSA_MODE_INITIALIZE_DEFINED_` (macro, line 331) `#define _SP_LSA_MODE_INITIALIZE_DEFINED_`
+  - `ProcessBasicInformation` (macro, line 337) `#define ProcessBasicInformation`
+  - `CHECK_ERROR` (macro, line 340) `#define CHECK_ERROR(cond, msg)`
+  - `SYSCALL_STUB_SIZE` (macro, line 458) `#define SYSCALL_STUB_SIZE`
+  - `NUM_USER_AGENTS` (macro, line 840) `#define NUM_USER_AGENTS`
+  - `NUM_URLS` (macro, line 849) `#define NUM_URLS`
+  - `NUM_UAS` (macro, line 856) `#define NUM_UAS`
+  - `NT_SUCCESS` (macro, line 905) `#define NT_SUCCESS(Status)`
+  - `TPRT_MAX_SSN` (macro, line 1199) `#define TPRT_MAX_SSN`
+  - `TPRT_NAME_XOR` (macro, line 1200) `#define TPRT_NAME_XOR`
+  - `SYSCALL_ORIGIN_AUTO` (macro, line 1273) `#define SYSCALL_ORIGIN_AUTO`
+  - `SYSCALL_ORIGIN_TPRT` (macro, line 1274) `#define SYSCALL_ORIGIN_TPRT`
+  - `SYSCALL_ORIGIN_NTDLL` (macro, line 1275) `#define SYSCALL_ORIGIN_NTDLL`
 - Depends on: `COFFLoader.h`, `aes.h`, `beacon.h`, `cJSON.h`, `lb2/lb2.h`
 
 ## beacon.h
@@ -431,9 +435,9 @@ NTSTATUS HellDescentRaw(
 - Layer: utility
 - Language: sh
 - Symbols:
-  - `show_help` (function, line 46)
-  - `xor_string` (function, line 236)
-  - `crc32` (function, line 306)
+  - `show_help` (function, line 47)
+  - `xor_string` (function, line 242)
+  - `crc32` (function, line 320)
 
 ## gen_dll.sh
 - Doc: 1.
@@ -482,16 +486,6 @@ NTSTATUS HellDescentRaw(
 ## install.sh
 - Layer: utility
 - Language: sh
-
-## render_template.py
-- Doc: Render a beacon C template with explicit environment values.
-- Layer: presentation
-- Language: py
-- Symbols:
-  - `render` (function, line 17) `def render(template, environ)`
-  - `main` (function, line 39) `def main(argv)`
-  - `braced` (function, line 22) `def braced(match)`
-  - `variable` (function, line 29) `def variable(match)`
 
 
 Next: [KB_root_p3.md](KB_root_p3.md)

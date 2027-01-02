@@ -3,7 +3,7 @@
  "format": "jsonl",
  "meta": {
   "modules": 58,
-  "entities": 1187,
+  "entities": 1216,
   "languages": {
    "c": 24,
    "h": 24,
@@ -11,11 +11,11 @@
    "sh": 7
   },
   "kinds": {
-   "function": 503,
-   "macro": 277,
+   "function": 518,
+   "macro": 287,
    "module": 58,
-   "struct": 59,
-   "type_alias": 20,
+   "struct": 62,
+   "type_alias": 21,
    "variable": 270
   },
   "truncated": false,
@@ -24,20 +24,20 @@
  },
  "coverage": {
   "overall": {
-   "documented": 313,
-   "total": 917,
-   "percent": 34.1
+   "documented": 318,
+   "total": 946,
+   "percent": 33.6
   },
   "by_kind": {
    "function": {
-    "documented": 240,
-    "total": 503,
-    "percent": 47.7
+    "documented": 243,
+    "total": 518,
+    "percent": 46.9
    },
    "macro": {
-    "documented": 31,
-    "total": 277,
-    "percent": 11.2
+    "documented": 32,
+    "total": 287,
+    "percent": 11.1
    },
    "module": {
     "documented": 19,
@@ -46,25 +46,25 @@
    },
    "struct": {
     "documented": 16,
-    "total": 59,
-    "percent": 27.1
+    "total": 62,
+    "percent": 25.8
    },
    "type_alias": {
-    "documented": 7,
-    "total": 20,
-    "percent": 35.0
+    "documented": 8,
+    "total": 21,
+    "percent": 38.1
    }
   },
   "by_module": {
    "COFFLoader.h": {
     "documented": 0,
-    "total": 1,
+    "total": 4,
     "percent": 0.0
    },
    "COFFLoader3.c": {
-    "documented": 4,
-    "total": 27,
-    "percent": 14.8
+    "documented": 9,
+    "total": 36,
+    "percent": 25.0
    },
    "aes.c": {
     "documented": 8,
@@ -83,8 +83,8 @@
    },
    "beacon.c": {
     "documented": 54,
-    "total": 200,
-    "percent": 27.0
+    "total": 201,
+    "percent": 26.9
    },
    "beacon.h": {
     "documented": 0,
@@ -113,7 +113,7 @@
    },
    "bof/desktop_vnc/desktop_vnc.c": {
     "documented": 0,
-    "total": 19,
+    "total": 21,
     "percent": 0.0
    },
    "bof/etw/beacon.h": {
@@ -223,12 +223,12 @@
    },
    "lb2/lb2.c": {
     "documented": 0,
-    "total": 16,
+    "total": 21,
     "percent": 0.0
    },
    "lb2/lb2.h": {
     "documented": 0,
-    "total": 33,
+    "total": 42,
     "percent": 0.0
    },
    "lb2/mlkem/api.h": {
@@ -352,12 +352,12 @@
   {
    "uid": "COFFLoader.h",
    "path": "modules/COFFLoader.h.jsonl",
-   "entities": 1
+   "entities": 4
   },
   {
    "uid": "COFFLoader3.c",
    "path": "modules/COFFLoader3.c.jsonl",
-   "entities": 258
+   "entities": 267
   },
   {
    "uid": "aes.c",
@@ -377,7 +377,7 @@
   {
    "uid": "beacon.c",
    "path": "modules/beacon.c.jsonl",
-   "entities": 200
+   "entities": 201
   },
   {
    "uid": "beacon.h",
@@ -407,7 +407,7 @@
   {
    "uid": "bof/desktop_vnc/desktop_vnc.c",
    "path": "modules/bof.desktop_vnc.desktop_vnc.c.jsonl",
-   "entities": 41
+   "entities": 43
   },
   {
    "uid": "bof/etw/beacon.h",
@@ -517,12 +517,12 @@
   {
    "uid": "lb2/lb2.c",
    "path": "modules/lb2.lb2.c.jsonl",
-   "entities": 16
+   "entities": 21
   },
   {
    "uid": "lb2/lb2.h",
    "path": "modules/lb2.lb2.h.jsonl",
-   "entities": 33
+   "entities": 42
   },
   {
    "uid": "lb2/mlkem/api.h",
@@ -642,7 +642,7 @@
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 604
+  "total": 628
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

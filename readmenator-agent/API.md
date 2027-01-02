@@ -1,16 +1,30 @@
 # API (page 1 of 2)
 Pages: [API.md](API.md), [API_p2.md](API_p2.md)
 
+## COFFLoader.h
+Imported by: `beacon.c`
+- `BofPinSections` (function) `COFFLoader.h:26` `uint32_t BofPinSections(void);`
+- `BofUnpinSections` (function) `COFFLoader.h:27` `void BofUnpinSections(uint32_t id);`
+- `BofFreeSectionsAndExitThread` (function) `COFFLoader.h:28` `void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code);`
+
 ## COFFLoader3.c
 Depends on: `beacon.h`
 - `COFF` (function) `COFFLoader3.c:6` `* * PURPOSE * This module implements a custom COFF (Common Object File Format) loader * designed specifically for...`
 - `djb2_hash` (function) `COFFLoader3.c:612` `static uint32_t djb2_hash(const char* str)` -- === DJB2 hash function ===
-- `BofPinSections` (function) `COFFLoader3.c:624` `void BofPinSections(void)`
-- `create_trampoline` (function) `COFFLoader3.c:903` `static void* create_trampoline(void* target)`
-- `handle_relocation` (function) `COFFLoader3.c:930` `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, 
+- `bof_pin_lock` (function) `COFFLoader3.c:657` `static void bof_pin_lock(void)`
+- `bof_pin_unlock` (function) `COFFLoader3.c:670` `static void bof_pin_unlock(void)`
+- `bof_free_resources` (function) `COFFLoader3.c:674` `static void bof_free_resources(void** sections, int section_count,
+                              ...`
+- `bof_pages_protect` (function) `COFFLoader3.c:687` `static int bof_pages_protect(void** pages, int page_count, DWORD protection)`
+- `bof_find_pin_locked` (function) `COFFLoader3.c:697` `static bof_pin_entry_t* bof_find_pin_locked(uint32_t id)`
+- `BofPinSections` (function) `COFFLoader3.c:708` `uint32_t BofPinSections(void)` -- Opt-in: a BOF that spawns a persistent thread calls BofPinSections() so RunCOFF transfers its sections and...
+- `BofUnpinSections` (function) `COFFLoader3.c:747` `void BofUnpinSections(uint32_t id)` -- Release a pin.
+- `BofFreeSectionsAndExitThread` (function) `COFFLoader3.c:781` `void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code)` -- Free all pinned resources for id and terminate the calling thread without returning into the BOF's (now unmapped)...
+- `create_trampoline` (function) `COFFLoader3.c:1102` `static void* create_trampoline(void* target)` -- === Trampolines === Stubs live in per-invocation RW pages while relocations are applied and are flipped to RX before...
+- `handle_relocation` (function) `COFFLoader3.c:1142` `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, 
                     ...`
-- `get_symbol_name` (function) `COFFLoader3.c:1070` `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)`
-- `RunCOFF` (function) `COFFLoader3.c:1102` `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...` -- === Cargador COFF  ===
+- `get_symbol_name` (function) `COFFLoader3.c:1282` `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)`
+- `RunCOFF` (function) `COFFLoader3.c:1314` `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...` -- === Cargador COFF  ===
 
 ## aes.c
 Depends on: `aes.h`
@@ -62,134 +76,137 @@ Depends on: `COFFLoader.h`, `aes.h`, `beacon.h`, `cJSON.h`, `lb2/lb2.h`
 - `bof_capture_append` (function) `beacon.c:80` `static void bof_capture_append(const char *data, DWORD len)`
 - `bof_base64_decode` (function) `beacon.c:107` `static unsigned char *bof_base64_decode(const unsigned char *src, DWORD src_len, DWORD *out_len)` -- The C2 /bof/ endpoint serves base64(obj) + CRLF (the upstream wire format shared with the Linux beacon); decode...
 - `UTF8ToWide` (function) `beacon.c:211` `WCHAR* UTF8ToWide(const char* utf8)` -- Convierte UTF-8 a wide string
-- `valid_runtime_client_id` (function) `beacon.c:267` `static BOOL valid_runtime_client_id(const char* value)`
-- `init_client_id` (function) `beacon.c:278` `static void init_client_id(void)`
-- `RVAtoRawOffset` (function) `beacon.c:511` `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)` -- Convierte RVA a offset en archivo
-- `GetSyscallStub` (function) `beacon.c:517` `BOOL GetSyscallStub(
+- `valid_runtime_client_id` (function) `beacon.c:268` `static BOOL valid_runtime_client_id(const char* value)`
+- `init_client_id` (function) `beacon.c:279` `static void init_client_id(void)`
+- `RVAtoRawOffset` (function) `beacon.c:512` `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)` -- Convierte RVA a offset en archivo
+- `GetSyscallStub` (function) `beacon.c:518` `BOOL GetSyscallStub(
     LPCSTR functionName,
     PIMAGE_EXPORT_DIRECTORY exportDirectory,
     LP...` -- Encuentra y copia el stub de la syscall
-- `InitializeUnhookedSyscalls` (function) `beacon.c:552` `BOOL InitializeUnhookedSyscalls()` -- Inicializa los stubs unhooked desde disco
-- `CreateFileA_Unhooked` (function) `beacon.c:734` `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...` -- Wrapper para reemplazar CreateFileA con NtCreateFile unhooked
-- `WriteProcessMemory_Unhooked` (function) `beacon.c:790` `BOOL WriteProcessMemory_Unhooked(
+- `InitializeUnhookedSyscalls` (function) `beacon.c:553` `BOOL InitializeUnhookedSyscalls()` -- Inicializa los stubs unhooked desde disco
+- `CreateFileA_Unhooked` (function) `beacon.c:735` `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...` -- Wrapper para reemplazar CreateFileA con NtCreateFile unhooked
+- `WriteProcessMemory_Unhooked` (function) `beacon.c:791` `BOOL WriteProcessMemory_Unhooked(
     HANDLE hProcess,
     LPVOID lpBaseAddress,
     LPCVOID lpBu...` -- Wrapper para reemplazar WriteProcessMemory con NtWriteVirtualMemory unhooked
-- `ExceptionFilter` (function) `beacon.c:861` `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
-- `get_shell_cmd` (function) `beacon.c:939` `const char* get_shell_cmd()`
-- `MapDllNameToModule` (function) `beacon.c:1151` `HMODULE MapDllNameToModule(char* dllName)` -- === MAP DLL NAME TO REAL DLL ===
-- `GetSyscallNumber` (function) `beacon.c:1179` `DWORD GetSyscallNumber(PVOID func_addr)`
-- `LoadTprtModule` (function) `beacon.c:1210` `static HMODULE LoadTprtModule()`
-- `InitializeTprtSyscalls` (function) `beacon.c:1221` `BOOL InitializeTprtSyscalls()` -- Maps syscall number -> stub address inside tprtdll's own NT syscall table.
-- `TprtStub` (function) `beacon.c:1266` `PVOID TprtStub(DWORD ssn)`
-- `syscall_origin_mode_name` (function) `beacon.c:1277` `static const char* syscall_origin_mode_name(DWORD mode)`
-- `syscall_origin_effective` (function) `beacon.c:1284` `static const char* syscall_origin_effective()` -- Effective syscall origin for the current mode (reported to the C2).
-- `set_syscall_origin` (function) `beacon.c:1289` `BOOL set_syscall_origin(const char* name)`
-- `TprtStubForCall` (function) `beacon.c:1303` `PVOID TprtStubForCall(DWORD ssn)` -- Stub for one call, honoring the selected origin.
-- `HellsGate` (function) `beacon.c:1308` `DWORD HellsGate(DWORD ssn)`
-- `HellDescent` (function) `beacon.c:1330` `NTSTATUS HellDescent(
+- `ExceptionFilter` (function) `beacon.c:862` `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)`
+- `get_shell_cmd` (function) `beacon.c:940` `const char* get_shell_cmd()`
+- `MapDllNameToModule` (function) `beacon.c:1152` `HMODULE MapDllNameToModule(char* dllName)` -- === MAP DLL NAME TO REAL DLL ===
+- `GetSyscallNumber` (function) `beacon.c:1180` `DWORD GetSyscallNumber(PVOID func_addr)`
+- `LoadTprtModule` (function) `beacon.c:1211` `static HMODULE LoadTprtModule()`
+- `InitializeTprtSyscalls` (function) `beacon.c:1222` `BOOL InitializeTprtSyscalls()` -- Maps syscall number -> stub address inside tprtdll's own NT syscall table.
+- `TprtStub` (function) `beacon.c:1267` `PVOID TprtStub(DWORD ssn)`
+- `syscall_origin_mode_name` (function) `beacon.c:1278` `static const char* syscall_origin_mode_name(DWORD mode)`
+- `syscall_origin_effective` (function) `beacon.c:1285` `static const char* syscall_origin_effective()` -- Effective syscall origin for the current mode (reported to the C2).
+- `set_syscall_origin` (function) `beacon.c:1290` `BOOL set_syscall_origin(const char* name)`
+- `TprtStubForCall` (function) `beacon.c:1304` `PVOID TprtStubForCall(DWORD ssn)` -- Stub for one call, honoring the selected origin.
+- `HellsGate` (function) `beacon.c:1309` `DWORD HellsGate(DWORD ssn)`
+- `HellDescent` (function) `beacon.c:1331` `NTSTATUS HellDescent(
     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,
     DWORD64 arg4, DWORD64 arg...`
-- `GetProcessIdByName` (function) `beacon.c:1342` `DWORD GetProcessIdByName(const char* processName)`
-- `ExecuteTLSCallbacks` (function) `beacon.c:1360` `void ExecuteTLSCallbacks(PVOID moduleBase)` -- === EJECUTAR TLS CALLBACKS ===
-- `MapModuleToMemory` (function) `beacon.c:1377` `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` -- === Loads a module into memory ===
-- `ExecuteModule` (function) `beacon.c:1466` `BOOL ExecuteModule(PVOID moduleBase)` -- === Runs the module (DllMain or EntryPoint) ===
-- `LoadModuleFromURL` (function) `beacon.c:1511` `BOOL LoadModuleFromURL(const char* url)` -- === Loads and runs a module from a URL ===
-- `xor_string` (function) `beacon.c:1555` `void xor_string(char* data, size_t len, char key)` -- === XOR ===
-- `anti_analysis` (function) `beacon.c:1562` `BOOL anti_analysis()` -- === ANTI-ANALYSIS ===
-- `load_lazyconf` (function) `beacon.c:1592` `BOOL load_lazyconf()`
-- `GetNtdllBase` (function) `beacon.c:1871` `HMODULE GetNtdllBase()`
-- `isVMByMAC` (function) `beacon.c:1919` `BOOL isVMByMAC()`
-- `extract_shellcode` (function) `beacon.c:1990` `int extract_shellcode(const char* input, size_t len, unsigned char** out)` -- === EXTRAER SHELLCODE ===
-- `hex_char_to_byte` (function) `beacon.c:2021` `BYTE hex_char_to_byte(char c)` -- Function to convert hex to bytes
-- `hex_to_bytes` (function) `beacon.c:2028` `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
-- `executeLoader` (function) `beacon.c:2035` `void executeLoader(void *arg)` -- === executeLoader ===
-- `ReverseShell` (function) `beacon.c:2091` `void __cdecl ReverseShell(void* arg)`
-- `ReadFromProcess` (function) `beacon.c:2200` `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` -- === Hilo para leer salida del proceso (como en el ejemplo que funciona) ===
-- `GetJitteredSleep` (function) `beacon.c:2274` `DWORD GetJitteredSleep(DWORD base_ms)`
-- `GetUsefulSoftware` (function) `beacon.c:2279` `char* GetUsefulSoftware()`
-- `base64_encode` (function) `beacon.c:2314` `char* base64_encode(const unsigned char* data, size_t inputLen)`
-- `base64_decode` (function) `beacon.c:2350` `char* base64_decode(const char* input, size_t* out_len)`
-- `tcp_probe_alive` (function) `beacon.c:2390` `static int tcp_probe_alive(const char* ip)`
-- `arp_scan_thread` (function) `beacon.c:2427` `void WINAPI arp_scan_thread(void* param)`
-- `discoverLocalHosts` (function) `beacon.c:2445` `void discoverLocalHosts()`
-- `discover_worker` (function) `beacon.c:2509` `void WINAPI discover_worker(void* param)`
-- `initProxy` (function) `beacon.c:2517` `void initProxy()`
-- `relay_thread` (function) `beacon.c:2527` `void WINAPI relay_thread(void* param)` -- Function to relay data between sockets
-- `proxy_thread` (function) `beacon.c:2548` `void WINAPI proxy_thread(void* param)` -- Your proxy_thread function using your exact structures
-- `proxy_accept_thread` (function) `beacon.c:2619` `void WINAPI proxy_accept_thread(void* param)` -- Thread para aceptar conexiones
-- `startProxy` (function) `beacon.c:2687` `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
-- `stopProxy` (function) `beacon.c:2774` `BOOL stopProxy(const char* listenAddr)`
-- `cleanupProxy` (function) `beacon.c:2826` `void cleanupProxy()`
-- `socks_read_full` (function) `beacon.c:2858` `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` -- Minimal SOCKS5 (CONNECT) listener for operator-side pivoting.
-- `socks_write_full` (function) `beacon.c:2870` `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
-- `socks_relay_pair` (function) `beacon.c:2882` `static void socks_relay_pair(SOCKET client, SOCKET server)`
-- `socks_client_thread` (function) `beacon.c:2900` `void WINAPI socks_client_thread(void* param)`
-- `socks_accept_thread` (function) `beacon.c:3030` `void WINAPI socks_accept_thread(void* param)`
-- `startSocks` (function) `beacon.c:3053` `BOOL startSocks(int listenPort)`
-- `stopSocks` (function) `beacon.c:3106` `BOOL stopSocks(int listenPort)`
-- `compressDirectory` (function) `beacon.c:3126` `BOOL compressDirectory(const char* dirPath)` -- Simplified function for directory compression
-- `getNetworkConfig` (function) `beacon.c:3136` `char* getNetworkConfig()` -- Para netconfig
-- `UploadFileToC2` (function) `beacon.c:3140` `BOOL UploadFileToC2(const char* url, const char* filePath)`
-- `handleUpload` (function) `beacon.c:3312` `BOOL handleUpload(const char* command)` -- === handleUpload: sends from the beacon to the C2 ===
-- `FileExistsA` (function) `beacon.c:3333` `BOOL FileExistsA(const char* filePath)` -- Function to check whether a file exists
-- `selfDestruct` (function) `beacon.c:3338` `void selfDestruct()`
-- `stristr` (function) `beacon.c:3394` `char* stristr(const char* str, const char* pattern)`
-- `isSensitiveFile` (function) `beacon.c:3410` `int isSensitiveFile(const char* filename)`
-- `searchCredentials` (function) `beacon.c:3457` `char* searchCredentials(const char* basePath)`
-- `obfuscateFileTimestamp` (function) `beacon.c:3586` `BOOL obfuscateFileTimestamp(const char* filepath)` -- Ofusca los timestamps de un archivo
-- `obfuscateFileTimestamps` (function) `beacon.c:3616` `void obfuscateFileTimestamps(const char* basePath, int depth)` -- Recorre directorios buscando archivos sensibles
-- `simulateLegitimateTraffic` (function) `beacon.c:3680` `void simulateLegitimateTraffic(void* param)`
-- `restartClient` (function) `beacon.c:3759` `void restartClient()`
-- `checkDebuggers` (function) `beacon.c:3800` `BOOL checkDebuggers()`
-- `MapPEToMemory` (function) `beacon.c:3862` `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
-- `downloadAndExecute` (function) `beacon.c:3885` `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
-- `DecryptPacket` (function) `beacon.c:3935` `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
-- `GetIPs` (function) `beacon.c:4031` `char* GetIPs()`
-- `GetHostname` (function) `beacon.c:4065` `char* GetHostname()`
-- `GetUsername` (function) `beacon.c:4081` `char* GetUsername()`
-- `patchAMSI` (function) `beacon.c:4098` `BOOL patchAMSI(void)`
-- `get_nt_headers` (function) `beacon.c:4116` `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
-- `is_64bit` (function) `beacon.c:4125` `BOOL is_64bit(BYTE* buffer)`
-- `get_image_size` (function) `beacon.c:4131` `DWORD get_image_size(BYTE* buffer)`
-- `get_entry_point_rva` (function) `beacon.c:4137` `DWORD get_entry_point_rva(BYTE* buffer)`
-- `pe_buffer_to_virtual_image` (function) `beacon.c:4143` `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
-- `create_suspended_process` (function) `beacon.c:4173` `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
-- `get_remote_image_base` (function) `beacon.c:4180` `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
-- `update_remote_entry_point` (function) `beacon.c:4274` `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
-- `overWrite` (function) `beacon.c:4301` `void overWrite(const char* targetPath, const char* payloadPath)`
-- `cleanSystemLogs` (function) `beacon.c:4408` `void cleanSystemLogs()` -- Limpia el historial de comandos de la consola actual
-- `ensurePersistence` (function) `beacon.c:4445` `BOOL ensurePersistence()`
-- `isSandboxEnvironment` (function) `beacon.c:4506` `BOOL isSandboxEnvironment()`
-- `tryPrivilegeEscalation` (function) `beacon.c:4576` `void tryPrivilegeEscalation()`
-- `executeUACBypass` (function) `beacon.c:4581` `BOOL executeUACBypass(const char* payloadPath)`
-- `scanPort` (function) `beacon.c:4634` `void scanPort(void* arg)`
-- `PortScanner` (function) `beacon.c:4685` `void PortScanner(char* targetIP, int* ports, int numPorts)`
-- `PortScannerWrapper` (function) `beacon.c:4730` `void PortScannerWrapper(void* arg)`
-- `EarlyBirdInject` (function) `beacon.c:4753` `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` -- === EARLY BIRD + SYSCALL INJECTION ===
-- `init_aes_context` (function) `beacon.c:4982` `PacketEncryptionContext* init_aes_context(const char* key_hex)`
-- `retry_http_request` (function) `beacon.c:5000` `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
-- `exec_cmd` (function) `beacon.c:5261` `char* exec_cmd(const char* cmd)`
-- `lb2_http_request` (function) `beacon.c:5303` `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,
+- `GetProcessIdByName` (function) `beacon.c:1343` `DWORD GetProcessIdByName(const char* processName)`
+- `ExecuteTLSCallbacks` (function) `beacon.c:1361` `void ExecuteTLSCallbacks(PVOID moduleBase)` -- === EJECUTAR TLS CALLBACKS ===
+- `MapModuleToMemory` (function) `beacon.c:1378` `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` -- === Loads a module into memory ===
+- `ExecuteModule` (function) `beacon.c:1467` `BOOL ExecuteModule(PVOID moduleBase)` -- === Runs the module (DllMain or EntryPoint) ===
+- `LoadModuleFromURL` (function) `beacon.c:1512` `BOOL LoadModuleFromURL(const char* url)` -- === Loads and runs a module from a URL ===
+- `xor_string` (function) `beacon.c:1556` `void xor_string(char* data, size_t len, char key)` -- === XOR ===
+- `anti_analysis` (function) `beacon.c:1563` `BOOL anti_analysis()` -- === ANTI-ANALYSIS ===
+- `load_lazyconf` (function) `beacon.c:1593` `BOOL load_lazyconf()`
+- `GetNtdllBase` (function) `beacon.c:1874` `HMODULE GetNtdllBase()`
+- `isVMByMAC` (function) `beacon.c:1922` `BOOL isVMByMAC()`
+- `extract_shellcode` (function) `beacon.c:1993` `int extract_shellcode(const char* input, size_t len, unsigned char** out)` -- === EXTRAER SHELLCODE ===
+- `hex_char_to_byte` (function) `beacon.c:2024` `BYTE hex_char_to_byte(char c)` -- Function to convert hex to bytes
+- `hex_to_bytes` (function) `beacon.c:2031` `void hex_to_bytes(const char* hex, BYTE* output, size_t len)`
+- `executeLoader` (function) `beacon.c:2038` `void executeLoader(void *arg)` -- === executeLoader ===
+- `ReverseShell` (function) `beacon.c:2094` `void __cdecl ReverseShell(void* arg)`
+- `ReadFromProcess` (function) `beacon.c:2203` `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` -- === Hilo para leer salida del proceso (como en el ejemplo que funciona) ===
+- `GetJitteredSleep` (function) `beacon.c:2277` `DWORD GetJitteredSleep(DWORD base_ms)`
+- `GetUsefulSoftware` (function) `beacon.c:2282` `char* GetUsefulSoftware()`
+- `base64_encode` (function) `beacon.c:2317` `char* base64_encode(const unsigned char* data, size_t inputLen)`
+- `base64_decode` (function) `beacon.c:2353` `char* base64_decode(const char* input, size_t* out_len)`
+- `tcp_probe_alive` (function) `beacon.c:2393` `static int tcp_probe_alive(const char* ip)`
+- `arp_scan_thread` (function) `beacon.c:2430` `void WINAPI arp_scan_thread(void* param)`
+- `discoverLocalHosts` (function) `beacon.c:2448` `void discoverLocalHosts()`
+- `discover_worker` (function) `beacon.c:2512` `void WINAPI discover_worker(void* param)`
+- `initProxy` (function) `beacon.c:2520` `void initProxy()`
+- `relay_thread` (function) `beacon.c:2530` `void WINAPI relay_thread(void* param)` -- Function to relay data between sockets
+- `proxy_thread` (function) `beacon.c:2551` `void WINAPI proxy_thread(void* param)` -- Your proxy_thread function using your exact structures
+- `proxy_accept_thread` (function) `beacon.c:2622` `void WINAPI proxy_accept_thread(void* param)` -- Thread para aceptar conexiones
+- `startProxy` (function) `beacon.c:2690` `BOOL startProxy(const char* listenAddr, const char* targetAddr)`
+- `stopProxy` (function) `beacon.c:2777` `BOOL stopProxy(const char* listenAddr)`
+- `cleanupProxy` (function) `beacon.c:2829` `void cleanupProxy()`
+- `socks_read_full` (function) `beacon.c:2861` `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` -- Minimal SOCKS5 (CONNECT) listener for operator-side pivoting.
+- `socks_write_full` (function) `beacon.c:2873` `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)`
+- `socks_relay_pair` (function) `beacon.c:2885` `static void socks_relay_pair(SOCKET client, SOCKET server)`
+- `socks_client_thread` (function) `beacon.c:2903` `void WINAPI socks_client_thread(void* param)`
+- `socks_accept_thread` (function) `beacon.c:3033` `void WINAPI socks_accept_thread(void* param)`
+- `startSocks` (function) `beacon.c:3056` `BOOL startSocks(int listenPort)`
+- `stopSocks` (function) `beacon.c:3109` `BOOL stopSocks(int listenPort)`
+- `compressDirectory` (function) `beacon.c:3129` `BOOL compressDirectory(const char* dirPath)` -- Simplified function for directory compression
+- `getNetworkConfig` (function) `beacon.c:3139` `char* getNetworkConfig()` -- Para netconfig
+- `UploadFileToC2` (function) `beacon.c:3143` `BOOL UploadFileToC2(const char* url, const char* filePath)`
+- `handleUpload` (function) `beacon.c:3317` `BOOL handleUpload(const char* command)` -- === handleUpload: sends from the beacon to the C2 ===
+- `FileExistsA` (function) `beacon.c:3338` `BOOL FileExistsA(const char* filePath)` -- Function to check whether a file exists
+- `selfDestruct` (function) `beacon.c:3343` `void selfDestruct()`
+- `stristr` (function) `beacon.c:3399` `char* stristr(const char* str, const char* pattern)`
+- `isSensitiveFile` (function) `beacon.c:3415` `int isSensitiveFile(const char* filename)`
+- `searchCredentials` (function) `beacon.c:3462` `char* searchCredentials(const char* basePath)`
+- `obfuscateFileTimestamp` (function) `beacon.c:3591` `BOOL obfuscateFileTimestamp(const char* filepath)` -- Ofusca los timestamps de un archivo
+- `obfuscateFileTimestamps` (function) `beacon.c:3621` `void obfuscateFileTimestamps(const char* basePath, int depth)` -- Recorre directorios buscando archivos sensibles
+- `simulateLegitimateTraffic` (function) `beacon.c:3685` `void simulateLegitimateTraffic(void* param)`
+- `restartClient` (function) `beacon.c:3766` `void restartClient()`
+- `checkDebuggers` (function) `beacon.c:3807` `BOOL checkDebuggers()`
+- `MapPEToMemory` (function) `beacon.c:3869` `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)`
+- `downloadAndExecute` (function) `beacon.c:3892` `BOOL downloadAndExecute(const char* url, const char* targetProcess)`
+- `DecryptPacket` (function) `beacon.c:3942` `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)`
+- `GetIPs` (function) `beacon.c:4038` `char* GetIPs()`
+- `GetHostname` (function) `beacon.c:4072` `char* GetHostname()`
+- `GetUsername` (function) `beacon.c:4088` `char* GetUsername()`
+- `patchAMSI` (function) `beacon.c:4105` `BOOL patchAMSI(void)`
+- `get_nt_headers` (function) `beacon.c:4123` `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)`
+- `is_64bit` (function) `beacon.c:4132` `BOOL is_64bit(BYTE* buffer)`
+- `get_image_size` (function) `beacon.c:4138` `DWORD get_image_size(BYTE* buffer)`
+- `get_entry_point_rva` (function) `beacon.c:4144` `DWORD get_entry_point_rva(BYTE* buffer)`
+- `pe_buffer_to_virtual_image` (function) `beacon.c:4150` `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)`
+- `create_suspended_process` (function) `beacon.c:4180` `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)`
+- `get_remote_image_base` (function) `beacon.c:4187` `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)`
+- `update_remote_entry_point` (function) `beacon.c:4281` `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)`
+- `overWrite` (function) `beacon.c:4308` `void overWrite(const char* targetPath, const char* payloadPath)`
+- `cleanSystemLogs` (function) `beacon.c:4415` `void cleanSystemLogs()` -- Limpia el historial de comandos de la consola actual
+- `ensurePersistence` (function) `beacon.c:4452` `BOOL ensurePersistence()`
+- `isSandboxEnvironment` (function) `beacon.c:4513` `BOOL isSandboxEnvironment()`
+- `tryPrivilegeEscalation` (function) `beacon.c:4583` `void tryPrivilegeEscalation()`
+- `executeUACBypass` (function) `beacon.c:4588` `BOOL executeUACBypass(const char* payloadPath)`
+- `scanPort` (function) `beacon.c:4641` `void scanPort(void* arg)`
+- `PortScanner` (function) `beacon.c:4692` `void PortScanner(char* targetIP, int* ports, int numPorts)`
+- `PortScannerWrapper` (function) `beacon.c:4737` `void PortScannerWrapper(void* arg)`
+- `EarlyBirdInject` (function) `beacon.c:4760` `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` -- === EARLY BIRD + SYSCALL INJECTION ===
+- `init_aes_context` (function) `beacon.c:4989` `PacketEncryptionContext* init_aes_context(const char* key_hex)`
+- `retry_http_request` (function) `beacon.c:5007` `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)`
+- `exec_cmd` (function) `beacon.c:5270` `char* exec_cmd(const char* cmd)`
+- `lb2_hex_nibble` (function) `beacon.c:5312` `static int lb2_hex_nibble(char c)`
+- `lb2_parse_pinned_pubkey` (function) `beacon.c:5319` `static int lb2_parse_pinned_pubkey(const char *hex, uint8_t out[32])`
+- `lb2_reset_session` (function) `beacon.c:5334` `static void lb2_reset_session(void)`
+- `lb2_http_request` (function) `beacon.c:5343` `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,
                     ...`
-- `lb2_ensure_session` (function) `beacon.c:5406` `static int lb2_ensure_session(void)`
-- `lb2_get_remote_command` (function) `beacon.c:5442` `static char *lb2_get_remote_command(void)`
-- `lb2_send_report` (function) `beacon.c:5461` `static int lb2_send_report(const char *json_str)`
-- `GetC2Command` (function) `beacon.c:5480` `char* GetC2Command(const char* host, const char* path)`
-- `DownloadToBuffer` (function) `beacon.c:5486` `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
-- `DownloadFromURL` (function) `beacon.c:5585` `BOOL DownloadFromURL(const char* url, const char* filepath)`
-- `encrypt_data` (function) `beacon.c:5616` `char* encrypt_data(const char* data)`
-- `isValidUUID` (function) `beacon.c:5621` `BOOL isValidUUID(const char* uuid)`
-- `deleteFilesDelay` (function) `beacon.c:5646` `void deleteFilesDelay(void* arg)`
-- `executeCommand` (function) `beacon.c:5660` `void executeCommand(void* cmdPtr)`
-- `handleAtomic` (function) `beacon.c:5669` `void handleAtomic(char* command)`
-- `handleDownload` (function) `beacon.c:5792` `BOOL handleDownload(const char* command)` -- === handleDownload: descarga del C2 al beacon ===
-- `SerializeBeaconString` (function) `beacon.c:5812` `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
-- `BeaconDataSerializeString` (function) `beacon.c:5821` `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
-- `go` (function) `beacon.c:5829` `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
-- `hooked` (function) `beacon.c:5852` `int hooked()`
-- `handleAdversary` (function) `beacon.c:5919` `void handleAdversary(char* command)` -- Main command handling function
-- `main` (function) `beacon.c:6474` `int main()`
+- `lb2_ensure_session` (function) `beacon.c:5448` `static int lb2_ensure_session(void)`
+- `lb2_get_remote_command` (function) `beacon.c:5487` `static char *lb2_get_remote_command(void)`
+- `lb2_send_report` (function) `beacon.c:5520` `static int lb2_send_report(const char *json_str)`
+- `GetC2Command` (function) `beacon.c:5541` `char* GetC2Command(const char* host, const char* path)`
+- `DownloadToBuffer` (function) `beacon.c:5547` `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)`
+- `DownloadFromURL` (function) `beacon.c:5648` `BOOL DownloadFromURL(const char* url, const char* filepath)`
+- `encrypt_data` (function) `beacon.c:5679` `char* encrypt_data(const char* data)`
+- `isValidUUID` (function) `beacon.c:5684` `BOOL isValidUUID(const char* uuid)`
+- `deleteFilesDelay` (function) `beacon.c:5709` `void deleteFilesDelay(void* arg)`
+- `executeCommand` (function) `beacon.c:5723` `void executeCommand(void* cmdPtr)`
+- `handleAtomic` (function) `beacon.c:5732` `void handleAtomic(char* command)`
+- `handleDownload` (function) `beacon.c:5855` `BOOL handleDownload(const char* command)` -- === handleDownload: descarga del C2 al beacon ===
+- `SerializeBeaconString` (function) `beacon.c:5875` `void SerializeBeaconString(char* buffer, int* offset, const char* str)`
+- `BeaconDataSerializeString` (function) `beacon.c:5884` `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)`
+- `go` (function) `beacon.c:5892` `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)`
+- `hooked` (function) `beacon.c:5915` `int hooked()`
+- `handleAdversary` (function) `beacon.c:5982` `void handleAdversary(char* command)` -- Main command handling function
+- `main` (function) `beacon.c:6537` `int main()`
 
 ## bof/blister_loader/blister_loader.c
 Depends on: `bof/blister_loader/beacon.h`
@@ -214,45 +231,47 @@ Depends on: `bof/calc/beacon.h`
 ## bof/desktop_vnc/desktop_vnc.c
 - `desktop` (function) `bof/desktop_vnc/desktop_vnc.c:13` `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mouse + keyboard * injection, a...`
 - `BeaconPrintf` (function) `bof/desktop_vnc/desktop_vnc.c:45` `extern void BeaconPrintf(int type, const char *fmt, ...);`
-- `BofPinSections` (function) `bof/desktop_vnc/desktop_vnc.c:46` `extern void BofPinSections(void);`
-- `short` (function) `bof/desktop_vnc/desktop_vnc.c:79` `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
-- `long` (function) `bof/desktop_vnc/desktop_vnc.c:80` `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
-- `heap_get` (function) `bof/desktop_vnc/desktop_vnc.c:145` `static void *heap_get(SIZE_T size)`
-- `heap_drop` (function) `bof/desktop_vnc/desktop_vnc.c:151` `static void heap_drop(void *ptr)`
-- `memzero` (function) `bof/desktop_vnc/desktop_vnc.c:157` `static void memzero(void *dst, SIZE_T len)`
-- `close_handle` (function) `bof/desktop_vnc/desktop_vnc.c:164` `static void close_handle(HANDLE handle)`
-- `rows_differ` (function) `bof/desktop_vnc/desktop_vnc.c:170` `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
-- `load_module` (function) `bof/desktop_vnc/desktop_vnc.c:180` `static void *load_module(const char *name)`
-- `proc_addr` (function) `bof/desktop_vnc/desktop_vnc.c:185` `static void *proc_addr(void *module, const char *name)`
-- `fill_api` (function) `bof/desktop_vnc/desktop_vnc.c:192` `static void fill_api(api_t *api)`
-- `b64_encode` (function) `bof/desktop_vnc/desktop_vnc.c:219` `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
-- `emit_b64` (function) `bof/desktop_vnc/desktop_vnc.c:250` `static void emit_b64(const unsigned char *data, int len, const char *header)`
-- `rle_gray` (function) `bof/desktop_vnc/desktop_vnc.c:281` `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
-- `append_str` (function) `bof/desktop_vnc/desktop_vnc.c:298` `static void append_str(char **cursor, const char *text)`
-- `append_int` (function) `bof/desktop_vnc/desktop_vnc.c:304` `static void append_int(char **cursor, int value)`
-- `parse_tokens` (function) `bof/desktop_vnc/desktop_vnc.c:322` `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
-- `token_int` (function) `bof/desktop_vnc/desktop_vnc.c:341` `static int token_int(const char *token, int fallback)`
-- `go_snap` (function) `bof/desktop_vnc/desktop_vnc.c:358` `static void go_snap(const char *args)`
-- `rgb565_capture` (function) `bof/desktop_vnc/desktop_vnc.c:506` `static void rgb565_capture(vnc_ctx_t *ctx)`
-- `sock_send_all` (function) `bof/desktop_vnc/desktop_vnc.c:563` `static int sock_send_all(SOCKET sock, const char *data, int len)`
-- `sock_recv_fill` (function) `bof/desktop_vnc/desktop_vnc.c:576` `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
-- `put_u16` (function) `bof/desktop_vnc/desktop_vnc.c:589` `static void put_u16(char *dst, int value)`
-- `put_u32` (function) `bof/desktop_vnc/desktop_vnc.c:595` `static void put_u32(char *dst, int value)`
-- `bitrev8` (function) `bof/desktop_vnc/desktop_vnc.c:603` `static unsigned char bitrev8(unsigned char b)`
-- `make_event_name` (function) `bof/desktop_vnc/desktop_vnc.c:611` `static void make_event_name(char *out, int cap)`
-- `vnc_des_encrypt` (function) `bof/desktop_vnc/desktop_vnc.c:626` `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...`
-- `random_challenge` (function) `bof/desktop_vnc/desktop_vnc.c:672` `static void random_challenge(unsigned char out[16])`
-- `char` (function) `bof/desktop_vnc/desktop_vnc.c:675` `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);`
-- `gen_password` (function) `bof/desktop_vnc/desktop_vnc.c:687` `static void gen_password(char out[9])`
-- `rfb_handshake` (function) `bof/desktop_vnc/desktop_vnc.c:700` `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
-- `send_framebuffer_update` (function) `bof/desktop_vnc/desktop_vnc.c:775` `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
-- `rfb_pointer_event` (function) `bof/desktop_vnc/desktop_vnc.c:838` `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
-- `rfb_key_event` (function) `bof/desktop_vnc/desktop_vnc.c:868` `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
-- `serve_client` (function) `bof/desktop_vnc/desktop_vnc.c:967` `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
-- `vnc_server_thread` (function) `bof/desktop_vnc/desktop_vnc.c:1060` `static DWORD WINAPI vnc_server_thread(void *arg)`
-- `go_serve` (function) `bof/desktop_vnc/desktop_vnc.c:1107` `static void go_serve(const char *args)`
-- `go_stop` (function) `bof/desktop_vnc/desktop_vnc.c:1252` `static void go_stop(void)`
-- `go` (function) `bof/desktop_vnc/desktop_vnc.c:1275` `void go(char *args, int alen)`
+- `BofPinSections` (function) `bof/desktop_vnc/desktop_vnc.c:46` `extern unsigned int BofPinSections(void);`
+- `BofUnpinSections` (function) `bof/desktop_vnc/desktop_vnc.c:47` `extern void BofUnpinSections(unsigned int id);`
+- `BofFreeSectionsAndExitThread` (function) `bof/desktop_vnc/desktop_vnc.c:48` `extern void BofFreeSectionsAndExitThread(unsigned int id, unsigned int code);`
+- `short` (function) `bof/desktop_vnc/desktop_vnc.c:81` `typedef unsigned short (WINAPI *htons_t)(unsigned short);`
+- `long` (function) `bof/desktop_vnc/desktop_vnc.c:82` `typedef unsigned long (WINAPI *htonl_t)(unsigned long);`
+- `heap_get` (function) `bof/desktop_vnc/desktop_vnc.c:148` `static void *heap_get(SIZE_T size)`
+- `heap_drop` (function) `bof/desktop_vnc/desktop_vnc.c:154` `static void heap_drop(void *ptr)`
+- `memzero` (function) `bof/desktop_vnc/desktop_vnc.c:160` `static void memzero(void *dst, SIZE_T len)`
+- `close_handle` (function) `bof/desktop_vnc/desktop_vnc.c:167` `static void close_handle(HANDLE handle)`
+- `rows_differ` (function) `bof/desktop_vnc/desktop_vnc.c:173` `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)`
+- `load_module` (function) `bof/desktop_vnc/desktop_vnc.c:183` `static void *load_module(const char *name)`
+- `proc_addr` (function) `bof/desktop_vnc/desktop_vnc.c:188` `static void *proc_addr(void *module, const char *name)`
+- `fill_api` (function) `bof/desktop_vnc/desktop_vnc.c:195` `static void fill_api(api_t *api)`
+- `b64_encode` (function) `bof/desktop_vnc/desktop_vnc.c:222` `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)`
+- `emit_b64` (function) `bof/desktop_vnc/desktop_vnc.c:253` `static void emit_b64(const unsigned char *data, int len, const char *header)`
+- `rle_gray` (function) `bof/desktop_vnc/desktop_vnc.c:284` `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)`
+- `append_str` (function) `bof/desktop_vnc/desktop_vnc.c:301` `static void append_str(char **cursor, const char *text)`
+- `append_int` (function) `bof/desktop_vnc/desktop_vnc.c:307` `static void append_int(char **cursor, int value)`
+- `parse_tokens` (function) `bof/desktop_vnc/desktop_vnc.c:325` `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)`
+- `token_int` (function) `bof/desktop_vnc/desktop_vnc.c:344` `static int token_int(const char *token, int fallback)`
+- `go_snap` (function) `bof/desktop_vnc/desktop_vnc.c:361` `static void go_snap(const char *args)`
+- `rgb565_capture` (function) `bof/desktop_vnc/desktop_vnc.c:509` `static void rgb565_capture(vnc_ctx_t *ctx)`
+- `sock_send_all` (function) `bof/desktop_vnc/desktop_vnc.c:566` `static int sock_send_all(SOCKET sock, const char *data, int len)`
+- `sock_recv_fill` (function) `bof/desktop_vnc/desktop_vnc.c:579` `static int sock_recv_fill(SOCKET sock, char *buffer, int len)`
+- `put_u16` (function) `bof/desktop_vnc/desktop_vnc.c:592` `static void put_u16(char *dst, int value)`
+- `put_u32` (function) `bof/desktop_vnc/desktop_vnc.c:598` `static void put_u32(char *dst, int value)`
+- `bitrev8` (function) `bof/desktop_vnc/desktop_vnc.c:606` `static unsigned char bitrev8(unsigned char b)`
+- `make_event_name` (function) `bof/desktop_vnc/desktop_vnc.c:614` `static void make_event_name(char *out, int cap)`
+- `vnc_des_encrypt` (function) `bof/desktop_vnc/desktop_vnc.c:629` `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...`
+- `random_challenge` (function) `bof/desktop_vnc/desktop_vnc.c:675` `static void random_challenge(unsigned char out[16])`
+- `char` (function) `bof/desktop_vnc/desktop_vnc.c:678` `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);`
+- `gen_password` (function) `bof/desktop_vnc/desktop_vnc.c:690` `static void gen_password(char out[9])`
+- `rfb_handshake` (function) `bof/desktop_vnc/desktop_vnc.c:703` `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)`
+- `send_framebuffer_update` (function) `bof/desktop_vnc/desktop_vnc.c:778` `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)`
+- `rfb_pointer_event` (function) `bof/desktop_vnc/desktop_vnc.c:841` `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)`
+- `rfb_key_event` (function) `bof/desktop_vnc/desktop_vnc.c:871` `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)`
+- `serve_client` (function) `bof/desktop_vnc/desktop_vnc.c:970` `static void serve_client(SOCKET client, vnc_ctx_t *ctx)`
+- `vnc_server_thread` (function) `bof/desktop_vnc/desktop_vnc.c:1063` `static DWORD WINAPI vnc_server_thread(void *arg)`
+- `go_serve` (function) `bof/desktop_vnc/desktop_vnc.c:1113` `static void go_serve(const char *args)`
+- `go_stop` (function) `bof/desktop_vnc/desktop_vnc.c:1268` `static void go_stop(void)`
+- `go` (function) `bof/desktop_vnc/desktop_vnc.c:1291` `void go(char *args, int alen)`
 
 ## bof/etw/etw.c
 Depends on: `bof/etw/beacon.h`
@@ -375,9 +394,9 @@ Imported by: `beacon.c`, `cJSON.c`
 - `sensitive` (function) `cJSON.h:249` `* case_sensitive determines if object keys are treated case sensitive (1) or case insensitive (0) */...`
 
 ## gen_beacon.sh
-- `show_help` (function) `gen_beacon.sh:46` -- === FUNCIONES ===
-- `xor_string` (function) `gen_beacon.sh:236` -- === XOR STRING TO BYTES ===
-- `crc32` (function) `gen_beacon.sh:306`
+- `show_help` (function) `gen_beacon.sh:47` -- === FUNCIONES ===
+- `xor_string` (function) `gen_beacon.sh:242` -- === XOR STRING TO BYTES ===
+- `crc32` (function) `gen_beacon.sh:320`
 
 ## gen_dll_rev.sh
 - `usage` (function) `gen_dll_rev.sh:12` -- === USAGE ===

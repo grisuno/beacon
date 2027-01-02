@@ -1,12 +1,13 @@
 # `COFFLoader3.c`
 
-> Source: [COFFLoader3.c:1](../../COFFLoader3.c#L1) | language `c` | coverage 14.8% | [API index](../index.md)
+> Source: [COFFLoader3.c:1](../../COFFLoader3.c#L1) | language `c` | coverage 25.0% | [API index](../index.md)
 
 ## Contents
 
-- **Structs:** [`COFFSection`](#coffsection), [`COFFRelocation`](#coffrelocation), [`COFFHeader`](#coffheader), [`SymbolHash`](#symbolhash)
-- **Functions:** [`COFF`](#coff), [`BofPinSections`](#bofpinsections), [`handle_relocation`](#handle_relocation), [`__attribute__`](#__attribute__), [`RunCOFF`](#runcoff)
-- **Macros:** [`IMAGE_REL_AMD64_ABSOLUTE`](#image_rel_amd64_absolute), [`IMAGE_REL_AMD64_ADDR64`](#image_rel_amd64_addr64), [`IMAGE_REL_AMD64_ADDR32`](#image_rel_amd64_addr32), [`IMAGE_REL_AMD64_ADDR32NB`](#image_rel_amd64_addr32nb), [`IMAGE_REL_AMD64_REL32`](#image_rel_amd64_rel32), [`IMAGE_REL_AMD64_REL32_1`](#image_rel_amd64_rel32_1), [`IMAGE_REL_AMD64_REL32_2`](#image_rel_amd64_rel32_2), [`IMAGE_REL_AMD64_REL32_3`](#image_rel_amd64_rel32_3), [`IMAGE_REL_AMD64_REL32_4`](#image_rel_amd64_rel32_4), [`IMAGE_REL_AMD64_REL32_5`](#image_rel_amd64_rel32_5), [`IMAGE_REL_AMD64_SECTION`](#image_rel_amd64_section), [`IMAGE_REL_AMD64_SECREL`](#image_rel_amd64_secrel), [`IMAGE_REL_AMD64_SECREL7`](#image_rel_amd64_secrel7), [`IMAGE_REL_AMD64_TOKEN`](#image_rel_amd64_token), [`IMAGE_REL_AMD64_SREL32`](#image_rel_amd64_srel32), [`IMAGE_REL_AMD64_PAIR`](#image_rel_amd64_pair), [`IMAGE_REL_AMD64_SSPAN32`](#image_rel_amd64_sspan32)
+- **Structs:** [`COFFSection`](#coffsection), [`COFFRelocation`](#coffrelocation), [`COFFHeader`](#coffheader), [`bof_pin_entry_t`](#bof_pin_entry_t), [`bof_invocation`](#bof_invocation), [`SymbolHash`](#symbolhash)
+- **Type Aliases:** [`bof_invocation_t`](#bof_invocation_t)
+- **Functions:** [`COFF`](#coff), [`BofPinSections`](#bofpinsections), [`BofUnpinSections`](#bofunpinsections), [`BofFreeSectionsAndExitThread`](#boffreesectionsandexitthread), [`handle_relocation`](#handle_relocation), [`__attribute__`](#__attribute__), [`RunCOFF`](#runcoff)
+- **Macros:** [`IMAGE_REL_AMD64_ABSOLUTE`](#image_rel_amd64_absolute), [`IMAGE_REL_AMD64_ADDR64`](#image_rel_amd64_addr64), [`IMAGE_REL_AMD64_ADDR32`](#image_rel_amd64_addr32), [`IMAGE_REL_AMD64_ADDR32NB`](#image_rel_amd64_addr32nb), [`IMAGE_REL_AMD64_REL32`](#image_rel_amd64_rel32), [`IMAGE_REL_AMD64_REL32_1`](#image_rel_amd64_rel32_1), [`IMAGE_REL_AMD64_REL32_2`](#image_rel_amd64_rel32_2), [`IMAGE_REL_AMD64_REL32_3`](#image_rel_amd64_rel32_3), [`IMAGE_REL_AMD64_REL32_4`](#image_rel_amd64_rel32_4), [`IMAGE_REL_AMD64_REL32_5`](#image_rel_amd64_rel32_5), [`IMAGE_REL_AMD64_SECTION`](#image_rel_amd64_section), [`IMAGE_REL_AMD64_SECREL`](#image_rel_amd64_secrel), [`IMAGE_REL_AMD64_SECREL7`](#image_rel_amd64_secrel7), [`IMAGE_REL_AMD64_TOKEN`](#image_rel_amd64_token), [`IMAGE_REL_AMD64_SREL32`](#image_rel_amd64_srel32), [`IMAGE_REL_AMD64_PAIR`](#image_rel_amd64_pair), [`IMAGE_REL_AMD64_SSPAN32`](#image_rel_amd64_sspan32), [`BOF_MAX_PINS`](#bof_max_pins), [`BOF_TRAMPOLINE_SIZE`](#bof_trampoline_size), [`BOF_TRAMPOLINE_PAGE_SIZE`](#bof_trampoline_page_size), [`BOF_MAX_TRAMPOLINE_PAGES`](#bof_max_trampoline_pages)
 - **Variables:** [`__imp_BeaconPrintf`](#__imp_beaconprintf), [`__imp_BeaconOutput`](#__imp_beaconoutput), [`__imp_BeaconDataParse`](#__imp_beacondataparse), [`__imp_BeaconDataInt`](#__imp_beacondataint), [`__imp_BeaconDataShort`](#__imp_beacondatashort), [`__imp_BeaconDataExtract`](#__imp_beacondataextract), [`__imp_LoadLibraryA`](#__imp_loadlibrarya), [`__imp_LoadLibraryW`](#__imp_loadlibraryw), [`__imp_GetModuleHandleA`](#__imp_getmodulehandlea), [`__imp_GetModuleHandleW`](#__imp_getmodulehandlew), [`__imp_GetProcAddress`](#__imp_getprocaddress), [`__imp_GetLastError`](#__imp_getlasterror), [`__imp_CloseHandle`](#__imp_closehandle), [`__imp_ExitProcess`](#__imp_exitprocess), [`__imp_ExitThread`](#__imp_exitthread), [`__imp_Sleep`](#__imp_sleep), [`__imp_CreateThread`](#__imp_createthread), [`__imp_GetCurrentProcess`](#__imp_getcurrentprocess), [`__imp_GetCurrentProcessId`](#__imp_getcurrentprocessid), [`__imp_GetCurrentThreadId`](#__imp_getcurrentthreadid), [`__imp_GetTickCount`](#__imp_gettickcount), [`__imp_GetTickCount64`](#__imp_gettickcount64), [`__imp_CreateFileA`](#__imp_createfilea), [`__imp_CreateFileW`](#__imp_createfilew), [`__imp_ReadFile`](#__imp_readfile), [`__imp_WriteFile`](#__imp_writefile), [`__imp_SetFilePointer`](#__imp_setfilepointer), [`__imp_SetEndOfFile`](#__imp_setendoffile), [`__imp_DeleteFileA`](#__imp_deletefilea), [`__imp_DeleteFileW`](#__imp_deletefilew), [`__imp_MoveFileA`](#__imp_movefilea), [`__imp_MoveFileW`](#__imp_movefilew), [`__imp_CopyFileA`](#__imp_copyfilea), [`__imp_CopyFileW`](#__imp_copyfilew), [`__imp_GetFileSize`](#__imp_getfilesize), [`__imp_GetFileSizeEx`](#__imp_getfilesizeex), [`__imp_CreateDirectoryA`](#__imp_createdirectorya), [`__imp_CreateDirectoryW`](#__imp_createdirectoryw), [`__imp_RemoveDirectoryA`](#__imp_removedirectorya), [`__imp_RemoveDirectoryW`](#__imp_removedirectoryw), [`__imp_FindFirstFileA`](#__imp_findfirstfilea), [`__imp_FindFirstFileW`](#__imp_findfirstfilew), [`__imp_FindNextFileA`](#__imp_findnextfilea), [`__imp_FindNextFileW`](#__imp_findnextfilew), [`__imp_FindClose`](#__imp_findclose), [`__imp_GetFileAttributesA`](#__imp_getfileattributesa), [`__imp_GetFileAttributesW`](#__imp_getfileattributesw), [`__imp_SetFileAttributesA`](#__imp_setfileattributesa), [`__imp_SetFileAttributesW`](#__imp_setfileattributesw), [`__imp_GetSystemDirectoryA`](#__imp_getsystemdirectorya), [`__imp_GetSystemDirectoryW`](#__imp_getsystemdirectoryw), [`__imp_GetWindowsDirectoryA`](#__imp_getwindowsdirectorya), [`__imp_GetWindowsDirectoryW`](#__imp_getwindowsdirectoryw), [`__imp_GetTempPathA`](#__imp_gettemppatha), [`__imp_GetTempPathW`](#__imp_gettemppathw), [`__imp_GetComputerNameA`](#__imp_getcomputernamea), [`__imp_GetComputerNameW`](#__imp_getcomputernamew), [`__imp_GetUserNameA`](#__imp_getusernamea), [`__imp_GetUserNameW`](#__imp_getusernamew), [`__imp_GetVersionExA`](#__imp_getversionexa), [`__imp_GetVersionExW`](#__imp_getversionexw), [`__imp_GetNativeSystemInfo`](#__imp_getnativesysteminfo), [`__imp_VirtualAlloc`](#__imp_virtualalloc), [`__imp_VirtualFree`](#__imp_virtualfree), [`__imp_VirtualProtect`](#__imp_virtualprotect), [`__imp_VirtualQuery`](#__imp_virtualquery), [`__imp_HeapAlloc`](#__imp_heapalloc), [`__imp_HeapFree`](#__imp_heapfree), [`__imp_LocalAlloc`](#__imp_localalloc), [`__imp_LocalFree`](#__imp_localfree), [`__imp_GlobalAlloc`](#__imp_globalalloc), [`__imp_GlobalFree`](#__imp_globalfree), [`__imp_RtlMoveMemory`](#__imp_rtlmovememory), [`__imp_RtlCopyMemory`](#__imp_rtlcopymemory), [`__imp_RtlFillMemory`](#__imp_rtlfillmemory), [`__imp_RtlZeroMemory`](#__imp_rtlzeromemory), [`__imp_lstrlenA`](#__imp_lstrlena), [`__imp_lstrlenW`](#__imp_lstrlenw), [`__imp_lstrcpyA`](#__imp_lstrcpya), [`__imp_lstrcpyW`](#__imp_lstrcpyw), [`__imp_lstrcatA`](#__imp_lstrcata), [`__imp_lstrcatW`](#__imp_lstrcatw), [`__imp_lstrcmpA`](#__imp_lstrcmpa), [`__imp_lstrcmpW`](#__imp_lstrcmpw), [`__imp_lstrcmpiA`](#__imp_lstrcmpia), [`__imp_lstrcmpiW`](#__imp_lstrcmpiw), [`__imp_MultiByteToWideChar`](#__imp_multibytetowidechar), [`__imp_WideCharToMultiByte`](#__imp_widechartomultibyte), [`__imp_FormatMessageA`](#__imp_formatmessagea), [`__imp_FormatMessageW`](#__imp_formatmessagew), [`__imp_GetEnvironmentVariableA`](#__imp_getenvironmentvariablea), [`__imp_GetEnvironmentVariableW`](#__imp_getenvironmentvariablew), [`__imp_SetEnvironmentVariableA`](#__imp_setenvironmentvariablea), [`__imp_SetEnvironmentVariableW`](#__imp_setenvironmentvariablew), [`__imp_ExpandEnvironmentStringsA`](#__imp_expandenvironmentstringsa), [`__imp_ExpandEnvironmentStringsW`](#__imp_expandenvironmentstringsw), [`__imp_GetCommandLineA`](#__imp_getcommandlinea), [`__imp_GetCommandLineW`](#__imp_getcommandlinew), [`__imp_GetModuleFileNameA`](#__imp_getmodulefilenamea), [`__imp_GetModuleFileNameW`](#__imp_getmodulefilenamew), [`__imp_GetStartupInfoA`](#__imp_getstartupinfoa), [`__imp_GetStartupInfoW`](#__imp_getstartupinfow), [`__imp_FreeLibrary`](#__imp_freelibrary), [`__imp_GetConsoleWindow`](#__imp_getconsolewindow), [`__imp_AllocConsole`](#__imp_allocconsole), [`__imp_FreeConsole`](#__imp_freeconsole), [`__imp_AttachConsole`](#__imp_attachconsole), [`__imp_IsDebuggerPresent`](#__imp_isdebuggerpresent), [`__imp_CheckRemoteDebuggerPresent`](#__imp_checkremotedebuggerpresent), [`__imp_OutputDebugStringA`](#__imp_outputdebugstringa), [`__imp_OutputDebugStringW`](#__imp_outputdebugstringw), [`__imp_OpenProcess`](#__imp_openprocess), [`__imp_OpenProcessToken`](#__imp_openprocesstoken), [`__imp_DuplicateTokenEx`](#__imp_duplicatetokenex), [`__imp_ImpersonateLoggedOnUser`](#__imp_impersonateloggedonuser), [`__imp_RevertToSelf`](#__imp_reverttoself), [`__imp_LookupPrivilegeValueA`](#__imp_lookupprivilegevaluea), [`__imp_LookupPrivilegeValueW`](#__imp_lookupprivilegevaluew), [`__imp_AdjustTokenPrivileges`](#__imp_adjusttokenprivileges), [`__imp_CreateProcessAsUserA`](#__imp_createprocessasusera), [`__imp_CreateProcessAsUserW`](#__imp_createprocessasuserw), [`__imp_RegOpenKeyExA`](#__imp_regopenkeyexa), [`__imp_RegOpenKeyExW`](#__imp_regopenkeyexw), [`__imp_RegCreateKeyExA`](#__imp_regcreatekeyexa), [`__imp_RegCreateKeyExW`](#__imp_regcreatekeyexw), [`__imp_RegSetValueExA`](#__imp_regsetvalueexa), [`__imp_RegSetValueExW`](#__imp_regsetvalueexw), [`__imp_RegQueryValueExA`](#__imp_regqueryvalueexa), [`__imp_RegQueryValueExW`](#__imp_regqueryvalueexw), [`__imp_RegDeleteValueA`](#__imp_regdeletevaluea), [`__imp_RegDeleteValueW`](#__imp_regdeletevaluew), [`__imp_RegCloseKey`](#__imp_regclosekey), [`__imp_RegEnumKeyExA`](#__imp_regenumkeyexa), [`__imp_RegEnumKeyExW`](#__imp_regenumkeyexw), [`__imp_RegEnumValueA`](#__imp_regenumvaluea), [`__imp_RegEnumValueW`](#__imp_regenumvaluew), [`__imp_CryptAcquireContextA`](#__imp_cryptacquirecontexta), [`__imp_CryptAcquireContextW`](#__imp_cryptacquirecontextw), [`__imp_CryptCreateHash`](#__imp_cryptcreatehash), [`__imp_CryptHashData`](#__imp_crypthashdata), [`__imp_CryptDeriveKey`](#__imp_cryptderivekey), [`__imp_CryptEncrypt`](#__imp_cryptencrypt), [`__imp_CryptDecrypt`](#__imp_cryptdecrypt), [`__imp_CryptReleaseContext`](#__imp_cryptreleasecontext), [`__imp_CryptDestroyHash`](#__imp_cryptdestroyhash), [`__imp_CryptDestroyKey`](#__imp_cryptdestroykey), [`__imp_CryptGenRandom`](#__imp_cryptgenrandom), [`__imp_CoInitializeEx`](#__imp_coinitializeex), [`__imp_CoUninitialize`](#__imp_couninitialize), [`__imp_CoCreateInstance`](#__imp_cocreateinstance), [`__imp_CoTaskMemFree`](#__imp_cotaskmemfree), [`__imp_IIDFromString`](#__imp_iidfromstring), [`__imp_StringFromGUID2`](#__imp_stringfromguid2), [`__imp_VariantInit`](#__imp_variantinit), [`__imp_VariantClear`](#__imp_variantclear), [`__imp_VariantChangeType`](#__imp_variantchangetype), [`__imp_SysAllocString`](#__imp_sysallocstring), [`__imp_SysFreeString`](#__imp_sysfreestring), [`__imp_SysStringLen`](#__imp_sysstringlen), [`__imp_SHGetFolderPathA`](#__imp_shgetfolderpatha), [`__imp_SHGetFolderPathW`](#__imp_shgetfolderpathw), [`__imp_SHGetKnownFolderPath`](#__imp_shgetknownfolderpath), [`__imp_PathFileExistsA`](#__imp_pathfileexistsa), [`__imp_PathFileExistsW`](#__imp_pathfileexistsw), [`__imp_PathCombineA`](#__imp_pathcombinea), [`__imp_PathCombineW`](#__imp_pathcombinew), [`__imp_GetDesktopWindow`](#__imp_getdesktopwindow), [`__imp_GetShellWindow`](#__imp_getshellwindow), [`__imp_FindWindowA`](#__imp_findwindowa), [`__imp_FindWindowW`](#__imp_findwindoww), [`__imp_EnumWindows`](#__imp_enumwindows), [`__imp_GetWindowTextA`](#__imp_getwindowtexta), [`__imp_GetWindowTextW`](#__imp_getwindowtextw), [`__imp_GetClassNameA`](#__imp_getclassnamea), [`__imp_GetClassNameW`](#__imp_getclassnamew), [`__imp_SendMessageA`](#__imp_sendmessagea), [`__imp_SendMessageW`](#__imp_sendmessagew), [`__imp_EnumProcesses`](#__imp_enumprocesses), [`__imp_EnumProcessModules`](#__imp_enumprocessmodules), [`__imp_GetModuleBaseNameA`](#__imp_getmodulebasenamea), [`__imp_GetModuleBaseNameW`](#__imp_getmodulebasenamew), [`__imp_GetModuleInformation`](#__imp_getmoduleinformation), [`__imp_WSASocketA`](#__imp_wsasocketa), [`__imp_WSASocketW`](#__imp_wsasocketw), [`__imp_WSAStartup`](#__imp_wsastartup), [`__imp_WSACleanup`](#__imp_wsacleanup), [`__imp_bind`](#__imp_bind), [`__imp_listen`](#__imp_listen), [`__imp_accept`](#__imp_accept), [`__imp_connect`](#__imp_connect), [`__imp_send`](#__imp_send), [`__imp_recv`](#__imp_recv), [`__imp_closesocket`](#__imp_closesocket), [`__imp_ioctlsocket`](#__imp_ioctlsocket), [`__imp_gethostname`](#__imp_gethostname), [`__imp_gethostbyname`](#__imp_gethostbyname), [`__imp_getaddrinfo`](#__imp_getaddrinfo), [`__imp_freeaddrinfo`](#__imp_freeaddrinfo), [`__imp_htons`](#__imp_htons), [`__imp_ntohs`](#__imp_ntohs), [`__imp_htonl`](#__imp_htonl), [`__imp_ntohl`](#__imp_ntohl), [`__imp_NetUserEnum`](#__imp_netuserenum), [`__imp_NetLocalGroupEnum`](#__imp_netlocalgroupenum), [`__imp_NetShareEnum`](#__imp_netshareenum), [`__imp_NetWkstaUserEnum`](#__imp_netwkstauserenum), [`__imp_NetSessionEnum`](#__imp_netsessionenum), [`__imp_NetApiBufferFree`](#__imp_netapibufferfree), [`__imp_WNetOpenEnumA`](#__imp_wnetopenenuma), [`__imp_WNetOpenEnumW`](#__imp_wnetopenenumw), [`__imp_WNetEnumResourceA`](#__imp_wnetenumresourcea), [`__imp_WNetEnumResourceW`](#__imp_wnetenumresourcew), [`__imp_WNetCloseEnum`](#__imp_wnetcloseenum), [`__imp__stricmp`](#__imp__stricmp), [`__imp_Process32Next`](#__imp_process32next), [`__imp_IsWow64Process`](#__imp_iswow64process), [`__imp_Process32First`](#__imp_process32first), [`__imp_CreateToolhelp32Snapshot`](#__imp_createtoolhelp32snapshot), [`__imp_select`](#__imp_select), [`__imp_CreateProcessA`](#__imp_createprocessa), [`__imp_CreateProcessW`](#__imp_createprocessw), [`__imp_SuspendThread`](#__imp_suspendthread), [`__imp_OpenThread`](#__imp_openthread), [`__imp_Thread32First`](#__imp_thread32first), [`__imp_Thread32Next`](#__imp_thread32next), [`__imp_NtQueryInformationThread`](#__imp_ntqueryinformationthread), [`g_pNtCreateFileUnhooked`](#g_pntcreatefileunhooked), [`g_pNtWriteVirtualMemoryUnhooked`](#g_pntwritevirtualmemoryunhooked), [`g_pNtProtectVirtualMemoryUnhooked`](#g_pntprotectvirtualmemoryunhooked), [`g_pNtResumeThreadUnhooked`](#g_pntresumethreadunhooked), [`g_pNtCreateThreadExUnhooked`](#g_pntcreatethreadexunhooked)
 
 ## Type Diagram
@@ -20,6 +21,12 @@ classDiagram
     <<struct>> COFFRelocation
     class COFFHeader
     <<struct>> COFFHeader
+    class bof_invocation_t
+    <<type_alias>> bof_invocation_t
+    class bof_pin_entry_t
+    <<struct>> bof_pin_entry_t
+    class bof_invocation
+    <<struct>> bof_invocation
     class SymbolHash
     <<struct>> SymbolHash
 ```
@@ -78,9 +85,9 @@ typedef struct
 
 ---
 
-<a id="symbolhash"></a>
+<a id="bof_pin_entry_t"></a>
 
-### `SymbolHash`
+### `bof_pin_entry_t`
 
 `struct` | [COFFLoader3.c:629](../../COFFLoader3.c#L629)
 
@@ -88,7 +95,47 @@ typedef struct
 typedef struct
 ```
 
+---
+
+<a id="bof_invocation"></a>
+
+### `bof_invocation`
+
+`struct` | [COFFLoader3.c:640](../../COFFLoader3.c#L640)
+
+```c
+struct bof_invocation
+```
+
+---
+
+<a id="symbolhash"></a>
+
+### `SymbolHash`
+
+`struct` | [COFFLoader3.c:824](../../COFFLoader3.c#L824)
+
+```c
+typedef struct
+```
+
 === Symbol table by hash ===
+
+---
+
+## Type Aliases
+
+<a id="bof_invocation_t"></a>
+
+### `bof_invocation_t`
+
+`type_alias` | [COFFLoader3.c:626](../../COFFLoader3.c#L626)
+
+```c
+typedef struct bof_invocation bof_invocation_t;
+```
+
+=== BOF persistence: per-invocation pin registry and trampoline pool === define BOF_MAX_PINS 64 define BOF_TRAMPOLINE_SIZE 16 define BOF_TRAMPOLINE_PAGE_SIZE 4096 define BOF_MAX_TRAMPOLINE_PAGES 64
 
 ---
 
@@ -118,11 +165,58 @@ typedef struct
 
 ### `BofPinSections`
 
-`function` | [COFFLoader3.c:624](../../COFFLoader3.c#L624)
+`function` | [COFFLoader3.c:708](../../COFFLoader3.c#L708)
 
 ```c
-void BofPinSections(void)
+uint32_t BofPinSections(void)
 ```
+
+Opt-in: a BOF that spawns a persistent thread calls BofPinSections() so RunCOFF transfers its sections and trampoline pool to the pin instead of VirtualFree'ing them when go() returns.
+
+**Returns:** `uint32_t`
+
+---
+
+<a id="bofunpinsections"></a>
+
+### `BofUnpinSections`
+
+`function` | [COFFLoader3.c:747](../../COFFLoader3.c#L747)
+
+```c
+void BofUnpinSections(uint32_t id)
+```
+
+Release a pin.
+
+When called from the BOF invocation that owns the pin, the resources are handed back to that invocation so RunCOFF's cleanup frees them after the BOF returns (unmapping the BOF's own code mid-call would crash). From any other thread the resources are freed immediately.
+
+**Parameters**
+
+| Name | Type | Default | Description |
+|---|---|---|---|
+| `id` | `uint32_t` |  |  |
+
+---
+
+<a id="boffreesectionsandexitthread"></a>
+
+### `BofFreeSectionsAndExitThread`
+
+`function` | [COFFLoader3.c:781](../../COFFLoader3.c#L781)
+
+```c
+void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code)
+```
+
+Free all pinned resources for id and terminate the calling thread without returning into the BOF's (now unmapped) sections.
+
+**Parameters**
+
+| Name | Type | Default | Description |
+|---|---|---|---|
+| `id` | `uint32_t` |  |  |
+| `code` | `uint32_t` |  |  |
 
 ---
 
@@ -130,7 +224,7 @@ void BofPinSections(void)
 
 ### `handle_relocation`
 
-`function` | [COFFLoader3.c:930](../../COFFLoader3.c#L930)
+`function` | [COFFLoader3.c:1142](../../COFFLoader3.c#L1142)
 
 ```c
 BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, void** sections, const char* sym_name, void* base_addr)
@@ -159,7 +253,7 @@ BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target, void
 
 ### `__attribute__`
 
-`function` | [COFFLoader3.c:1093](../../COFFLoader3.c#L1093)
+`function` | [COFFLoader3.c:1305](../../COFFLoader3.c#L1305)
 
 ```c
 __attribute__((noinline)) static void call_go_aligned(void* func, char* arg1, int arg2)
@@ -183,7 +277,7 @@ This file is allowed to use #ifdefs and toggle things by compiler versions.  Fro
 
 ### `RunCOFF`
 
-`function` | [COFFLoader3.c:1102](../../COFFLoader3.c#L1102)
+`function` | [COFFLoader3.c:1314](../../COFFLoader3.c#L1314)
 
 ```c
 int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char* argumentdata, int argumentSize)
@@ -413,6 +507,56 @@ Definiciones completas de relocaciones x64
 
 ```c
 #define IMAGE_REL_AMD64_SSPAN32
+```
+
+---
+
+<a id="bof_max_pins"></a>
+
+### `BOF_MAX_PINS`
+
+`macro` | [COFFLoader3.c:622](../../COFFLoader3.c#L622)
+
+```c
+#define BOF_MAX_PINS
+```
+
+=== BOF persistence: per-invocation pin registry and trampoline pool ===
+
+---
+
+<a id="bof_trampoline_size"></a>
+
+### `BOF_TRAMPOLINE_SIZE`
+
+`macro` | [COFFLoader3.c:623](../../COFFLoader3.c#L623)
+
+```c
+#define BOF_TRAMPOLINE_SIZE
+```
+
+---
+
+<a id="bof_trampoline_page_size"></a>
+
+### `BOF_TRAMPOLINE_PAGE_SIZE`
+
+`macro` | [COFFLoader3.c:624](../../COFFLoader3.c#L624)
+
+```c
+#define BOF_TRAMPOLINE_PAGE_SIZE
+```
+
+---
+
+<a id="bof_max_trampoline_pages"></a>
+
+### `BOF_MAX_TRAMPOLINE_PAGES`
+
+`macro` | [COFFLoader3.c:625](../../COFFLoader3.c#L625)
+
+```c
+#define BOF_MAX_TRAMPOLINE_PAGES
 ```
 
 ---

@@ -49,7 +49,7 @@ flowchart LR
 
 ### `u8`
 
-`type_alias` | [lb2/curve25519-donna.c:54](../../lb2/curve25519-donna.c#L54)
+`type_alias` | [lb2/curve25519-donna.c:59](../../lb2/curve25519-donna.c#L59)
 
 ```c
 typedef uint8_t u8;
@@ -63,7 +63,7 @@ ifdef _MSC_VER define inline __inline endif
 
 ### `s32`
 
-`type_alias` | [lb2/curve25519-donna.c:56](../../lb2/curve25519-donna.c#L56)
+`type_alias` | [lb2/curve25519-donna.c:61](../../lb2/curve25519-donna.c#L61)
 
 ```c
 typedef int32_t s32;
@@ -75,7 +75,7 @@ typedef int32_t s32;
 
 ### `limb`
 
-`type_alias` | [lb2/curve25519-donna.c:57](../../lb2/curve25519-donna.c#L57)
+`type_alias` | [lb2/curve25519-donna.c:62](../../lb2/curve25519-donna.c#L62)
 
 ```c
 typedef int64_t limb;
@@ -89,7 +89,7 @@ typedef int64_t limb;
 
 ### `div_by_2_26`
 
-`function` | [lb2/curve25519-donna.c:248](../../lb2/curve25519-donna.c#L248)
+`function` | [lb2/curve25519-donna.c:253](../../lb2/curve25519-donna.c#L253)
 
 ```c
 static inline limb div_by_2_26(const limb v)
@@ -109,7 +109,7 @@ static inline limb div_by_2_26(const limb v)
 
 ### `div_by_2_25`
 
-`function` | [lb2/curve25519-donna.c:264](../../lb2/curve25519-donna.c#L264)
+`function` | [lb2/curve25519-donna.c:269](../../lb2/curve25519-donna.c#L269)
 
 ```c
 static inline limb div_by_2_25(const limb v)
@@ -129,7 +129,7 @@ static inline limb div_by_2_25(const limb v)
 
 ### `fmul`
 
-`function` | [lb2/curve25519-donna.c:329](../../lb2/curve25519-donna.c#L329)
+`function` | [lb2/curve25519-donna.c:334](../../lb2/curve25519-donna.c#L334)
 
 ```c
 static void fmul(limb *output, const limb *in, const limb *in2)
@@ -151,7 +151,7 @@ static void fmul(limb *output, const limb *in, const limb *in2)
 
 ### `fsquare`
 
-`function` | [lb2/curve25519-donna.c:411](../../lb2/curve25519-donna.c#L411)
+`function` | [lb2/curve25519-donna.c:416](../../lb2/curve25519-donna.c#L416)
 
 ```c
 static void fsquare(limb *output, const limb *in)
@@ -170,7 +170,7 @@ static void fsquare(limb *output, const limb *in)
 
 ### `fexpand`
 
-`function` | [lb2/curve25519-donna.c:425](../../lb2/curve25519-donna.c#L425)
+`function` | [lb2/curve25519-donna.c:430](../../lb2/curve25519-donna.c#L430)
 
 ```c
 static void fexpand(limb *output, const u8 *input)
@@ -193,7 +193,7 @@ static void fexpand(limb *output, const u8 *input)
 
 ### `fcontract`
 
-`function` | [lb2/curve25519-donna.c:472](../../lb2/curve25519-donna.c#L472)
+`function` | [lb2/curve25519-donna.c:477](../../lb2/curve25519-donna.c#L477)
 
 ```c
 static void fcontract(u8 *output, limb *input_limbs)
@@ -216,7 +216,7 @@ static void fcontract(u8 *output, limb *input_limbs)
 
 ### `swap_conditional`
 
-`function` | [lb2/curve25519-donna.c:710](../../lb2/curve25519-donna.c#L710)
+`function` | [lb2/curve25519-donna.c:715](../../lb2/curve25519-donna.c#L715)
 
 ```c
 static void swap_conditional(limb a[19], limb b[19], limb iswap)
@@ -236,7 +236,7 @@ static void swap_conditional(limb a[19], limb b[19], limb iswap)
 
 ### `crecip`
 
-`function` | [lb2/curve25519-donna.c:777](../../lb2/curve25519-donna.c#L777)
+`function` | [lb2/curve25519-donna.c:782](../../lb2/curve25519-donna.c#L782)
 
 ```c
 static void crecip(limb *out, const limb *z)
@@ -257,7 +257,7 @@ static void crecip(limb *out, const limb *z)
 
 ### `curve25519_donna`
 
-`function` | [lb2/curve25519-donna.c:844](../../lb2/curve25519-donna.c#L844)
+`function` | [lb2/curve25519-donna.c:849](../../lb2/curve25519-donna.c#L849)
 
 ```c
 int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)
@@ -283,7 +283,7 @@ int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)
 
 ### `inline`
 
-`macro` `inline` | [lb2/curve25519-donna.c:52](../../lb2/curve25519-donna.c#L52)
+`macro` `inline` | [lb2/curve25519-donna.c:57](../../lb2/curve25519-donna.c#L57)
 
 ```c
 #define inline
@@ -295,7 +295,7 @@ int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)
 
 ### `F`
 
-`macro` | [lb2/curve25519-donna.c:426](../../lb2/curve25519-donna.c#L426)
+`macro` | [lb2/curve25519-donna.c:431](../../lb2/curve25519-donna.c#L431)
 
 ```c
 #define F(n,start,shift,mask)
@@ -309,7 +309,7 @@ int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)
 
 ### `F`
 
-`macro` | [lb2/curve25519-donna.c:594](../../lb2/curve25519-donna.c#L594)
+`macro` | [lb2/curve25519-donna.c:599](../../lb2/curve25519-donna.c#L599)
 
 ```c
 #define F(i, s)

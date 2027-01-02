@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 26 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (260 symbols).
+This community groups 26 file(s) rooted at `bof/test` with dominant language c (cohesion 0.97). Central symbols: `AES256_KEYLEN`, `AES_BLOCKLEN`, `AES_CFB_encrypt_buffer`, `AES_ctx`, `AES_init_ctx`, `AF_INET`, `AddRoundKey`, `BEACON_H`. Core file: `COFFLoader3.c` (274 symbols).
 
 ## Files
 
@@ -27,7 +27,7 @@ This community groups 26 file(s) rooted at `bof/test` with dominant language c (
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| `COFFLoader3.c` | c | utility | 260 | no |
+| `COFFLoader3.c` | c | utility | 274 | no |
 | `beacon.h` | h | utility | 4 | no |
 
 ### `bof/blister_loader` (2 files)

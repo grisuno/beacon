@@ -3,6 +3,51 @@ Previous: [SYMBOLS_p3.md](SYMBOLS_p3.md)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont` | function | `lb2/mlkem/polyvec.h:18` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont(polyvec *r);` |
+| `PQCLEAN_MLKEM768_CLEAN_polyvec_ntt` | function | `lb2/mlkem/polyvec.h:17` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_ntt(polyvec *r);` |
+| `PQCLEAN_MLKEM768_CLEAN_polyvec_reduce` | function | `lb2/mlkem/polyvec.h:22` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_reduce(polyvec *r);` |
+| `PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes` | function | `lb2/mlkem/polyvec.h:14` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes(uint8_t r[KYBER_POLYVECBYTES], const polyvec *a);` |
+| `polyvec` | struct | `lb2/mlkem/polyvec.h:7` | `` |
+| `PQCLEAN_MLKEM768_CLEAN_barrett_reduce` | function | `lb2/mlkem/reduce.c:34` | `int16_t PQCLEAN_MLKEM768_CLEAN_barrett_reduce(int16_t a)` |
+| `PQCLEAN_MLKEM768_CLEAN_montgomery_reduce` | function | `lb2/mlkem/reduce.c:16` | `int16_t PQCLEAN_MLKEM768_CLEAN_montgomery_reduce(int32_t a)` |
+| `MONT` | macro | `lb2/mlkem/reduce.h:6` | `#define MONT` |
+| `PQCLEAN_MLKEM768_CLEAN_REDUCE_H` | macro | `lb2/mlkem/reduce.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_REDUCE_H` |
+| `PQCLEAN_MLKEM768_CLEAN_barrett_reduce` | function | `lb2/mlkem/reduce.h:11` | `int16_t PQCLEAN_MLKEM768_CLEAN_barrett_reduce(int16_t a);` |
+| `PQCLEAN_MLKEM768_CLEAN_montgomery_reduce` | function | `lb2/mlkem/reduce.h:9` | `int16_t PQCLEAN_MLKEM768_CLEAN_montgomery_reduce(int32_t a);` |
+| `QINV` | macro | `lb2/mlkem/reduce.h:7` | `#define QINV` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb` | function | `lb2/mlkem/symmetric-shake.c:18` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb(xof_state *state,         const uint8_t seed[KY...` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf` | function | `lb2/mlkem/symmetric-shake.c:42` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf(uint8_t *out, size_t outlen, const uint8_t key[KYB...` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf` | function | `lb2/mlkem/symmetric-shake.c:62` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf(uint8_t out[KYBER_SSBYTES], const uint8_t key[KY...` |
+| `PQCLEAN_MLKEM768_CLEAN_SYMMETRIC_H` | macro | `lb2/mlkem/symmetric.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_SYMMETRIC_H` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb` | function | `lb2/mlkem/symmetric.h:11` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb(xof_state *s, const uint8_t seed[KYBER_SYMBYTES], uint8_t x...` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf` | function | `lb2/mlkem/symmetric.h:16` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf(uint8_t *out, size_t outlen, const uint8_t key[KYBER_SYMBYTES]...` |
+| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf` | function | `lb2/mlkem/symmetric.h:18` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf(uint8_t out[KYBER_SSBYTES], const uint8_t key[KYBER_SYMBYTES]...` |
+| `XOF_BLOCKBYTES` | macro | `lb2/mlkem/symmetric.h:20` | `#define XOF_BLOCKBYTES` |
+| `hash_g` | macro | `lb2/mlkem/symmetric.h:23` | `#define hash_g(OUT, IN, INBYTES)` |
+| `hash_h` | macro | `lb2/mlkem/symmetric.h:22` | `#define hash_h(OUT, IN, INBYTES)` |
+| `prf` | macro | `lb2/mlkem/symmetric.h:27` | `#define prf(OUT, OUTBYTES, KEY, NONCE)` |
+| `rkprf` | macro | `lb2/mlkem/symmetric.h:28` | `#define rkprf(OUT, KEY, INPUT)` |
+| `xof_absorb` | macro | `lb2/mlkem/symmetric.h:24` | `#define xof_absorb(STATE, SEED, X, Y)` |
+| `xof_ctx_release` | macro | `lb2/mlkem/symmetric.h:26` | `#define xof_ctx_release(STATE)` |
+| `xof_squeezeblocks` | macro | `lb2/mlkem/symmetric.h:25` | `#define xof_squeezeblocks(OUT, OUTBLOCKS, STATE)` |
+| `xof_state` | type_alias | `lb2/mlkem/symmetric.h:7` | `typedef shake128ctx xof_state;` |
+| `PQCLEAN_MLKEM768_CLEAN_cmov` | function | `lb2/mlkem/verify.c:41` | `void PQCLEAN_MLKEM768_CLEAN_cmov(uint8_t *r, const uint8_t *x, size_t len, uint8_t b)` |
+| `PQCLEAN_MLKEM768_CLEAN_cmov_int16` | function | `lb2/mlkem/verify.c:64` | `void PQCLEAN_MLKEM768_CLEAN_cmov_int16(int16_t *r, int16_t v, uint16_t b)` |
+| `PQCLEAN_MLKEM768_CLEAN_verify` | function | `lb2/mlkem/verify.c:17` | `int PQCLEAN_MLKEM768_CLEAN_verify(const uint8_t *a, const uint8_t *b, size_t len)` |
+| `PQCLEAN_MLKEM768_CLEAN_VERIFY_H` | macro | `lb2/mlkem/verify.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_VERIFY_H` |
+| `PQCLEAN_MLKEM768_CLEAN_cmov` | function | `lb2/mlkem/verify.h:9` | `void PQCLEAN_MLKEM768_CLEAN_cmov(uint8_t *r, const uint8_t *x, size_t len, uint8_t b);` |
+| `PQCLEAN_MLKEM768_CLEAN_cmov_int16` | function | `lb2/mlkem/verify.h:11` | `void PQCLEAN_MLKEM768_CLEAN_cmov_int16(int16_t *r, int16_t v, uint16_t b);` |
+| `PQCLEAN_MLKEM768_CLEAN_verify` | function | `lb2/mlkem/verify.h:7` | `int PQCLEAN_MLKEM768_CLEAN_verify(const uint8_t *a, const uint8_t *b, size_t len);` |
+| `PQCLEAN_randombytes` | function | `lb2/randombytes_impl.c:16` | `int PQCLEAN_randombytes(uint8_t *output, size_t n)` |
+| `braced` | function | `render_template.py:22` | `def braced(match)` |
+| `main` | function | `render_template.py:39` | `def main(argv)` |
+| `render` | function | `render_template.py:17` | `def render(template, environ)` |
+| `variable` | function | `render_template.py:29` | `def variable(match)` |
+| `AA_JITTER_SLEEP` | macro | `stub.c:155` | `#define AA_JITTER_SLEEP` |
+| `AA_SKIP_BIOS` | macro | `stub.c:152` | `#define AA_SKIP_BIOS` |
+| `AA_SKIP_DEBUGGER` | macro | `stub.c:151` | `#define AA_SKIP_DEBUGGER` |
+| `AA_SKIP_RAM` | macro | `stub.c:154` | `#define AA_SKIP_RAM` |
+| `AA_SKIP_UPTIME` | macro | `stub.c:153` | `#define AA_SKIP_UPTIME` |
 | `C2_HOST_A` | macro | `stub.c:13` | `#define C2_HOST_A` |
 | `C2_PATH` | macro | `stub.c:15` | `#define C2_PATH` |
 | `C2_PORT` | macro | `stub.c:14` | `#define C2_PORT` |

@@ -1,6 +1,6 @@
 # GraphRAG Community Reports
 
-Entities: 1675 | Relationships: 2530 | Communities: 5 | Themes: 3 | Text units: 1513
+Entities: 1720 | Relationships: 2581 | Communities: 5 | Themes: 3 | Text units: 1558
 
 Query with `readmenator . ask "<question>"` (local: BM25 + Personalized PageRank; global: map-reduce over these reports) or the MCP tool `readmenator.graphrag`.
 
@@ -46,7 +46,7 @@ Theme of 2 communities and 22 files: lb2/mlkem (18 files, rating 6.0); lb2/commo
 Theme of 1 communities and 14 files: unassigned files (14 files, rating 2.3).
 
 - [unassigned files] `app.py` ranks 1 by PageRank, 0 importers, 0 symbols: This file is part of Black Basalt Beacon.
-- [unassigned files] `bof/desktop_vnc/desktop_vnc.c` ranks 2 by PageRank, 0 importers, 74 symbols.
+- [unassigned files] `bof/desktop_vnc/desktop_vnc.c` ranks 2 by PageRank, 0 importers, 76 symbols.
 - Key entities: file:bof/desktop_vnc/desktop_vnc.c, file:stub.c
 - Children: c4
 - Theme rating = highest child community rating.
@@ -58,7 +58,7 @@ Theme of 1 communities and 14 files: unassigned files (14 files, rating 2.3).
 - `bof/test/beacon.h` ranks 1 by PageRank, 15 importers, 4 symbols.
 - `beacon.h` ranks 2 by PageRank, 2 importers, 4 symbols.
 - `bof/blister_loader/beacon.h` ranks 3 by PageRank, 1 importers, 4 symbols.
-- Hotspot `COFFLoader3.c`: 260 symbols, 7 connections (score 0.52).
+- Hotspot `COFFLoader3.c`: 274 symbols, 7 connections (score 0.52).
 - Hotspot `beacon.h`: 4 symbols, 24 connections (score 0.43).
 - Surprising bridge: beacon.h <-> compat.h (10 hops across communities).
 - Key entities: file:COFFLoader3.c, file:bof/test/sock5.c, file:bof/test/upload.c, file:bof/blister_loader/blister_loader.c, file:bof/test/beacon.h, file:bof/test/persistsvc.c, file:bof/test/disablelog.c, file:bof/test/vncrelay.c
@@ -85,10 +85,10 @@ Theme of 1 communities and 14 files: unassigned files (14 files, rating 2.3).
 - `lb2/common/randombytes.h` ranks 1 by PageRank, 4 importers, 3 symbols: randombytes: Write `n` bytes of high quality random bytes to `buf`  define randombytes     PQCLEAN_randombytes
 - `aes.h` ranks 2 by PageRank, 3 importers, 21 symbols: #define the macros below to 1/0 to enable/disable the mode of operation.
 - `cJSON.h` ranks 3 by PageRank, 2 importers, 37 symbols: cJSON: #define cJSON_Invalid (0) #define cJSON_False  (1 << 0) #define cJSON_True   (1 << 1) #define cJSON_NULL   (1 << 2) #define cJSON_Number (1 << 3) #define cJSON_String (1 << 4) #define cJSON_Array  (1 << 5) #define cJSON_Object (1...
-- Hotspot `beacon.c`: 220 symbols, 34 connections (score 0.94).
-- Hotspot `cJSON.c`: 125 symbols, 10 connections (score 0.37).
-- Dataflow: 13 INFERRED issues (first: UNCHECKED_ALLOC in extract_shellcode).
-- Key entities: file:beacon.c, file:cJSON.c, file:lb2/common/sha2.c, file:lb2/lb2.c, file:aes.c, file:cJSON.h, file:lb2/lb2.h, file:lb2/common/sha2.h
+- Hotspot `beacon.c`: 224 symbols, 34 connections (score 0.93).
+- Hotspot `cJSON.c`: 125 symbols, 10 connections (score 0.36).
+- Dataflow: 14 INFERRED issues (first: UNCHECKED_ALLOC in extract_shellcode).
+- Key entities: file:beacon.c, file:cJSON.c, file:lb2/lb2.c, file:lb2/common/sha2.c, file:aes.c, file:lb2/lb2.h, file:cJSON.h, file:lb2/common/sha2.h
 - Rating 3.0/10 = 7 x PageRank share 0.42 + 3 x risk 0.00. Internal imports: 13.
 
 ## unassigned files (`c4`, community, rating 2.3)
@@ -96,10 +96,10 @@ Theme of 1 communities and 14 files: unassigned files (14 files, rating 2.3).
 14 files under root (sh 7, c 4, py 3), mostly utility. Core file app.py (PageRank 0.0084, imported by 0 files): This file is part of Black Basalt Beacon. Key abstractions: api_t, vnc_ctx_t, desktop, WIN32_LEAN_AND_MEAN, CALLBACK_OUTPUT, CALLBACK_ERROR.
 
 - `app.py` ranks 1 by PageRank, 0 importers, 0 symbols: This file is part of Black Basalt Beacon.
-- `bof/desktop_vnc/desktop_vnc.c` ranks 2 by PageRank, 0 importers, 74 symbols.
+- `bof/desktop_vnc/desktop_vnc.c` ranks 2 by PageRank, 0 importers, 76 symbols.
 - `bof/test/make_table.c` ranks 3 by PageRank, 0 importers, 2 symbols.
 - Hotspot `stub.c`: 30 symbols, 6 connections (score 0.15).
-- Hotspot `bof/desktop_vnc/desktop_vnc.c`: 74 symbols, 2 connections (score 0.15).
+- Hotspot `bof/desktop_vnc/desktop_vnc.c`: 76 symbols, 2 connections (score 0.15).
 - Dataflow: 3 INFERRED issues (first: DEAD_STORE in random_challenge).
 - Key entities: file:bof/desktop_vnc/desktop_vnc.c, file:stub.c, file:lb2/curve25519-donna.c, file:generate_hashs.py, file:render_template.py, file:gen_beacon.sh, file:gen_module.sh, file:bof/test/make_table.c
 - Rating 2.3/10 = 7 x PageRank share 0.32 + 3 x risk 0.00. Internal imports: 0.

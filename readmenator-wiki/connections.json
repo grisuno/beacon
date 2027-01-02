@@ -35,7 +35,7 @@
     "community_a": 2,
     "community_b": 3,
     "connection_type": "shares_context",
-    "explanation": "Inferred shared context (language h and layer utility) with no import path between community 2 (root) and community 3 (lb2/common).",
+    "explanation": "Inferred shared context (layer utility) with no import path between community 2 (root) and community 3 (lb2/common).",
     "strength": 0.5,
     "confidence": "INFERRED"
   },

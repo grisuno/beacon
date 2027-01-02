@@ -3,8 +3,17 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md), [SYMBOLS_p3.md]
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `BofFreeSectionsAndExitThread` | function | `COFFLoader.h:28` | `void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code);` |
+| `BofPinSections` | function | `COFFLoader.h:26` | `uint32_t BofPinSections(void);` |
+| `BofUnpinSections` | function | `COFFLoader.h:27` | `void BofUnpinSections(uint32_t id);` |
 | `COFFLOADER_H` | macro | `COFFLoader.h:21` | `#define COFFLOADER_H` |
-| `BofPinSections` | function | `COFFLoader3.c:624` | `void BofPinSections(void)` |
+| `BOF_MAX_PINS` | macro | `COFFLoader3.c:622` | `#define BOF_MAX_PINS` |
+| `BOF_MAX_TRAMPOLINE_PAGES` | macro | `COFFLoader3.c:625` | `#define BOF_MAX_TRAMPOLINE_PAGES` |
+| `BOF_TRAMPOLINE_PAGE_SIZE` | macro | `COFFLoader3.c:624` | `#define BOF_TRAMPOLINE_PAGE_SIZE` |
+| `BOF_TRAMPOLINE_SIZE` | macro | `COFFLoader3.c:623` | `#define BOF_TRAMPOLINE_SIZE` |
+| `BofFreeSectionsAndExitThread` | function | `COFFLoader3.c:781` | `void BofFreeSectionsAndExitThread(uint32_t id, uint32_t code)` |
+| `BofPinSections` | function | `COFFLoader3.c:708` | `uint32_t BofPinSections(void)` |
+| `BofUnpinSections` | function | `COFFLoader3.c:747` | `void BofUnpinSections(uint32_t id)` |
 | `COFF` | function | `COFFLoader3.c:6` | `* * PURPOSE * This module implements a custom COFF (Common Object File Format) loader * designed specifically for...` |
 | `COFFHeader` | struct | `COFFLoader3.c:600` | `` |
 | `COFFRelocation` | struct | `COFFLoader3.c:579` | `` |
@@ -26,9 +35,9 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md), [SYMBOLS_p3.md]
 | `IMAGE_REL_AMD64_SREL32` | macro | `COFFLoader3.c:562` | `#define IMAGE_REL_AMD64_SREL32` |
 | `IMAGE_REL_AMD64_SSPAN32` | macro | `COFFLoader3.c:564` | `#define IMAGE_REL_AMD64_SSPAN32` |
 | `IMAGE_REL_AMD64_TOKEN` | macro | `COFFLoader3.c:561` | `#define IMAGE_REL_AMD64_TOKEN` |
-| `RunCOFF` | function | `COFFLoader3.c:1102` | `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...` |
-| `SymbolHash` | struct | `COFFLoader3.c:629` | `` |
-| `__attribute__` | function | `COFFLoader3.c:1093` | `__attribute__((noinline)) static void call_go_aligned(void* func, char* arg1, int arg2)` |
+| `RunCOFF` | function | `COFFLoader3.c:1314` | `int RunCOFF(const char* functionname, unsigned char* coff_data, uint32_t filesize, unsigned char*...` |
+| `SymbolHash` | struct | `COFFLoader3.c:824` | `` |
+| `__attribute__` | function | `COFFLoader3.c:1305` | `__attribute__((noinline)) static void call_go_aligned(void* func, char* arg1, int arg2)` |
 | `__imp_AdjustTokenPrivileges` | variable | `COFFLoader3.c:430` | `extern PVOID __imp_AdjustTokenPrivileges;` |
 | `__imp_AllocConsole` | variable | `COFFLoader3.c:416` | `extern PVOID __imp_AllocConsole;` |
 | `__imp_AttachConsole` | variable | `COFFLoader3.c:418` | `extern PVOID __imp_AttachConsole;` |
@@ -255,15 +264,23 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md), [SYMBOLS_p3.md]
 | `__imp_recv` | variable | `COFFLoader3.c:503` | `extern PVOID __imp_recv;` |
 | `__imp_select` | variable | `COFFLoader3.c:530` | `extern PVOID __imp_select;` |
 | `__imp_send` | variable | `COFFLoader3.c:502` | `extern PVOID __imp_send;` |
-| `create_trampoline` | function | `COFFLoader3.c:903` | `static void* create_trampoline(void* target)` |
+| `bof_find_pin_locked` | function | `COFFLoader3.c:697` | `static bof_pin_entry_t* bof_find_pin_locked(uint32_t id)` |
+| `bof_free_resources` | function | `COFFLoader3.c:674` | `static void bof_free_resources(void** sections, int section_count,                               ...` |
+| `bof_invocation` | struct | `COFFLoader3.c:640` | `` |
+| `bof_invocation_t` | type_alias | `COFFLoader3.c:626` | `typedef struct bof_invocation bof_invocation_t;` |
+| `bof_pages_protect` | function | `COFFLoader3.c:687` | `static int bof_pages_protect(void** pages, int page_count, DWORD protection)` |
+| `bof_pin_entry_t` | struct | `COFFLoader3.c:629` | `` |
+| `bof_pin_lock` | function | `COFFLoader3.c:657` | `static void bof_pin_lock(void)` |
+| `bof_pin_unlock` | function | `COFFLoader3.c:670` | `static void bof_pin_unlock(void)` |
+| `create_trampoline` | function | `COFFLoader3.c:1102` | `static void* create_trampoline(void* target)` |
 | `djb2_hash` | function | `COFFLoader3.c:612` | `static uint32_t djb2_hash(const char* str)` |
 | `g_pNtCreateFileUnhooked` | variable | `COFFLoader3.c:541` | `extern PVOID g_pNtCreateFileUnhooked;` |
 | `g_pNtCreateThreadExUnhooked` | variable | `COFFLoader3.c:545` | `extern PVOID g_pNtCreateThreadExUnhooked;` |
 | `g_pNtProtectVirtualMemoryUnhooked` | variable | `COFFLoader3.c:543` | `extern PVOID g_pNtProtectVirtualMemoryUnhooked;` |
 | `g_pNtResumeThreadUnhooked` | variable | `COFFLoader3.c:544` | `extern PVOID g_pNtResumeThreadUnhooked;` |
 | `g_pNtWriteVirtualMemoryUnhooked` | variable | `COFFLoader3.c:542` | `extern PVOID g_pNtWriteVirtualMemoryUnhooked;` |
-| `get_symbol_name` | function | `COFFLoader3.c:1070` | `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)` |
-| `handle_relocation` | function | `COFFLoader3.c:930` | `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target,                      ...` |
+| `get_symbol_name` | function | `COFFLoader3.c:1282` | `static char* get_symbol_name(COFFSymbol* s, char* strtab, uint32_t strtab_size)` |
+| `handle_relocation` | function | `COFFLoader3.c:1142` | `BOOL handle_relocation(COFFRelocation* rel, void* patch_addr, void* target,                      ...` |
 | `AES_CBC_decrypt_buffer` | function | `aes.c:536` | `void AES_CBC_decrypt_buffer(struct AES_ctx* ctx, uint8_t* buf, size_t length)` |
 | `AES_CBC_encrypt_buffer` | function | `aes.c:521` | `void AES_CBC_encrypt_buffer(struct AES_ctx *ctx, uint8_t* buf, size_t length)` |
 | `AES_CTR_xcrypt_buffer` | function | `aes.c:558` | `void AES_CTR_xcrypt_buffer(struct AES_ctx* ctx, uint8_t* buf, size_t length)` |
@@ -328,173 +345,156 @@ Pages: [SYMBOLS.md](SYMBOLS.md), [SYMBOLS_p2.md](SYMBOLS_p2.md), [SYMBOLS_p3.md]
 | `CTR` | macro | `aes.h:15` | `#define CTR` |
 | `ECB` | macro | `aes.h:12` | `#define ECB` |
 | `_AES_H_` | macro | `aes.h:2` | `#define _AES_H_` |
-| `ArpScanArgs` | struct | `beacon.c:2383` | `` |
+| `ArpScanArgs` | struct | `beacon.c:2386` | `` |
 | `BOF_CAPTURE_MAX` | macro | `beacon.c:41` | `#define BOF_CAPTURE_MAX` |
-| `BeaconDataSerializeString` | function | `beacon.c:5821` | `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)` |
-| `C2_HOST` | macro | `beacon.c:255` | `#define C2_HOST` |
-| `C2_PASS` | macro | `beacon.c:258` | `#define C2_PASS` |
-| `C2_PATH` | macro | `beacon.c:261` | `#define C2_PATH` |
-| `C2_PORT` | macro | `beacon.c:259` | `#define C2_PORT` |
+| `BeaconDataSerializeString` | function | `beacon.c:5884` | `void BeaconDataSerializeString(char* buffer, int* offset, const char* str)` |
+| `C2_HOST` | macro | `beacon.c:256` | `#define C2_HOST` |
+| `C2_PASS` | macro | `beacon.c:259` | `#define C2_PASS` |
+| `C2_PATH` | macro | `beacon.c:262` | `#define C2_PATH` |
+| `C2_PORT` | macro | `beacon.c:260` | `#define C2_PORT` |
 | `C2_URL` | macro | `beacon.c:247` | `#define C2_URL` |
-| `C2_USER` | macro | `beacon.c:257` | `#define C2_USER` |
-| `CHECK_ERROR` | macro | `beacon.c:339` | `#define CHECK_ERROR(cond, msg)` |
-| `CLIENT_ID` | macro | `beacon.c:249` | `#define CLIENT_ID` |
-| `CONFIG_PATH` | macro | `beacon.c:260` | `#define CONFIG_PATH` |
-| `CreateFileA_Unhooked` | function | `beacon.c:734` | `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...` |
+| `C2_USER` | macro | `beacon.c:258` | `#define C2_USER` |
+| `CHECK_ERROR` | macro | `beacon.c:340` | `#define CHECK_ERROR(cond, msg)` |
+| `CLIENT_ID` | macro | `beacon.c:250` | `#define CLIENT_ID` |
+| `CONFIG_PATH` | macro | `beacon.c:261` | `#define CONFIG_PATH` |
+| `CreateFileA_Unhooked` | function | `beacon.c:735` | `HANDLE CreateFileA_Unhooked(LPCSTR lpFileName, DWORD dwDesiredAccess, DWORD dwShareMode, LPSECURI...` |
 | `DEBUG` | macro | `beacon.c:243` | `#define DEBUG` |
-| `DecryptPacket` | function | `beacon.c:3935` | `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)` |
-| `DownloadFromURL` | function | `beacon.c:5585` | `BOOL DownloadFromURL(const char* url, const char* filepath)` |
-| `DownloadToBuffer` | function | `beacon.c:5486` | `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)` |
-| `EarlyBirdInject` | function | `beacon.c:4753` | `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` |
-| `ExceptionFilter` | function | `beacon.c:861` | `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)` |
-| `ExecuteModule` | function | `beacon.c:1466` | `BOOL ExecuteModule(PVOID moduleBase)` |
-| `ExecuteTLSCallbacks` | function | `beacon.c:1360` | `void ExecuteTLSCallbacks(PVOID moduleBase)` |
-| `ExitStatus` | type_alias | `beacon.c:346` | `typedef struct _PROCESS_BASIC_INFORMATION { LONG ExitStatus;` |
+| `DecryptPacket` | function | `beacon.c:3942` | `BOOL DecryptPacket(BYTE* buffer, DWORD* buffer_len)` |
+| `DownloadFromURL` | function | `beacon.c:5648` | `BOOL DownloadFromURL(const char* url, const char* filepath)` |
+| `DownloadToBuffer` | function | `beacon.c:5547` | `unsigned char* DownloadToBuffer(const char* url, DWORD* fileSize)` |
+| `EarlyBirdInject` | function | `beacon.c:4760` | `BOOL EarlyBirdInject(unsigned char* shellcode, int shellcode_len)` |
+| `ExceptionFilter` | function | `beacon.c:862` | `static LONG WINAPI ExceptionFilter(EXCEPTION_POINTERS *ExceptionInfo)` |
+| `ExecuteModule` | function | `beacon.c:1467` | `BOOL ExecuteModule(PVOID moduleBase)` |
+| `ExecuteTLSCallbacks` | function | `beacon.c:1361` | `void ExecuteTLSCallbacks(PVOID moduleBase)` |
+| `ExitStatus` | type_alias | `beacon.c:347` | `typedef struct _PROCESS_BASIC_INFORMATION { LONG ExitStatus;` |
 | `FILE_DIRECTORY_FILE` | macro | `beacon.c:199` | `#define FILE_DIRECTORY_FILE` |
 | `FILE_NON_DIRECTORY_FILE` | macro | `beacon.c:198` | `#define FILE_NON_DIRECTORY_FILE` |
 | `FILE_SYNCHRONOUS_IO_NONALERT` | macro | `beacon.c:196` | `#define FILE_SYNCHRONOUS_IO_NONALERT` |
-| `FileExistsA` | function | `beacon.c:3333` | `BOOL FileExistsA(const char* filePath)` |
-| `GetC2Command` | function | `beacon.c:5480` | `char* GetC2Command(const char* host, const char* path)` |
-| `GetHostname` | function | `beacon.c:4065` | `char* GetHostname()` |
-| `GetIPs` | function | `beacon.c:4031` | `char* GetIPs()` |
-| `GetJitteredSleep` | function | `beacon.c:2274` | `DWORD GetJitteredSleep(DWORD base_ms)` |
-| `GetNtdllBase` | function | `beacon.c:1871` | `HMODULE GetNtdllBase()` |
-| `GetProcessIdByName` | function | `beacon.c:1342` | `DWORD GetProcessIdByName(const char* processName)` |
-| `GetSyscallNumber` | function | `beacon.c:1179` | `DWORD GetSyscallNumber(PVOID func_addr)` |
-| `GetSyscallStub` | function | `beacon.c:517` | `BOOL GetSyscallStub(     LPCSTR functionName,     PIMAGE_EXPORT_DIRECTORY exportDirectory,     LP...` |
-| `GetUsefulSoftware` | function | `beacon.c:2279` | `char* GetUsefulSoftware()` |
-| `GetUsername` | function | `beacon.c:4081` | `char* GetUsername()` |
-| `HellDescent` | function | `beacon.c:1330` | `NTSTATUS HellDescent(     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,     DWORD64 arg4, DWORD64 arg...` |
-| `HellsGate` | function | `beacon.c:1308` | `DWORD HellsGate(DWORD ssn)` |
-| `IMAGE_DOS_SIGNATURE` | macro | `beacon.c:314` | `#define IMAGE_DOS_SIGNATURE` |
-| `IMAGE_NT_OPTIONAL_HDR32_MAGIC` | macro | `beacon.c:316` | `#define IMAGE_NT_OPTIONAL_HDR32_MAGIC` |
-| `IMAGE_NT_OPTIONAL_HDR64_MAGIC` | macro | `beacon.c:317` | `#define IMAGE_NT_OPTIONAL_HDR64_MAGIC` |
-| `IMAGE_NT_SIGNATURE` | macro | `beacon.c:315` | `#define IMAGE_NT_SIGNATURE` |
-| `INVALID_SOCKET` | macro | `beacon.c:310` | `#define INVALID_SOCKET` |
-| `InMemoryOrderLinks` | type_alias | `beacon.c:870` | `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;` |
-| `InitializeTprtSyscalls` | function | `beacon.c:1221` | `BOOL InitializeTprtSyscalls()` |
-| `InitializeUnhookedSyscalls` | function | `beacon.c:552` | `BOOL InitializeUnhookedSyscalls()` |
-| `LC2_HOST` | macro | `beacon.c:256` | `#define LC2_HOST` |
-| `LC2_PATH` | macro | `beacon.c:262` | `#define LC2_PATH` |
-| `LCLIENT_ID` | macro | `beacon.c:250` | `#define LCLIENT_ID` |
-| `LazyDataType` | struct | `beacon.c:387` | `` |
+| `FileExistsA` | function | `beacon.c:3338` | `BOOL FileExistsA(const char* filePath)` |
+| `GetC2Command` | function | `beacon.c:5541` | `char* GetC2Command(const char* host, const char* path)` |
+| `GetHostname` | function | `beacon.c:4072` | `char* GetHostname()` |
+| `GetIPs` | function | `beacon.c:4038` | `char* GetIPs()` |
+| `GetJitteredSleep` | function | `beacon.c:2277` | `DWORD GetJitteredSleep(DWORD base_ms)` |
+| `GetNtdllBase` | function | `beacon.c:1874` | `HMODULE GetNtdllBase()` |
+| `GetProcessIdByName` | function | `beacon.c:1343` | `DWORD GetProcessIdByName(const char* processName)` |
+| `GetSyscallNumber` | function | `beacon.c:1180` | `DWORD GetSyscallNumber(PVOID func_addr)` |
+| `GetSyscallStub` | function | `beacon.c:518` | `BOOL GetSyscallStub(     LPCSTR functionName,     PIMAGE_EXPORT_DIRECTORY exportDirectory,     LP...` |
+| `GetUsefulSoftware` | function | `beacon.c:2282` | `char* GetUsefulSoftware()` |
+| `GetUsername` | function | `beacon.c:4088` | `char* GetUsername()` |
+| `HellDescent` | function | `beacon.c:1331` | `NTSTATUS HellDescent(     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,     DWORD64 arg4, DWORD64 arg...` |
+| `HellsGate` | function | `beacon.c:1309` | `DWORD HellsGate(DWORD ssn)` |
+| `IMAGE_DOS_SIGNATURE` | macro | `beacon.c:315` | `#define IMAGE_DOS_SIGNATURE` |
+| `IMAGE_NT_OPTIONAL_HDR32_MAGIC` | macro | `beacon.c:317` | `#define IMAGE_NT_OPTIONAL_HDR32_MAGIC` |
+| `IMAGE_NT_OPTIONAL_HDR64_MAGIC` | macro | `beacon.c:318` | `#define IMAGE_NT_OPTIONAL_HDR64_MAGIC` |
+| `IMAGE_NT_SIGNATURE` | macro | `beacon.c:316` | `#define IMAGE_NT_SIGNATURE` |
+| `INVALID_SOCKET` | macro | `beacon.c:311` | `#define INVALID_SOCKET` |
+| `InMemoryOrderLinks` | type_alias | `beacon.c:871` | `typedef struct _LDR_DATA_TABLE_ENTRY { LIST_ENTRY InMemoryOrderLinks;` |
+| `InitializeTprtSyscalls` | function | `beacon.c:1222` | `BOOL InitializeTprtSyscalls()` |
+| `InitializeUnhookedSyscalls` | function | `beacon.c:553` | `BOOL InitializeUnhookedSyscalls()` |
+| `LB2_SERVER_PUBKEY_HEX` | macro | `beacon.c:248` | `#define LB2_SERVER_PUBKEY_HEX` |
+| `LC2_HOST` | macro | `beacon.c:257` | `#define LC2_HOST` |
+| `LC2_PATH` | macro | `beacon.c:263` | `#define LC2_PATH` |
+| `LCLIENT_ID` | macro | `beacon.c:251` | `#define LCLIENT_ID` |
+| `LazyDataType` | struct | `beacon.c:388` | `` |
 | `Length` | type_alias | `beacon.c:170` | `typedef struct _UNICODE_STRING { USHORT Length;` |
 | `Length` | type_alias | `beacon.c:176` | `typedef struct _OBJECT_ATTRIBUTES { ULONG Length;` |
-| `Length` | type_alias | `beacon.c:881` | `typedef struct _PEB_LDR_DATA { DWORD Length;` |
-| `LoadModuleFromURL` | function | `beacon.c:1511` | `BOOL LoadModuleFromURL(const char* url)` |
-| `LoadTprtModule` | function | `beacon.c:1210` | `static HMODULE LoadTprtModule()` |
-| `MALEABLE` | macro | `beacon.c:248` | `#define MALEABLE` |
+| `Length` | type_alias | `beacon.c:882` | `typedef struct _PEB_LDR_DATA { DWORD Length;` |
+| `LoadModuleFromURL` | function | `beacon.c:1512` | `BOOL LoadModuleFromURL(const char* url)` |
+| `LoadTprtModule` | function | `beacon.c:1211` | `static HMODULE LoadTprtModule()` |
+| `MALEABLE` | macro | `beacon.c:249` | `#define MALEABLE` |
 | `MAX_DOWNLOAD_SIZE` | macro | `beacon.c:246` | `#define MAX_DOWNLOAD_SIZE` |
-| `MAX_JITTER` | macro | `beacon.c:253` | `#define MAX_JITTER` |
+| `MAX_JITTER` | macro | `beacon.c:254` | `#define MAX_JITTER` |
 | `MAX_RESPONSE_SIZE` | macro | `beacon.c:245` | `#define MAX_RESPONSE_SIZE` |
-| `MAX_RETRIES` | macro | `beacon.c:254` | `#define MAX_RETRIES` |
-| `MIN_JITTER` | macro | `beacon.c:252` | `#define MIN_JITTER` |
-| `MapDllNameToModule` | function | `beacon.c:1151` | `HMODULE MapDllNameToModule(char* dllName)` |
-| `MapModuleToMemory` | function | `beacon.c:1377` | `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` |
-| `MapPEToMemory` | function | `beacon.c:3862` | `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)` |
+| `MAX_RETRIES` | macro | `beacon.c:255` | `#define MAX_RETRIES` |
+| `MIN_JITTER` | macro | `beacon.c:253` | `#define MIN_JITTER` |
+| `MapDllNameToModule` | function | `beacon.c:1152` | `HMODULE MapDllNameToModule(char* dllName)` |
+| `MapModuleToMemory` | function | `beacon.c:1378` | `PVOID MapModuleToMemory(unsigned char* fileBuffer, DWORD fileSize)` |
+| `MapPEToMemory` | function | `beacon.c:3869` | `unsigned char* MapPEToMemory(unsigned char* rawPE, DWORD rawSize, DWORD* mappedSize)` |
 | `NTSTATUS` | type_alias | `beacon.c:153` | `typedef LONG NTSTATUS;` |
 | `NTSTATUS` | type_alias | `beacon.c:159` | `typedef LONG NTSTATUS;` |
-| `NTSTATUS` | type_alias | `beacon.c:900` | `typedef LONG NTSTATUS;` |
-| `NTSTATUS` | type_alias | `beacon.c:908` | `typedef LONG NTSTATUS;` |
+| `NTSTATUS` | type_alias | `beacon.c:901` | `typedef LONG NTSTATUS;` |
+| `NTSTATUS` | type_alias | `beacon.c:909` | `typedef LONG NTSTATUS;` |
 | `NT_SUCCESS` | macro | `beacon.c:163` | `#define NT_SUCCESS(Status)` |
-| `NT_SUCCESS` | macro | `beacon.c:904` | `#define NT_SUCCESS(Status)` |
-| `NUM_UAS` | macro | `beacon.c:855` | `#define NUM_UAS` |
-| `NUM_URLS` | macro | `beacon.c:848` | `#define NUM_URLS` |
-| `NUM_USER_AGENTS` | macro | `beacon.c:839` | `#define NUM_USER_AGENTS` |
+| `NT_SUCCESS` | macro | `beacon.c:905` | `#define NT_SUCCESS(Status)` |
+| `NUM_UAS` | macro | `beacon.c:856` | `#define NUM_UAS` |
+| `NUM_URLS` | macro | `beacon.c:849` | `#define NUM_URLS` |
+| `NUM_USER_AGENTS` | macro | `beacon.c:840` | `#define NUM_USER_AGENTS` |
 | `OBJ_CASE_INSENSITIVE` | macro | `beacon.c:194` | `#define OBJ_CASE_INSENSITIVE` |
 | `PSAPI_VERSION` | macro | `beacon.c:1` | `#define PSAPI_VERSION` |
-| `PacketEncryptionContext` | struct | `beacon.c:933` | `` |
-| `PortResult` | struct | `beacon.c:947` | `` |
-| `PortScanner` | function | `beacon.c:4685` | `void PortScanner(char* targetIP, int* ports, int numPorts)` |
-| `PortScannerArgs` | struct | `beacon.c:380` | `` |
-| `PortScannerWrapper` | function | `beacon.c:4730` | `void PortScannerWrapper(void* arg)` |
-| `ProcessBasicInformation` | macro | `beacon.c:336` | `#define ProcessBasicInformation` |
-| `ProxyListener` | struct | `beacon.c:395` | `` |
-| `ProxySession` | struct | `beacon.c:358` | `` |
-| `ProxyThreadData` | struct | `beacon.c:366` | `` |
-| `RVAtoRawOffset` | function | `beacon.c:511` | `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)` |
-| `ReadFromProcess` | function | `beacon.c:2200` | `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` |
-| `Reserved1` | type_alias | `beacon.c:890` | `typedef struct _PEB { BYTE Reserved1[2];` |
-| `ReverseArgs` | struct | `beacon.c:375` | `` |
-| `ReverseShell` | function | `beacon.c:2091` | `void __cdecl ReverseShell(void* arg)` |
-| `SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` | macro | `beacon.c:319` | `#define SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` |
-| `SECURITY_FLAG_IGNORE_INVALID_POLICY` | macro | `beacon.c:322` | `#define SECURITY_FLAG_IGNORE_INVALID_POLICY` |
-| `SECURITY_FLAG_IGNORE_REVOCATION` | macro | `beacon.c:307` | `#define SECURITY_FLAG_IGNORE_REVOCATION` |
-| `SLEEP_BASE` | macro | `beacon.c:251` | `#define SLEEP_BASE` |
-| `SYSCALL_ORIGIN_AUTO` | macro | `beacon.c:1272` | `#define SYSCALL_ORIGIN_AUTO` |
-| `SYSCALL_ORIGIN_NTDLL` | macro | `beacon.c:1274` | `#define SYSCALL_ORIGIN_NTDLL` |
-| `SYSCALL_ORIGIN_TPRT` | macro | `beacon.c:1273` | `#define SYSCALL_ORIGIN_TPRT` |
-| `SYSCALL_STUB_SIZE` | macro | `beacon.c:457` | `#define SYSCALL_STUB_SIZE` |
-| `SerializeBeaconString` | function | `beacon.c:5812` | `void SerializeBeaconString(char* buffer, int* offset, const char* str)` |
-| `SocksConn` | struct | `beacon.c:410` | `` |
-| `SocksListener` | struct | `beacon.c:404` | `` |
+| `PacketEncryptionContext` | struct | `beacon.c:934` | `` |
+| `PortResult` | struct | `beacon.c:948` | `` |
+| `PortScanner` | function | `beacon.c:4692` | `void PortScanner(char* targetIP, int* ports, int numPorts)` |
+| `PortScannerArgs` | struct | `beacon.c:381` | `` |
+| `PortScannerWrapper` | function | `beacon.c:4737` | `void PortScannerWrapper(void* arg)` |
+| `ProcessBasicInformation` | macro | `beacon.c:337` | `#define ProcessBasicInformation` |
+| `ProxyListener` | struct | `beacon.c:396` | `` |
+| `ProxySession` | struct | `beacon.c:359` | `` |
+| `ProxyThreadData` | struct | `beacon.c:367` | `` |
+| `RVAtoRawOffset` | function | `beacon.c:512` | `PVOID RVAtoRawOffset(DWORD_PTR RVA, PIMAGE_SECTION_HEADER section)` |
+| `ReadFromProcess` | function | `beacon.c:2203` | `DWORD WINAPI ReadFromProcess(LPVOID lpParam)` |
+| `Reserved1` | type_alias | `beacon.c:891` | `typedef struct _PEB { BYTE Reserved1[2];` |
+| `ReverseArgs` | struct | `beacon.c:376` | `` |
+| `ReverseShell` | function | `beacon.c:2094` | `void __cdecl ReverseShell(void* arg)` |
+| `SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` | macro | `beacon.c:320` | `#define SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE` |
+| `SECURITY_FLAG_IGNORE_INVALID_POLICY` | macro | `beacon.c:323` | `#define SECURITY_FLAG_IGNORE_INVALID_POLICY` |
+| `SECURITY_FLAG_IGNORE_REVOCATION` | macro | `beacon.c:308` | `#define SECURITY_FLAG_IGNORE_REVOCATION` |
+| `SLEEP_BASE` | macro | `beacon.c:252` | `#define SLEEP_BASE` |
+| `SYSCALL_ORIGIN_AUTO` | macro | `beacon.c:1273` | `#define SYSCALL_ORIGIN_AUTO` |
+| `SYSCALL_ORIGIN_NTDLL` | macro | `beacon.c:1275` | `#define SYSCALL_ORIGIN_NTDLL` |
+| `SYSCALL_ORIGIN_TPRT` | macro | `beacon.c:1274` | `#define SYSCALL_ORIGIN_TPRT` |
+| `SYSCALL_STUB_SIZE` | macro | `beacon.c:458` | `#define SYSCALL_STUB_SIZE` |
+| `SerializeBeaconString` | function | `beacon.c:5875` | `void SerializeBeaconString(char* buffer, int* offset, const char* str)` |
+| `SocksConn` | struct | `beacon.c:411` | `` |
+| `SocksListener` | struct | `beacon.c:405` | `` |
 | `Status` | type_alias | `beacon.c:185` | `typedef struct _IO_STATUS_BLOCK { union { NTSTATUS Status;` |
 | `TIMEOUT` | macro | `beacon.c:244` | `#define TIMEOUT` |
-| `TPRT_MAX_SSN` | macro | `beacon.c:1198` | `#define TPRT_MAX_SSN` |
-| `TPRT_NAME_XOR` | macro | `beacon.c:1199` | `#define TPRT_NAME_XOR` |
-| `TprtStub` | function | `beacon.c:1266` | `PVOID TprtStub(DWORD ssn)` |
-| `TprtStubForCall` | function | `beacon.c:1303` | `PVOID TprtStubForCall(DWORD ssn)` |
-| `USER_AGENT` | macro | `beacon.c:312` | `#define USER_AGENT` |
-| `USER_AGENT_A` | macro | `beacon.c:313` | `#define USER_AGENT_A` |
+| `TPRT_MAX_SSN` | macro | `beacon.c:1199` | `#define TPRT_MAX_SSN` |
+| `TPRT_NAME_XOR` | macro | `beacon.c:1200` | `#define TPRT_NAME_XOR` |
+| `TprtStub` | function | `beacon.c:1267` | `PVOID TprtStub(DWORD ssn)` |
+| `TprtStubForCall` | function | `beacon.c:1304` | `PVOID TprtStubForCall(DWORD ssn)` |
+| `USER_AGENT` | macro | `beacon.c:313` | `#define USER_AGENT` |
+| `USER_AGENT_A` | macro | `beacon.c:314` | `#define USER_AGENT_A` |
 | `UTF8ToWide` | function | `beacon.c:211` | `WCHAR* UTF8ToWide(const char* utf8)` |
-| `UploadFileToC2` | function | `beacon.c:3140` | `BOOL UploadFileToC2(const char* url, const char* filePath)` |
+| `UploadFileToC2` | function | `beacon.c:3143` | `BOOL UploadFileToC2(const char* url, const char* filePath)` |
 | `WIN32_LEAN_AND_MEAN` | macro | `beacon.c:2` | `#define WIN32_LEAN_AND_MEAN` |
-| `WriteProcessMemory_Unhooked` | function | `beacon.c:790` | `BOOL WriteProcessMemory_Unhooked(     HANDLE hProcess,     LPVOID lpBaseAddress,     LPCVOID lpBu...` |
+| `WriteProcessMemory_Unhooked` | function | `beacon.c:791` | `BOOL WriteProcessMemory_Unhooked(     HANDLE hProcess,     LPVOID lpBaseAddress,     LPCVOID lpBu...` |
 | `XOR_KEY` | macro | `beacon.c:242` | `#define XOR_KEY` |
 | `_IO_STATUS_BLOCK` | struct | `beacon.c:186` | `` |
-| `_LDR_DATA_TABLE_ENTRY` | struct | `beacon.c:872` | `` |
+| `_LDR_DATA_TABLE_ENTRY` | struct | `beacon.c:873` | `` |
 | `_NTSTATUS_DEFINED` | macro | `beacon.c:158` | `#define _NTSTATUS_DEFINED` |
 | `_OBJECT_ATTRIBUTES` | struct | `beacon.c:177` | `` |
-| `_PEB` | struct | `beacon.c:891` | `` |
-| `_PEB_LDR_DATA` | struct | `beacon.c:882` | `` |
-| `_PROCESS_BASIC_INFORMATION` | struct | `beacon.c:348` | `` |
-| `_PROCESS_BASIC_INFORMATION_` | macro | `beacon.c:328` | `#define _PROCESS_BASIC_INFORMATION_` |
-| `_SECURITY_PACKAGE_DEFINITION_` | macro | `beacon.c:325` | `#define _SECURITY_PACKAGE_DEFINITION_` |
-| `_SP_LSA_MODE_INITIALIZE_DEFINED_` | macro | `beacon.c:330` | `#define _SP_LSA_MODE_INITIALIZE_DEFINED_` |
+| `_PEB` | struct | `beacon.c:892` | `` |
+| `_PEB_LDR_DATA` | struct | `beacon.c:883` | `` |
+| `_PROCESS_BASIC_INFORMATION` | struct | `beacon.c:349` | `` |
+| `_PROCESS_BASIC_INFORMATION_` | macro | `beacon.c:329` | `#define _PROCESS_BASIC_INFORMATION_` |
+| `_SECURITY_PACKAGE_DEFINITION_` | macro | `beacon.c:326` | `#define _SECURITY_PACKAGE_DEFINITION_` |
+| `_SP_LSA_MODE_INITIALIZE_DEFINED_` | macro | `beacon.c:331` | `#define _SP_LSA_MODE_INITIALIZE_DEFINED_` |
 | `_UNICODE_STRING` | struct | `beacon.c:171` | `` |
-| `__attribute__` | function | `beacon.c:1314` | `__attribute__((naked)) NTSTATUS HellDescentRaw(     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,    ...` |
-| `__declspec` | function | `beacon.c:1023` | `__declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size)` |
-| `__declspec` | function | `beacon.c:1040` | `__declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)` |
-| `__declspec` | function | `beacon.c:1048` | `__declspec(dllexport) int BeaconDataInt(datap * parser)` |
-| `__declspec` | function | `beacon.c:1053` | `__declspec(dllexport) short BeaconDataShort(datap * parser)` |
-| `__declspec` | function | `beacon.c:1058` | `__declspec(dllexport) int BeaconDataLength(datap * parser)` |
-| `__declspec` | function | `beacon.c:1063` | `__declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)` |
-| `__declspec` | function | `beacon.c:1073` | `__declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)` |
-| `__declspec` | function | `beacon.c:1125` | `__declspec(dllexport) void BeaconOutput(int type, const char * data, int len)` |
-| `anti_analysis` | function | `beacon.c:1562` | `BOOL anti_analysis()` |
-| `arp_scan_thread` | function | `beacon.c:2427` | `void WINAPI arp_scan_thread(void* param)` |
-| `base64_decode` | function | `beacon.c:2350` | `char* base64_decode(const char* input, size_t* out_len)` |
-| `base64_encode` | function | `beacon.c:2314` | `char* base64_encode(const unsigned char* data, size_t inputLen)` |
+| `__attribute__` | function | `beacon.c:1315` | `__attribute__((naked)) NTSTATUS HellDescentRaw(     DWORD64 arg1, DWORD64 arg2, DWORD64 arg3,    ...` |
+| `__declspec` | function | `beacon.c:1024` | `__declspec(dllexport) void BeaconDataParse(datap *parser, char *buffer, int size)` |
+| `__declspec` | function | `beacon.c:1041` | `__declspec(dllexport) char * BeaconDataPtr(datap * parser, int size)` |
+| `__declspec` | function | `beacon.c:1049` | `__declspec(dllexport) int BeaconDataInt(datap * parser)` |
+| `__declspec` | function | `beacon.c:1054` | `__declspec(dllexport) short BeaconDataShort(datap * parser)` |
+| `__declspec` | function | `beacon.c:1059` | `__declspec(dllexport) int BeaconDataLength(datap * parser)` |
+| `__declspec` | function | `beacon.c:1064` | `__declspec(dllexport) char * BeaconDataExtract(datap * parser, int * size)` |
+| `__declspec` | function | `beacon.c:1074` | `__declspec(dllexport) void BeaconPrintf(int type, const char * fmt, ...)` |
+| `__declspec` | function | `beacon.c:1126` | `__declspec(dllexport) void BeaconOutput(int type, const char * data, int len)` |
+| `anti_analysis` | function | `beacon.c:1563` | `BOOL anti_analysis()` |
+| `arp_scan_thread` | function | `beacon.c:2430` | `void WINAPI arp_scan_thread(void* param)` |
+| `base64_decode` | function | `beacon.c:2353` | `char* base64_decode(const char* input, size_t* out_len)` |
+| `base64_encode` | function | `beacon.c:2317` | `char* base64_encode(const unsigned char* data, size_t inputLen)` |
 | `bof_base64_decode` | function | `beacon.c:107` | `static unsigned char *bof_base64_decode(const unsigned char *src, DWORD src_len, DWORD *out_len)` |
 | `bof_capture_append` | function | `beacon.c:80` | `static void bof_capture_append(const char *data, DWORD len)` |
 | `bof_capture_debug_line` | function | `beacon.c:71` | `static BOOL bof_capture_debug_line(const char *data, DWORD remaining)` |
 | `bof_capture_end` | function | `beacon.c:64` | `static void bof_capture_end(void)` |
 | `bof_capture_reset` | function | `beacon.c:47` | `static void bof_capture_reset(void)` |
-| `checkDebuggers` | function | `beacon.c:3800` | `BOOL checkDebuggers()` |
-| `cleanSystemLogs` | function | `beacon.c:4408` | `void cleanSystemLogs()` |
-| `cleanupProxy` | function | `beacon.c:2826` | `void cleanupProxy()` |
-| `compressDirectory` | function | `beacon.c:3126` | `BOOL compressDirectory(const char* dirPath)` |
-| `create_suspended_process` | function | `beacon.c:4173` | `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)` |
-| `deleteFilesDelay` | function | `beacon.c:5646` | `void deleteFilesDelay(void* arg)` |
-| `discoverLocalHosts` | function | `beacon.c:2445` | `void discoverLocalHosts()` |
-| `discover_worker` | function | `beacon.c:2509` | `void WINAPI discover_worker(void* param)` |
-| `downloadAndExecute` | function | `beacon.c:3885` | `BOOL downloadAndExecute(const char* url, const char* targetProcess)` |
-| `encrypt_data` | function | `beacon.c:5616` | `char* encrypt_data(const char* data)` |
-| `ensurePersistence` | function | `beacon.c:4445` | `BOOL ensurePersistence()` |
-| `exec_cmd` | function | `beacon.c:5261` | `char* exec_cmd(const char* cmd)` |
-| `executeCommand` | function | `beacon.c:5660` | `void executeCommand(void* cmdPtr)` |
-| `executeLoader` | function | `beacon.c:2035` | `void executeLoader(void *arg)` |
-| `executeUACBypass` | function | `beacon.c:4581` | `BOOL executeUACBypass(const char* payloadPath)` |
-| `extract_shellcode` | function | `beacon.c:1990` | `int extract_shellcode(const char* input, size_t len, unsigned char** out)` |
-| `getNetworkConfig` | function | `beacon.c:3136` | `char* getNetworkConfig()` |
-| `get_entry_point_rva` | function | `beacon.c:4137` | `DWORD get_entry_point_rva(BYTE* buffer)` |
-| `get_image_size` | function | `beacon.c:4131` | `DWORD get_image_size(BYTE* buffer)` |
-| `get_nt_headers` | function | `beacon.c:4116` | `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)` |
-| `get_remote_image_base` | function | `beacon.c:4180` | `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)` |
-| `get_shell_cmd` | function | `beacon.c:939` | `const char* get_shell_cmd()` |
-| `go` | function | `beacon.c:5829` | `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)` |
-| `handleAdversary` | function | `beacon.c:5919` | `void handleAdversary(char* command)` |
-| `handleAtomic` | function | `beacon.c:5669` | `void handleAtomic(char* command)` |
-| `handleDownload` | function | `beacon.c:5792` | `BOOL handleDownload(const char* command)` |
+| `checkDebuggers` | function | `beacon.c:3807` | `BOOL checkDebuggers()` |
+| `cleanSystemLogs` | function | `beacon.c:4415` | `void cleanSystemLogs()` |
+| `cleanupProxy` | function | `beacon.c:2829` | `void cleanupProxy()` |
+| `compressDirectory` | function | `beacon.c:3129` | `BOOL compressDirectory(const char* dirPath)` |
+| `create_suspended_process` | function | `beacon.c:4180` | `BOOL create_suspended_process(char* path, PROCESS_INFORMATION* pi)` |
+| `deleteFilesDelay` | function | `beacon.c:5709` | `void deleteFilesDelay(void* arg)` |
+| `discoverLocalHosts` | function | `beacon.c:2448` | `void discoverLocalHosts()` |
+| `discover_worker` | function | `beacon.c:2512` | `void WINAPI discover_worker(void* param)` |
 
 Next: [SYMBOLS_p2.md](SYMBOLS_p2.md)

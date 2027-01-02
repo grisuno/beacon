@@ -1,6 +1,6 @@
 # beacon API Reference
 
-> Generated offline by readmenator: 58 modules, 1187 documented entities, documentation coverage 34.1% (313/917 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
+> Generated offline by readmenator: 58 modules, 1216 documented entities, documentation coverage 33.6% (318/946 public items). Deterministic, zero tokens: signatures from source, docs parsed from Google, NumPy, reST, Javadoc/JSDoc/Doxygen, C# XML, and Rustdoc comments.
 
 Navigate: [Interactive architecture and flows](flows.html) | [Architecture and flows (Mermaid)](architecture.md) | [Class hierarchy](classes.md) | [General index](genindex.md) | [Coverage and warnings](COVERAGE.md) | [`api/index.json`](api/index.json) | [HTML browser](index.html)
 
@@ -12,12 +12,12 @@ Languages: c (24), h (24), py (3), sh (7)
 
 | Module | Summary | Types | Callables | Coverage |
 |---|---|---|---|---|
-| [`COFFLoader.h`](modules/COFFLoader.h.md) |  | 0 | 0 | 0.0% |
-| [`COFFLoader3.c`](modules/COFFLoader3.c.md) |  | 4 | 22 | 14.8% |
+| [`COFFLoader.h`](modules/COFFLoader.h.md) |  | 0 | 3 | 0.0% |
+| [`COFFLoader3.c`](modules/COFFLoader3.c.md) |  | 7 | 28 | 25.0% |
 | [`aes.c`](modules/aes.c.md) | aes.c - tiny-AES-c (https://github.com/kokke/tiny-AES-c) | 0 | 23 | 33.3% |
 | [`aes.h`](modules/aes.h.md) | #define the macros below to 1/0 to enable/disable the mode of operation. | 1 | 19 | 23.8% |
 | [`app`](modules/app.py.md) | app.py | 0 | 0 | 100.0% |
-| [`beacon.c`](modules/beacon.c.md) |  | 30 | 169 | 27.0% |
+| [`beacon.c`](modules/beacon.c.md) |  | 30 | 170 | 26.9% |
 | [`beacon.h`](modules/beacon.h.md) |  | 1 | 2 | 0.0% |
 | [`cJSON.c`](modules/cJSON.c.md) |  | 4 | 84 | 6.7% |
 | [`cJSON.h`](modules/cJSON.h.md) |  | 3 | 33 | 21.6% |
@@ -50,7 +50,7 @@ Languages: c (24), h (24), py (3), sh (7)
 
 | Module | Summary | Types | Callables | Coverage |
 |---|---|---|---|---|
-| [`bof/desktop_vnc/desktop_vnc.c`](modules/bof.desktop_vnc.desktop_vnc.c.md) |  | 2 | 16 | 0.0% |
+| [`bof/desktop_vnc/desktop_vnc.c`](modules/bof.desktop_vnc.desktop_vnc.c.md) |  | 2 | 18 | 0.0% |
 
 ### `bof/etw`
 
@@ -71,8 +71,8 @@ Languages: c (24), h (24), py (3), sh (7)
 | Module | Summary | Types | Callables | Coverage |
 |---|---|---|---|---|
 | [`lb2/curve25519-donna.c`](modules/lb2.curve25519-donna.c.md) | Copyright 2008, Google Inc. | 3 | 12 | 12.5% |
-| [`lb2/lb2.c`](modules/lb2.lb2.c.md) |  | 0 | 15 | 0.0% |
-| [`lb2/lb2.h`](modules/lb2.lb2.h.md) |  | 5 | 27 | 0.0% |
+| [`lb2/lb2.c`](modules/lb2.lb2.c.md) |  | 0 | 20 | 0.0% |
+| [`lb2/lb2.h`](modules/lb2.lb2.h.md) |  | 6 | 35 | 0.0% |
 | [`lb2/randombytes_impl.c`](modules/lb2.randombytes_impl.c.md) |  | 0 | 1 | 0.0% |
 
 ### `lb2/common`

@@ -59,6 +59,6 @@ Write `n` bytes of high quality random bytes to `buf`  define randombytes     PQ
 
 Write `n` bytes of high quality random bytes to `buf`
 
-*Called by:* [`randombytes`](#randombytes), [`lb2_client_init`](lb2.lb2.c.md#lb2_client_init), [`lb2_random_counter`](lb2.lb2.c.md#lb2_random_counter), [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc`](lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_enc), [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair`](lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_keypair)
+*Called by:* [`randombytes`](#randombytes), [`lb2_client_init`](lb2.lb2.c.md#lb2_client_init), [`lb2_random_counter`](lb2.lb2.c.md#lb2_random_counter), [`lb2_server_identity_generate`](lb2.lb2.c.md#lb2_server_identity_generate), [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc`](lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_enc), [`PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair`](lb2.mlkem.kem.c.md#pqclean_mlkem768_clean_crypto_kem_keypair)
 
 ---

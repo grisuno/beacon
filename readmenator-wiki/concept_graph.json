@@ -35,12 +35,13 @@
         "lb2/mlkem/verify.h",
         "lb2/randombytes_impl.c"
       ],
-      "mentions": 87,
+      "mentions": 108,
       "confidence": "EXTRACTED"
     },
     {
       "name": "bof",
       "files": [
+        "COFFLoader.h",
         "COFFLoader3.c",
         "beacon.c",
         "bof/blister_loader/beacon.h",
@@ -71,7 +72,7 @@
         "bof/whoami/whoami.c",
         "generate_hashs.py"
       ],
-      "mentions": 41,
+      "mentions": 71,
       "confidence": "EXTRACTED"
     },
     {
@@ -217,7 +218,7 @@
         "lb2/mlkem/symmetric-shake.c",
         "lb2/mlkem/verify.c"
       ],
-      "mentions": 110,
+      "mentions": 111,
       "confidence": "EXTRACTED"
     },
     {
@@ -466,7 +467,7 @@
         "lb2/mlkem/symmetric-shake.c",
         "stub.c"
       ],
-      "mentions": 73,
+      "mentions": 72,
       "confidence": "EXTRACTED"
     },
     {
@@ -608,7 +609,26 @@
         "lb2/mlkem/verify.c",
         "stub.c"
       ],
-      "mentions": 113,
+      "mentions": 117,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "define",
+      "files": [
+        "COFFLoader3.c",
+        "aes.h",
+        "beacon.c",
+        "bof/test/loadvnc.c",
+        "bof/test/sock5.c",
+        "cJSON.c",
+        "cJSON.h",
+        "lb2/common/compat.h",
+        "lb2/common/randombytes.h",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/symmetric.h"
+      ],
+      "mentions": 38,
       "confidence": "EXTRACTED"
     },
     {
@@ -685,24 +705,6 @@
       "confidence": "EXTRACTED"
     },
     {
-      "name": "define",
-      "files": [
-        "aes.h",
-        "beacon.c",
-        "bof/test/loadvnc.c",
-        "bof/test/sock5.c",
-        "cJSON.c",
-        "cJSON.h",
-        "lb2/common/compat.h",
-        "lb2/common/randombytes.h",
-        "lb2/common/sha2.h",
-        "lb2/curve25519-donna.c",
-        "lb2/mlkem/symmetric.h"
-      ],
-      "mentions": 34,
-      "confidence": "EXTRACTED"
-    },
-    {
       "name": "description",
       "files": [
         "lb2/common/fips202.c",
@@ -717,6 +719,23 @@
         "lb2/mlkem/verify.c"
       ],
       "mentions": 70,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "free",
+      "files": [
+        "COFFLoader.h",
+        "COFFLoader3.c",
+        "app.py",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "bof/test/sock5.c",
+        "bof/test/vncrelay.c",
+        "cJSON.c",
+        "lb2/common/fips202.h",
+        "lb2/common/sha2.c",
+        "lb2/common/sha2.h"
+      ],
+      "mentions": 65,
       "confidence": "EXTRACTED"
     },
     {
@@ -805,6 +824,23 @@
       "confidence": "EXTRACTED"
     },
     {
+      "name": "all",
+      "files": [
+        "COFFLoader3.c",
+        "app.py",
+        "bof/desktop_vnc/desktop_vnc.c",
+        "generate_hashs.py",
+        "lb2/common/sha2.h",
+        "lb2/curve25519-donna.c",
+        "lb2/lb2.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/poly.c",
+        "lb2/mlkem/polyvec.c"
+      ],
+      "mentions": 16,
+      "confidence": "EXTRACTED"
+    },
+    {
       "name": "imports",
       "files": [
         "bof/calc/calc.c",
@@ -835,22 +871,6 @@
         "lb2/mlkem/symmetric.h"
       ],
       "mentions": 155,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "free",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/test/sock5.c",
-        "bof/test/vncrelay.c",
-        "cJSON.c",
-        "lb2/common/fips202.h",
-        "lb2/common/sha2.c",
-        "lb2/common/sha2.h"
-      ],
-      "mentions": 59,
       "confidence": "EXTRACTED"
     },
     {
@@ -899,6 +919,22 @@
         "lb2/mlkem/verify.c"
       ],
       "mentions": 19,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "returns",
+      "files": [
+        "COFFLoader3.c",
+        "lb2/common/fips202.c",
+        "lb2/curve25519-donna.c",
+        "lb2/mlkem/cbd.c",
+        "lb2/mlkem/indcpa.c",
+        "lb2/mlkem/kem.c",
+        "lb2/mlkem/ntt.c",
+        "lb2/mlkem/reduce.c",
+        "lb2/mlkem/verify.c"
+      ],
+      "mentions": 16,
       "confidence": "EXTRACTED"
     },
     {
@@ -1005,36 +1041,6 @@
         "stub.c"
       ],
       "mentions": 23,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "version",
-      "files": [
-        "COFFLoader3.c",
-        "app.py",
-        "beacon.c",
-        "bof/test/sock5.c",
-        "bof/test/winver.c",
-        "cJSON.c",
-        "cJSON.h",
-        "lb2/lb2.h"
-      ],
-      "mentions": 22,
-      "confidence": "EXTRACTED"
-    },
-    {
-      "name": "virtual",
-      "files": [
-        "COFFLoader3.c",
-        "beacon.c",
-        "bof/desktop_vnc/desktop_vnc.c",
-        "bof/etw/etw.c",
-        "bof/test/amsibypass.c",
-        "bof/test/shellcode.c",
-        "bof/test/sock5.c",
-        "bof/test/vncrelay.c"
-      ],
-      "mentions": 17,
       "confidence": "EXTRACTED"
     }
   ],
@@ -2579,6 +2585,25 @@
       ]
     },
     {
+      "source": "returns",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.47,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/common/fips202.c->lb2/common/fips202.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h"
+      ]
+    },
+    {
       "source": "byte",
       "target": "mlkem",
       "verb": "depends_on",
@@ -2652,6 +2677,44 @@
         "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
         "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
         "lb2/mlkem/ntt.c->lb2/mlkem/ntt.h"
+      ]
+    },
+    {
+      "source": "returns",
+      "target": "pqclean",
+      "verb": "depends_on",
+      "strength": 0.45,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/mlkem/cbd.c->lb2/mlkem/cbd.h",
+        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
+        "lb2/mlkem/kem.c->lb2/common/randombytes.h"
+      ]
+    },
+    {
+      "source": "all",
+      "target": "lb2",
+      "verb": "depends_on",
+      "strength": 0.43,
+      "confidence": "INFERRED",
+      "evidence": [
+        "lb2/lb2.c->lb2/common/randombytes.h",
+        "lb2/lb2.c->lb2/common/sha2.h",
+        "lb2/lb2.c->lb2/lb2.h",
+        "lb2/lb2.c->lb2/mlkem/api.h",
+        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
+        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h"
       ]
     },
     {
@@ -2881,67 +2944,10 @@
         "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
         "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h"
       ]
-    },
-    {
-      "source": "lb2",
-      "target": "kyber",
-      "verb": "depends_on",
-      "strength": 0.43,
-      "confidence": "INFERRED",
-      "evidence": [
-        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
-        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
-        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
-        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
-        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h",
-        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
-        "lb2/mlkem/ntt.c->lb2/mlkem/params.h",
-        "lb2/mlkem/ntt.h->lb2/mlkem/params.h"
-      ]
-    },
-    {
-      "source": "length",
-      "target": "pqclean",
-      "verb": "depends_on",
-      "strength": 0.43,
-      "confidence": "INFERRED",
-      "evidence": [
-        "lb2/mlkem/indcpa.c->lb2/common/randombytes.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/indcpa.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/ntt.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/poly.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/polyvec.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
-        "lb2/mlkem/poly.c->lb2/mlkem/cbd.h",
-        "lb2/mlkem/poly.c->lb2/mlkem/ntt.h",
-        "lb2/mlkem/poly.c->lb2/mlkem/params.h"
-      ]
-    },
-    {
-      "source": "mlkem",
-      "target": "kyber",
-      "verb": "depends_on",
-      "strength": 0.43,
-      "confidence": "INFERRED",
-      "evidence": [
-        "lb2/mlkem/cbd.c->lb2/mlkem/params.h",
-        "lb2/mlkem/cbd.h->lb2/mlkem/params.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/params.h",
-        "lb2/mlkem/indcpa.c->lb2/mlkem/symmetric.h",
-        "lb2/mlkem/indcpa.h->lb2/mlkem/params.h",
-        "lb2/mlkem/kem.c->lb2/mlkem/params.h",
-        "lb2/mlkem/kem.c->lb2/mlkem/symmetric.h",
-        "lb2/mlkem/kem.h->lb2/mlkem/params.h",
-        "lb2/mlkem/ntt.c->lb2/mlkem/params.h",
-        "lb2/mlkem/ntt.h->lb2/mlkem/params.h"
-      ]
     }
   ],
   "dialectic": [
-    "Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 29 files with 17 shared (Jaccard 0.57); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `address` centralizes 18 files; Antithesis: `bof` pulls 30 files with 17 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `close` pulls 12 files with 10 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `direct` pulls 9 files with 9 shared (Jaccard 0.50); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
     "Thesis: `address` centralizes 18 files; Antithesis: `function` pulls 16 files with 11 shared (Jaccard 0.48); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",

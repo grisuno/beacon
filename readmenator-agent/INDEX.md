@@ -2,18 +2,18 @@
 
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
-| `COFFLoader.h` | - | root | 1 | 1 |
-| `COFFLoader3.c` | SymbolHash: === Symbol table by hash === | root | 260 | 0 |
+| `COFFLoader.h` | - | root | 4 | 1 |
+| `COFFLoader3.c` | SymbolHash: === Symbol table by hash === | root | 274 | 0 |
 | `aes.c` | tiny-AES-c (https://github.com/kokke/tiny-AES-c) | root | 43 | 0 |
 | `aes.h` | #define the macros below to 1/0 to enable/disable the mode of operation. | root | 21 | 3 |
 | `app.py` | This file is part of Black Basalt Beacon. | root | 0 | 0 |
-| `beacon.c` | lb2_http_resp_t: LazyBeacon/2 hybrid post-quantum transport (X25519 + ML-KEM-768 + AES-256-GCM). | root | 220 | 0 |
+| `beacon.c` | lb2_http_resp_t: LazyBeacon/2 hybrid post-quantum transport (X25519 + ML-KEM-768 + AES-256-GCM). | root | 224 | 0 |
 | `beacon.h` | - | root | 4 | 2 |
 | `bof/blister_loader/beacon.h` | - | blister_loader | 4 | 1 |
 | `bof/blister_loader/blister_loader.c` | - | blister_loader | 16 | 0 |
 | `bof/calc/beacon.h` | - | calc | 4 | 1 |
 | `bof/calc/calc.c` | - | calc | 6 | 0 |
-| `bof/desktop_vnc/desktop_vnc.c` | - | misc | 74 | 0 |
+| `bof/desktop_vnc/desktop_vnc.c` | - | misc | 76 | 0 |
 | `bof/etw/beacon.h` | - | etw | 4 | 1 |
 | `bof/etw/etw.c` | __imp_GetModuleHandleA: include <windows.h> include "beacon.h" | etw | 5 | 0 |
 | `bof/test/Test.c` | - | test | 1 | 0 |
@@ -52,8 +52,8 @@
 | `lb2/common/sha2.c` | Based on the public domain implementation in | common | 49 | 0 |
 | `lb2/common/sha2.h` | The incremental API allows hashing of individual input blocks; these blocks | common | 31 | 2 |
 | `lb2/curve25519-donna.c` | Copyright 2008, Google Inc. | lb2 | 25 | 0 |
-| `lb2/lb2.c` | ghash_mul: return -1; } int lb2_json_field(const char *json, size_t len, const char *key, const... | lb2 | 44 | 0 |
-| `lb2/lb2.h` | - | lb2 | 33 | 2 |
+| `lb2/lb2.c` | ghash_mul: return 0; } int lb2_json_field(const char *json, size_t len, const char *key, const... | lb2 | 57 | 0 |
+| `lb2/lb2.h` | - | lb2 | 42 | 2 |
 | `lb2/mlkem/api.h` | - | mlkem | 9 | 1 |
 | `lb2/mlkem/cbd.c` | load32_littleendian: Name:        load32_littleendian  Description: load 4 bytes into a 32-bit... | mlkem | 4 | 0 |
 | `lb2/mlkem/cbd.h` | - | mlkem | 3 | 2 |

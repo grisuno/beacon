@@ -3,58 +3,79 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `handleUpload` | function | `beacon.c:3312` | `BOOL handleUpload(const char* command)` |
-| `hex_char_to_byte` | function | `beacon.c:2021` | `BYTE hex_char_to_byte(char c)` |
-| `hex_to_bytes` | function | `beacon.c:2028` | `void hex_to_bytes(const char* hex, BYTE* output, size_t len)` |
-| `hooked` | function | `beacon.c:5852` | `int hooked()` |
-| `initProxy` | function | `beacon.c:2517` | `void initProxy()` |
-| `init_aes_context` | function | `beacon.c:4982` | `PacketEncryptionContext* init_aes_context(const char* key_hex)` |
-| `init_client_id` | function | `beacon.c:278` | `static void init_client_id(void)` |
-| `isSandboxEnvironment` | function | `beacon.c:4506` | `BOOL isSandboxEnvironment()` |
-| `isSensitiveFile` | function | `beacon.c:3410` | `int isSensitiveFile(const char* filename)` |
-| `isVMByMAC` | function | `beacon.c:1919` | `BOOL isVMByMAC()` |
-| `isValidUUID` | function | `beacon.c:5621` | `BOOL isValidUUID(const char* uuid)` |
-| `is_64bit` | function | `beacon.c:4125` | `BOOL is_64bit(BYTE* buffer)` |
-| `lb2_ensure_session` | function | `beacon.c:5406` | `static int lb2_ensure_session(void)` |
-| `lb2_get_remote_command` | function | `beacon.c:5442` | `static char *lb2_get_remote_command(void)` |
-| `lb2_http_request` | function | `beacon.c:5303` | `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,                     ...` |
-| `lb2_http_resp_t` | struct | `beacon.c:5290` | `` |
-| `lb2_send_report` | function | `beacon.c:5461` | `static int lb2_send_report(const char *json_str)` |
-| `load_lazyconf` | function | `beacon.c:1592` | `BOOL load_lazyconf()` |
-| `main` | function | `beacon.c:6474` | `int main()` |
-| `min` | macro | `beacon.c:304` | `#define min(a,b)` |
-| `obfuscateFileTimestamp` | function | `beacon.c:3586` | `BOOL obfuscateFileTimestamp(const char* filepath)` |
-| `obfuscateFileTimestamps` | function | `beacon.c:3616` | `void obfuscateFileTimestamps(const char* basePath, int depth)` |
-| `overWrite` | function | `beacon.c:4301` | `void overWrite(const char* targetPath, const char* payloadPath)` |
-| `patchAMSI` | function | `beacon.c:4098` | `BOOL patchAMSI(void)` |
-| `pe_buffer_to_virtual_image` | function | `beacon.c:4143` | `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)` |
-| `proxy_accept_thread` | function | `beacon.c:2619` | `void WINAPI proxy_accept_thread(void* param)` |
-| `proxy_thread` | function | `beacon.c:2548` | `void WINAPI proxy_thread(void* param)` |
-| `relay_thread` | function | `beacon.c:2527` | `void WINAPI relay_thread(void* param)` |
-| `restartClient` | function | `beacon.c:3759` | `void restartClient()` |
-| `retry_http_request` | function | `beacon.c:5000` | `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)` |
-| `scanPort` | function | `beacon.c:4634` | `void scanPort(void* arg)` |
-| `searchCredentials` | function | `beacon.c:3457` | `char* searchCredentials(const char* basePath)` |
-| `selfDestruct` | function | `beacon.c:3338` | `void selfDestruct()` |
-| `set_syscall_origin` | function | `beacon.c:1289` | `BOOL set_syscall_origin(const char* name)` |
-| `simulateLegitimateTraffic` | function | `beacon.c:3680` | `void simulateLegitimateTraffic(void* param)` |
-| `socks_accept_thread` | function | `beacon.c:3030` | `void WINAPI socks_accept_thread(void* param)` |
-| `socks_client_thread` | function | `beacon.c:2900` | `void WINAPI socks_client_thread(void* param)` |
-| `socks_read_full` | function | `beacon.c:2858` | `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` |
-| `socks_relay_pair` | function | `beacon.c:2882` | `static void socks_relay_pair(SOCKET client, SOCKET server)` |
-| `socks_write_full` | function | `beacon.c:2870` | `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)` |
-| `startProxy` | function | `beacon.c:2687` | `BOOL startProxy(const char* listenAddr, const char* targetAddr)` |
-| `startSocks` | function | `beacon.c:3053` | `BOOL startSocks(int listenPort)` |
-| `stopProxy` | function | `beacon.c:2774` | `BOOL stopProxy(const char* listenAddr)` |
-| `stopSocks` | function | `beacon.c:3106` | `BOOL stopSocks(int listenPort)` |
-| `stristr` | function | `beacon.c:3394` | `char* stristr(const char* str, const char* pattern)` |
-| `syscall_origin_effective` | function | `beacon.c:1284` | `static const char* syscall_origin_effective()` |
-| `syscall_origin_mode_name` | function | `beacon.c:1277` | `static const char* syscall_origin_mode_name(DWORD mode)` |
-| `tcp_probe_alive` | function | `beacon.c:2390` | `static int tcp_probe_alive(const char* ip)` |
-| `tryPrivilegeEscalation` | function | `beacon.c:4576` | `void tryPrivilegeEscalation()` |
-| `update_remote_entry_point` | function | `beacon.c:4274` | `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)` |
-| `valid_runtime_client_id` | function | `beacon.c:267` | `static BOOL valid_runtime_client_id(const char* value)` |
-| `xor_string` | function | `beacon.c:1555` | `void xor_string(char* data, size_t len, char key)` |
+| `downloadAndExecute` | function | `beacon.c:3892` | `BOOL downloadAndExecute(const char* url, const char* targetProcess)` |
+| `encrypt_data` | function | `beacon.c:5679` | `char* encrypt_data(const char* data)` |
+| `ensurePersistence` | function | `beacon.c:4452` | `BOOL ensurePersistence()` |
+| `exec_cmd` | function | `beacon.c:5270` | `char* exec_cmd(const char* cmd)` |
+| `executeCommand` | function | `beacon.c:5723` | `void executeCommand(void* cmdPtr)` |
+| `executeLoader` | function | `beacon.c:2038` | `void executeLoader(void *arg)` |
+| `executeUACBypass` | function | `beacon.c:4588` | `BOOL executeUACBypass(const char* payloadPath)` |
+| `extract_shellcode` | function | `beacon.c:1993` | `int extract_shellcode(const char* input, size_t len, unsigned char** out)` |
+| `getNetworkConfig` | function | `beacon.c:3139` | `char* getNetworkConfig()` |
+| `get_entry_point_rva` | function | `beacon.c:4144` | `DWORD get_entry_point_rva(BYTE* buffer)` |
+| `get_image_size` | function | `beacon.c:4138` | `DWORD get_image_size(BYTE* buffer)` |
+| `get_nt_headers` | function | `beacon.c:4123` | `PIMAGE_NT_HEADERS get_nt_headers(BYTE* buffer)` |
+| `get_remote_image_base` | function | `beacon.c:4187` | `ULONGLONG get_remote_image_base(PROCESS_INFORMATION* pi, BOOL is_32bit_target)` |
+| `get_shell_cmd` | function | `beacon.c:940` | `const char* get_shell_cmd()` |
+| `go` | function | `beacon.c:5892` | `void go(unsigned char * bof_data, int bof_size, char * args, int args_len)` |
+| `handleAdversary` | function | `beacon.c:5982` | `void handleAdversary(char* command)` |
+| `handleAtomic` | function | `beacon.c:5732` | `void handleAtomic(char* command)` |
+| `handleDownload` | function | `beacon.c:5855` | `BOOL handleDownload(const char* command)` |
+| `handleUpload` | function | `beacon.c:3317` | `BOOL handleUpload(const char* command)` |
+| `hex_char_to_byte` | function | `beacon.c:2024` | `BYTE hex_char_to_byte(char c)` |
+| `hex_to_bytes` | function | `beacon.c:2031` | `void hex_to_bytes(const char* hex, BYTE* output, size_t len)` |
+| `hooked` | function | `beacon.c:5915` | `int hooked()` |
+| `initProxy` | function | `beacon.c:2520` | `void initProxy()` |
+| `init_aes_context` | function | `beacon.c:4989` | `PacketEncryptionContext* init_aes_context(const char* key_hex)` |
+| `init_client_id` | function | `beacon.c:279` | `static void init_client_id(void)` |
+| `isSandboxEnvironment` | function | `beacon.c:4513` | `BOOL isSandboxEnvironment()` |
+| `isSensitiveFile` | function | `beacon.c:3415` | `int isSensitiveFile(const char* filename)` |
+| `isVMByMAC` | function | `beacon.c:1922` | `BOOL isVMByMAC()` |
+| `isValidUUID` | function | `beacon.c:5684` | `BOOL isValidUUID(const char* uuid)` |
+| `is_64bit` | function | `beacon.c:4132` | `BOOL is_64bit(BYTE* buffer)` |
+| `lb2_ensure_session` | function | `beacon.c:5448` | `static int lb2_ensure_session(void)` |
+| `lb2_get_remote_command` | function | `beacon.c:5487` | `static char *lb2_get_remote_command(void)` |
+| `lb2_hex_nibble` | function | `beacon.c:5312` | `static int lb2_hex_nibble(char c)` |
+| `lb2_http_request` | function | `beacon.c:5343` | `static lb2_http_resp_t lb2_http_request(const char *url, const char *method,                     ...` |
+| `lb2_http_resp_t` | struct | `beacon.c:5299` | `` |
+| `lb2_parse_pinned_pubkey` | function | `beacon.c:5319` | `static int lb2_parse_pinned_pubkey(const char *hex, uint8_t out[32])` |
+| `lb2_reset_session` | function | `beacon.c:5334` | `static void lb2_reset_session(void)` |
+| `lb2_send_report` | function | `beacon.c:5520` | `static int lb2_send_report(const char *json_str)` |
+| `load_lazyconf` | function | `beacon.c:1593` | `BOOL load_lazyconf()` |
+| `main` | function | `beacon.c:6537` | `int main()` |
+| `min` | macro | `beacon.c:305` | `#define min(a,b)` |
+| `obfuscateFileTimestamp` | function | `beacon.c:3591` | `BOOL obfuscateFileTimestamp(const char* filepath)` |
+| `obfuscateFileTimestamps` | function | `beacon.c:3621` | `void obfuscateFileTimestamps(const char* basePath, int depth)` |
+| `overWrite` | function | `beacon.c:4308` | `void overWrite(const char* targetPath, const char* payloadPath)` |
+| `patchAMSI` | function | `beacon.c:4105` | `BOOL patchAMSI(void)` |
+| `pe_buffer_to_virtual_image` | function | `beacon.c:4150` | `BYTE* pe_buffer_to_virtual_image(BYTE* raw_buffer, DWORD* out_size)` |
+| `proxy_accept_thread` | function | `beacon.c:2622` | `void WINAPI proxy_accept_thread(void* param)` |
+| `proxy_thread` | function | `beacon.c:2551` | `void WINAPI proxy_thread(void* param)` |
+| `relay_thread` | function | `beacon.c:2530` | `void WINAPI relay_thread(void* param)` |
+| `restartClient` | function | `beacon.c:3766` | `void restartClient()` |
+| `retry_http_request` | function | `beacon.c:5007` | `char* retry_http_request(const char* url, const char* method, const char* data, int max_retries)` |
+| `scanPort` | function | `beacon.c:4641` | `void scanPort(void* arg)` |
+| `searchCredentials` | function | `beacon.c:3462` | `char* searchCredentials(const char* basePath)` |
+| `selfDestruct` | function | `beacon.c:3343` | `void selfDestruct()` |
+| `set_syscall_origin` | function | `beacon.c:1290` | `BOOL set_syscall_origin(const char* name)` |
+| `simulateLegitimateTraffic` | function | `beacon.c:3685` | `void simulateLegitimateTraffic(void* param)` |
+| `socks_accept_thread` | function | `beacon.c:3033` | `void WINAPI socks_accept_thread(void* param)` |
+| `socks_client_thread` | function | `beacon.c:2903` | `void WINAPI socks_client_thread(void* param)` |
+| `socks_read_full` | function | `beacon.c:2861` | `static BOOL socks_read_full(SOCKET sock, unsigned char* buffer, int length)` |
+| `socks_relay_pair` | function | `beacon.c:2885` | `static void socks_relay_pair(SOCKET client, SOCKET server)` |
+| `socks_write_full` | function | `beacon.c:2873` | `static BOOL socks_write_full(SOCKET sock, const unsigned char* buffer, int length)` |
+| `startProxy` | function | `beacon.c:2690` | `BOOL startProxy(const char* listenAddr, const char* targetAddr)` |
+| `startSocks` | function | `beacon.c:3056` | `BOOL startSocks(int listenPort)` |
+| `stopProxy` | function | `beacon.c:2777` | `BOOL stopProxy(const char* listenAddr)` |
+| `stopSocks` | function | `beacon.c:3109` | `BOOL stopSocks(int listenPort)` |
+| `stristr` | function | `beacon.c:3399` | `char* stristr(const char* str, const char* pattern)` |
+| `syscall_origin_effective` | function | `beacon.c:1285` | `static const char* syscall_origin_effective()` |
+| `syscall_origin_mode_name` | function | `beacon.c:1278` | `static const char* syscall_origin_mode_name(DWORD mode)` |
+| `tcp_probe_alive` | function | `beacon.c:2393` | `static int tcp_probe_alive(const char* ip)` |
+| `tryPrivilegeEscalation` | function | `beacon.c:4583` | `void tryPrivilegeEscalation()` |
+| `update_remote_entry_point` | function | `beacon.c:4281` | `BOOL update_remote_entry_point(PROCESS_INFORMATION* pi, ULONGLONG entry_point_va, BOOL is_32bit)` |
+| `valid_runtime_client_id` | function | `beacon.c:268` | `static BOOL valid_runtime_client_id(const char* value)` |
+| `xor_string` | function | `beacon.c:1556` | `void xor_string(char* data, size_t len, char key)` |
 | `BEACON_H` | macro | `beacon.h:21` | `#define BEACON_H` |
 | `CALLBACK_ERROR` | macro | `beacon.h:42` | `#define CALLBACK_ERROR` |
 | `CALLBACK_OUTPUT` | macro | `beacon.h:41` | `#define CALLBACK_OUTPUT` |
@@ -90,7 +111,9 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `__imp_LoadLibraryA` | variable | `bof/calc/calc.c:28` | `extern FARPROC __imp_LoadLibraryA;` |
 | `go` | function | `bof/calc/calc.c:34` | `void go(char *args, int alen)` |
 | `BeaconPrintf` | function | `bof/desktop_vnc/desktop_vnc.c:45` | `extern void BeaconPrintf(int type, const char *fmt, ...);` |
-| `BofPinSections` | function | `bof/desktop_vnc/desktop_vnc.c:46` | `extern void BofPinSections(void);` |
+| `BofFreeSectionsAndExitThread` | function | `bof/desktop_vnc/desktop_vnc.c:48` | `extern void BofFreeSectionsAndExitThread(unsigned int id, unsigned int code);` |
+| `BofPinSections` | function | `bof/desktop_vnc/desktop_vnc.c:46` | `extern unsigned int BofPinSections(void);` |
+| `BofUnpinSections` | function | `bof/desktop_vnc/desktop_vnc.c:47` | `extern void BofUnpinSections(unsigned int id);` |
 | `CALLBACK_ERROR` | macro | `bof/desktop_vnc/desktop_vnc.c:35` | `#define CALLBACK_ERROR` |
 | `CALLBACK_OUTPUT` | macro | `bof/desktop_vnc/desktop_vnc.c:34` | `#define CALLBACK_OUTPUT` |
 | `DVNC_CHUNK` | macro | `bof/desktop_vnc/desktop_vnc.c:38` | `#define DVNC_CHUNK` |
@@ -100,69 +123,69 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `DVNC_POLL_MS` | macro | `bof/desktop_vnc/desktop_vnc.c:41` | `#define DVNC_POLL_MS` |
 | `FIONBIO_IOCTL` | macro | `bof/desktop_vnc/desktop_vnc.c:42` | `#define FIONBIO_IOCTL` |
 | `WIN32_LEAN_AND_MEAN` | macro | `bof/desktop_vnc/desktop_vnc.c:30` | `#define WIN32_LEAN_AND_MEAN` |
-| `__imp_CloseHandle` | variable | `bof/desktop_vnc/desktop_vnc.c:67` | `extern void *__imp_CloseHandle;` |
-| `__imp_CreateThread` | variable | `bof/desktop_vnc/desktop_vnc.c:65` | `extern void *__imp_CreateThread;` |
-| `__imp_GetCurrentProcessId` | variable | `bof/desktop_vnc/desktop_vnc.c:69` | `extern void *__imp_GetCurrentProcessId;` |
-| `__imp_GetModuleHandleA` | variable | `bof/desktop_vnc/desktop_vnc.c:61` | `extern void *__imp_GetModuleHandleA;` |
-| `__imp_GetProcAddress` | variable | `bof/desktop_vnc/desktop_vnc.c:62` | `extern void *__imp_GetProcAddress;` |
-| `__imp_GetTickCount64` | variable | `bof/desktop_vnc/desktop_vnc.c:68` | `extern void *__imp_GetTickCount64;` |
-| `__imp_LoadLibraryA` | variable | `bof/desktop_vnc/desktop_vnc.c:60` | `extern void *__imp_LoadLibraryA;` |
-| `__imp_Sleep` | variable | `bof/desktop_vnc/desktop_vnc.c:66` | `extern void *__imp_Sleep;` |
-| `__imp_VirtualAlloc` | variable | `bof/desktop_vnc/desktop_vnc.c:63` | `extern void *__imp_VirtualAlloc;` |
-| `__imp_VirtualFree` | variable | `bof/desktop_vnc/desktop_vnc.c:64` | `extern void *__imp_VirtualFree;` |
-| `__imp_WSASocketA` | variable | `bof/desktop_vnc/desktop_vnc.c:49` | `extern void *__imp_WSASocketA;` |
-| `__imp_WSAStartup` | variable | `bof/desktop_vnc/desktop_vnc.c:48` | `extern void *__imp_WSAStartup;` |
-| `__imp_accept` | variable | `bof/desktop_vnc/desktop_vnc.c:52` | `extern void *__imp_accept;` |
-| `__imp_bind` | variable | `bof/desktop_vnc/desktop_vnc.c:50` | `extern void *__imp_bind;` |
-| `__imp_closesocket` | variable | `bof/desktop_vnc/desktop_vnc.c:55` | `extern void *__imp_closesocket;` |
-| `__imp_htonl` | variable | `bof/desktop_vnc/desktop_vnc.c:57` | `extern void *__imp_htonl;` |
-| `__imp_htons` | variable | `bof/desktop_vnc/desktop_vnc.c:56` | `extern void *__imp_htons;` |
-| `__imp_ioctlsocket` | variable | `bof/desktop_vnc/desktop_vnc.c:59` | `extern void *__imp_ioctlsocket;` |
-| `__imp_listen` | variable | `bof/desktop_vnc/desktop_vnc.c:51` | `extern void *__imp_listen;` |
-| `__imp_recv` | variable | `bof/desktop_vnc/desktop_vnc.c:54` | `extern void *__imp_recv;` |
-| `__imp_select` | variable | `bof/desktop_vnc/desktop_vnc.c:58` | `extern void *__imp_select;` |
-| `__imp_send` | variable | `bof/desktop_vnc/desktop_vnc.c:53` | `extern void *__imp_send;` |
-| `api_t` | struct | `bof/desktop_vnc/desktop_vnc.c:105` | `` |
-| `append_int` | function | `bof/desktop_vnc/desktop_vnc.c:304` | `static void append_int(char **cursor, int value)` |
-| `append_str` | function | `bof/desktop_vnc/desktop_vnc.c:298` | `static void append_str(char **cursor, const char *text)` |
-| `b64_encode` | function | `bof/desktop_vnc/desktop_vnc.c:219` | `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)` |
-| `bitrev8` | function | `bof/desktop_vnc/desktop_vnc.c:603` | `static unsigned char bitrev8(unsigned char b)` |
-| `char` | function | `bof/desktop_vnc/desktop_vnc.c:675` | `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);` |
-| `close_handle` | function | `bof/desktop_vnc/desktop_vnc.c:164` | `static void close_handle(HANDLE handle)` |
+| `__imp_CloseHandle` | variable | `bof/desktop_vnc/desktop_vnc.c:69` | `extern void *__imp_CloseHandle;` |
+| `__imp_CreateThread` | variable | `bof/desktop_vnc/desktop_vnc.c:67` | `extern void *__imp_CreateThread;` |
+| `__imp_GetCurrentProcessId` | variable | `bof/desktop_vnc/desktop_vnc.c:71` | `extern void *__imp_GetCurrentProcessId;` |
+| `__imp_GetModuleHandleA` | variable | `bof/desktop_vnc/desktop_vnc.c:63` | `extern void *__imp_GetModuleHandleA;` |
+| `__imp_GetProcAddress` | variable | `bof/desktop_vnc/desktop_vnc.c:64` | `extern void *__imp_GetProcAddress;` |
+| `__imp_GetTickCount64` | variable | `bof/desktop_vnc/desktop_vnc.c:70` | `extern void *__imp_GetTickCount64;` |
+| `__imp_LoadLibraryA` | variable | `bof/desktop_vnc/desktop_vnc.c:62` | `extern void *__imp_LoadLibraryA;` |
+| `__imp_Sleep` | variable | `bof/desktop_vnc/desktop_vnc.c:68` | `extern void *__imp_Sleep;` |
+| `__imp_VirtualAlloc` | variable | `bof/desktop_vnc/desktop_vnc.c:65` | `extern void *__imp_VirtualAlloc;` |
+| `__imp_VirtualFree` | variable | `bof/desktop_vnc/desktop_vnc.c:66` | `extern void *__imp_VirtualFree;` |
+| `__imp_WSASocketA` | variable | `bof/desktop_vnc/desktop_vnc.c:51` | `extern void *__imp_WSASocketA;` |
+| `__imp_WSAStartup` | variable | `bof/desktop_vnc/desktop_vnc.c:50` | `extern void *__imp_WSAStartup;` |
+| `__imp_accept` | variable | `bof/desktop_vnc/desktop_vnc.c:54` | `extern void *__imp_accept;` |
+| `__imp_bind` | variable | `bof/desktop_vnc/desktop_vnc.c:52` | `extern void *__imp_bind;` |
+| `__imp_closesocket` | variable | `bof/desktop_vnc/desktop_vnc.c:57` | `extern void *__imp_closesocket;` |
+| `__imp_htonl` | variable | `bof/desktop_vnc/desktop_vnc.c:59` | `extern void *__imp_htonl;` |
+| `__imp_htons` | variable | `bof/desktop_vnc/desktop_vnc.c:58` | `extern void *__imp_htons;` |
+| `__imp_ioctlsocket` | variable | `bof/desktop_vnc/desktop_vnc.c:61` | `extern void *__imp_ioctlsocket;` |
+| `__imp_listen` | variable | `bof/desktop_vnc/desktop_vnc.c:53` | `extern void *__imp_listen;` |
+| `__imp_recv` | variable | `bof/desktop_vnc/desktop_vnc.c:56` | `extern void *__imp_recv;` |
+| `__imp_select` | variable | `bof/desktop_vnc/desktop_vnc.c:60` | `extern void *__imp_select;` |
+| `__imp_send` | variable | `bof/desktop_vnc/desktop_vnc.c:55` | `extern void *__imp_send;` |
+| `api_t` | struct | `bof/desktop_vnc/desktop_vnc.c:107` | `` |
+| `append_int` | function | `bof/desktop_vnc/desktop_vnc.c:307` | `static void append_int(char **cursor, int value)` |
+| `append_str` | function | `bof/desktop_vnc/desktop_vnc.c:301` | `static void append_str(char **cursor, const char *text)` |
+| `b64_encode` | function | `bof/desktop_vnc/desktop_vnc.c:222` | `static void b64_encode(const unsigned char *src, int len, char *dst, int *out_len)` |
+| `bitrev8` | function | `bof/desktop_vnc/desktop_vnc.c:606` | `static unsigned char bitrev8(unsigned char b)` |
+| `char` | function | `bof/desktop_vnc/desktop_vnc.c:678` | `typedef unsigned char (WINAPI *pSystemFunction036)(void *, unsigned long);` |
+| `close_handle` | function | `bof/desktop_vnc/desktop_vnc.c:167` | `static void close_handle(HANDLE handle)` |
 | `desktop` | function | `bof/desktop_vnc/desktop_vnc.c:13` | `* watch the live desktop (MITRE T1021.005). * mode = view (default) or full (mouse + keyboard * injection, a...` |
-| `emit_b64` | function | `bof/desktop_vnc/desktop_vnc.c:250` | `static void emit_b64(const unsigned char *data, int len, const char *header)` |
-| `fill_api` | function | `bof/desktop_vnc/desktop_vnc.c:192` | `static void fill_api(api_t *api)` |
-| `gen_password` | function | `bof/desktop_vnc/desktop_vnc.c:687` | `static void gen_password(char out[9])` |
-| `go` | function | `bof/desktop_vnc/desktop_vnc.c:1275` | `void go(char *args, int alen)` |
-| `go_serve` | function | `bof/desktop_vnc/desktop_vnc.c:1107` | `static void go_serve(const char *args)` |
-| `go_snap` | function | `bof/desktop_vnc/desktop_vnc.c:358` | `static void go_snap(const char *args)` |
-| `go_stop` | function | `bof/desktop_vnc/desktop_vnc.c:1252` | `static void go_stop(void)` |
-| `heap_drop` | function | `bof/desktop_vnc/desktop_vnc.c:151` | `static void heap_drop(void *ptr)` |
-| `heap_get` | function | `bof/desktop_vnc/desktop_vnc.c:145` | `static void *heap_get(SIZE_T size)` |
-| `load_module` | function | `bof/desktop_vnc/desktop_vnc.c:180` | `static void *load_module(const char *name)` |
-| `long` | function | `bof/desktop_vnc/desktop_vnc.c:80` | `typedef unsigned long (WINAPI *htonl_t)(unsigned long);` |
-| `make_event_name` | function | `bof/desktop_vnc/desktop_vnc.c:611` | `static void make_event_name(char *out, int cap)` |
-| `memzero` | function | `bof/desktop_vnc/desktop_vnc.c:157` | `static void memzero(void *dst, SIZE_T len)` |
-| `parse_tokens` | function | `bof/desktop_vnc/desktop_vnc.c:322` | `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)` |
-| `proc_addr` | function | `bof/desktop_vnc/desktop_vnc.c:185` | `static void *proc_addr(void *module, const char *name)` |
-| `put_u16` | function | `bof/desktop_vnc/desktop_vnc.c:589` | `static void put_u16(char *dst, int value)` |
-| `put_u32` | function | `bof/desktop_vnc/desktop_vnc.c:595` | `static void put_u32(char *dst, int value)` |
-| `random_challenge` | function | `bof/desktop_vnc/desktop_vnc.c:672` | `static void random_challenge(unsigned char out[16])` |
-| `rfb_handshake` | function | `bof/desktop_vnc/desktop_vnc.c:700` | `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)` |
-| `rfb_key_event` | function | `bof/desktop_vnc/desktop_vnc.c:868` | `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)` |
-| `rfb_pointer_event` | function | `bof/desktop_vnc/desktop_vnc.c:838` | `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)` |
-| `rgb565_capture` | function | `bof/desktop_vnc/desktop_vnc.c:506` | `static void rgb565_capture(vnc_ctx_t *ctx)` |
-| `rle_gray` | function | `bof/desktop_vnc/desktop_vnc.c:281` | `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)` |
-| `rows_differ` | function | `bof/desktop_vnc/desktop_vnc.c:170` | `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)` |
-| `send_framebuffer_update` | function | `bof/desktop_vnc/desktop_vnc.c:775` | `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)` |
-| `serve_client` | function | `bof/desktop_vnc/desktop_vnc.c:967` | `static void serve_client(SOCKET client, vnc_ctx_t *ctx)` |
-| `short` | function | `bof/desktop_vnc/desktop_vnc.c:79` | `typedef unsigned short (WINAPI *htons_t)(unsigned short);` |
-| `sock_recv_fill` | function | `bof/desktop_vnc/desktop_vnc.c:576` | `static int sock_recv_fill(SOCKET sock, char *buffer, int len)` |
-| `sock_send_all` | function | `bof/desktop_vnc/desktop_vnc.c:563` | `static int sock_send_all(SOCKET sock, const char *data, int len)` |
-| `token_int` | function | `bof/desktop_vnc/desktop_vnc.c:341` | `static int token_int(const char *token, int fallback)` |
-| `vnc_ctx_t` | struct | `bof/desktop_vnc/desktop_vnc.c:128` | `` |
-| `vnc_des_encrypt` | function | `bof/desktop_vnc/desktop_vnc.c:626` | `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...` |
-| `vnc_server_thread` | function | `bof/desktop_vnc/desktop_vnc.c:1060` | `static DWORD WINAPI vnc_server_thread(void *arg)` |
+| `emit_b64` | function | `bof/desktop_vnc/desktop_vnc.c:253` | `static void emit_b64(const unsigned char *data, int len, const char *header)` |
+| `fill_api` | function | `bof/desktop_vnc/desktop_vnc.c:195` | `static void fill_api(api_t *api)` |
+| `gen_password` | function | `bof/desktop_vnc/desktop_vnc.c:690` | `static void gen_password(char out[9])` |
+| `go` | function | `bof/desktop_vnc/desktop_vnc.c:1291` | `void go(char *args, int alen)` |
+| `go_serve` | function | `bof/desktop_vnc/desktop_vnc.c:1113` | `static void go_serve(const char *args)` |
+| `go_snap` | function | `bof/desktop_vnc/desktop_vnc.c:361` | `static void go_snap(const char *args)` |
+| `go_stop` | function | `bof/desktop_vnc/desktop_vnc.c:1268` | `static void go_stop(void)` |
+| `heap_drop` | function | `bof/desktop_vnc/desktop_vnc.c:154` | `static void heap_drop(void *ptr)` |
+| `heap_get` | function | `bof/desktop_vnc/desktop_vnc.c:148` | `static void *heap_get(SIZE_T size)` |
+| `load_module` | function | `bof/desktop_vnc/desktop_vnc.c:183` | `static void *load_module(const char *name)` |
+| `long` | function | `bof/desktop_vnc/desktop_vnc.c:82` | `typedef unsigned long (WINAPI *htonl_t)(unsigned long);` |
+| `make_event_name` | function | `bof/desktop_vnc/desktop_vnc.c:614` | `static void make_event_name(char *out, int cap)` |
+| `memzero` | function | `bof/desktop_vnc/desktop_vnc.c:160` | `static void memzero(void *dst, SIZE_T len)` |
+| `parse_tokens` | function | `bof/desktop_vnc/desktop_vnc.c:325` | `static void parse_tokens(const char *args, char tokens[8][32], int *token_count)` |
+| `proc_addr` | function | `bof/desktop_vnc/desktop_vnc.c:188` | `static void *proc_addr(void *module, const char *name)` |
+| `put_u16` | function | `bof/desktop_vnc/desktop_vnc.c:592` | `static void put_u16(char *dst, int value)` |
+| `put_u32` | function | `bof/desktop_vnc/desktop_vnc.c:598` | `static void put_u32(char *dst, int value)` |
+| `random_challenge` | function | `bof/desktop_vnc/desktop_vnc.c:675` | `static void random_challenge(unsigned char out[16])` |
+| `rfb_handshake` | function | `bof/desktop_vnc/desktop_vnc.c:703` | `static int rfb_handshake(SOCKET client, vnc_ctx_t *ctx)` |
+| `rfb_key_event` | function | `bof/desktop_vnc/desktop_vnc.c:871` | `static void rfb_key_event(vnc_ctx_t *ctx, const char *msg)` |
+| `rfb_pointer_event` | function | `bof/desktop_vnc/desktop_vnc.c:841` | `static void rfb_pointer_event(vnc_ctx_t *ctx, const char *msg, unsigned char *prev_mask)` |
+| `rgb565_capture` | function | `bof/desktop_vnc/desktop_vnc.c:509` | `static void rgb565_capture(vnc_ctx_t *ctx)` |
+| `rle_gray` | function | `bof/desktop_vnc/desktop_vnc.c:284` | `static int rle_gray(unsigned char *dst, int dst_max, const unsigned char *gray, int count)` |
+| `rows_differ` | function | `bof/desktop_vnc/desktop_vnc.c:173` | `static int rows_differ(const unsigned short *a, const unsigned short *b, int words)` |
+| `send_framebuffer_update` | function | `bof/desktop_vnc/desktop_vnc.c:778` | `static void send_framebuffer_update(SOCKET client, vnc_ctx_t *ctx, int incremental)` |
+| `serve_client` | function | `bof/desktop_vnc/desktop_vnc.c:970` | `static void serve_client(SOCKET client, vnc_ctx_t *ctx)` |
+| `short` | function | `bof/desktop_vnc/desktop_vnc.c:81` | `typedef unsigned short (WINAPI *htons_t)(unsigned short);` |
+| `sock_recv_fill` | function | `bof/desktop_vnc/desktop_vnc.c:579` | `static int sock_recv_fill(SOCKET sock, char *buffer, int len)` |
+| `sock_send_all` | function | `bof/desktop_vnc/desktop_vnc.c:566` | `static int sock_send_all(SOCKET sock, const char *data, int len)` |
+| `token_int` | function | `bof/desktop_vnc/desktop_vnc.c:344` | `static int token_int(const char *token, int fallback)` |
+| `vnc_ctx_t` | struct | `bof/desktop_vnc/desktop_vnc.c:130` | `` |
+| `vnc_des_encrypt` | function | `bof/desktop_vnc/desktop_vnc.c:629` | `static int vnc_des_encrypt(const char *password, const unsigned char challenge[16], unsigned char...` |
+| `vnc_server_thread` | function | `bof/desktop_vnc/desktop_vnc.c:1063` | `static DWORD WINAPI vnc_server_thread(void *arg)` |
 | `BEACON_H` | macro | `bof/etw/beacon.h:21` | `#define BEACON_H` |
 | `CALLBACK_ERROR` | macro | `bof/etw/beacon.h:42` | `#define CALLBACK_ERROR` |
 | `CALLBACK_OUTPUT` | macro | `bof/etw/beacon.h:41` | `#define CALLBACK_OUTPUT` |
@@ -473,28 +496,5 @@ Previous: [SYMBOLS.md](SYMBOLS.md)
 | `CJSON_EXPORT_SYMBOLS` | macro | `cJSON.h:49` | `#define CJSON_EXPORT_SYMBOLS` |
 | `CJSON_NESTING_LIMIT` | macro | `cJSON.h:126` | `#define CJSON_NESTING_LIMIT` |
 | `CJSON_PUBLIC` | macro | `cJSON.h:53` | `#define CJSON_PUBLIC(type)` |
-| `CJSON_PUBLIC` | macro | `cJSON.h:55` | `#define CJSON_PUBLIC(type)` |
-| `CJSON_PUBLIC` | macro | `cJSON.h:57` | `#define CJSON_PUBLIC(type)` |
-| `CJSON_PUBLIC` | macro | `cJSON.h:64` | `#define CJSON_PUBLIC(type)` |
-| `CJSON_PUBLIC` | macro | `cJSON.h:66` | `#define CJSON_PUBLIC(type)` |
-| `CJSON_STDCALL` | macro | `cJSON.h:45` | `#define CJSON_STDCALL` |
-| `CJSON_STDCALL` | macro | `cJSON.h:61` | `#define CJSON_STDCALL` |
-| `CJSON_VERSION_MAJOR` | macro | `cJSON.h:71` | `#define CJSON_VERSION_MAJOR` |
-| `CJSON_VERSION_MINOR` | macro | `cJSON.h:72` | `#define CJSON_VERSION_MINOR` |
-| `CJSON_VERSION_PATCH` | macro | `cJSON.h:73` | `#define CJSON_VERSION_PATCH` |
-| `__WINDOWS__` | macro | `cJSON.h:32` | `#define __WINDOWS__` |
-| `cJSON` | struct | `cJSON.h:92` | `` |
-| `cJSON_Array` | macro | `cJSON.h:84` | `#define cJSON_Array` |
-| `cJSON_ArrayForEach` | macro | `cJSON.h:285` | `#define cJSON_ArrayForEach(element, array)` |
-| `cJSON_False` | macro | `cJSON.h:79` | `#define cJSON_False` |
-| `cJSON_Hooks` | struct | `cJSON.h:114` | `` |
-| `cJSON_Invalid` | macro | `cJSON.h:78` | `#define cJSON_Invalid` |
-| `cJSON_IsReference` | macro | `cJSON.h:88` | `#define cJSON_IsReference` |
-| `cJSON_NULL` | macro | `cJSON.h:81` | `#define cJSON_NULL` |
-| `cJSON_Number` | macro | `cJSON.h:82` | `#define cJSON_Number` |
-| `cJSON_Object` | macro | `cJSON.h:85` | `#define cJSON_Object` |
-| `cJSON_Raw` | macro | `cJSON.h:86` | `#define cJSON_Raw` |
-| `cJSON_SetBoolValue` | macro | `cJSON.h:278` | `#define cJSON_SetBoolValue(object, boolValue)` |
-| `cJSON_SetIntValue` | macro | `cJSON.h:270` | `#define cJSON_SetIntValue(object, number)` |
 
 Next: [SYMBOLS_p3.md](SYMBOLS_p3.md)

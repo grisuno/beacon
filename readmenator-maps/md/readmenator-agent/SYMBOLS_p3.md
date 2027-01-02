@@ -3,6 +3,29 @@ Previous: [SYMBOLS_p2.md](SYMBOLS_p2.md)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `CJSON_PUBLIC` | macro | `cJSON.h:55` | `#define CJSON_PUBLIC(type)` |
+| `CJSON_PUBLIC` | macro | `cJSON.h:57` | `#define CJSON_PUBLIC(type)` |
+| `CJSON_PUBLIC` | macro | `cJSON.h:64` | `#define CJSON_PUBLIC(type)` |
+| `CJSON_PUBLIC` | macro | `cJSON.h:66` | `#define CJSON_PUBLIC(type)` |
+| `CJSON_STDCALL` | macro | `cJSON.h:45` | `#define CJSON_STDCALL` |
+| `CJSON_STDCALL` | macro | `cJSON.h:61` | `#define CJSON_STDCALL` |
+| `CJSON_VERSION_MAJOR` | macro | `cJSON.h:71` | `#define CJSON_VERSION_MAJOR` |
+| `CJSON_VERSION_MINOR` | macro | `cJSON.h:72` | `#define CJSON_VERSION_MINOR` |
+| `CJSON_VERSION_PATCH` | macro | `cJSON.h:73` | `#define CJSON_VERSION_PATCH` |
+| `__WINDOWS__` | macro | `cJSON.h:32` | `#define __WINDOWS__` |
+| `cJSON` | struct | `cJSON.h:92` | `` |
+| `cJSON_Array` | macro | `cJSON.h:84` | `#define cJSON_Array` |
+| `cJSON_ArrayForEach` | macro | `cJSON.h:285` | `#define cJSON_ArrayForEach(element, array)` |
+| `cJSON_False` | macro | `cJSON.h:79` | `#define cJSON_False` |
+| `cJSON_Hooks` | struct | `cJSON.h:114` | `` |
+| `cJSON_Invalid` | macro | `cJSON.h:78` | `#define cJSON_Invalid` |
+| `cJSON_IsReference` | macro | `cJSON.h:88` | `#define cJSON_IsReference` |
+| `cJSON_NULL` | macro | `cJSON.h:81` | `#define cJSON_NULL` |
+| `cJSON_Number` | macro | `cJSON.h:82` | `#define cJSON_Number` |
+| `cJSON_Object` | macro | `cJSON.h:85` | `#define cJSON_Object` |
+| `cJSON_Raw` | macro | `cJSON.h:86` | `#define cJSON_Raw` |
+| `cJSON_SetBoolValue` | macro | `cJSON.h:278` | `#define cJSON_SetBoolValue(object, boolValue)` |
+| `cJSON_SetIntValue` | macro | `cJSON.h:270` | `#define cJSON_SetIntValue(object, number)` |
 | `cJSON_SetNumberValue` | macro | `cJSON.h:273` | `#define cJSON_SetNumberValue(object, number)` |
 | `cJSON_String` | macro | `cJSON.h:83` | `#define cJSON_String` |
 | `cJSON_StringIsConst` | macro | `cJSON.h:89` | `#define cJSON_StringIsConst` |
@@ -11,9 +34,9 @@ Previous: [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `cJSON_bool` | type_alias | `cJSON.h:120` | `typedef int cJSON_bool;` |
 | `next` | variable | `cJSON.h:27` | `extern "C" { #endif #if !defined(__WINDOWS__) && (defined(WIN32) \|\| defined(WIN64) \|\| defined(_MSC_VER) \|\|...` |
 | `sensitive` | function | `cJSON.h:249` | `* case_sensitive determines if object keys are treated case sensitive (1) or case insensitive (0) */...` |
-| `crc32` | function | `gen_beacon.sh:306` | `` |
-| `show_help` | function | `gen_beacon.sh:46` | `` |
-| `xor_string` | function | `gen_beacon.sh:236` | `` |
+| `crc32` | function | `gen_beacon.sh:320` | `` |
+| `show_help` | function | `gen_beacon.sh:47` | `` |
+| `xor_string` | function | `gen_beacon.sh:242` | `` |
 | `usage` | function | `gen_dll_rev.sh:12` | `` |
 | `usage` | function | `gen_dll_ss.sh:10` | `` |
 | `usage` | function | `gen_key.sh:10` | `` |
@@ -222,75 +245,88 @@ Previous: [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `sha512_inc_finalize` | function | `lb2/common/sha2.h:161` | `void sha512_inc_finalize(uint8_t *out, sha512ctx *state, const uint8_t *in, size_t inlen);` |
 | `sha512_inc_init` | function | `lb2/common/sha2.h:144` | `void sha512_inc_init(sha512ctx *state);` |
 | `sha512ctx` | struct | `lb2/common/sha2.h:29` | `` |
-| `F` | macro | `lb2/curve25519-donna.c:426` | `#define F(n,start,shift,mask)` |
-| `F` | macro | `lb2/curve25519-donna.c:594` | `#define F(i, s)` |
-| `crecip` | function | `lb2/curve25519-donna.c:777` | `static void crecip(limb *out, const limb *z)` |
-| `curve25519_donna` | function | `lb2/curve25519-donna.c:844` | `int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)` |
-| `div_by_2_25` | function | `lb2/curve25519-donna.c:264` | `static inline limb div_by_2_25(const limb v)` |
-| `div_by_2_26` | function | `lb2/curve25519-donna.c:248` | `static inline limb div_by_2_26(const limb v)` |
-| `fcontract` | function | `lb2/curve25519-donna.c:472` | `static void fcontract(u8 *output, limb *input_limbs)` |
-| `fdifference` | function | `lb2/curve25519-donna.c:78` | `static void fdifference(limb *output, const limb *in)` |
-| `fexpand` | function | `lb2/curve25519-donna.c:425` | `static void fexpand(limb *output, const u8 *input)` |
-| `fmonty` | function | `lb2/curve25519-donna.c:625` | `static void fmonty(limb *x2, limb *z2,  /* output 2Q */                    limb *x3, limb *z3,  /...` |
-| `fmul` | function | `lb2/curve25519-donna.c:329` | `static void fmul(limb *output, const limb *in, const limb *in2)` |
-| `fproduct` | function | `lb2/curve25519-donna.c:99` | `static void fproduct(limb *output, const limb *in2, const limb *in)` |
-| `freduce_coefficients` | function | `lb2/curve25519-donna.c:279` | `static void freduce_coefficients(limb *output)` |
-| `freduce_degree` | function | `lb2/curve25519-donna.c:206` | `static void freduce_degree(limb *output)` |
-| `fscalar_product` | function | `lb2/curve25519-donna.c:86` | `static void fscalar_product(limb *output, const limb *in, const limb scalar)` |
-| `fsquare` | function | `lb2/curve25519-donna.c:411` | `static void fsquare(limb *output, const limb *in)` |
-| `fsquare_inner` | function | `lb2/curve25519-donna.c:345` | `static void fsquare_inner(limb *output, const limb *in)` |
-| `fsum` | function | `lb2/curve25519-donna.c:68` | `static void fsum(limb *output, const limb *in)` |
-| `inline` | macro | `lb2/curve25519-donna.c:52` | `#define inline` |
-| `limb` | type_alias | `lb2/curve25519-donna.c:57` | `typedef int64_t limb;` |
-| `s32` | type_alias | `lb2/curve25519-donna.c:56` | `typedef int32_t s32;` |
-| `s32_eq` | function | `lb2/curve25519-donna.c:449` | `static s32 s32_eq(s32 a, s32 b)` |
-| `s32_gte` | function | `lb2/curve25519-donna.c:461` | `static s32 s32_gte(s32 a, s32 b)` |
-| `swap_conditional` | function | `lb2/curve25519-donna.c:710` | `static void swap_conditional(limb a[19], limb b[19], limb iswap)` |
-| `u8` | type_alias | `lb2/curve25519-donna.c:54` | `typedef uint8_t u8;` |
-| `aes_block` | function | `lb2/lb2.c:171` | `static void aes_block(const struct AES_ctx *ctx, const uint8_t in[16], uint8_t out[16])` |
-| `aes_gcm_ctr` | function | `lb2/lb2.c:193` | `static void aes_gcm_ctr(const uint8_t key[32], const uint8_t nonce[12],                         c...` |
-| `aes_gcm_decrypt` | function | `lb2/lb2.c:222` | `static int aes_gcm_decrypt(const uint8_t key[32], const uint8_t nonce[12],                       ...` |
-| `aes_gcm_encrypt` | function | `lb2/lb2.c:209` | `static int aes_gcm_encrypt(const uint8_t key[32], const uint8_t nonce[12],                       ...` |
-| `aes_gcm_tag` | function | `lb2/lb2.c:175` | `static void aes_gcm_tag(const uint8_t key[32], const uint8_t nonce[12],                         c...` |
-| `b64_val` | function | `lb2/lb2.c:55` | `static int b64_val(int c)` |
-| `base64_decode` | function | `lb2/lb2.c:63` | `static int base64_decode(const char *in, size_t len, uint8_t *out, size_t out_cap, size_t *out_len)` |
-| `base64_encode` | function | `lb2/lb2.c:31` | `static size_t base64_encode(const uint8_t *in, size_t len, char *out, size_t out_cap)` |
-| `ct_equal` | function | `lb2/lb2.c:217` | `static int ct_equal(const uint8_t *a, const uint8_t *b, size_t n)` |
+| `F` | macro | `lb2/curve25519-donna.c:431` | `#define F(n,start,shift,mask)` |
+| `F` | macro | `lb2/curve25519-donna.c:599` | `#define F(i, s)` |
+| `crecip` | function | `lb2/curve25519-donna.c:782` | `static void crecip(limb *out, const limb *z)` |
+| `curve25519_donna` | function | `lb2/curve25519-donna.c:849` | `int curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)` |
+| `div_by_2_25` | function | `lb2/curve25519-donna.c:269` | `static inline limb div_by_2_25(const limb v)` |
+| `div_by_2_26` | function | `lb2/curve25519-donna.c:253` | `static inline limb div_by_2_26(const limb v)` |
+| `fcontract` | function | `lb2/curve25519-donna.c:477` | `static void fcontract(u8 *output, limb *input_limbs)` |
+| `fdifference` | function | `lb2/curve25519-donna.c:83` | `static void fdifference(limb *output, const limb *in)` |
+| `fexpand` | function | `lb2/curve25519-donna.c:430` | `static void fexpand(limb *output, const u8 *input)` |
+| `fmonty` | function | `lb2/curve25519-donna.c:630` | `static void fmonty(limb *x2, limb *z2,  /* output 2Q */                    limb *x3, limb *z3,  /...` |
+| `fmul` | function | `lb2/curve25519-donna.c:334` | `static void fmul(limb *output, const limb *in, const limb *in2)` |
+| `fproduct` | function | `lb2/curve25519-donna.c:104` | `static void fproduct(limb *output, const limb *in2, const limb *in)` |
+| `freduce_coefficients` | function | `lb2/curve25519-donna.c:284` | `static void freduce_coefficients(limb *output)` |
+| `freduce_degree` | function | `lb2/curve25519-donna.c:211` | `static void freduce_degree(limb *output)` |
+| `fscalar_product` | function | `lb2/curve25519-donna.c:91` | `static void fscalar_product(limb *output, const limb *in, const limb scalar)` |
+| `fsquare` | function | `lb2/curve25519-donna.c:416` | `static void fsquare(limb *output, const limb *in)` |
+| `fsquare_inner` | function | `lb2/curve25519-donna.c:350` | `static void fsquare_inner(limb *output, const limb *in)` |
+| `fsum` | function | `lb2/curve25519-donna.c:73` | `static void fsum(limb *output, const limb *in)` |
+| `inline` | macro | `lb2/curve25519-donna.c:57` | `#define inline` |
+| `limb` | type_alias | `lb2/curve25519-donna.c:62` | `typedef int64_t limb;` |
+| `s32` | type_alias | `lb2/curve25519-donna.c:61` | `typedef int32_t s32;` |
+| `s32_eq` | function | `lb2/curve25519-donna.c:454` | `static s32 s32_eq(s32 a, s32 b)` |
+| `s32_gte` | function | `lb2/curve25519-donna.c:466` | `static s32 s32_gte(s32 a, s32 b)` |
+| `swap_conditional` | function | `lb2/curve25519-donna.c:715` | `static void swap_conditional(limb a[19], limb b[19], limb iswap)` |
+| `u8` | type_alias | `lb2/curve25519-donna.c:59` | `typedef uint8_t u8;` |
+| `LB2_SERVER_AUTH_DOMAIN_LEN` | macro | `lb2/lb2.c:321` | `#define LB2_SERVER_AUTH_DOMAIN_LEN` |
+| `aes_block` | function | `lb2/lb2.c:200` | `static void aes_block(const struct AES_ctx *ctx, const uint8_t in[16], uint8_t out[16])` |
+| `aes_gcm_ctr` | function | `lb2/lb2.c:222` | `static void aes_gcm_ctr(const uint8_t key[32], const uint8_t nonce[12],                         c...` |
+| `aes_gcm_decrypt` | function | `lb2/lb2.c:251` | `static int aes_gcm_decrypt(const uint8_t key[32], const uint8_t nonce[12],                       ...` |
+| `aes_gcm_encrypt` | function | `lb2/lb2.c:238` | `static int aes_gcm_encrypt(const uint8_t key[32], const uint8_t nonce[12],                       ...` |
+| `aes_gcm_tag` | function | `lb2/lb2.c:204` | `static void aes_gcm_tag(const uint8_t key[32], const uint8_t nonce[12],                         c...` |
+| `b64_val` | function | `lb2/lb2.c:69` | `static int b64_val(int c)` |
+| `base64_decode` | function | `lb2/lb2.c:77` | `static int base64_decode(const char *in, size_t len, uint8_t *out, size_t out_cap, size_t *out_len)` |
+| `base64_encode` | function | `lb2/lb2.c:45` | `static size_t base64_encode(const uint8_t *in, size_t len, char *out, size_t out_cap)` |
+| `ct_equal` | function | `lb2/lb2.c:246` | `static int ct_equal(const uint8_t *a, const uint8_t *b, size_t n)` |
 | `curve25519_donna` | function | `lb2/lb2.c:10` | `extern int curve25519_donna(uint8_t *mypublic, const uint8_t *secret, const uint8_t *basepoint);` |
-| `derive_session_keys` | function | `lb2/lb2.c:286` | `static int derive_session_keys(const uint8_t shared_x[32], const uint8_t shared_m[32],           ...` |
+| `derive_session_keys` | function | `lb2/lb2.c:367` | `static int derive_session_keys(const uint8_t shared_x[32], const uint8_t shared_m[32],           ...` |
 | `get_be32` | function | `lb2/lb2.c:23` | `static uint32_t get_be32(const uint8_t *p)` |
 | `get_be64` | function | `lb2/lb2.c:18` | `static uint64_t get_be64(const uint8_t *p)` |
-| `ghash_chunk` | function | `lb2/lb2.c:160` | `static void ghash_chunk(uint8_t *y, const uint8_t *h, const uint8_t *data, size_t len)` |
-| `ghash_mul` | function | `lb2/lb2.c:145` | `static void ghash_mul(uint8_t *x, const uint8_t *y)` |
-| `hkdf_sha256` | function | `lb2/lb2.c:254` | `static int hkdf_sha256(const uint8_t *ikm, size_t ikm_len,                        const uint8_t *...` |
-| `hmac_sha256` | function | `lb2/lb2.c:233` | `static int hmac_sha256(const uint8_t *key, size_t key_len,                        const uint8_t *...` |
-| `json_field_equals` | function | `lb2/lb2.c:138` | `static int json_field_equals(const char *json, size_t len, const char *key, const char *expected)` |
-| `json_string_field` | function | `lb2/lb2.c:108` | `static int json_string_field(const char *json, size_t len, const char *key, const char **val, siz...` |
-| `lb2_client_finish` | function | `lb2/lb2.c:400` | `int lb2_client_finish(lb2_client_t *c, const char *reply, size_t reply_len, lb2_session_keys_t *k...` |
-| `lb2_client_hello` | function | `lb2/lb2.c:382` | `int lb2_client_hello(lb2_client_t *c, const char **out, size_t *out_len)` |
-| `lb2_client_init` | function | `lb2/lb2.c:373` | `int lb2_client_init(lb2_client_t *c)` |
-| `lb2_json_field` | function | `lb2/lb2.c:134` | `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len)` |
-| `lb2_open` | function | `lb2/lb2.c:452` | `int lb2_open(const lb2_session_keys_t *keys, int direction,              const uint8_t *frame, si...` |
-| `lb2_random_counter` | function | `lb2/lb2.c:655` | `uint64_t lb2_random_counter(void)` |
-| `lb2_ratchet_advance` | function | `lb2/lb2.c:582` | `int lb2_ratchet_advance(lb2_ratchet_t *r)` |
-| `lb2_ratchet_for_session` | function | `lb2/lb2.c:561` | `int lb2_ratchet_for_session(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)` |
-| `lb2_ratchet_init` | function | `lb2/lb2.c:578` | `int lb2_ratchet_init(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)` |
-| `lb2_ratchet_open` | function | `lb2/lb2.c:632` | `int lb2_ratchet_open(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter,                      con...` |
-| `lb2_ratchet_seal` | function | `lb2/lb2.c:601` | `int lb2_ratchet_seal(lb2_ratchet_t *r, const uint8_t *plaintext, size_t plaintext_len,           ...` |
-| `lb2_replay_init` | function | `lb2/lb2.c:340` | `void lb2_replay_init(lb2_replay_t *r)` |
-| `lb2_seal` | function | `lb2/lb2.c:423` | `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter,              const ...` |
-| `lb2_session_id_valid` | function | `lb2/lb2.c:97` | `int lb2_session_id_valid(const char *id, size_t len)` |
+| `ghash_chunk` | function | `lb2/lb2.c:189` | `static void ghash_chunk(uint8_t *y, const uint8_t *h, const uint8_t *data, size_t len)` |
+| `ghash_mul` | function | `lb2/lb2.c:174` | `static void ghash_mul(uint8_t *x, const uint8_t *y)` |
+| `hkdf_sha256` | function | `lb2/lb2.c:283` | `static int hkdf_sha256(const uint8_t *ikm, size_t ikm_len,                        const uint8_t *...` |
+| `hmac_sha256` | function | `lb2/lb2.c:262` | `static int hmac_sha256(const uint8_t *key, size_t key_len,                        const uint8_t *...` |
+| `json_field_equals` | function | `lb2/lb2.c:167` | `static int json_field_equals(const char *json, size_t len, const char *key, const char *expected)` |
+| `json_string_field` | function | `lb2/lb2.c:122` | `static int json_string_field(const char *json, size_t len, const char *key, const char **val, siz...` |
+| `lb2_all_zero` | function | `lb2/lb2.c:35` | `static int lb2_all_zero(const uint8_t *buf, size_t len)` |
+| `lb2_client_finish` | function | `lb2/lb2.c:513` | `int lb2_client_finish(lb2_client_t *c, const char *reply, size_t reply_len,                      ...` |
+| `lb2_client_hello` | function | `lb2/lb2.c:495` | `int lb2_client_hello(lb2_client_t *c, const char **out, size_t *out_len)` |
+| `lb2_client_init` | function | `lb2/lb2.c:479` | `int lb2_client_init(lb2_client_t *c)` |
+| `lb2_counter_valid` | function | `lb2/lb2.c:40` | `static int lb2_counter_valid(uint64_t v)` |
+| `lb2_json_field` | function | `lb2/lb2.c:163` | `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len)` |
+| `lb2_open` | function | `lb2/lb2.c:609` | `int lb2_open(const lb2_session_keys_t *keys, int direction,              const uint8_t *frame, si...` |
+| `lb2_random_counter` | function | `lb2/lb2.c:992` | `uint64_t lb2_random_counter(void)` |
+| `lb2_ratchet_advance` | function | `lb2/lb2.c:790` | `int lb2_ratchet_advance(lb2_ratchet_t *r)` |
+| `lb2_ratchet_for_session` | function | `lb2/lb2.c:765` | `int lb2_ratchet_for_session(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)` |
+| `lb2_ratchet_init` | function | `lb2/lb2.c:786` | `int lb2_ratchet_init(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)` |
+| `lb2_ratchet_open` | function | `lb2/lb2.c:848` | `int lb2_ratchet_open(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter,                      con...` |
+| `lb2_ratchet_open_frame` | function | `lb2/lb2.c:963` | `int lb2_ratchet_open_frame(lb2_ratchet_t *r, int expected_direction,                            c...` |
+| `lb2_ratchet_seal` | function | `lb2/lb2.c:801` | `int lb2_ratchet_seal(lb2_ratchet_t *r, const uint8_t *plaintext, size_t plaintext_len,           ...` |
+| `lb2_ratchet_seal_frame` | function | `lb2/lb2.c:919` | `int lb2_ratchet_seal_frame(lb2_ratchet_t *r, int direction,                            const uint...` |
+| `lb2_replay_init` | function | `lb2/lb2.c:421` | `void lb2_replay_init(lb2_replay_t *r)` |
+| `lb2_seal` | function | `lb2/lb2.c:580` | `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter,              const ...` |
+| `lb2_server_identity_from_private` | function | `lb2/lb2.c:455` | `int lb2_server_identity_from_private(lb2_server_identity_t *identity, const uint8_t sk[32])` |
+| `lb2_server_identity_generate` | function | `lb2/lb2.c:470` | `int lb2_server_identity_generate(lb2_server_identity_t *identity)` |
+| `lb2_session_id_valid` | function | `lb2/lb2.c:111` | `int lb2_session_id_valid(const char *id, size_t len)` |
+| `lb2_wipe` | function | `lb2/lb2.c:30` | `static void lb2_wipe(void *ptr, size_t len)` |
 | `put_be32` | function | `lb2/lb2.c:26` | `static void put_be32(uint8_t *p, uint32_t v)` |
 | `put_be64` | function | `lb2/lb2.c:14` | `static uint64_t put_be64(uint8_t *p, uint64_t v)` |
-| `ratchet_derive_key` | function | `lb2/lb2.c:484` | `static int ratchet_derive_key(const uint8_t secret[32], const uint8_t *info,                     ...` |
-| `ratchet_epoch_chain` | function | `lb2/lb2.c:501` | `static int ratchet_epoch_chain(const uint8_t root[32], const char *label,                        ...` |
-| `ratchet_message_key` | function | `lb2/lb2.c:490` | `static int ratchet_message_key(const uint8_t chain[32], uint64_t counter, uint8_t out[32])` |
-| `ratchet_next_chain` | function | `lb2/lb2.c:496` | `static int ratchet_next_chain(const uint8_t chain[32], uint8_t out[32])` |
-| `ratchet_recv_key` | function | `lb2/lb2.c:540` | `static int ratchet_recv_key(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter, uint8_t out[32])` |
-| `ratchet_skipped_add` | function | `lb2/lb2.c:511` | `static void ratchet_skipped_add(lb2_ratchet_t *r, uint64_t counter, const uint8_t key[32])` |
-| `ratchet_skipped_take` | function | `lb2/lb2.c:529` | `static int ratchet_skipped_take(lb2_ratchet_t *r, uint64_t counter, uint8_t out[32])` |
-| `replay_accepts` | function | `lb2/lb2.c:344` | `static int replay_accepts(const lb2_replay_t *r, uint64_t counter)` |
-| `replay_remember` | function | `lb2/lb2.c:350` | `static void replay_remember(lb2_replay_t *r, uint64_t counter)` |
+| `ratchet_advance_into` | function | `lb2/lb2.c:742` | `static int ratchet_advance_into(const lb2_ratchet_t *src, lb2_ratchet_t *next)` |
+| `ratchet_build_aad` | function | `lb2/lb2.c:669` | `static int ratchet_build_aad(int direction, uint64_t epoch, uint64_t counter,                    ...` |
+| `ratchet_derive_key` | function | `lb2/lb2.c:642` | `static int ratchet_derive_key(const uint8_t secret[32], const uint8_t *info,                     ...` |
+| `ratchet_epoch_chain` | function | `lb2/lb2.c:659` | `static int ratchet_epoch_chain(const uint8_t root[32], const char *label,                        ...` |
+| `ratchet_message_key` | function | `lb2/lb2.c:648` | `static int ratchet_message_key(const uint8_t chain[32], uint64_t counter, uint8_t out[32])` |
+| `ratchet_next_chain` | function | `lb2/lb2.c:654` | `static int ratchet_next_chain(const uint8_t chain[32], uint8_t out[32])` |
+| `ratchet_skipped_add` | function | `lb2/lb2.c:711` | `static int ratchet_skipped_add(lb2_ratchet_t *r, uint64_t counter, const uint8_t key[32])` |
+| `ratchet_skipped_compact` | function | `lb2/lb2.c:696` | `static void ratchet_skipped_compact(lb2_ratchet_t *r)` |
+| `ratchet_skipped_take` | function | `lb2/lb2.c:727` | `static int ratchet_skipped_take(lb2_ratchet_t *r, uint64_t counter, uint8_t out[32])` |
+| `ratchet_wipe` | function | `lb2/lb2.c:687` | `static void ratchet_wipe(lb2_ratchet_t *r)` |
+| `replay_accepts` | function | `lb2/lb2.c:425` | `static int replay_accepts(const lb2_replay_t *r, uint64_t counter)` |
+| `replay_remember` | function | `lb2/lb2.c:432` | `static void replay_remember(lb2_replay_t *r, uint64_t counter)` |
+| `server_auth_tag` | function | `lb2/lb2.c:350` | `static int server_auth_tag(const uint8_t shared_static[32],                            const uint...` |
+| `server_auth_transcript` | function | `lb2/lb2.c:323` | `static int server_auth_transcript(const char *hello, size_t hello_len,                           ...` |
 | `LB2_H` | macro | `lb2/lb2.h:2` | `#define LB2_H` |
 | `LB2_HEADER_BYTES` | macro | `lb2/lb2.h:9` | `#define LB2_HEADER_BYTES` |
 | `LB2_KEM_SUITE` | macro | `lb2/lb2.h:6` | `#define LB2_KEM_SUITE` |
@@ -301,29 +337,38 @@ Previous: [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `LB2_MLKEM_PK_BYTES` | macro | `lb2/lb2.h:12` | `#define LB2_MLKEM_PK_BYTES` |
 | `LB2_MLKEM_SK_BYTES` | macro | `lb2/lb2.h:13` | `#define LB2_MLKEM_SK_BYTES` |
 | `LB2_PROTOCOL_ID` | macro | `lb2/lb2.h:5` | `#define LB2_PROTOCOL_ID` |
+| `LB2_RATCHET_ADVANCE_MESSAGES` | macro | `lb2/lb2.h:18` | `#define LB2_RATCHET_ADVANCE_MESSAGES` |
+| `LB2_RATCHET_FRAME_HEADER_BYTES` | macro | `lb2/lb2.h:21` | `#define LB2_RATCHET_FRAME_HEADER_BYTES` |
+| `LB2_RATCHET_FRAME_MAGIC` | macro | `lb2/lb2.h:19` | `#define LB2_RATCHET_FRAME_MAGIC` |
+| `LB2_RATCHET_FRAME_VERSION` | macro | `lb2/lb2.h:20` | `#define LB2_RATCHET_FRAME_VERSION` |
 | `LB2_RATCHET_MAX_SKIPPED` | macro | `lb2/lb2.h:17` | `#define LB2_RATCHET_MAX_SKIPPED` |
 | `LB2_REPLAY_WINDOW` | macro | `lb2/lb2.h:15` | `#define LB2_REPLAY_WINDOW` |
 | `LB2_TAG_BYTES` | macro | `lb2/lb2.h:10` | `#define LB2_TAG_BYTES` |
 | `LB2_VERSION` | macro | `lb2/lb2.h:7` | `#define LB2_VERSION` |
-| `lb2_client_finish` | function | `lb2/lb2.h:44` | `int lb2_client_finish(lb2_client_t *client, const char *reply, size_t reply_len, lb2_session_keys_t *keys);` |
-| `lb2_client_hello` | function | `lb2/lb2.h:43` | `int lb2_client_hello(lb2_client_t *client, const char **out, size_t *out_len);` |
-| `lb2_client_init` | function | `lb2/lb2.h:42` | `int lb2_client_init(lb2_client_t *client);` |
-| `lb2_client_t` | struct | `lb2/lb2.h:25` | `` |
-| `lb2_json_field` | function | `lb2/lb2.h:56` | `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len);` |
-| `lb2_open` | function | `lb2/lb2.h:49` | `int lb2_open(const lb2_session_keys_t *keys, int direction, const uint8_t *frame, size_t frame_len, const uint8_t...` |
-| `lb2_random_counter` | function | `lb2/lb2.h:55` | `uint64_t lb2_random_counter(void);` |
-| `lb2_ratchet_advance` | function | `lb2/lb2.h:78` | `int lb2_ratchet_advance(lb2_ratchet_t *ratchet);` |
-| `lb2_ratchet_for_session` | function | `lb2/lb2.h:76` | `int lb2_ratchet_for_session(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);` |
-| `lb2_ratchet_init` | function | `lb2/lb2.h:77` | `int lb2_ratchet_init(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);` |
-| `lb2_ratchet_open` | function | `lb2/lb2.h:83` | `int lb2_ratchet_open(lb2_ratchet_t *ratchet, uint64_t epoch, uint64_t counter, const uint8_t *blob, size_t blob_len...` |
-| `lb2_ratchet_seal` | function | `lb2/lb2.h:79` | `int lb2_ratchet_seal(lb2_ratchet_t *ratchet, const uint8_t *plaintext, size_t plaintext_len, const uint8_t *aad...` |
-| `lb2_ratchet_skipped_t` | struct | `lb2/lb2.h:59` | `` |
-| `lb2_ratchet_t` | struct | `lb2/lb2.h:65` | `` |
-| `lb2_replay_init` | function | `lb2/lb2.h:54` | `void lb2_replay_init(lb2_replay_t *replay);` |
-| `lb2_replay_t` | struct | `lb2/lb2.h:36` | `` |
-| `lb2_seal` | function | `lb2/lb2.h:45` | `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter, const uint8_t *plaintext, size_t...` |
-| `lb2_session_id_valid` | function | `lb2/lb2.h:57` | `int lb2_session_id_valid(const char *id, size_t len);` |
-| `lb2_session_keys_t` | struct | `lb2/lb2.h:19` | `` |
+| `lb2_client_finish` | function | `lb2/lb2.h:53` | `int lb2_client_finish(lb2_client_t *client, const char *reply, size_t reply_len, const uint8_t...` |
+| `lb2_client_hello` | function | `lb2/lb2.h:52` | `int lb2_client_hello(lb2_client_t *client, const char **out, size_t *out_len);` |
+| `lb2_client_init` | function | `lb2/lb2.h:51` | `int lb2_client_init(lb2_client_t *client);` |
+| `lb2_client_t` | struct | `lb2/lb2.h:34` | `` |
+| `lb2_json_field` | function | `lb2/lb2.h:66` | `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len);` |
+| `lb2_open` | function | `lb2/lb2.h:59` | `int lb2_open(const lb2_session_keys_t *keys, int direction, const uint8_t *frame, size_t frame_len, const uint8_t...` |
+| `lb2_random_counter` | function | `lb2/lb2.h:65` | `uint64_t lb2_random_counter(void);` |
+| `lb2_ratchet_advance` | function | `lb2/lb2.h:89` | `int lb2_ratchet_advance(lb2_ratchet_t *ratchet);` |
+| `lb2_ratchet_for_session` | function | `lb2/lb2.h:87` | `int lb2_ratchet_for_session(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);` |
+| `lb2_ratchet_init` | function | `lb2/lb2.h:88` | `int lb2_ratchet_init(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);` |
+| `lb2_ratchet_open` | function | `lb2/lb2.h:94` | `int lb2_ratchet_open(lb2_ratchet_t *ratchet, uint64_t epoch, uint64_t counter, const uint8_t *blob, size_t blob_len...` |
+| `lb2_ratchet_open_frame` | function | `lb2/lb2.h:103` | `int lb2_ratchet_open_frame(lb2_ratchet_t *ratchet, int expected_direction, const uint8_t *frame, size_t frame_len...` |
+| `lb2_ratchet_seal` | function | `lb2/lb2.h:90` | `int lb2_ratchet_seal(lb2_ratchet_t *ratchet, const uint8_t *plaintext, size_t plaintext_len, const uint8_t *aad...` |
+| `lb2_ratchet_seal_frame` | function | `lb2/lb2.h:98` | `int lb2_ratchet_seal_frame(lb2_ratchet_t *ratchet, int direction, const uint8_t *plaintext, size_t plaintext_len...` |
+| `lb2_ratchet_skipped_t` | struct | `lb2/lb2.h:69` | `` |
+| `lb2_ratchet_t` | struct | `lb2/lb2.h:75` | `` |
+| `lb2_replay_init` | function | `lb2/lb2.h:64` | `void lb2_replay_init(lb2_replay_t *replay);` |
+| `lb2_replay_t` | struct | `lb2/lb2.h:45` | `` |
+| `lb2_seal` | function | `lb2/lb2.h:55` | `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter, const uint8_t *plaintext, size_t...` |
+| `lb2_server_identity_from_private` | function | `lb2/lb2.h:107` | `int lb2_server_identity_from_private(lb2_server_identity_t *identity, const uint8_t sk[32]);` |
+| `lb2_server_identity_generate` | function | `lb2/lb2.h:108` | `int lb2_server_identity_generate(lb2_server_identity_t *identity);` |
+| `lb2_server_identity_t` | struct | `lb2/lb2.h:29` | `` |
+| `lb2_session_id_valid` | function | `lb2/lb2.h:67` | `int lb2_session_id_valid(const char *id, size_t len);` |
+| `lb2_session_keys_t` | struct | `lb2/lb2.h:23` | `` |
 | `PQCLEAN_MLKEM768_CLEAN_API_H` | macro | `lb2/mlkem/api.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_API_H` |
 | `PQCLEAN_MLKEM768_CLEAN_CRYPTO_ALGNAME` | macro | `lb2/mlkem/api.h:10` | `#define PQCLEAN_MLKEM768_CLEAN_CRYPTO_ALGNAME` |
 | `PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES` | macro | `lb2/mlkem/api.h:9` | `#define PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES` |
@@ -451,50 +496,5 @@ Previous: [SYMBOLS_p2.md](SYMBOLS_p2.md)
 | `PQCLEAN_MLKEM768_CLEAN_polyvec_compress` | function | `lb2/mlkem/polyvec.h:11` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_compress(uint8_t r[KYBER_POLYVECCOMPRESSEDBYTES], const polyvec *a);` |
 | `PQCLEAN_MLKEM768_CLEAN_polyvec_decompress` | function | `lb2/mlkem/polyvec.h:12` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_decompress(polyvec *r, const uint8_t a[KYBER_POLYVECCOMPRESSEDBYTES]);` |
 | `PQCLEAN_MLKEM768_CLEAN_polyvec_frombytes` | function | `lb2/mlkem/polyvec.h:15` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_frombytes(polyvec *r, const uint8_t a[KYBER_POLYVECBYTES]);` |
-| `PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont` | function | `lb2/mlkem/polyvec.h:18` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_invntt_tomont(polyvec *r);` |
-| `PQCLEAN_MLKEM768_CLEAN_polyvec_ntt` | function | `lb2/mlkem/polyvec.h:17` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_ntt(polyvec *r);` |
-| `PQCLEAN_MLKEM768_CLEAN_polyvec_reduce` | function | `lb2/mlkem/polyvec.h:22` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_reduce(polyvec *r);` |
-| `PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes` | function | `lb2/mlkem/polyvec.h:14` | `void PQCLEAN_MLKEM768_CLEAN_polyvec_tobytes(uint8_t r[KYBER_POLYVECBYTES], const polyvec *a);` |
-| `polyvec` | struct | `lb2/mlkem/polyvec.h:7` | `` |
-| `PQCLEAN_MLKEM768_CLEAN_barrett_reduce` | function | `lb2/mlkem/reduce.c:34` | `int16_t PQCLEAN_MLKEM768_CLEAN_barrett_reduce(int16_t a)` |
-| `PQCLEAN_MLKEM768_CLEAN_montgomery_reduce` | function | `lb2/mlkem/reduce.c:16` | `int16_t PQCLEAN_MLKEM768_CLEAN_montgomery_reduce(int32_t a)` |
-| `MONT` | macro | `lb2/mlkem/reduce.h:6` | `#define MONT` |
-| `PQCLEAN_MLKEM768_CLEAN_REDUCE_H` | macro | `lb2/mlkem/reduce.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_REDUCE_H` |
-| `PQCLEAN_MLKEM768_CLEAN_barrett_reduce` | function | `lb2/mlkem/reduce.h:11` | `int16_t PQCLEAN_MLKEM768_CLEAN_barrett_reduce(int16_t a);` |
-| `PQCLEAN_MLKEM768_CLEAN_montgomery_reduce` | function | `lb2/mlkem/reduce.h:9` | `int16_t PQCLEAN_MLKEM768_CLEAN_montgomery_reduce(int32_t a);` |
-| `QINV` | macro | `lb2/mlkem/reduce.h:7` | `#define QINV` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb` | function | `lb2/mlkem/symmetric-shake.c:18` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb(xof_state *state,         const uint8_t seed[KY...` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf` | function | `lb2/mlkem/symmetric-shake.c:42` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf(uint8_t *out, size_t outlen, const uint8_t key[KYB...` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf` | function | `lb2/mlkem/symmetric-shake.c:62` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf(uint8_t out[KYBER_SSBYTES], const uint8_t key[KY...` |
-| `PQCLEAN_MLKEM768_CLEAN_SYMMETRIC_H` | macro | `lb2/mlkem/symmetric.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_SYMMETRIC_H` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb` | function | `lb2/mlkem/symmetric.h:11` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake128_absorb(xof_state *s, const uint8_t seed[KYBER_SYMBYTES], uint8_t x...` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf` | function | `lb2/mlkem/symmetric.h:16` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_prf(uint8_t *out, size_t outlen, const uint8_t key[KYBER_SYMBYTES]...` |
-| `PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf` | function | `lb2/mlkem/symmetric.h:18` | `void PQCLEAN_MLKEM768_CLEAN_kyber_shake256_rkprf(uint8_t out[KYBER_SSBYTES], const uint8_t key[KYBER_SYMBYTES]...` |
-| `XOF_BLOCKBYTES` | macro | `lb2/mlkem/symmetric.h:20` | `#define XOF_BLOCKBYTES` |
-| `hash_g` | macro | `lb2/mlkem/symmetric.h:23` | `#define hash_g(OUT, IN, INBYTES)` |
-| `hash_h` | macro | `lb2/mlkem/symmetric.h:22` | `#define hash_h(OUT, IN, INBYTES)` |
-| `prf` | macro | `lb2/mlkem/symmetric.h:27` | `#define prf(OUT, OUTBYTES, KEY, NONCE)` |
-| `rkprf` | macro | `lb2/mlkem/symmetric.h:28` | `#define rkprf(OUT, KEY, INPUT)` |
-| `xof_absorb` | macro | `lb2/mlkem/symmetric.h:24` | `#define xof_absorb(STATE, SEED, X, Y)` |
-| `xof_ctx_release` | macro | `lb2/mlkem/symmetric.h:26` | `#define xof_ctx_release(STATE)` |
-| `xof_squeezeblocks` | macro | `lb2/mlkem/symmetric.h:25` | `#define xof_squeezeblocks(OUT, OUTBLOCKS, STATE)` |
-| `xof_state` | type_alias | `lb2/mlkem/symmetric.h:7` | `typedef shake128ctx xof_state;` |
-| `PQCLEAN_MLKEM768_CLEAN_cmov` | function | `lb2/mlkem/verify.c:41` | `void PQCLEAN_MLKEM768_CLEAN_cmov(uint8_t *r, const uint8_t *x, size_t len, uint8_t b)` |
-| `PQCLEAN_MLKEM768_CLEAN_cmov_int16` | function | `lb2/mlkem/verify.c:64` | `void PQCLEAN_MLKEM768_CLEAN_cmov_int16(int16_t *r, int16_t v, uint16_t b)` |
-| `PQCLEAN_MLKEM768_CLEAN_verify` | function | `lb2/mlkem/verify.c:17` | `int PQCLEAN_MLKEM768_CLEAN_verify(const uint8_t *a, const uint8_t *b, size_t len)` |
-| `PQCLEAN_MLKEM768_CLEAN_VERIFY_H` | macro | `lb2/mlkem/verify.h:2` | `#define PQCLEAN_MLKEM768_CLEAN_VERIFY_H` |
-| `PQCLEAN_MLKEM768_CLEAN_cmov` | function | `lb2/mlkem/verify.h:9` | `void PQCLEAN_MLKEM768_CLEAN_cmov(uint8_t *r, const uint8_t *x, size_t len, uint8_t b);` |
-| `PQCLEAN_MLKEM768_CLEAN_cmov_int16` | function | `lb2/mlkem/verify.h:11` | `void PQCLEAN_MLKEM768_CLEAN_cmov_int16(int16_t *r, int16_t v, uint16_t b);` |
-| `PQCLEAN_MLKEM768_CLEAN_verify` | function | `lb2/mlkem/verify.h:7` | `int PQCLEAN_MLKEM768_CLEAN_verify(const uint8_t *a, const uint8_t *b, size_t len);` |
-| `PQCLEAN_randombytes` | function | `lb2/randombytes_impl.c:16` | `int PQCLEAN_randombytes(uint8_t *output, size_t n)` |
-| `braced` | function | `render_template.py:22` | `def braced(match)` |
-| `main` | function | `render_template.py:39` | `def main(argv)` |
-| `render` | function | `render_template.py:17` | `def render(template, environ)` |
-| `variable` | function | `render_template.py:29` | `def variable(match)` |
-| `AA_JITTER_SLEEP` | macro | `stub.c:155` | `#define AA_JITTER_SLEEP` |
-| `AA_SKIP_BIOS` | macro | `stub.c:152` | `#define AA_SKIP_BIOS` |
-| `AA_SKIP_DEBUGGER` | macro | `stub.c:151` | `#define AA_SKIP_DEBUGGER` |
-| `AA_SKIP_RAM` | macro | `stub.c:154` | `#define AA_SKIP_RAM` |
-| `AA_SKIP_UPTIME` | macro | `stub.c:153` | `#define AA_SKIP_UPTIME` |
 
 Next: [SYMBOLS_p4.md](SYMBOLS_p4.md)

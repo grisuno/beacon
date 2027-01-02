@@ -111,34 +111,34 @@ Imported by: `lb2/common/sha2.c`, `lb2/lb2.c`
 - `sha512` (function) `lb2/common/sha2.h:171` `void sha512(uint8_t *out, const uint8_t *in, size_t inlen);` -- All-in-one sha512 function
 
 ## lb2/curve25519-donna.c
-- `fsum` (function) `lb2/curve25519-donna.c:68` `static void fsum(limb *output, const limb *in)` -- Field element representation:  Field elements are written as an array of signed, 64-bit limbs, least significant first.
-- `fdifference` (function) `lb2/curve25519-donna.c:78` `static void fdifference(limb *output, const limb *in)` -- Find the difference of two numbers: output = in - output * (note the order of the arguments!).
-- `fscalar_product` (function) `lb2/curve25519-donna.c:86` `static void fscalar_product(limb *output, const limb *in, const limb scalar)` -- Find the difference of two numbers: output = in - output * (note the order of the arguments!). static void...
-- `fproduct` (function) `lb2/curve25519-donna.c:99` `static void fproduct(limb *output, const limb *in2, const limb *in)` -- Multiply two numbers: output = in2 * in  output must be distinct to both inputs.
-- `freduce_degree` (function) `lb2/curve25519-donna.c:206` `static void freduce_degree(limb *output)` -- Reduce a long form to a short form by taking the input mod 2^255 - 19.
-- `div_by_2_26` (function) `lb2/curve25519-donna.c:248` `static inline limb
+- `fsum` (function) `lb2/curve25519-donna.c:73` `static void fsum(limb *output, const limb *in)` -- Field element representation:  Field elements are written as an array of signed, 64-bit limbs, least significant first.
+- `fdifference` (function) `lb2/curve25519-donna.c:83` `static void fdifference(limb *output, const limb *in)` -- Find the difference of two numbers: output = in - output * (note the order of the arguments!).
+- `fscalar_product` (function) `lb2/curve25519-donna.c:91` `static void fscalar_product(limb *output, const limb *in, const limb scalar)` -- Find the difference of two numbers: output = in - output * (note the order of the arguments!). static void...
+- `fproduct` (function) `lb2/curve25519-donna.c:104` `static void fproduct(limb *output, const limb *in2, const limb *in)` -- Multiply two numbers: output = in2 * in  output must be distinct to both inputs.
+- `freduce_degree` (function) `lb2/curve25519-donna.c:211` `static void freduce_degree(limb *output)` -- Reduce a long form to a short form by taking the input mod 2^255 - 19.
+- `div_by_2_26` (function) `lb2/curve25519-donna.c:253` `static inline limb
 div_by_2_26(const limb v)`
-- `div_by_2_25` (function) `lb2/curve25519-donna.c:264` `static inline limb
+- `div_by_2_25` (function) `lb2/curve25519-donna.c:269` `static inline limb
 div_by_2_25(const limb v)`
-- `freduce_coefficients` (function) `lb2/curve25519-donna.c:279` `static void freduce_coefficients(limb *output)` -- Reduce all coefficients of the short form input so that |x| < 2^26.  * On entry: |output[i]| < 280*2^54
-- `fmul` (function) `lb2/curve25519-donna.c:329` `static void
+- `freduce_coefficients` (function) `lb2/curve25519-donna.c:284` `static void freduce_coefficients(limb *output)` -- Reduce all coefficients of the short form input so that |x| < 2^26.  * On entry: |output[i]| < 280*2^54
+- `fmul` (function) `lb2/curve25519-donna.c:334` `static void
 fmul(limb *output, const limb *in, const limb *in2)`
-- `fsquare_inner` (function) `lb2/curve25519-donna.c:345` `static void fsquare_inner(limb *output, const limb *in)` -- Square a number: output = in**2  output must be distinct from the input.
-- `fsquare` (function) `lb2/curve25519-donna.c:411` `static void
+- `fsquare_inner` (function) `lb2/curve25519-donna.c:350` `static void fsquare_inner(limb *output, const limb *in)` -- Square a number: output = in**2  output must be distinct from the input.
+- `fsquare` (function) `lb2/curve25519-donna.c:416` `static void
 fsquare(limb *output, const limb *in)`
-- `fexpand` (function) `lb2/curve25519-donna.c:425` `static void
+- `fexpand` (function) `lb2/curve25519-donna.c:430` `static void
 fexpand(limb *output, const u8 *input)`
-- `s32_eq` (function) `lb2/curve25519-donna.c:449` `static s32 s32_eq(s32 a, s32 b)` -- F(4, 12, 6, 0x3ffffff); F(5, 16, 0, 0x1ffffff); F(6, 19, 1, 0x3ffffff); F(7, 22, 3, 0x1ffffff); F(8, 25, 4...
-- `s32_gte` (function) `lb2/curve25519-donna.c:461` `static s32 s32_gte(s32 a, s32 b)` -- s32_gte returns 0xffffffff if a >= b and zero otherwise, where a and b are * both non-negative.
-- `fcontract` (function) `lb2/curve25519-donna.c:472` `static void
+- `s32_eq` (function) `lb2/curve25519-donna.c:454` `static s32 s32_eq(s32 a, s32 b)` -- F(4, 12, 6, 0x3ffffff); F(5, 16, 0, 0x1ffffff); F(6, 19, 1, 0x3ffffff); F(7, 22, 3, 0x1ffffff); F(8, 25, 4...
+- `s32_gte` (function) `lb2/curve25519-donna.c:466` `static s32 s32_gte(s32 a, s32 b)` -- s32_gte returns 0xffffffff if a >= b and zero otherwise, where a and b are * both non-negative.
+- `fcontract` (function) `lb2/curve25519-donna.c:477` `static void
 fcontract(u8 *output, limb *input_limbs)`
-- `fmonty` (function) `lb2/curve25519-donna.c:625` `static void fmonty(limb *x2, limb *z2,  /* output 2Q */
+- `fmonty` (function) `lb2/curve25519-donna.c:630` `static void fmonty(limb *x2, limb *z2,  /* output 2Q */
                    limb *x3, limb *z3,  /...` -- Input: Q, Q', Q-Q' Output: 2Q, Q+Q'  x2 z3: long form x3 z3: long form x z: short form, destroyed xprime zprime...
-- `swap_conditional` (function) `lb2/curve25519-donna.c:710` `static void
+- `swap_conditional` (function) `lb2/curve25519-donna.c:715` `static void
 swap_conditional(limb a[19], limb b[19], limb iswap)`
-- `crecip` (function) `lb2/curve25519-donna.c:777` `static void
+- `crecip` (function) `lb2/curve25519-donna.c:782` `static void
 crecip(limb *out, const limb *z)`
-- `curve25519_donna` (function) `lb2/curve25519-donna.c:844` `int
+- `curve25519_donna` (function) `lb2/curve25519-donna.c:849` `int
 curve25519_donna(u8 *mypublic, const u8 *secret, const u8 *basepoint)`
 
 ## lb2/lb2.c
@@ -148,75 +148,97 @@ Depends on: `aes.h`, `lb2/common/randombytes.h`, `lb2/common/sha2.h`, `lb2/lb2.h
 - `get_be64` (function) `lb2/lb2.c:18` `static uint64_t get_be64(const uint8_t *p)`
 - `get_be32` (function) `lb2/lb2.c:23` `static uint32_t get_be32(const uint8_t *p)`
 - `put_be32` (function) `lb2/lb2.c:26` `static void put_be32(uint8_t *p, uint32_t v)`
-- `base64_encode` (function) `lb2/lb2.c:31` `static size_t base64_encode(const uint8_t *in, size_t len, char *out, size_t out_cap)`
-- `b64_val` (function) `lb2/lb2.c:55` `static int b64_val(int c)`
-- `base64_decode` (function) `lb2/lb2.c:63` `static int base64_decode(const char *in, size_t len, uint8_t *out, size_t out_cap, size_t *out_len)`
-- `lb2_session_id_valid` (function) `lb2/lb2.c:97` `int lb2_session_id_valid(const char *id, size_t len)`
-- `json_string_field` (function) `lb2/lb2.c:108` `static int json_string_field(const char *json, size_t len, const char *key, const char **val, siz...`
-- `lb2_json_field` (function) `lb2/lb2.c:134` `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len)`
-- `json_field_equals` (function) `lb2/lb2.c:138` `static int json_field_equals(const char *json, size_t len, const char *key, const char *expected)`
-- `ghash_mul` (function) `lb2/lb2.c:145` `static void ghash_mul(uint8_t *x, const uint8_t *y)` -- return -1; } int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len) {...
-- `ghash_chunk` (function) `lb2/lb2.c:160` `static void ghash_chunk(uint8_t *y, const uint8_t *h, const uint8_t *data, size_t len)`
-- `aes_block` (function) `lb2/lb2.c:171` `static void aes_block(const struct AES_ctx *ctx, const uint8_t in[16], uint8_t out[16])`
-- `aes_gcm_tag` (function) `lb2/lb2.c:175` `static void aes_gcm_tag(const uint8_t key[32], const uint8_t nonce[12],
+- `lb2_wipe` (function) `lb2/lb2.c:30` `static void lb2_wipe(void *ptr, size_t len)`
+- `lb2_all_zero` (function) `lb2/lb2.c:35` `static int lb2_all_zero(const uint8_t *buf, size_t len)`
+- `lb2_counter_valid` (function) `lb2/lb2.c:40` `static int lb2_counter_valid(uint64_t v)`
+- `base64_encode` (function) `lb2/lb2.c:45` `static size_t base64_encode(const uint8_t *in, size_t len, char *out, size_t out_cap)`
+- `b64_val` (function) `lb2/lb2.c:69` `static int b64_val(int c)`
+- `base64_decode` (function) `lb2/lb2.c:77` `static int base64_decode(const char *in, size_t len, uint8_t *out, size_t out_cap, size_t *out_len)`
+- `lb2_session_id_valid` (function) `lb2/lb2.c:111` `int lb2_session_id_valid(const char *id, size_t len)`
+- `json_string_field` (function) `lb2/lb2.c:122` `static int json_string_field(const char *json, size_t len, const char *key, const char **val, siz...`
+- `lb2_json_field` (function) `lb2/lb2.c:163` `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len)`
+- `json_field_equals` (function) `lb2/lb2.c:167` `static int json_field_equals(const char *json, size_t len, const char *key, const char *expected)`
+- `ghash_mul` (function) `lb2/lb2.c:174` `static void ghash_mul(uint8_t *x, const uint8_t *y)` -- return 0; } int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len) {...
+- `ghash_chunk` (function) `lb2/lb2.c:189` `static void ghash_chunk(uint8_t *y, const uint8_t *h, const uint8_t *data, size_t len)`
+- `aes_block` (function) `lb2/lb2.c:200` `static void aes_block(const struct AES_ctx *ctx, const uint8_t in[16], uint8_t out[16])`
+- `aes_gcm_tag` (function) `lb2/lb2.c:204` `static void aes_gcm_tag(const uint8_t key[32], const uint8_t nonce[12],
                         c...`
-- `aes_gcm_ctr` (function) `lb2/lb2.c:193` `static void aes_gcm_ctr(const uint8_t key[32], const uint8_t nonce[12],
+- `aes_gcm_ctr` (function) `lb2/lb2.c:222` `static void aes_gcm_ctr(const uint8_t key[32], const uint8_t nonce[12],
                         c...`
-- `aes_gcm_encrypt` (function) `lb2/lb2.c:209` `static int aes_gcm_encrypt(const uint8_t key[32], const uint8_t nonce[12],
+- `aes_gcm_encrypt` (function) `lb2/lb2.c:238` `static int aes_gcm_encrypt(const uint8_t key[32], const uint8_t nonce[12],
                       ...`
-- `ct_equal` (function) `lb2/lb2.c:217` `static int ct_equal(const uint8_t *a, const uint8_t *b, size_t n)`
-- `aes_gcm_decrypt` (function) `lb2/lb2.c:222` `static int aes_gcm_decrypt(const uint8_t key[32], const uint8_t nonce[12],
+- `ct_equal` (function) `lb2/lb2.c:246` `static int ct_equal(const uint8_t *a, const uint8_t *b, size_t n)`
+- `aes_gcm_decrypt` (function) `lb2/lb2.c:251` `static int aes_gcm_decrypt(const uint8_t key[32], const uint8_t nonce[12],
                       ...`
-- `hmac_sha256` (function) `lb2/lb2.c:233` `static int hmac_sha256(const uint8_t *key, size_t key_len,
+- `hmac_sha256` (function) `lb2/lb2.c:262` `static int hmac_sha256(const uint8_t *key, size_t key_len,
                        const uint8_t *...`
-- `hkdf_sha256` (function) `lb2/lb2.c:254` `static int hkdf_sha256(const uint8_t *ikm, size_t ikm_len,
+- `hkdf_sha256` (function) `lb2/lb2.c:283` `static int hkdf_sha256(const uint8_t *ikm, size_t ikm_len,
                        const uint8_t *...`
-- `derive_session_keys` (function) `lb2/lb2.c:286` `static int derive_session_keys(const uint8_t shared_x[32], const uint8_t shared_m[32],
+- `server_auth_transcript` (function) `lb2/lb2.c:323` `static int server_auth_transcript(const char *hello, size_t hello_len,
+                          ...`
+- `server_auth_tag` (function) `lb2/lb2.c:350` `static int server_auth_tag(const uint8_t shared_static[32],
+                           const uint...`
+- `derive_session_keys` (function) `lb2/lb2.c:367` `static int derive_session_keys(const uint8_t shared_x[32], const uint8_t shared_m[32],
           ...`
-- `lb2_replay_init` (function) `lb2/lb2.c:340` `void lb2_replay_init(lb2_replay_t *r)`
-- `replay_accepts` (function) `lb2/lb2.c:344` `static int replay_accepts(const lb2_replay_t *r, uint64_t counter)`
-- `replay_remember` (function) `lb2/lb2.c:350` `static void replay_remember(lb2_replay_t *r, uint64_t counter)`
-- `lb2_client_init` (function) `lb2/lb2.c:373` `int lb2_client_init(lb2_client_t *c)`
-- `lb2_client_hello` (function) `lb2/lb2.c:382` `int lb2_client_hello(lb2_client_t *c, const char **out, size_t *out_len)`
-- `lb2_client_finish` (function) `lb2/lb2.c:400` `int lb2_client_finish(lb2_client_t *c, const char *reply, size_t reply_len, lb2_session_keys_t *k...`
-- `lb2_seal` (function) `lb2/lb2.c:423` `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter,
+- `lb2_replay_init` (function) `lb2/lb2.c:421` `void lb2_replay_init(lb2_replay_t *r)`
+- `replay_accepts` (function) `lb2/lb2.c:425` `static int replay_accepts(const lb2_replay_t *r, uint64_t counter)`
+- `replay_remember` (function) `lb2/lb2.c:432` `static void replay_remember(lb2_replay_t *r, uint64_t counter)`
+- `lb2_server_identity_from_private` (function) `lb2/lb2.c:455` `int lb2_server_identity_from_private(lb2_server_identity_t *identity, const uint8_t sk[32])`
+- `lb2_server_identity_generate` (function) `lb2/lb2.c:470` `int lb2_server_identity_generate(lb2_server_identity_t *identity)`
+- `lb2_client_init` (function) `lb2/lb2.c:479` `int lb2_client_init(lb2_client_t *c)`
+- `lb2_client_hello` (function) `lb2/lb2.c:495` `int lb2_client_hello(lb2_client_t *c, const char **out, size_t *out_len)`
+- `lb2_client_finish` (function) `lb2/lb2.c:513` `int lb2_client_finish(lb2_client_t *c, const char *reply, size_t reply_len,
+                     ...`
+- `lb2_seal` (function) `lb2/lb2.c:580` `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter,
              const ...`
-- `lb2_open` (function) `lb2/lb2.c:452` `int lb2_open(const lb2_session_keys_t *keys, int direction,
+- `lb2_open` (function) `lb2/lb2.c:609` `int lb2_open(const lb2_session_keys_t *keys, int direction,
              const uint8_t *frame, si...`
-- `ratchet_derive_key` (function) `lb2/lb2.c:484` `static int ratchet_derive_key(const uint8_t secret[32], const uint8_t *info,
+- `ratchet_derive_key` (function) `lb2/lb2.c:642` `static int ratchet_derive_key(const uint8_t secret[32], const uint8_t *info,
                     ...`
-- `ratchet_message_key` (function) `lb2/lb2.c:490` `static int ratchet_message_key(const uint8_t chain[32], uint64_t counter, uint8_t out[32])`
-- `ratchet_next_chain` (function) `lb2/lb2.c:496` `static int ratchet_next_chain(const uint8_t chain[32], uint8_t out[32])`
-- `ratchet_epoch_chain` (function) `lb2/lb2.c:501` `static int ratchet_epoch_chain(const uint8_t root[32], const char *label,
+- `ratchet_message_key` (function) `lb2/lb2.c:648` `static int ratchet_message_key(const uint8_t chain[32], uint64_t counter, uint8_t out[32])`
+- `ratchet_next_chain` (function) `lb2/lb2.c:654` `static int ratchet_next_chain(const uint8_t chain[32], uint8_t out[32])`
+- `ratchet_epoch_chain` (function) `lb2/lb2.c:659` `static int ratchet_epoch_chain(const uint8_t root[32], const char *label,
                        ...`
-- `ratchet_skipped_add` (function) `lb2/lb2.c:511` `static void ratchet_skipped_add(lb2_ratchet_t *r, uint64_t counter, const uint8_t key[32])`
-- `ratchet_skipped_take` (function) `lb2/lb2.c:529` `static int ratchet_skipped_take(lb2_ratchet_t *r, uint64_t counter, uint8_t out[32])`
-- `ratchet_recv_key` (function) `lb2/lb2.c:540` `static int ratchet_recv_key(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter, uint8_t out[32])`
-- `lb2_ratchet_for_session` (function) `lb2/lb2.c:561` `int lb2_ratchet_for_session(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)`
-- `lb2_ratchet_init` (function) `lb2/lb2.c:578` `int lb2_ratchet_init(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)`
-- `lb2_ratchet_advance` (function) `lb2/lb2.c:582` `int lb2_ratchet_advance(lb2_ratchet_t *r)`
-- `lb2_ratchet_seal` (function) `lb2/lb2.c:601` `int lb2_ratchet_seal(lb2_ratchet_t *r, const uint8_t *plaintext, size_t plaintext_len,
+- `ratchet_build_aad` (function) `lb2/lb2.c:669` `static int ratchet_build_aad(int direction, uint64_t epoch, uint64_t counter,
+                   ...`
+- `ratchet_wipe` (function) `lb2/lb2.c:687` `static void ratchet_wipe(lb2_ratchet_t *r)`
+- `ratchet_skipped_compact` (function) `lb2/lb2.c:696` `static void ratchet_skipped_compact(lb2_ratchet_t *r)`
+- `ratchet_skipped_add` (function) `lb2/lb2.c:711` `static int ratchet_skipped_add(lb2_ratchet_t *r, uint64_t counter, const uint8_t key[32])`
+- `ratchet_skipped_take` (function) `lb2/lb2.c:727` `static int ratchet_skipped_take(lb2_ratchet_t *r, uint64_t counter, uint8_t out[32])`
+- `ratchet_advance_into` (function) `lb2/lb2.c:742` `static int ratchet_advance_into(const lb2_ratchet_t *src, lb2_ratchet_t *next)`
+- `lb2_ratchet_for_session` (function) `lb2/lb2.c:765` `int lb2_ratchet_for_session(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)`
+- `lb2_ratchet_init` (function) `lb2/lb2.c:786` `int lb2_ratchet_init(lb2_ratchet_t *r, const lb2_session_keys_t *keys, int role)`
+- `lb2_ratchet_advance` (function) `lb2/lb2.c:790` `int lb2_ratchet_advance(lb2_ratchet_t *r)`
+- `lb2_ratchet_seal` (function) `lb2/lb2.c:801` `int lb2_ratchet_seal(lb2_ratchet_t *r, const uint8_t *plaintext, size_t plaintext_len,
           ...`
-- `lb2_ratchet_open` (function) `lb2/lb2.c:632` `int lb2_ratchet_open(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter,
+- `lb2_ratchet_open` (function) `lb2/lb2.c:848` `int lb2_ratchet_open(lb2_ratchet_t *r, uint64_t epoch, uint64_t counter,
                      con...`
-- `lb2_random_counter` (function) `lb2/lb2.c:655` `uint64_t lb2_random_counter(void)`
+- `lb2_ratchet_seal_frame` (function) `lb2/lb2.c:919` `int lb2_ratchet_seal_frame(lb2_ratchet_t *r, int direction,
+                           const uint...`
+- `lb2_ratchet_open_frame` (function) `lb2/lb2.c:963` `int lb2_ratchet_open_frame(lb2_ratchet_t *r, int expected_direction,
+                           c...`
+- `lb2_random_counter` (function) `lb2/lb2.c:992` `uint64_t lb2_random_counter(void)`
 
 ## lb2/lb2.h
 Imported by: `beacon.c`, `lb2/lb2.c`
-- `lb2_client_init` (function) `lb2/lb2.h:42` `int lb2_client_init(lb2_client_t *client);`
-- `lb2_client_hello` (function) `lb2/lb2.h:43` `int lb2_client_hello(lb2_client_t *client, const char **out, size_t *out_len);`
-- `lb2_client_finish` (function) `lb2/lb2.h:44` `int lb2_client_finish(lb2_client_t *client, const char *reply, size_t reply_len, lb2_session_keys_t *keys);`
-- `lb2_seal` (function) `lb2/lb2.h:45` `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter, const uint8_t *plaintext, size_t...`
-- `lb2_open` (function) `lb2/lb2.h:49` `int lb2_open(const lb2_session_keys_t *keys, int direction, const uint8_t *frame, size_t frame_len, const uint8_t...`
-- `lb2_replay_init` (function) `lb2/lb2.h:54` `void lb2_replay_init(lb2_replay_t *replay);`
-- `lb2_random_counter` (function) `lb2/lb2.h:55` `uint64_t lb2_random_counter(void);`
-- `lb2_json_field` (function) `lb2/lb2.h:56` `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len);`
-- `lb2_session_id_valid` (function) `lb2/lb2.h:57` `int lb2_session_id_valid(const char *id, size_t len);`
-- `lb2_ratchet_for_session` (function) `lb2/lb2.h:76` `int lb2_ratchet_for_session(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);`
-- `lb2_ratchet_init` (function) `lb2/lb2.h:77` `int lb2_ratchet_init(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);`
-- `lb2_ratchet_advance` (function) `lb2/lb2.h:78` `int lb2_ratchet_advance(lb2_ratchet_t *ratchet);`
-- `lb2_ratchet_seal` (function) `lb2/lb2.h:79` `int lb2_ratchet_seal(lb2_ratchet_t *ratchet, const uint8_t *plaintext, size_t plaintext_len, const uint8_t *aad...`
-- `lb2_ratchet_open` (function) `lb2/lb2.h:83` `int lb2_ratchet_open(lb2_ratchet_t *ratchet, uint64_t epoch, uint64_t counter, const uint8_t *blob, size_t blob_len...`
+- `lb2_client_init` (function) `lb2/lb2.h:51` `int lb2_client_init(lb2_client_t *client);`
+- `lb2_client_hello` (function) `lb2/lb2.h:52` `int lb2_client_hello(lb2_client_t *client, const char **out, size_t *out_len);`
+- `lb2_client_finish` (function) `lb2/lb2.h:53` `int lb2_client_finish(lb2_client_t *client, const char *reply, size_t reply_len, const uint8_t...`
+- `lb2_seal` (function) `lb2/lb2.h:55` `int lb2_seal(const lb2_session_keys_t *keys, int direction, uint64_t counter, const uint8_t *plaintext, size_t...`
+- `lb2_open` (function) `lb2/lb2.h:59` `int lb2_open(const lb2_session_keys_t *keys, int direction, const uint8_t *frame, size_t frame_len, const uint8_t...`
+- `lb2_replay_init` (function) `lb2/lb2.h:64` `void lb2_replay_init(lb2_replay_t *replay);`
+- `lb2_random_counter` (function) `lb2/lb2.h:65` `uint64_t lb2_random_counter(void);`
+- `lb2_json_field` (function) `lb2/lb2.h:66` `int lb2_json_field(const char *json, size_t len, const char *key, const char **val, size_t *val_len);`
+- `lb2_session_id_valid` (function) `lb2/lb2.h:67` `int lb2_session_id_valid(const char *id, size_t len);`
+- `lb2_ratchet_for_session` (function) `lb2/lb2.h:87` `int lb2_ratchet_for_session(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);`
+- `lb2_ratchet_init` (function) `lb2/lb2.h:88` `int lb2_ratchet_init(lb2_ratchet_t *ratchet, const lb2_session_keys_t *keys, int role);`
+- `lb2_ratchet_advance` (function) `lb2/lb2.h:89` `int lb2_ratchet_advance(lb2_ratchet_t *ratchet);`
+- `lb2_ratchet_seal` (function) `lb2/lb2.h:90` `int lb2_ratchet_seal(lb2_ratchet_t *ratchet, const uint8_t *plaintext, size_t plaintext_len, const uint8_t *aad...`
+- `lb2_ratchet_open` (function) `lb2/lb2.h:94` `int lb2_ratchet_open(lb2_ratchet_t *ratchet, uint64_t epoch, uint64_t counter, const uint8_t *blob, size_t blob_len...`
+- `lb2_ratchet_seal_frame` (function) `lb2/lb2.h:98` `int lb2_ratchet_seal_frame(lb2_ratchet_t *ratchet, int direction, const uint8_t *plaintext, size_t plaintext_len...`
+- `lb2_ratchet_open_frame` (function) `lb2/lb2.h:103` `int lb2_ratchet_open_frame(lb2_ratchet_t *ratchet, int expected_direction, const uint8_t *frame, size_t frame_len...`
+- `lb2_server_identity_from_private` (function) `lb2/lb2.h:107` `int lb2_server_identity_from_private(lb2_server_identity_t *identity, const uint8_t sk[32]);`
+- `lb2_server_identity_generate` (function) `lb2/lb2.h:108` `int lb2_server_identity_generate(lb2_server_identity_t *identity);`
 
 ## lb2/mlkem/api.h
 Imported by: `lb2/lb2.c`

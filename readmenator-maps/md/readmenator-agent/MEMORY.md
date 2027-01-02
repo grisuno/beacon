@@ -2,12 +2,12 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 75 files at commit `deae330456ec`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
+Generated from 75 files at commit `1c9eb35be477`. Read this first, then `readmenator-wiki/index.md`, then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: beacon-GEN is a next-generation Bash-based configuration engine designed to generate highly customizable, stealthy C2 beacons for offensive operations. (`README.md:18`)
-- Domain vocabulary (term, files): `lb2` (31), `bof` (29), `output` (23), `pqclean` (23), `get` (23), `clean` (21), `bytes` (21), `mlkem` (21), `imp` (20), `mlkem768` (20), `load` (19), `name` (18), `address` (18), `const` (16), `function` (16)
+- Domain vocabulary (term, files): `lb2` (31), `bof` (30), `output` (23), `pqclean` (23), `get` (23), `clean` (21), `bytes` (21), `mlkem` (21), `imp` (20), `mlkem768` (20), `load` (19), `name` (18), `address` (18), `const` (16), `function` (16)
 - Subsystem `bof/test`: 26 files, core `COFFLoader3.c`: SymbolHash: === Symbol table by hash ===
 - Subsystem `lb2/mlkem`: 18 files, core `lb2/mlkem/params.h`: Don't change parameters below this line
 - Subsystem `root`: 13 files, core `beacon.c`: lb2_http_resp_t: LazyBeacon/2 hybrid post-quantum transport (X25519 + ML-KEM-768 + AES-256-GCM).
@@ -46,9 +46,9 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 40 files, 1171 symbols; docstrings on 19% of symbols; functions snake_case (58%); types PascalCase (45%); median file 188 lines, max 6534.
-- h: 25 files, 317 symbols; docstrings on 26% of symbols; functions snake_case (59%); types PascalCase (0%); median file 37 lines, max 295.
-- sh: 7 files, 8 symbols; docstrings on 88% of symbols; functions snake_case (100%); median file 163 lines, max 411.
+- c: 40 files, 1204 symbols; docstrings on 19% of symbols; functions snake_case (59%); types PascalCase (43%); median file 188 lines, max 6597.
+- h: 25 files, 329 symbols; docstrings on 25% of symbols; functions snake_case (59%); types PascalCase (0%); median file 37 lines, max 295.
+- sh: 7 files, 8 symbols; docstrings on 88% of symbols; functions snake_case (100%); median file 163 lines, max 425.
 - py: 3 files, 8 symbols; docstrings on 25% of symbols; functions snake_case (100%); median file 55 lines, max 596.
 - Tests: 17 files under bof/test; follow the existing naming (e.g. `Test.c`).
 

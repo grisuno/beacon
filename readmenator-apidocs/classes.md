@@ -18,6 +18,9 @@ Project types nested under the project types they derive from. External bases ar
 - [`AES_ctx`](modules/aes.h.md#aes_ctx) struct in `aes.h`
 - [`api_t`](modules/bof.desktop_vnc.desktop_vnc.c.md#api_t) struct in `bof/desktop_vnc/desktop_vnc.c`
 - [`ArpScanArgs`](modules/beacon.c.md#arpscanargs) struct in `beacon.c`
+- [`bof_invocation`](modules/COFFLoader3.c.md#bof_invocation) struct in `COFFLoader3.c`
+- [`bof_invocation_t`](modules/COFFLoader3.c.md#bof_invocation_t) type_alias in `COFFLoader3.c`
+- [`bof_pin_entry_t`](modules/COFFLoader3.c.md#bof_pin_entry_t) struct in `COFFLoader3.c`
 - [`cJSON`](modules/cJSON.h.md#cjson) struct in `cJSON.h`
 - [`cJSON_bool`](modules/cJSON.h.md#cjson_bool) type_alias in `cJSON.h`
 - [`cJSON_Hooks`](modules/cJSON.h.md#cjson_hooks) struct in `cJSON.h`
@@ -40,6 +43,7 @@ Project types nested under the project types they derive from. External bases ar
 - [`lb2_ratchet_skipped_t`](modules/lb2.lb2.h.md#lb2_ratchet_skipped_t) struct in `lb2/lb2.h`
 - [`lb2_ratchet_t`](modules/lb2.lb2.h.md#lb2_ratchet_t) struct in `lb2/lb2.h`
 - [`lb2_replay_t`](modules/lb2.lb2.h.md#lb2_replay_t) struct in `lb2/lb2.h`
+- [`lb2_server_identity_t`](modules/lb2.lb2.h.md#lb2_server_identity_t) struct in `lb2/lb2.h`
 - [`lb2_session_keys_t`](modules/lb2.lb2.h.md#lb2_session_keys_t) struct in `lb2/lb2.h`
 - [`Length`](modules/beacon.c.md#length) type_alias in `beacon.c`
 - [`Length`](modules/beacon.c.md#length) type_alias in `beacon.c`

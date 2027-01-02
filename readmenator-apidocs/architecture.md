@@ -17,17 +17,17 @@ flowchart TB
         direction LR
         n_c1["lb2/mlkem<br/>18 files, 147 symbols<br/>Core / utility"]:::cycle
         n_d_lb2["lb2<br/>1 files, 25 symbols<br/>Core / utility"]:::default
-        n_d_bof["bof<br/>1 files, 74 symbols<br/>Core / utility"]:::default
+        n_d_bof["bof<br/>1 files, 76 symbols<br/>Core / utility"]:::default
         n_d__root_["(root)<br/>10 files, 16 symbols<br/>Core / utility"]:::entry
     end
     subgraph lane_1["Tier 2"]
         direction LR
         n_c3["lb2/common<br/>4 files, 122 symbols<br/>Core / utility"]:::cycle
-        n_c2["root<br/>13 files, 617 symbols<br/>Core / utility"]:::default
+        n_c2["root<br/>13 files, 646 symbols<br/>Core / utility"]:::default
     end
     subgraph lane_2["Tier 3 - foundation"]
         direction LR
-        n_c0["bof/test<br/>10 files, 312 symbols<br/>Core / utility"]:::default
+        n_c0["bof/test<br/>10 files, 326 symbols<br/>Core / utility"]:::default
     end
     n_c1 ==>|"2"| n_c2
     n_c1 ==>|"3"| n_c3

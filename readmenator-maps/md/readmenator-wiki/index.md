@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2027-01-01 | 75 files | 5 concept pages | offline, zero tokens*
+*Last synthesized: 2027-01-02 | 75 files | 5 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (29% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 75 |
-| Symbols | 1504 |
+| Symbols | 1549 |
 | Resolved imports | 83 |
 | Languages | c, h, py, sh |
 | Communities | 5 |
 | Doc coverage | 29% (22/75 files) |
 | Security findings | 0 |
-| Estimated read cost | ~23676 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~24161 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -51,9 +51,9 @@ readmenator query "<question>" --target beacon
 |------|-------|
 | `beacon.h` | 42.4 |
 | `lb2/mlkem/params.h` | 35.9 |
-| `beacon.c` | 32.0 |
+| `beacon.c` | 32.4 |
 | `bof/test/beacon.h` | 30.4 |
-| `COFFLoader3.c` | 28.0 |
+| `COFFLoader3.c` | 29.4 |
 
 ## Strongest Connections
 

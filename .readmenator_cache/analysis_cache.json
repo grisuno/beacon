@@ -11,7 +11,7 @@
       ],
       [
         "beacon.c",
-        32.0
+        32.400000000000006
       ],
       [
         "bof/test/beacon.h",
@@ -19,7 +19,11 @@
       ],
       [
         "COFFLoader3.c",
-        28.0
+        29.400000000000002
+      ],
+      [
+        "lb2/lb2.c",
+        15.7
       ],
       [
         "lb2/mlkem/poly.c",
@@ -34,10 +38,6 @@
         14.5
       ],
       [
-        "lb2/lb2.c",
-        14.4
-      ],
-      [
         "lb2/mlkem/poly.h",
         13.7
       ]
@@ -48,31 +48,31 @@
         "label": "bof/test",
         "file_ids": [
           "bof/test/shellcode.c",
-          "bof/calc/beacon.h",
-          "bof/test/winver.c",
-          "bof/calc/calc.c",
-          "bof/whoami/whoami.c",
-          "bof/test/getenv.c",
-          "bof/test/persist.c",
-          "bof/test/amsibypass.c",
-          "bof/test/loadvnc.c",
-          "bof/test/persistsvc.c",
-          "bof/etw/beacon.h",
-          "bof/test/Test.c",
-          "bof/test/uacbypass.c",
-          "bof/test/beacon.h",
-          "beacon.h",
-          "bof/whoami/beacon.h",
-          "bof/test/sock5.c",
-          "COFFLoader3.c",
-          "bof/test/disablelog.c",
-          "bof/etw/etw.c",
-          "bof/test/cmdwhoami.c",
-          "bof/test/vncrelay.c",
-          "bof/blister_loader/blister_loader.c",
           "bof/blister_loader/beacon.h",
+          "bof/test/loadvnc.c",
+          "bof/whoami/whoami.c",
+          "beacon.h",
+          "bof/test/disablelog.c",
+          "bof/test/sock5.c",
+          "bof/test/getenv.c",
+          "bof/test/uacbypass.c",
+          "bof/test/cmdwhoami.c",
+          "bof/test/winver.c",
+          "bof/test/Test.c",
+          "bof/test/vncrelay.c",
           "bof/test/scan_shellcode.c",
-          "bof/test/upload.c"
+          "bof/test/persist.c",
+          "bof/whoami/beacon.h",
+          "bof/calc/beacon.h",
+          "bof/test/upload.c",
+          "COFFLoader3.c",
+          "bof/calc/calc.c",
+          "bof/test/amsibypass.c",
+          "bof/blister_loader/blister_loader.c",
+          "bof/etw/etw.c",
+          "bof/test/persistsvc.c",
+          "bof/test/beacon.h",
+          "bof/etw/beacon.h"
         ],
         "cohesion": 0.975,
         "size": 26
@@ -81,24 +81,24 @@
         "id": 1,
         "label": "lb2/mlkem",
         "file_ids": [
+          "lb2/common/compat.h",
+          "lb2/mlkem/reduce.h",
+          "lb2/mlkem/poly.c",
+          "lb2/mlkem/verify.h",
+          "lb2/mlkem/cbd.h",
+          "lb2/mlkem/polyvec.c",
+          "lb2/mlkem/indcpa.c",
+          "lb2/mlkem/indcpa.h",
+          "lb2/mlkem/kem.h",
           "lb2/mlkem/kem.c",
+          "lb2/mlkem/cbd.c",
           "lb2/mlkem/ntt.c",
+          "lb2/mlkem/ntt.h",
           "lb2/mlkem/poly.h",
           "lb2/mlkem/polyvec.h",
-          "lb2/mlkem/reduce.h",
-          "lb2/mlkem/polyvec.c",
           "lb2/mlkem/verify.c",
-          "lb2/mlkem/verify.h",
-          "lb2/mlkem/kem.h",
-          "lb2/mlkem/cbd.h",
-          "lb2/mlkem/indcpa.h",
-          "lb2/common/compat.h",
           "lb2/mlkem/params.h",
-          "lb2/mlkem/poly.c",
-          "lb2/mlkem/indcpa.c",
-          "lb2/mlkem/reduce.c",
-          "lb2/mlkem/ntt.h",
-          "lb2/mlkem/cbd.c"
+          "lb2/mlkem/reduce.c"
         ],
         "cohesion": 0.8444444444444444,
         "size": 18
@@ -107,19 +107,19 @@
         "id": 2,
         "label": "root",
         "file_ids": [
-          "aes.h",
-          "lb2/common/sha2.h",
-          "lb2/randombytes_impl.c",
-          "COFFLoader.h",
+          "lb2/common/sha2.c",
           "cJSON.c",
-          "lb2/common/randombytes.h",
-          "beacon.c",
+          "lb2/randombytes_impl.c",
+          "lb2/lb2.h",
+          "aes.h",
           "aes.c",
           "cJSON.h",
           "lb2/lb2.c",
-          "lb2/lb2.h",
+          "lb2/common/randombytes.h",
+          "lb2/common/sha2.h",
+          "beacon.c",
           "lb2/mlkem/api.h",
-          "lb2/common/sha2.c"
+          "COFFLoader.h"
         ],
         "cohesion": 0.8125,
         "size": 13
@@ -128,10 +128,10 @@
         "id": 3,
         "label": "lb2/common",
         "file_ids": [
+          "lb2/mlkem/symmetric-shake.c",
           "lb2/common/fips202.h",
-          "lb2/common/fips202.c",
           "lb2/mlkem/symmetric.h",
-          "lb2/mlkem/symmetric-shake.c"
+          "lb2/common/fips202.c"
         ],
         "cohesion": 0.4444444444444444,
         "size": 4

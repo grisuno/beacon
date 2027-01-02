@@ -1,6 +1,16 @@
 # Subsystem: root (page 3 of 3)
 Previous: [KB_root_p2.md](KB_root_p2.md)
 
+## render_template.py
+- Doc: Render a beacon C template with explicit environment values.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `render` (function, line 17) `def render(template, environ)`
+  - `main` (function, line 39) `def main(argv)`
+  - `braced` (function, line 22) `def braced(match)`
+  - `variable` (function, line 29) `def variable(match)`
+
 ## stub.c
 - Doc: === CONFIGURATION ===  === STRUCTURES AND HELLGATE (for analysis evasion only) ===
 - Layer: testing

@@ -1,7 +1,7 @@
 {
  "metadata": {
-  "generated_at": "2027-01-02T01:17:33.547509+00:00",
-  "source_tree_hash": "eeb749484ea847f8f05ce28656245c40a64144bd629a66ec5f35e8056ecb54d4",
+  "generated_at": "2027-01-02T04:24:53.682995+00:00",
+  "source_tree_hash": "ee3548b4ac193df843cc95d38a6671421ff61b99e28460a2f901292954fbe7b2",
   "repo_name": "beacon",
   "depth_level": 2,
   "depth_cap": 3,
@@ -17,11 +17,11 @@
  "files": {
   "COFFLoader.h": {
    "language": "h",
-   "symbols": 1
+   "symbols": 4
   },
   "COFFLoader3.c": {
    "language": "c",
-   "symbols": 260
+   "symbols": 274
   },
   "aes.c": {
    "language": "c",
@@ -37,7 +37,7 @@
   },
   "beacon.c": {
    "language": "c",
-   "symbols": 220
+   "symbols": 224
   },
   "beacon.h": {
    "language": "h",
@@ -61,7 +61,7 @@
   },
   "bof/desktop_vnc/desktop_vnc.c": {
    "language": "c",
-   "symbols": 74
+   "symbols": 76
   },
   "bof/etw/beacon.h": {
    "language": "h",
@@ -217,11 +217,11 @@
   },
   "lb2/lb2.c": {
    "language": "c",
-   "symbols": 44
+   "symbols": 57
   },
   "lb2/lb2.h": {
    "language": "h",
-   "symbols": 33
+   "symbols": 42
   },
   "lb2/mlkem/api.h": {
    "language": "h",
@@ -321,9 +321,33 @@
    "file_path": "COFFLoader.h",
    "qualified_name": "COFFLoader.h::COFFLOADER_H",
    "start_line": 21,
-   "end_line": 27,
+   "end_line": 25,
    "type": "FUNCTION",
    "content_hash": "abef3153059f804a"
+  },
+  "COFFLoader.h|COFFLoader.h::BofPinSections": {
+   "file_path": "COFFLoader.h",
+   "qualified_name": "COFFLoader.h::BofPinSections",
+   "start_line": 26,
+   "end_line": 26,
+   "type": "FUNCTION",
+   "content_hash": "411816280d0e8e53"
+  },
+  "COFFLoader.h|COFFLoader.h::BofUnpinSections": {
+   "file_path": "COFFLoader.h",
+   "qualified_name": "COFFLoader.h::BofUnpinSections",
+   "start_line": 27,
+   "end_line": 27,
+   "type": "FUNCTION",
+   "content_hash": "3f57575aa7ac5f35"
+  },
+  "COFFLoader.h|COFFLoader.h::BofFreeSectionsAndExitThread": {
+   "file_path": "COFFLoader.h",
+   "qualified_name": "COFFLoader.h::BofFreeSectionsAndExitThread",
+   "start_line": 28,
+   "end_line": 30,
+   "type": "FUNCTION",
+   "content_hash": "205a4adf8c6bdd52"
   },
   "COFFLoader3.c|COFFLoader3.c::COFF": {
    "file_path": "COFFLoader3.c",
@@ -2345,65 +2369,177 @@
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::djb2_hash",
    "start_line": 612,
-   "end_line": 623,
+   "end_line": 621,
    "type": "FUNCTION",
    "content_hash": "0155b195f98f7cc2"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BOF_MAX_PINS": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BOF_MAX_PINS",
+   "start_line": 622,
+   "end_line": 622,
+   "type": "FUNCTION",
+   "content_hash": "8ec56b433ed4ebae"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BOF_TRAMPOLINE_SIZE": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BOF_TRAMPOLINE_SIZE",
+   "start_line": 623,
+   "end_line": 623,
+   "type": "FUNCTION",
+   "content_hash": "e01e6588fd0f181a"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BOF_TRAMPOLINE_PAGE_SIZE": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BOF_TRAMPOLINE_PAGE_SIZE",
+   "start_line": 624,
+   "end_line": 624,
+   "type": "FUNCTION",
+   "content_hash": "09a81477e7d1cd1e"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BOF_MAX_TRAMPOLINE_PAGES": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BOF_MAX_TRAMPOLINE_PAGES",
+   "start_line": 625,
+   "end_line": 625,
+   "type": "FUNCTION",
+   "content_hash": "1e8ac11114d85a1e"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_invocation_t": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_invocation_t",
+   "start_line": 626,
+   "end_line": 628,
+   "type": "FUNCTION",
+   "content_hash": "b60311f6c84f1060"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_pin_entry_t": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_pin_entry_t",
+   "start_line": 629,
+   "end_line": 639,
+   "type": "CLASS",
+   "content_hash": "ddcad967d1fdac9f"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_invocation": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_invocation",
+   "start_line": 640,
+   "end_line": 656,
+   "type": "CLASS",
+   "content_hash": "0c6f47e21f613e39"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_pin_lock": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_pin_lock",
+   "start_line": 657,
+   "end_line": 669,
+   "type": "FUNCTION",
+   "content_hash": "5b9f13233817938e"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_pin_unlock": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_pin_unlock",
+   "start_line": 670,
+   "end_line": 673,
+   "type": "FUNCTION",
+   "content_hash": "cfd591b773bd813a"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_free_resources": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_free_resources",
+   "start_line": 674,
+   "end_line": 686,
+   "type": "FUNCTION",
+   "content_hash": "02409114053b1056"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_pages_protect": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_pages_protect",
+   "start_line": 687,
+   "end_line": 696,
+   "type": "FUNCTION",
+   "content_hash": "30edfffc7a0d4499"
+  },
+  "COFFLoader3.c|COFFLoader3.c::bof_find_pin_locked": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::bof_find_pin_locked",
+   "start_line": 697,
+   "end_line": 707,
+   "type": "FUNCTION",
+   "content_hash": "e4028a7f59d7423b"
   },
   "COFFLoader3.c|COFFLoader3.c::BofPinSections": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::BofPinSections",
-   "start_line": 624,
-   "end_line": 628,
+   "start_line": 708,
+   "end_line": 746,
    "type": "FUNCTION",
-   "content_hash": "acec164bf3164d88"
+   "content_hash": "0357cbde31c7d510"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BofUnpinSections": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BofUnpinSections",
+   "start_line": 747,
+   "end_line": 780,
+   "type": "FUNCTION",
+   "content_hash": "b66320858af51035"
+  },
+  "COFFLoader3.c|COFFLoader3.c::BofFreeSectionsAndExitThread": {
+   "file_path": "COFFLoader3.c",
+   "qualified_name": "COFFLoader3.c::BofFreeSectionsAndExitThread",
+   "start_line": 781,
+   "end_line": 823,
+   "type": "FUNCTION",
+   "content_hash": "a11b4f73f1272c97"
   },
   "COFFLoader3.c|COFFLoader3.c::SymbolHash": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::SymbolHash",
-   "start_line": 629,
-   "end_line": 902,
+   "start_line": 824,
+   "end_line": 1101,
    "type": "CLASS",
-   "content_hash": "21449de7287828e5"
+   "content_hash": "739dfdbcf0599865"
   },
   "COFFLoader3.c|COFFLoader3.c::create_trampoline": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::create_trampoline",
-   "start_line": 903,
-   "end_line": 929,
+   "start_line": 1102,
+   "end_line": 1141,
    "type": "FUNCTION",
-   "content_hash": "8c79c3c47c6646c8"
+   "content_hash": "fe874107ebbc5728"
   },
   "COFFLoader3.c|COFFLoader3.c::handle_relocation": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::handle_relocation",
-   "start_line": 930,
-   "end_line": 1069,
+   "start_line": 1142,
+   "end_line": 1281,
    "type": "FUNCTION",
-   "content_hash": "bea993b4d70dcb54"
+   "content_hash": "f0c2fa2780fcb020"
   },
   "COFFLoader3.c|COFFLoader3.c::get_symbol_name": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::get_symbol_name",
-   "start_line": 1070,
-   "end_line": 1092,
+   "start_line": 1282,
+   "end_line": 1304,
    "type": "FUNCTION",
-   "content_hash": "10bfafd971071fbd"
+   "content_hash": "40f9615217ceef49"
   },
   "COFFLoader3.c|COFFLoader3.c::__attribute__": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::__attribute__",
-   "start_line": 1093,
-   "end_line": 1101,
+   "start_line": 1305,
+   "end_line": 1313,
    "type": "FUNCTION",
-   "content_hash": "679db3067f954a29"
+   "content_hash": "0323c7d292a484ee"
   },
   "COFFLoader3.c|COFFLoader3.c::RunCOFF": {
    "file_path": "COFFLoader3.c",
    "qualified_name": "COFFLoader3.c::RunCOFF",
-   "start_line": 1102,
-   "end_line": 1380,
+   "start_line": 1314,
+   "end_line": 1602,
    "type": "FUNCTION",
-   "content_hash": "fcc1de6c2b38c18e"
+   "content_hash": "daea5d420882d1d9"
   },
   "aes.c|aes.c::Nb": {
    "file_path": "aes.c",
@@ -2888,10 +3024,10 @@
   "beacon.c|beacon.c::NTSTATUS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NTSTATUS",
-   "start_line": 908,
-   "end_line": 932,
+   "start_line": 909,
+   "end_line": 933,
    "type": "FUNCTION",
-   "content_hash": "e7d1ad62c103287c"
+   "content_hash": "a9c8798e0e7535a7"
   },
   "beacon.c|beacon.c::_NTSTATUS_DEFINED": {
    "file_path": "beacon.c",
@@ -2904,18 +3040,18 @@
   "beacon.c|beacon.c::NT_SUCCESS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NT_SUCCESS",
-   "start_line": 904,
-   "end_line": 907,
+   "start_line": 905,
+   "end_line": 908,
    "type": "FUNCTION",
-   "content_hash": "85468b676761c2ba"
+   "content_hash": "136c4140045dc7d7"
   },
   "beacon.c|beacon.c::Length": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::Length",
-   "start_line": 881,
-   "end_line": 881,
+   "start_line": 882,
+   "end_line": 882,
    "type": "FUNCTION",
-   "content_hash": "75224be330501403"
+   "content_hash": "e6aa6459fdc41533"
   },
   "beacon.c|beacon.c::_UNICODE_STRING": {
    "file_path": "beacon.c",
@@ -3037,1445 +3173,1477 @@
    "type": "FUNCTION",
    "content_hash": "49e78cf21240a90a"
   },
-  "beacon.c|beacon.c::MALEABLE": {
+  "beacon.c|beacon.c::LB2_SERVER_PUBKEY_HEX": {
    "file_path": "beacon.c",
-   "qualified_name": "beacon.c::MALEABLE",
+   "qualified_name": "beacon.c::LB2_SERVER_PUBKEY_HEX",
    "start_line": 248,
    "end_line": 248,
    "type": "FUNCTION",
-   "content_hash": "56d99d566454b162"
+   "content_hash": "8915bd66a3817644"
+  },
+  "beacon.c|beacon.c::MALEABLE": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::MALEABLE",
+   "start_line": 249,
+   "end_line": 249,
+   "type": "FUNCTION",
+   "content_hash": "ff3671dfe1058277"
   },
   "beacon.c|beacon.c::CLIENT_ID": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CLIENT_ID",
-   "start_line": 249,
-   "end_line": 249,
+   "start_line": 250,
+   "end_line": 250,
    "type": "FUNCTION",
-   "content_hash": "5047cb38a4e2d5ab"
+   "content_hash": "2f5e16c350e3baa7"
   },
   "beacon.c|beacon.c::LCLIENT_ID": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LCLIENT_ID",
-   "start_line": 250,
-   "end_line": 250,
+   "start_line": 251,
+   "end_line": 251,
    "type": "FUNCTION",
-   "content_hash": "22efeebadb969fb3"
+   "content_hash": "49d2c235b71ddcbd"
   },
   "beacon.c|beacon.c::SLEEP_BASE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SLEEP_BASE",
-   "start_line": 251,
-   "end_line": 251,
+   "start_line": 252,
+   "end_line": 252,
    "type": "FUNCTION",
-   "content_hash": "d759ac1560c5e6c8"
+   "content_hash": "382b71e9078e910e"
   },
   "beacon.c|beacon.c::MIN_JITTER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MIN_JITTER",
-   "start_line": 252,
-   "end_line": 252,
+   "start_line": 253,
+   "end_line": 253,
    "type": "FUNCTION",
-   "content_hash": "23cce0ce45c7864d"
+   "content_hash": "08b85eca0392484d"
   },
   "beacon.c|beacon.c::MAX_JITTER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MAX_JITTER",
-   "start_line": 253,
-   "end_line": 253,
+   "start_line": 254,
+   "end_line": 254,
    "type": "FUNCTION",
-   "content_hash": "3975d1b49c207346"
+   "content_hash": "b8a7c490f61b9c56"
   },
   "beacon.c|beacon.c::MAX_RETRIES": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MAX_RETRIES",
-   "start_line": 254,
-   "end_line": 254,
+   "start_line": 255,
+   "end_line": 255,
    "type": "FUNCTION",
-   "content_hash": "f14fea389125426d"
+   "content_hash": "24e7eaac6d593eb4"
   },
   "beacon.c|beacon.c::C2_HOST": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_HOST",
-   "start_line": 255,
-   "end_line": 255,
+   "start_line": 256,
+   "end_line": 256,
    "type": "FUNCTION",
-   "content_hash": "2e0f88002f1ecf4d"
+   "content_hash": "36060a7b2e1db106"
   },
   "beacon.c|beacon.c::LC2_HOST": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LC2_HOST",
-   "start_line": 256,
-   "end_line": 256,
+   "start_line": 257,
+   "end_line": 257,
    "type": "FUNCTION",
-   "content_hash": "731e8dd96f2fd0ea"
+   "content_hash": "4e9a373ffe9dabe4"
   },
   "beacon.c|beacon.c::C2_USER": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_USER",
-   "start_line": 257,
-   "end_line": 257,
+   "start_line": 258,
+   "end_line": 258,
    "type": "FUNCTION",
-   "content_hash": "e1e12d5aa8af2f20"
+   "content_hash": "a432f6d72a087bed"
   },
   "beacon.c|beacon.c::C2_PASS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PASS",
-   "start_line": 258,
-   "end_line": 258,
+   "start_line": 259,
+   "end_line": 259,
    "type": "FUNCTION",
-   "content_hash": "01c4249d9cd5e8c3"
+   "content_hash": "4d6bc77cd1350da1"
   },
   "beacon.c|beacon.c::C2_PORT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PORT",
-   "start_line": 259,
-   "end_line": 259,
+   "start_line": 260,
+   "end_line": 260,
    "type": "FUNCTION",
-   "content_hash": "ccb38937c2c39a68"
+   "content_hash": "1fac93012af029cf"
   },
   "beacon.c|beacon.c::CONFIG_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CONFIG_PATH",
-   "start_line": 260,
-   "end_line": 260,
+   "start_line": 261,
+   "end_line": 261,
    "type": "FUNCTION",
-   "content_hash": "a0b203b3e4618946"
+   "content_hash": "4ebc78331d41be1b"
   },
   "beacon.c|beacon.c::C2_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::C2_PATH",
-   "start_line": 261,
-   "end_line": 261,
+   "start_line": 262,
+   "end_line": 262,
    "type": "FUNCTION",
-   "content_hash": "00ec95915660e6fb"
+   "content_hash": "d07fc6c86db33c67"
   },
   "beacon.c|beacon.c::LC2_PATH": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LC2_PATH",
-   "start_line": 262,
-   "end_line": 266,
+   "start_line": 263,
+   "end_line": 267,
    "type": "FUNCTION",
-   "content_hash": "e667cd672b4e6912"
+   "content_hash": "5cc038a9bf0a453f"
   },
   "beacon.c|beacon.c::valid_runtime_client_id": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::valid_runtime_client_id",
-   "start_line": 267,
-   "end_line": 277,
+   "start_line": 268,
+   "end_line": 278,
    "type": "FUNCTION",
-   "content_hash": "13d61fa58e5ef9b9"
+   "content_hash": "f6ad409c737718c2"
   },
   "beacon.c|beacon.c::init_client_id": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::init_client_id",
-   "start_line": 278,
-   "end_line": 303,
+   "start_line": 279,
+   "end_line": 304,
    "type": "FUNCTION",
-   "content_hash": "b787f0b3128fbc5a"
+   "content_hash": "2658c3154c02cfca"
   },
   "beacon.c|beacon.c::min": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::min",
-   "start_line": 304,
-   "end_line": 306,
+   "start_line": 305,
+   "end_line": 307,
    "type": "FUNCTION",
-   "content_hash": "8851a1571228ba2b"
+   "content_hash": "a9ed329449138b5f"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_REVOCATION": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_REVOCATION",
-   "start_line": 307,
-   "end_line": 309,
+   "start_line": 308,
+   "end_line": 310,
    "type": "FUNCTION",
-   "content_hash": "bbfddbe2e2e5b7f9"
+   "content_hash": "cc078defb9836aa1"
   },
   "beacon.c|beacon.c::INVALID_SOCKET": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::INVALID_SOCKET",
-   "start_line": 310,
-   "end_line": 311,
+   "start_line": 311,
+   "end_line": 312,
    "type": "FUNCTION",
-   "content_hash": "e3a59a7cdf8a0666"
+   "content_hash": "a957d2629bc76fdb"
   },
   "beacon.c|beacon.c::USER_AGENT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::USER_AGENT",
-   "start_line": 312,
-   "end_line": 312,
+   "start_line": 313,
+   "end_line": 313,
    "type": "FUNCTION",
-   "content_hash": "fcdedc450a89c60b"
+   "content_hash": "7d4669573163a690"
   },
   "beacon.c|beacon.c::USER_AGENT_A": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::USER_AGENT_A",
-   "start_line": 313,
-   "end_line": 313,
+   "start_line": 314,
+   "end_line": 314,
    "type": "FUNCTION",
-   "content_hash": "bdcba86a70d3a266"
+   "content_hash": "e05c3e0cd54ebaf3"
   },
   "beacon.c|beacon.c::IMAGE_DOS_SIGNATURE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_DOS_SIGNATURE",
-   "start_line": 314,
-   "end_line": 314,
+   "start_line": 315,
+   "end_line": 315,
    "type": "FUNCTION",
-   "content_hash": "fbb03a16d2c20239"
+   "content_hash": "e7f8450137f814cd"
   },
   "beacon.c|beacon.c::IMAGE_NT_SIGNATURE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_SIGNATURE",
-   "start_line": 315,
-   "end_line": 315,
+   "start_line": 316,
+   "end_line": 316,
    "type": "FUNCTION",
-   "content_hash": "d71de0210acf20fc"
+   "content_hash": "e69a5b3597fbdc09"
   },
   "beacon.c|beacon.c::IMAGE_NT_OPTIONAL_HDR32_MAGIC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_OPTIONAL_HDR32_MAGIC",
-   "start_line": 316,
-   "end_line": 316,
+   "start_line": 317,
+   "end_line": 317,
    "type": "FUNCTION",
-   "content_hash": "5a9fdf79d075a861"
+   "content_hash": "342c0ff294e3c43d"
   },
   "beacon.c|beacon.c::IMAGE_NT_OPTIONAL_HDR64_MAGIC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::IMAGE_NT_OPTIONAL_HDR64_MAGIC",
-   "start_line": 317,
-   "end_line": 318,
+   "start_line": 318,
+   "end_line": 319,
    "type": "FUNCTION",
-   "content_hash": "520ad5f1f01d82b2"
+   "content_hash": "d786d1b7667bf540"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE",
-   "start_line": 319,
-   "end_line": 321,
+   "start_line": 320,
+   "end_line": 322,
    "type": "FUNCTION",
-   "content_hash": "9920f3e4849462a8"
+   "content_hash": "fc5a446edfb2445b"
   },
   "beacon.c|beacon.c::SECURITY_FLAG_IGNORE_INVALID_POLICY": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SECURITY_FLAG_IGNORE_INVALID_POLICY",
-   "start_line": 322,
-   "end_line": 324,
+   "start_line": 323,
+   "end_line": 325,
    "type": "FUNCTION",
-   "content_hash": "9774548fad34b46c"
+   "content_hash": "556b5eecb4b4d978"
   },
   "beacon.c|beacon.c::_SECURITY_PACKAGE_DEFINITION_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_SECURITY_PACKAGE_DEFINITION_",
-   "start_line": 325,
-   "end_line": 327,
+   "start_line": 326,
+   "end_line": 328,
    "type": "FUNCTION",
-   "content_hash": "50d97d07904be183"
+   "content_hash": "08c7f980f05bf073"
   },
   "beacon.c|beacon.c::_PROCESS_BASIC_INFORMATION_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PROCESS_BASIC_INFORMATION_",
-   "start_line": 328,
-   "end_line": 329,
+   "start_line": 329,
+   "end_line": 330,
    "type": "FUNCTION",
-   "content_hash": "ae9a7d33000b3e3b"
+   "content_hash": "572837eb5b8cd636"
   },
   "beacon.c|beacon.c::_SP_LSA_MODE_INITIALIZE_DEFINED_": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_SP_LSA_MODE_INITIALIZE_DEFINED_",
-   "start_line": 330,
-   "end_line": 335,
+   "start_line": 331,
+   "end_line": 336,
    "type": "FUNCTION",
-   "content_hash": "a9062cac1c07d847"
+   "content_hash": "405a49a80f670bc0"
   },
   "beacon.c|beacon.c::ProcessBasicInformation": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProcessBasicInformation",
-   "start_line": 336,
-   "end_line": 338,
+   "start_line": 337,
+   "end_line": 339,
    "type": "FUNCTION",
-   "content_hash": "a570e454c1dbbc23"
+   "content_hash": "78f986cfd332ed5e"
   },
   "beacon.c|beacon.c::CHECK_ERROR": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CHECK_ERROR",
-   "start_line": 339,
-   "end_line": 345,
+   "start_line": 340,
+   "end_line": 346,
    "type": "FUNCTION",
-   "content_hash": "96bb59a78fdce812"
+   "content_hash": "79e885e7ce1fc521"
   },
   "beacon.c|beacon.c::ExitStatus": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExitStatus",
-   "start_line": 346,
-   "end_line": 347,
+   "start_line": 347,
+   "end_line": 348,
    "type": "FUNCTION",
-   "content_hash": "93eac675415d281e"
+   "content_hash": "0875d3a8c6eb0241"
   },
   "beacon.c|beacon.c::_PROCESS_BASIC_INFORMATION": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PROCESS_BASIC_INFORMATION",
-   "start_line": 348,
-   "end_line": 357,
+   "start_line": 349,
+   "end_line": 358,
    "type": "CLASS",
-   "content_hash": "8c57238a4207dee9"
+   "content_hash": "dbc5a2823224e9df"
   },
   "beacon.c|beacon.c::ProxySession": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxySession",
-   "start_line": 358,
-   "end_line": 365,
+   "start_line": 359,
+   "end_line": 366,
    "type": "CLASS",
-   "content_hash": "c901945f081429b2"
+   "content_hash": "5e10074075b21b82"
   },
   "beacon.c|beacon.c::ProxyThreadData": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxyThreadData",
-   "start_line": 366,
-   "end_line": 374,
+   "start_line": 367,
+   "end_line": 375,
    "type": "CLASS",
-   "content_hash": "7d6209141afccd52"
+   "content_hash": "d2d8dd7acf29ce0c"
   },
   "beacon.c|beacon.c::ReverseArgs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReverseArgs",
-   "start_line": 375,
-   "end_line": 379,
+   "start_line": 376,
+   "end_line": 380,
    "type": "CLASS",
-   "content_hash": "7b81183255492801"
+   "content_hash": "0fa277f43925c51d"
   },
   "beacon.c|beacon.c::PortScannerArgs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScannerArgs",
-   "start_line": 380,
-   "end_line": 386,
+   "start_line": 381,
+   "end_line": 387,
    "type": "CLASS",
-   "content_hash": "f0120ee5052b06b3"
+   "content_hash": "b84a59b5d9cf7465"
   },
   "beacon.c|beacon.c::LazyDataType": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LazyDataType",
-   "start_line": 387,
-   "end_line": 394,
+   "start_line": 388,
+   "end_line": 395,
    "type": "CLASS",
-   "content_hash": "eeaeaf2534902570"
+   "content_hash": "bc4ee55b031440f1"
   },
   "beacon.c|beacon.c::ProxyListener": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ProxyListener",
-   "start_line": 395,
-   "end_line": 403,
+   "start_line": 396,
+   "end_line": 404,
    "type": "CLASS",
-   "content_hash": "ca0cdcf0113c07bc"
+   "content_hash": "a7fbc3c25b1e866c"
   },
   "beacon.c|beacon.c::SocksListener": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SocksListener",
-   "start_line": 404,
-   "end_line": 409,
+   "start_line": 405,
+   "end_line": 410,
    "type": "CLASS",
-   "content_hash": "360091355aea860b"
+   "content_hash": "9cb17a18a329ad93"
   },
   "beacon.c|beacon.c::SocksConn": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SocksConn",
-   "start_line": 410,
-   "end_line": 456,
+   "start_line": 411,
+   "end_line": 457,
    "type": "CLASS",
-   "content_hash": "ae594e61bc9b6166"
+   "content_hash": "301b5742e9171a7c"
   },
   "beacon.c|beacon.c::SYSCALL_STUB_SIZE": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SYSCALL_STUB_SIZE",
-   "start_line": 457,
-   "end_line": 510,
+   "start_line": 458,
+   "end_line": 511,
    "type": "FUNCTION",
-   "content_hash": "830653ddaff567d9"
+   "content_hash": "9b0b06700d3bd1e7"
   },
   "beacon.c|beacon.c::RVAtoRawOffset": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::RVAtoRawOffset",
-   "start_line": 511,
-   "end_line": 516,
+   "start_line": 512,
+   "end_line": 517,
    "type": "FUNCTION",
-   "content_hash": "b7a57baf4f3bb171"
+   "content_hash": "475326136726c286"
   },
   "beacon.c|beacon.c::GetSyscallStub": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetSyscallStub",
-   "start_line": 517,
-   "end_line": 551,
+   "start_line": 518,
+   "end_line": 552,
    "type": "FUNCTION",
-   "content_hash": "2a750b7dc1afa5a8"
+   "content_hash": "7fc0596ee4e729e4"
   },
   "beacon.c|beacon.c::InitializeUnhookedSyscalls": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::InitializeUnhookedSyscalls",
-   "start_line": 552,
-   "end_line": 733,
+   "start_line": 553,
+   "end_line": 734,
    "type": "FUNCTION",
-   "content_hash": "af87d250ffa5fbad"
+   "content_hash": "c2fd7e3b58a84eeb"
   },
   "beacon.c|beacon.c::CreateFileA_Unhooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::CreateFileA_Unhooked",
-   "start_line": 734,
-   "end_line": 789,
+   "start_line": 735,
+   "end_line": 790,
    "type": "FUNCTION",
-   "content_hash": "c7250f318918c1ca"
+   "content_hash": "a04bcb055145efcf"
   },
   "beacon.c|beacon.c::WriteProcessMemory_Unhooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::WriteProcessMemory_Unhooked",
-   "start_line": 790,
-   "end_line": 838,
+   "start_line": 791,
+   "end_line": 839,
    "type": "FUNCTION",
-   "content_hash": "b9abeaaa079f6ff4"
+   "content_hash": "00c10db2f300313a"
   },
   "beacon.c|beacon.c::NUM_USER_AGENTS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_USER_AGENTS",
-   "start_line": 839,
-   "end_line": 847,
+   "start_line": 840,
+   "end_line": 848,
    "type": "FUNCTION",
-   "content_hash": "afcc2a33c0eb79c5"
+   "content_hash": "3ad12773cfe6f319"
   },
   "beacon.c|beacon.c::NUM_URLS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_URLS",
-   "start_line": 848,
-   "end_line": 854,
+   "start_line": 849,
+   "end_line": 855,
    "type": "FUNCTION",
-   "content_hash": "ca8f68a0734eee60"
+   "content_hash": "5fe553365dce741f"
   },
   "beacon.c|beacon.c::NUM_UAS": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::NUM_UAS",
-   "start_line": 855,
-   "end_line": 860,
+   "start_line": 856,
+   "end_line": 861,
    "type": "FUNCTION",
-   "content_hash": "c1c414fa1da733fc"
+   "content_hash": "20853077a5c1bd5d"
   },
   "beacon.c|beacon.c::ExceptionFilter": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExceptionFilter",
-   "start_line": 861,
-   "end_line": 869,
+   "start_line": 862,
+   "end_line": 870,
    "type": "FUNCTION",
-   "content_hash": "889d4ad7e7ae0718"
+   "content_hash": "d52b3a0c264960cf"
   },
   "beacon.c|beacon.c::InMemoryOrderLinks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::InMemoryOrderLinks",
-   "start_line": 870,
-   "end_line": 871,
+   "start_line": 871,
+   "end_line": 872,
    "type": "FUNCTION",
-   "content_hash": "ccf3899ddc1c7069"
+   "content_hash": "b6d3eade1aefc4df"
   },
   "beacon.c|beacon.c::_LDR_DATA_TABLE_ENTRY": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_LDR_DATA_TABLE_ENTRY",
-   "start_line": 872,
-   "end_line": 880,
+   "start_line": 873,
+   "end_line": 881,
    "type": "CLASS",
-   "content_hash": "2a62b3334bf470a3"
+   "content_hash": "964fbb783de01496"
   },
   "beacon.c|beacon.c::_PEB_LDR_DATA": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PEB_LDR_DATA",
-   "start_line": 882,
-   "end_line": 889,
+   "start_line": 883,
+   "end_line": 890,
    "type": "CLASS",
-   "content_hash": "85815f99641333c4"
+   "content_hash": "49d01d0a40b06a54"
   },
   "beacon.c|beacon.c::Reserved1": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::Reserved1",
-   "start_line": 890,
-   "end_line": 890,
+   "start_line": 891,
+   "end_line": 891,
    "type": "FUNCTION",
-   "content_hash": "293a245f12337a2c"
+   "content_hash": "a6259529431115be"
   },
   "beacon.c|beacon.c::_PEB": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::_PEB",
-   "start_line": 891,
-   "end_line": 899,
+   "start_line": 892,
+   "end_line": 900,
    "type": "CLASS",
-   "content_hash": "c3e9fef4a1ef3356"
+   "content_hash": "5c5ad7df45b700f8"
   },
   "beacon.c|beacon.c::PacketEncryptionContext": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PacketEncryptionContext",
-   "start_line": 933,
-   "end_line": 938,
+   "start_line": 934,
+   "end_line": 939,
    "type": "CLASS",
-   "content_hash": "711de265e6aec14b"
+   "content_hash": "044d1aa789457761"
   },
   "beacon.c|beacon.c::get_shell_cmd": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_shell_cmd",
-   "start_line": 939,
-   "end_line": 946,
+   "start_line": 940,
+   "end_line": 947,
    "type": "FUNCTION",
-   "content_hash": "08b25e2a192ad2cd"
+   "content_hash": "3118499c8d025443"
   },
   "beacon.c|beacon.c::PortResult": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortResult",
-   "start_line": 947,
-   "end_line": 1022,
+   "start_line": 948,
+   "end_line": 1023,
    "type": "CLASS",
-   "content_hash": "0bb3312c13a2bff7"
+   "content_hash": "9280f3d7d8a1fff4"
   },
   "beacon.c|beacon.c::__declspec": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::__declspec",
-   "start_line": 1125,
-   "end_line": 1150,
+   "start_line": 1126,
+   "end_line": 1151,
    "type": "FUNCTION",
-   "content_hash": "4676ff110d3fe310"
+   "content_hash": "d972a45abc502eb2"
   },
   "beacon.c|beacon.c::MapDllNameToModule": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapDllNameToModule",
-   "start_line": 1151,
-   "end_line": 1178,
+   "start_line": 1152,
+   "end_line": 1179,
    "type": "FUNCTION",
-   "content_hash": "6fac8ac98544a559"
+   "content_hash": "f3fc1dcd20e8cbbd"
   },
   "beacon.c|beacon.c::GetSyscallNumber": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetSyscallNumber",
-   "start_line": 1179,
-   "end_line": 1197,
+   "start_line": 1180,
+   "end_line": 1198,
    "type": "FUNCTION",
-   "content_hash": "99bc4b20f736404b"
+   "content_hash": "dceb284225336b94"
   },
   "beacon.c|beacon.c::TPRT_MAX_SSN": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::TPRT_MAX_SSN",
-   "start_line": 1198,
-   "end_line": 1198,
+   "start_line": 1199,
+   "end_line": 1199,
    "type": "FUNCTION",
-   "content_hash": "181047f6d44a1fa5"
+   "content_hash": "014b9e724ff8d5ac"
   },
   "beacon.c|beacon.c::TPRT_NAME_XOR": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::TPRT_NAME_XOR",
-   "start_line": 1199,
-   "end_line": 1209,
+   "start_line": 1200,
+   "end_line": 1210,
    "type": "FUNCTION",
-   "content_hash": "2fac488fc2b2475d"
+   "content_hash": "673ea54a1e4e9eda"
   },
   "beacon.c|beacon.c::LoadTprtModule": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LoadTprtModule",
-   "start_line": 1210,
-   "end_line": 1220,
+   "start_line": 1211,
+   "end_line": 1221,
    "type": "FUNCTION",
-   "content_hash": "ac9b59dcf0ca7da4"
+   "content_hash": "e6900ac3ae243306"
   },
   "beacon.c|beacon.c::InitializeTprtSyscalls": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::InitializeTprtSyscalls",
-   "start_line": 1221,
-   "end_line": 1265,
+   "start_line": 1222,
+   "end_line": 1266,
    "type": "FUNCTION",
-   "content_hash": "c7b6f58d9e5b5055"
+   "content_hash": "0783672e5157e7f8"
   },
   "beacon.c|beacon.c::TprtStub": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::TprtStub",
-   "start_line": 1266,
-   "end_line": 1271,
+   "start_line": 1267,
+   "end_line": 1272,
    "type": "FUNCTION",
-   "content_hash": "bb03c186e1ce250b"
+   "content_hash": "e38d287969df5d08"
   },
   "beacon.c|beacon.c::SYSCALL_ORIGIN_AUTO": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SYSCALL_ORIGIN_AUTO",
-   "start_line": 1272,
-   "end_line": 1272,
+   "start_line": 1273,
+   "end_line": 1273,
    "type": "FUNCTION",
-   "content_hash": "ea406ea6fcb98e52"
+   "content_hash": "cfc9061abcb126bc"
   },
   "beacon.c|beacon.c::SYSCALL_ORIGIN_TPRT": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SYSCALL_ORIGIN_TPRT",
-   "start_line": 1273,
-   "end_line": 1273,
+   "start_line": 1274,
+   "end_line": 1274,
    "type": "FUNCTION",
-   "content_hash": "ad4891bae2ed7ccb"
+   "content_hash": "61880f24ef45a1fb"
   },
   "beacon.c|beacon.c::SYSCALL_ORIGIN_NTDLL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SYSCALL_ORIGIN_NTDLL",
-   "start_line": 1274,
-   "end_line": 1276,
+   "start_line": 1275,
+   "end_line": 1277,
    "type": "FUNCTION",
-   "content_hash": "7af235b39791965f"
+   "content_hash": "1fdeddec6657275d"
   },
   "beacon.c|beacon.c::syscall_origin_mode_name": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::syscall_origin_mode_name",
-   "start_line": 1277,
-   "end_line": 1283,
+   "start_line": 1278,
+   "end_line": 1284,
    "type": "FUNCTION",
-   "content_hash": "b3f9dea1d8cb7940"
+   "content_hash": "52d22dca09b570b6"
   },
   "beacon.c|beacon.c::syscall_origin_effective": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::syscall_origin_effective",
-   "start_line": 1284,
-   "end_line": 1288,
+   "start_line": 1285,
+   "end_line": 1289,
    "type": "FUNCTION",
-   "content_hash": "8d56ff1b9064eff3"
+   "content_hash": "df30055d508a64ff"
   },
   "beacon.c|beacon.c::set_syscall_origin": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::set_syscall_origin",
-   "start_line": 1289,
-   "end_line": 1302,
+   "start_line": 1290,
+   "end_line": 1303,
    "type": "FUNCTION",
-   "content_hash": "fc69037db3fb3dc0"
+   "content_hash": "9dcbf8c34af09a8f"
   },
   "beacon.c|beacon.c::TprtStubForCall": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::TprtStubForCall",
-   "start_line": 1303,
-   "end_line": 1307,
+   "start_line": 1304,
+   "end_line": 1308,
    "type": "FUNCTION",
-   "content_hash": "3cc2f6ca60afdd52"
+   "content_hash": "e0c83bcf7f99fa9f"
   },
   "beacon.c|beacon.c::HellsGate": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::HellsGate",
-   "start_line": 1308,
-   "end_line": 1313,
+   "start_line": 1309,
+   "end_line": 1314,
    "type": "FUNCTION",
-   "content_hash": "f31cf8849a62f843"
+   "content_hash": "cf3772c66d00fb52"
   },
   "beacon.c|beacon.c::__attribute__": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::__attribute__",
-   "start_line": 1314,
-   "end_line": 1329,
+   "start_line": 1315,
+   "end_line": 1330,
    "type": "FUNCTION",
-   "content_hash": "49b3604c0d1082d9"
+   "content_hash": "6aa1acb7514b2bd4"
   },
   "beacon.c|beacon.c::HellDescent": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::HellDescent",
-   "start_line": 1330,
-   "end_line": 1341,
+   "start_line": 1331,
+   "end_line": 1342,
    "type": "FUNCTION",
-   "content_hash": "43a3d550c18830b2"
+   "content_hash": "c795800fa61eb452"
   },
   "beacon.c|beacon.c::GetProcessIdByName": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetProcessIdByName",
-   "start_line": 1342,
-   "end_line": 1359,
+   "start_line": 1343,
+   "end_line": 1360,
    "type": "FUNCTION",
-   "content_hash": "3dd8346223d8ccda"
+   "content_hash": "9accf2d4e91e49ce"
   },
   "beacon.c|beacon.c::ExecuteTLSCallbacks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExecuteTLSCallbacks",
-   "start_line": 1360,
-   "end_line": 1376,
+   "start_line": 1361,
+   "end_line": 1377,
    "type": "FUNCTION",
-   "content_hash": "b9d14aa67d011f29"
+   "content_hash": "1720c998b398e7fd"
   },
   "beacon.c|beacon.c::MapModuleToMemory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapModuleToMemory",
-   "start_line": 1377,
-   "end_line": 1465,
+   "start_line": 1378,
+   "end_line": 1466,
    "type": "FUNCTION",
-   "content_hash": "9a5caa459732e786"
+   "content_hash": "5bf85dbe388c148f"
   },
   "beacon.c|beacon.c::ExecuteModule": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ExecuteModule",
-   "start_line": 1466,
-   "end_line": 1510,
+   "start_line": 1467,
+   "end_line": 1511,
    "type": "FUNCTION",
-   "content_hash": "b0b0c27cf7021f76"
+   "content_hash": "a02daf85b256d641"
   },
   "beacon.c|beacon.c::LoadModuleFromURL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::LoadModuleFromURL",
-   "start_line": 1511,
-   "end_line": 1554,
+   "start_line": 1512,
+   "end_line": 1555,
    "type": "FUNCTION",
-   "content_hash": "ddf7e8043aec4939"
+   "content_hash": "ec9469cf06cafb7d"
   },
   "beacon.c|beacon.c::xor_string": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::xor_string",
-   "start_line": 1555,
-   "end_line": 1561,
+   "start_line": 1556,
+   "end_line": 1562,
    "type": "FUNCTION",
-   "content_hash": "d9cd04cf39021345"
+   "content_hash": "373a17ac2fb4150b"
   },
   "beacon.c|beacon.c::anti_analysis": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::anti_analysis",
-   "start_line": 1562,
-   "end_line": 1591,
+   "start_line": 1563,
+   "end_line": 1592,
    "type": "FUNCTION",
-   "content_hash": "9f6df25ddc689cca"
+   "content_hash": "2cb94a02caa4360c"
   },
   "beacon.c|beacon.c::load_lazyconf": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::load_lazyconf",
-   "start_line": 1592,
-   "end_line": 1870,
+   "start_line": 1593,
+   "end_line": 1873,
    "type": "FUNCTION",
-   "content_hash": "392b75d752153526"
+   "content_hash": "44db0372e5f8220a"
   },
   "beacon.c|beacon.c::GetNtdllBase": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetNtdllBase",
-   "start_line": 1871,
-   "end_line": 1918,
+   "start_line": 1874,
+   "end_line": 1921,
    "type": "FUNCTION",
-   "content_hash": "138e2e660d69a228"
+   "content_hash": "f9231a15f9d5f502"
   },
   "beacon.c|beacon.c::isVMByMAC": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isVMByMAC",
-   "start_line": 1919,
-   "end_line": 1989,
+   "start_line": 1922,
+   "end_line": 1992,
    "type": "FUNCTION",
-   "content_hash": "17bcfbf0ce026b01"
+   "content_hash": "e63f1ac609d0139f"
   },
   "beacon.c|beacon.c::extract_shellcode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::extract_shellcode",
-   "start_line": 1990,
-   "end_line": 2020,
+   "start_line": 1993,
+   "end_line": 2023,
    "type": "FUNCTION",
-   "content_hash": "c43034f93e5a4ff0"
+   "content_hash": "7c4f035417499ad5"
   },
   "beacon.c|beacon.c::hex_char_to_byte": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hex_char_to_byte",
-   "start_line": 2021,
-   "end_line": 2027,
+   "start_line": 2024,
+   "end_line": 2030,
    "type": "FUNCTION",
-   "content_hash": "b40ba597c35b63b6"
+   "content_hash": "4db14a3e7ac710ad"
   },
   "beacon.c|beacon.c::hex_to_bytes": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hex_to_bytes",
-   "start_line": 2028,
-   "end_line": 2034,
+   "start_line": 2031,
+   "end_line": 2037,
    "type": "FUNCTION",
-   "content_hash": "6e7a1bf606acfa5b"
+   "content_hash": "8314d6425c6c8fbf"
   },
   "beacon.c|beacon.c::executeLoader": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeLoader",
-   "start_line": 2035,
-   "end_line": 2090,
+   "start_line": 2038,
+   "end_line": 2093,
    "type": "FUNCTION",
-   "content_hash": "f5441feec61817d8"
+   "content_hash": "17fea87003626023"
   },
   "beacon.c|beacon.c::ReverseShell": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReverseShell",
-   "start_line": 2091,
-   "end_line": 2199,
+   "start_line": 2094,
+   "end_line": 2202,
    "type": "FUNCTION",
-   "content_hash": "10305290c098ed28"
+   "content_hash": "1960ab6cb5034420"
   },
   "beacon.c|beacon.c::ReadFromProcess": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ReadFromProcess",
-   "start_line": 2200,
-   "end_line": 2273,
+   "start_line": 2203,
+   "end_line": 2276,
    "type": "FUNCTION",
-   "content_hash": "368b6fd090906bcf"
+   "content_hash": "a806cb6233c2b0eb"
   },
   "beacon.c|beacon.c::GetJitteredSleep": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetJitteredSleep",
-   "start_line": 2274,
-   "end_line": 2278,
+   "start_line": 2277,
+   "end_line": 2281,
    "type": "FUNCTION",
-   "content_hash": "f43771ff9ee2beb5"
+   "content_hash": "4b57541d2576a923"
   },
   "beacon.c|beacon.c::GetUsefulSoftware": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetUsefulSoftware",
-   "start_line": 2279,
-   "end_line": 2313,
+   "start_line": 2282,
+   "end_line": 2316,
    "type": "FUNCTION",
-   "content_hash": "83b6439b91740a31"
+   "content_hash": "584438b97e89407d"
   },
   "beacon.c|beacon.c::base64_encode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::base64_encode",
-   "start_line": 2314,
-   "end_line": 2349,
+   "start_line": 2317,
+   "end_line": 2352,
    "type": "FUNCTION",
-   "content_hash": "5fc56d62f34e86f2"
+   "content_hash": "64785fffcf23550f"
   },
   "beacon.c|beacon.c::base64_decode": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::base64_decode",
-   "start_line": 2350,
-   "end_line": 2382,
+   "start_line": 2353,
+   "end_line": 2385,
    "type": "FUNCTION",
-   "content_hash": "14f801d7769631ac"
+   "content_hash": "38c43693f0f570f8"
   },
   "beacon.c|beacon.c::ArpScanArgs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ArpScanArgs",
-   "start_line": 2383,
-   "end_line": 2389,
+   "start_line": 2386,
+   "end_line": 2392,
    "type": "CLASS",
-   "content_hash": "888b84bf6f15e2d8"
+   "content_hash": "6e04806b65deea73"
   },
   "beacon.c|beacon.c::tcp_probe_alive": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::tcp_probe_alive",
-   "start_line": 2390,
-   "end_line": 2426,
+   "start_line": 2393,
+   "end_line": 2429,
    "type": "FUNCTION",
-   "content_hash": "abc77c7767b928e4"
+   "content_hash": "9c50830ea0f8f1ce"
   },
   "beacon.c|beacon.c::arp_scan_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::arp_scan_thread",
-   "start_line": 2427,
-   "end_line": 2444,
+   "start_line": 2430,
+   "end_line": 2447,
    "type": "FUNCTION",
-   "content_hash": "83ffb985f59980d2"
+   "content_hash": "bbcbc73f5d341703"
   },
   "beacon.c|beacon.c::discoverLocalHosts": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::discoverLocalHosts",
-   "start_line": 2445,
-   "end_line": 2508,
+   "start_line": 2448,
+   "end_line": 2511,
    "type": "FUNCTION",
-   "content_hash": "6cf6f1ee5e2f36d1"
+   "content_hash": "3d3b47f7dd43bafa"
   },
   "beacon.c|beacon.c::discover_worker": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::discover_worker",
-   "start_line": 2509,
-   "end_line": 2516,
+   "start_line": 2512,
+   "end_line": 2519,
    "type": "FUNCTION",
-   "content_hash": "b92c6b1763a778d0"
+   "content_hash": "20e870a921c46ac2"
   },
   "beacon.c|beacon.c::initProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::initProxy",
-   "start_line": 2517,
-   "end_line": 2526,
+   "start_line": 2520,
+   "end_line": 2529,
    "type": "FUNCTION",
-   "content_hash": "9f8b6ff1107bc56a"
+   "content_hash": "da000d488133fa37"
   },
   "beacon.c|beacon.c::relay_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::relay_thread",
-   "start_line": 2527,
-   "end_line": 2547,
+   "start_line": 2530,
+   "end_line": 2550,
    "type": "FUNCTION",
-   "content_hash": "ab1def292c9946ec"
+   "content_hash": "c775dd46c61dee01"
   },
   "beacon.c|beacon.c::proxy_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::proxy_thread",
-   "start_line": 2548,
-   "end_line": 2618,
+   "start_line": 2551,
+   "end_line": 2621,
    "type": "FUNCTION",
-   "content_hash": "7dbe007fdac2008a"
+   "content_hash": "400ada3d9f2ed1f8"
   },
   "beacon.c|beacon.c::proxy_accept_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::proxy_accept_thread",
-   "start_line": 2619,
-   "end_line": 2686,
+   "start_line": 2622,
+   "end_line": 2689,
    "type": "FUNCTION",
-   "content_hash": "1a593a73ceb6f6b1"
+   "content_hash": "b4b337f2e0edd2a5"
   },
   "beacon.c|beacon.c::startProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::startProxy",
-   "start_line": 2687,
-   "end_line": 2773,
+   "start_line": 2690,
+   "end_line": 2776,
    "type": "FUNCTION",
-   "content_hash": "ea0400e717bd023f"
+   "content_hash": "bb7b784cbe2f3dc7"
   },
   "beacon.c|beacon.c::stopProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::stopProxy",
-   "start_line": 2774,
-   "end_line": 2825,
+   "start_line": 2777,
+   "end_line": 2828,
    "type": "FUNCTION",
-   "content_hash": "7550767337beb4d9"
+   "content_hash": "16dcd41bf947cd5f"
   },
   "beacon.c|beacon.c::cleanupProxy": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::cleanupProxy",
-   "start_line": 2826,
-   "end_line": 2857,
+   "start_line": 2829,
+   "end_line": 2860,
    "type": "FUNCTION",
-   "content_hash": "600fdcb1b63969c6"
+   "content_hash": "9c0ef900a751b68c"
   },
   "beacon.c|beacon.c::socks_read_full": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::socks_read_full",
-   "start_line": 2858,
-   "end_line": 2869,
+   "start_line": 2861,
+   "end_line": 2872,
    "type": "FUNCTION",
-   "content_hash": "305bb9068c46a91e"
+   "content_hash": "3e9a16b380046a68"
   },
   "beacon.c|beacon.c::socks_write_full": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::socks_write_full",
-   "start_line": 2870,
-   "end_line": 2881,
+   "start_line": 2873,
+   "end_line": 2884,
    "type": "FUNCTION",
-   "content_hash": "ebd7fcfd6adb35f5"
+   "content_hash": "3f19916a153c45f5"
   },
   "beacon.c|beacon.c::socks_relay_pair": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::socks_relay_pair",
-   "start_line": 2882,
-   "end_line": 2899,
+   "start_line": 2885,
+   "end_line": 2902,
    "type": "FUNCTION",
-   "content_hash": "c658551dbab66432"
+   "content_hash": "50232529c4c551d9"
   },
   "beacon.c|beacon.c::socks_client_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::socks_client_thread",
-   "start_line": 2900,
-   "end_line": 3029,
+   "start_line": 2903,
+   "end_line": 3032,
    "type": "FUNCTION",
-   "content_hash": "dada2a091e3bf8b6"
+   "content_hash": "f8d85bbe1e6e6312"
   },
   "beacon.c|beacon.c::socks_accept_thread": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::socks_accept_thread",
-   "start_line": 3030,
-   "end_line": 3052,
+   "start_line": 3033,
+   "end_line": 3055,
    "type": "FUNCTION",
-   "content_hash": "b7fcca57f4d1329f"
+   "content_hash": "c619930c709787a9"
   },
   "beacon.c|beacon.c::startSocks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::startSocks",
-   "start_line": 3053,
-   "end_line": 3105,
+   "start_line": 3056,
+   "end_line": 3108,
    "type": "FUNCTION",
-   "content_hash": "19a60ca331c5adb3"
+   "content_hash": "476256646b2a3aa7"
   },
   "beacon.c|beacon.c::stopSocks": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::stopSocks",
-   "start_line": 3106,
-   "end_line": 3125,
+   "start_line": 3109,
+   "end_line": 3128,
    "type": "FUNCTION",
-   "content_hash": "1fc51d7915272b93"
+   "content_hash": "025f8e957a241843"
   },
   "beacon.c|beacon.c::compressDirectory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::compressDirectory",
-   "start_line": 3126,
-   "end_line": 3135,
+   "start_line": 3129,
+   "end_line": 3138,
    "type": "FUNCTION",
-   "content_hash": "0a9f2d248f8200df"
+   "content_hash": "b6134cdb9a8a4eca"
   },
   "beacon.c|beacon.c::getNetworkConfig": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::getNetworkConfig",
-   "start_line": 3136,
-   "end_line": 3139,
+   "start_line": 3139,
+   "end_line": 3142,
    "type": "FUNCTION",
-   "content_hash": "7799cb47a7ef8cae"
+   "content_hash": "c635903954c9c8b2"
   },
   "beacon.c|beacon.c::UploadFileToC2": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::UploadFileToC2",
-   "start_line": 3140,
-   "end_line": 3311,
+   "start_line": 3143,
+   "end_line": 3316,
    "type": "FUNCTION",
-   "content_hash": "462ea106ebdc1626"
+   "content_hash": "16b5f1cd405f6136"
   },
   "beacon.c|beacon.c::handleUpload": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleUpload",
-   "start_line": 3312,
-   "end_line": 3332,
+   "start_line": 3317,
+   "end_line": 3337,
    "type": "FUNCTION",
-   "content_hash": "528acfd3189a3e12"
+   "content_hash": "1824347daf9ef4e2"
   },
   "beacon.c|beacon.c::FileExistsA": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::FileExistsA",
-   "start_line": 3333,
-   "end_line": 3337,
+   "start_line": 3338,
+   "end_line": 3342,
    "type": "FUNCTION",
-   "content_hash": "4544cf4d80424dc7"
+   "content_hash": "c46a2fa175e5adaf"
   },
   "beacon.c|beacon.c::selfDestruct": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::selfDestruct",
-   "start_line": 3338,
-   "end_line": 3393,
+   "start_line": 3343,
+   "end_line": 3398,
    "type": "FUNCTION",
-   "content_hash": "75bb6cf53f3e8af3"
+   "content_hash": "2584e797bba57bae"
   },
   "beacon.c|beacon.c::stristr": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::stristr",
-   "start_line": 3394,
-   "end_line": 3409,
+   "start_line": 3399,
+   "end_line": 3414,
    "type": "FUNCTION",
-   "content_hash": "642312e417183050"
+   "content_hash": "5b0a58f3473197ba"
   },
   "beacon.c|beacon.c::isSensitiveFile": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isSensitiveFile",
-   "start_line": 3410,
-   "end_line": 3456,
+   "start_line": 3415,
+   "end_line": 3461,
    "type": "FUNCTION",
-   "content_hash": "d41bcc52ab7c7ea4"
+   "content_hash": "81ff3f0bde3ba854"
   },
   "beacon.c|beacon.c::searchCredentials": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::searchCredentials",
-   "start_line": 3457,
-   "end_line": 3585,
+   "start_line": 3462,
+   "end_line": 3590,
    "type": "FUNCTION",
-   "content_hash": "5120197c507a256b"
+   "content_hash": "6fd1458e3267e5a6"
   },
   "beacon.c|beacon.c::obfuscateFileTimestamp": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::obfuscateFileTimestamp",
-   "start_line": 3586,
-   "end_line": 3615,
+   "start_line": 3591,
+   "end_line": 3620,
    "type": "FUNCTION",
-   "content_hash": "849471d8ea4044ad"
+   "content_hash": "1af88f6fd6a188ac"
   },
   "beacon.c|beacon.c::obfuscateFileTimestamps": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::obfuscateFileTimestamps",
-   "start_line": 3616,
-   "end_line": 3679,
+   "start_line": 3621,
+   "end_line": 3684,
    "type": "FUNCTION",
-   "content_hash": "3e5df172776a4c87"
+   "content_hash": "86d18fc26ae5e5a4"
   },
   "beacon.c|beacon.c::simulateLegitimateTraffic": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::simulateLegitimateTraffic",
-   "start_line": 3680,
-   "end_line": 3758,
+   "start_line": 3685,
+   "end_line": 3765,
    "type": "FUNCTION",
-   "content_hash": "1cbae03cc63453bf"
+   "content_hash": "0765843a847a04af"
   },
   "beacon.c|beacon.c::restartClient": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::restartClient",
-   "start_line": 3759,
-   "end_line": 3799,
+   "start_line": 3766,
+   "end_line": 3806,
    "type": "FUNCTION",
-   "content_hash": "4e3dee41afc84f17"
+   "content_hash": "d05472290348eb5d"
   },
   "beacon.c|beacon.c::checkDebuggers": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::checkDebuggers",
-   "start_line": 3800,
-   "end_line": 3861,
+   "start_line": 3807,
+   "end_line": 3868,
    "type": "FUNCTION",
-   "content_hash": "e79d16f41e1cfb7b"
+   "content_hash": "623bef258d34053c"
   },
   "beacon.c|beacon.c::MapPEToMemory": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::MapPEToMemory",
-   "start_line": 3862,
-   "end_line": 3884,
+   "start_line": 3869,
+   "end_line": 3891,
    "type": "FUNCTION",
-   "content_hash": "4badc0a335c98158"
+   "content_hash": "5ebb1e2b7fa6caad"
   },
   "beacon.c|beacon.c::downloadAndExecute": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::downloadAndExecute",
-   "start_line": 3885,
-   "end_line": 3934,
+   "start_line": 3892,
+   "end_line": 3941,
    "type": "FUNCTION",
-   "content_hash": "fb155b504bc057ca"
+   "content_hash": "3f82ed48885b34ff"
   },
   "beacon.c|beacon.c::DecryptPacket": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DecryptPacket",
-   "start_line": 3935,
-   "end_line": 4030,
+   "start_line": 3942,
+   "end_line": 4037,
    "type": "FUNCTION",
-   "content_hash": "8b291f6cfbae5c56"
+   "content_hash": "911c6b05ac0fa56f"
   },
   "beacon.c|beacon.c::GetIPs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetIPs",
-   "start_line": 4031,
-   "end_line": 4064,
+   "start_line": 4038,
+   "end_line": 4071,
    "type": "FUNCTION",
-   "content_hash": "4caf835bd91a2427"
+   "content_hash": "c7a6eda00d9b6ede"
   },
   "beacon.c|beacon.c::GetHostname": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetHostname",
-   "start_line": 4065,
-   "end_line": 4080,
+   "start_line": 4072,
+   "end_line": 4087,
    "type": "FUNCTION",
-   "content_hash": "9744c854e0862654"
+   "content_hash": "ec0509bbc75ad0b0"
   },
   "beacon.c|beacon.c::GetUsername": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetUsername",
-   "start_line": 4081,
-   "end_line": 4097,
+   "start_line": 4088,
+   "end_line": 4104,
    "type": "FUNCTION",
-   "content_hash": "23d9283aec3f537c"
+   "content_hash": "c664172beef04480"
   },
   "beacon.c|beacon.c::patchAMSI": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::patchAMSI",
-   "start_line": 4098,
-   "end_line": 4115,
+   "start_line": 4105,
+   "end_line": 4122,
    "type": "FUNCTION",
-   "content_hash": "7399ab22ba8d0416"
+   "content_hash": "8856c3cff07359e4"
   },
   "beacon.c|beacon.c::get_nt_headers": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_nt_headers",
-   "start_line": 4116,
-   "end_line": 4124,
+   "start_line": 4123,
+   "end_line": 4131,
    "type": "FUNCTION",
-   "content_hash": "09b952a83a84f4b1"
+   "content_hash": "d538c5741f72309b"
   },
   "beacon.c|beacon.c::is_64bit": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::is_64bit",
-   "start_line": 4125,
-   "end_line": 4130,
+   "start_line": 4132,
+   "end_line": 4137,
    "type": "FUNCTION",
-   "content_hash": "8fb61fe786c952b9"
+   "content_hash": "043216e3fa52b387"
   },
   "beacon.c|beacon.c::get_image_size": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_image_size",
-   "start_line": 4131,
-   "end_line": 4136,
+   "start_line": 4138,
+   "end_line": 4143,
    "type": "FUNCTION",
-   "content_hash": "891ee85e0d6b2bf8"
+   "content_hash": "7d4ec9a79a433909"
   },
   "beacon.c|beacon.c::get_entry_point_rva": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_entry_point_rva",
-   "start_line": 4137,
-   "end_line": 4142,
+   "start_line": 4144,
+   "end_line": 4149,
    "type": "FUNCTION",
-   "content_hash": "4dbff8cfd393c0a9"
+   "content_hash": "b50e27407e2ce964"
   },
   "beacon.c|beacon.c::pe_buffer_to_virtual_image": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::pe_buffer_to_virtual_image",
-   "start_line": 4143,
-   "end_line": 4172,
+   "start_line": 4150,
+   "end_line": 4179,
    "type": "FUNCTION",
-   "content_hash": "666433ed6f15206f"
+   "content_hash": "62cd67b78f54ba15"
   },
   "beacon.c|beacon.c::create_suspended_process": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::create_suspended_process",
-   "start_line": 4173,
-   "end_line": 4179,
+   "start_line": 4180,
+   "end_line": 4186,
    "type": "FUNCTION",
-   "content_hash": "9ac04b38c6f99c83"
+   "content_hash": "d3200e01f6271b4e"
   },
   "beacon.c|beacon.c::get_remote_image_base": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::get_remote_image_base",
-   "start_line": 4180,
-   "end_line": 4273,
+   "start_line": 4187,
+   "end_line": 4280,
    "type": "FUNCTION",
-   "content_hash": "48f3ed3c7a72b5a4"
+   "content_hash": "486aa143b388f69c"
   },
   "beacon.c|beacon.c::update_remote_entry_point": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::update_remote_entry_point",
-   "start_line": 4274,
-   "end_line": 4300,
+   "start_line": 4281,
+   "end_line": 4307,
    "type": "FUNCTION",
-   "content_hash": "5fed6af318dfd74d"
+   "content_hash": "6900424c5df752c3"
   },
   "beacon.c|beacon.c::overWrite": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::overWrite",
-   "start_line": 4301,
-   "end_line": 4407,
+   "start_line": 4308,
+   "end_line": 4414,
    "type": "FUNCTION",
-   "content_hash": "3f9eeebf87b333c1"
+   "content_hash": "331ba85b1027a4f2"
   },
   "beacon.c|beacon.c::cleanSystemLogs": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::cleanSystemLogs",
-   "start_line": 4408,
-   "end_line": 4444,
+   "start_line": 4415,
+   "end_line": 4451,
    "type": "FUNCTION",
-   "content_hash": "d60c65f02279b921"
+   "content_hash": "12ffcc8542ed817e"
   },
   "beacon.c|beacon.c::ensurePersistence": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::ensurePersistence",
-   "start_line": 4445,
-   "end_line": 4505,
+   "start_line": 4452,
+   "end_line": 4512,
    "type": "FUNCTION",
-   "content_hash": "9ddf734208dc79bc"
+   "content_hash": "3e76e831edd0e14a"
   },
   "beacon.c|beacon.c::isSandboxEnvironment": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isSandboxEnvironment",
-   "start_line": 4506,
-   "end_line": 4575,
+   "start_line": 4513,
+   "end_line": 4582,
    "type": "FUNCTION",
-   "content_hash": "f3025069a608f069"
+   "content_hash": "b8ca733a2ff339fb"
   },
   "beacon.c|beacon.c::tryPrivilegeEscalation": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::tryPrivilegeEscalation",
-   "start_line": 4576,
-   "end_line": 4580,
+   "start_line": 4583,
+   "end_line": 4587,
    "type": "FUNCTION",
-   "content_hash": "09a29d3adddb5970"
+   "content_hash": "406c126891942dd3"
   },
   "beacon.c|beacon.c::executeUACBypass": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeUACBypass",
-   "start_line": 4581,
-   "end_line": 4633,
+   "start_line": 4588,
+   "end_line": 4640,
    "type": "FUNCTION",
-   "content_hash": "aae2553c7fffb310"
+   "content_hash": "16e9b5c0599d9b82"
   },
   "beacon.c|beacon.c::scanPort": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::scanPort",
-   "start_line": 4634,
-   "end_line": 4684,
+   "start_line": 4641,
+   "end_line": 4691,
    "type": "FUNCTION",
-   "content_hash": "75290df75c6c87d7"
+   "content_hash": "077f2999c31378e6"
   },
   "beacon.c|beacon.c::PortScanner": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScanner",
-   "start_line": 4685,
-   "end_line": 4729,
+   "start_line": 4692,
+   "end_line": 4736,
    "type": "FUNCTION",
-   "content_hash": "156c9a71221cce48"
+   "content_hash": "e7e34cf031675b18"
   },
   "beacon.c|beacon.c::PortScannerWrapper": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::PortScannerWrapper",
-   "start_line": 4730,
-   "end_line": 4752,
+   "start_line": 4737,
+   "end_line": 4759,
    "type": "FUNCTION",
-   "content_hash": "2b26ad380177293c"
+   "content_hash": "6321f7c612f1fc25"
   },
   "beacon.c|beacon.c::EarlyBirdInject": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::EarlyBirdInject",
-   "start_line": 4753,
-   "end_line": 4981,
+   "start_line": 4760,
+   "end_line": 4988,
    "type": "FUNCTION",
-   "content_hash": "c6b973a595c6d955"
+   "content_hash": "e21e965db76d443a"
   },
   "beacon.c|beacon.c::init_aes_context": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::init_aes_context",
-   "start_line": 4982,
-   "end_line": 4999,
+   "start_line": 4989,
+   "end_line": 5006,
    "type": "FUNCTION",
-   "content_hash": "91d06846328481a5"
+   "content_hash": "6032d726a1b44b95"
   },
   "beacon.c|beacon.c::retry_http_request": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::retry_http_request",
-   "start_line": 5000,
-   "end_line": 5260,
+   "start_line": 5007,
+   "end_line": 5269,
    "type": "FUNCTION",
-   "content_hash": "f27dccbb3ffd701c"
+   "content_hash": "ff000edf6b61d35c"
   },
   "beacon.c|beacon.c::exec_cmd": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::exec_cmd",
-   "start_line": 5261,
-   "end_line": 5289,
+   "start_line": 5270,
+   "end_line": 5298,
    "type": "FUNCTION",
-   "content_hash": "92e0af34c8c7a088"
+   "content_hash": "a2f29d9d7c6d322f"
   },
   "beacon.c|beacon.c::lb2_http_resp_t": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::lb2_http_resp_t",
-   "start_line": 5290,
-   "end_line": 5302,
+   "start_line": 5299,
+   "end_line": 5311,
    "type": "CLASS",
-   "content_hash": "48300499f341181a"
+   "content_hash": "34948aa179027845"
+  },
+  "beacon.c|beacon.c::lb2_hex_nibble": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::lb2_hex_nibble",
+   "start_line": 5312,
+   "end_line": 5318,
+   "type": "FUNCTION",
+   "content_hash": "148f4ce6eac40236"
+  },
+  "beacon.c|beacon.c::lb2_parse_pinned_pubkey": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::lb2_parse_pinned_pubkey",
+   "start_line": 5319,
+   "end_line": 5333,
+   "type": "FUNCTION",
+   "content_hash": "c0d0fa07011e1f7f"
+  },
+  "beacon.c|beacon.c::lb2_reset_session": {
+   "file_path": "beacon.c",
+   "qualified_name": "beacon.c::lb2_reset_session",
+   "start_line": 5334,
+   "end_line": 5342,
+   "type": "FUNCTION",
+   "content_hash": "e68515b54cefecfa"
   },
   "beacon.c|beacon.c::lb2_http_request": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::lb2_http_request",
-   "start_line": 5303,
-   "end_line": 5405,
+   "start_line": 5343,
+   "end_line": 5447,
    "type": "FUNCTION",
-   "content_hash": "d8ae3b3306fecb27"
+   "content_hash": "874d1724ed0130d4"
   },
   "beacon.c|beacon.c::lb2_ensure_session": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::lb2_ensure_session",
-   "start_line": 5406,
-   "end_line": 5441,
+   "start_line": 5448,
+   "end_line": 5486,
    "type": "FUNCTION",
-   "content_hash": "afd40e0cf372cec5"
+   "content_hash": "982664905fb17f7a"
   },
   "beacon.c|beacon.c::lb2_get_remote_command": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::lb2_get_remote_command",
-   "start_line": 5442,
-   "end_line": 5460,
+   "start_line": 5487,
+   "end_line": 5519,
    "type": "FUNCTION",
-   "content_hash": "2eb10d6a1f050a3e"
+   "content_hash": "5b1969349fdb64e7"
   },
   "beacon.c|beacon.c::lb2_send_report": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::lb2_send_report",
-   "start_line": 5461,
-   "end_line": 5479,
+   "start_line": 5520,
+   "end_line": 5540,
    "type": "FUNCTION",
-   "content_hash": "f6f02d7029ee0988"
+   "content_hash": "b645412fae2330df"
   },
   "beacon.c|beacon.c::GetC2Command": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::GetC2Command",
-   "start_line": 5480,
-   "end_line": 5485,
+   "start_line": 5541,
+   "end_line": 5546,
    "type": "FUNCTION",
-   "content_hash": "c75c6d4a4bc437fc"
+   "content_hash": "4b2e5652dba0a9d2"
   },
   "beacon.c|beacon.c::DownloadToBuffer": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DownloadToBuffer",
-   "start_line": 5486,
-   "end_line": 5584,
+   "start_line": 5547,
+   "end_line": 5647,
    "type": "FUNCTION",
-   "content_hash": "c67c9e336152a32a"
+   "content_hash": "9611365b51584f35"
   },
   "beacon.c|beacon.c::DownloadFromURL": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::DownloadFromURL",
-   "start_line": 5585,
-   "end_line": 5615,
+   "start_line": 5648,
+   "end_line": 5678,
    "type": "FUNCTION",
-   "content_hash": "636c8ad301e9590f"
+   "content_hash": "edf90826d13df674"
   },
   "beacon.c|beacon.c::encrypt_data": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::encrypt_data",
-   "start_line": 5616,
-   "end_line": 5620,
+   "start_line": 5679,
+   "end_line": 5683,
    "type": "FUNCTION",
-   "content_hash": "2548a476bd97df05"
+   "content_hash": "1082eb7e4a90cfc5"
   },
   "beacon.c|beacon.c::isValidUUID": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::isValidUUID",
-   "start_line": 5621,
-   "end_line": 5645,
+   "start_line": 5684,
+   "end_line": 5708,
    "type": "FUNCTION",
-   "content_hash": "28c50194d855cf6f"
+   "content_hash": "ba8d493f4bc7794c"
   },
   "beacon.c|beacon.c::deleteFilesDelay": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::deleteFilesDelay",
-   "start_line": 5646,
-   "end_line": 5659,
+   "start_line": 5709,
+   "end_line": 5722,
    "type": "FUNCTION",
-   "content_hash": "9f932bd793728783"
+   "content_hash": "cdf0a8277bde1235"
   },
   "beacon.c|beacon.c::executeCommand": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::executeCommand",
-   "start_line": 5660,
-   "end_line": 5668,
+   "start_line": 5723,
+   "end_line": 5731,
    "type": "FUNCTION",
-   "content_hash": "77b7f7f47ab60ee4"
+   "content_hash": "5b7807da592dcae0"
   },
   "beacon.c|beacon.c::handleAtomic": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleAtomic",
-   "start_line": 5669,
-   "end_line": 5791,
+   "start_line": 5732,
+   "end_line": 5854,
    "type": "FUNCTION",
-   "content_hash": "9b31a45bdda1045b"
+   "content_hash": "44ce89c62aecf484"
   },
   "beacon.c|beacon.c::handleDownload": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleDownload",
-   "start_line": 5792,
-   "end_line": 5811,
+   "start_line": 5855,
+   "end_line": 5874,
    "type": "FUNCTION",
-   "content_hash": "77ea712163ab4e84"
+   "content_hash": "943a99b2e2f2beef"
   },
   "beacon.c|beacon.c::SerializeBeaconString": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::SerializeBeaconString",
-   "start_line": 5812,
-   "end_line": 5820,
+   "start_line": 5875,
+   "end_line": 5883,
    "type": "FUNCTION",
-   "content_hash": "d42529e390630a67"
+   "content_hash": "2a16dabcae274f43"
   },
   "beacon.c|beacon.c::BeaconDataSerializeString": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::BeaconDataSerializeString",
-   "start_line": 5821,
-   "end_line": 5828,
+   "start_line": 5884,
+   "end_line": 5891,
    "type": "FUNCTION",
-   "content_hash": "ed8d5d0421c1b1f5"
+   "content_hash": "e5d5fe8e202a8fb3"
   },
   "beacon.c|beacon.c::go": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::go",
-   "start_line": 5829,
-   "end_line": 5851,
+   "start_line": 5892,
+   "end_line": 5914,
    "type": "FUNCTION",
-   "content_hash": "00af8317b6b404f7"
+   "content_hash": "a53513e43b34bed4"
   },
   "beacon.c|beacon.c::hooked": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::hooked",
-   "start_line": 5852,
-   "end_line": 5918,
+   "start_line": 5915,
+   "end_line": 5981,
    "type": "FUNCTION",
-   "content_hash": "5e56986e0bc6cc8e"
+   "content_hash": "5bc858f781770d0c"
   },
   "beacon.c|beacon.c::handleAdversary": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::handleAdversary",
-   "start_line": 5919,
-   "end_line": 6473,
+   "start_line": 5982,
+   "end_line": 6536,
    "type": "FUNCTION",
-   "content_hash": "ed4f11d939ccc853"
+   "content_hash": "66af65a889a1786f"
   },
   "beacon.c|beacon.c::main": {
    "file_path": "beacon.c",
    "qualified_name": "beacon.c::main",
-   "start_line": 6474,
-   "end_line": 6534,
+   "start_line": 6537,
+   "end_line": 6597,
    "type": "FUNCTION",
-   "content_hash": "23efd8426d0b3613"
+   "content_hash": "418b5ab5213fa664"
   },
   "beacon.h|beacon.h::BEACON_H": {
    "file_path": "beacon.h",
@@ -4841,505 +5009,521 @@
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::BofPinSections",
    "start_line": 46,
-   "end_line": 47,
+   "end_line": 46,
    "type": "FUNCTION",
    "content_hash": "0ca73e6ceebdb127"
+  },
+  "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::BofUnpinSections": {
+   "file_path": "bof/desktop_vnc/desktop_vnc.c",
+   "qualified_name": "bof/desktop_vnc/desktop_vnc.c::BofUnpinSections",
+   "start_line": 47,
+   "end_line": 47,
+   "type": "FUNCTION",
+   "content_hash": "dafa6ad6f981a44e"
+  },
+  "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::BofFreeSectionsAndExitThread": {
+   "file_path": "bof/desktop_vnc/desktop_vnc.c",
+   "qualified_name": "bof/desktop_vnc/desktop_vnc.c::BofFreeSectionsAndExitThread",
+   "start_line": 48,
+   "end_line": 49,
+   "type": "FUNCTION",
+   "content_hash": "c901495f3b39517e"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_WSAStartup": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_WSAStartup",
-   "start_line": 48,
-   "end_line": 48,
+   "start_line": 50,
+   "end_line": 50,
    "type": "FUNCTION",
-   "content_hash": "09483379f77696e2"
+   "content_hash": "2116a3727de2a916"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_WSASocketA": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_WSASocketA",
-   "start_line": 49,
-   "end_line": 49,
+   "start_line": 51,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "0fafbc259a4e3866"
+   "content_hash": "c668837e1ffcd3e5"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_bind": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_bind",
-   "start_line": 50,
-   "end_line": 50,
+   "start_line": 52,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "e40e5f30f8dc3878"
+   "content_hash": "2e337c29a1a944d3"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_listen": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_listen",
-   "start_line": 51,
-   "end_line": 51,
+   "start_line": 53,
+   "end_line": 53,
    "type": "FUNCTION",
-   "content_hash": "9edf744ec578f05c"
+   "content_hash": "ce910cefb911c0a0"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_accept": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_accept",
-   "start_line": 52,
-   "end_line": 52,
+   "start_line": 54,
+   "end_line": 54,
    "type": "FUNCTION",
-   "content_hash": "f8629fd4b9e5b3b1"
+   "content_hash": "711bb823ab61357c"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_send": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_send",
-   "start_line": 53,
-   "end_line": 53,
+   "start_line": 55,
+   "end_line": 55,
    "type": "FUNCTION",
-   "content_hash": "9bf93f4aa6c97d7f"
+   "content_hash": "0412534329f2789d"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_recv": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_recv",
-   "start_line": 54,
-   "end_line": 54,
+   "start_line": 56,
+   "end_line": 56,
    "type": "FUNCTION",
-   "content_hash": "3b0d61e55e4d0b27"
+   "content_hash": "787fbd2dffa8a8f5"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_closesocket": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_closesocket",
-   "start_line": 55,
-   "end_line": 55,
+   "start_line": 57,
+   "end_line": 57,
    "type": "FUNCTION",
-   "content_hash": "e52cec67a679dea4"
+   "content_hash": "732d18307aeffc8c"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_htons": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_htons",
-   "start_line": 56,
-   "end_line": 56,
+   "start_line": 58,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "6ac9ce50c856e62d"
+   "content_hash": "70a049b7f666fbb6"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_htonl": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_htonl",
-   "start_line": 57,
-   "end_line": 57,
+   "start_line": 59,
+   "end_line": 59,
    "type": "FUNCTION",
-   "content_hash": "0a82f3ed0312b219"
+   "content_hash": "058e6bab609a41dd"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_select": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_select",
-   "start_line": 58,
-   "end_line": 58,
+   "start_line": 60,
+   "end_line": 60,
    "type": "FUNCTION",
-   "content_hash": "32b40fb14ef150fc"
+   "content_hash": "4f9f906d3e24d490"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_ioctlsocket": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_ioctlsocket",
-   "start_line": 59,
-   "end_line": 59,
+   "start_line": 61,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "3e8fb122beab8485"
+   "content_hash": "4c43ebe758085628"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_LoadLibraryA": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_LoadLibraryA",
-   "start_line": 60,
-   "end_line": 60,
+   "start_line": 62,
+   "end_line": 62,
    "type": "FUNCTION",
-   "content_hash": "0bd821eef8ad7f58"
+   "content_hash": "ee2ffb8cac525363"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_GetModuleHandleA": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_GetModuleHandleA",
-   "start_line": 61,
-   "end_line": 61,
+   "start_line": 63,
+   "end_line": 63,
    "type": "FUNCTION",
-   "content_hash": "43a87536e3fd01f3"
+   "content_hash": "bccb848afc81cc4f"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_GetProcAddress": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_GetProcAddress",
-   "start_line": 62,
-   "end_line": 62,
+   "start_line": 64,
+   "end_line": 64,
    "type": "FUNCTION",
-   "content_hash": "fa2f132a8ec13aa1"
+   "content_hash": "01593efe236c388b"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_VirtualAlloc": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_VirtualAlloc",
-   "start_line": 63,
-   "end_line": 63,
+   "start_line": 65,
+   "end_line": 65,
    "type": "FUNCTION",
-   "content_hash": "f8de731d80337b08"
+   "content_hash": "15525f7ff8ed8156"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_VirtualFree": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_VirtualFree",
-   "start_line": 64,
-   "end_line": 64,
+   "start_line": 66,
+   "end_line": 66,
    "type": "FUNCTION",
-   "content_hash": "bff1c9fd6aca7564"
+   "content_hash": "350c68a9a83e72b4"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_CreateThread": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_CreateThread",
-   "start_line": 65,
-   "end_line": 65,
+   "start_line": 67,
+   "end_line": 67,
    "type": "FUNCTION",
-   "content_hash": "f244f154fc94128d"
+   "content_hash": "fd089e21c72b85c6"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_Sleep": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_Sleep",
-   "start_line": 66,
-   "end_line": 66,
+   "start_line": 68,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "69c68c3bf43be021"
+   "content_hash": "5f50b888b52a2939"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_CloseHandle": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_CloseHandle",
-   "start_line": 67,
-   "end_line": 67,
+   "start_line": 69,
+   "end_line": 69,
    "type": "FUNCTION",
-   "content_hash": "28ac54fb6983fb57"
+   "content_hash": "a475439aac1a6b2c"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_GetTickCount64": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_GetTickCount64",
-   "start_line": 68,
-   "end_line": 68,
+   "start_line": 70,
+   "end_line": 70,
    "type": "FUNCTION",
-   "content_hash": "8ccb2ecfba6cac03"
+   "content_hash": "7c78b614467eb8bb"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::__imp_GetCurrentProcessId": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::__imp_GetCurrentProcessId",
-   "start_line": 69,
-   "end_line": 78,
+   "start_line": 71,
+   "end_line": 80,
    "type": "FUNCTION",
-   "content_hash": "da007fe85449e0f2"
+   "content_hash": "f6ed30988f26ceee"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::short": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::short",
-   "start_line": 79,
-   "end_line": 79,
+   "start_line": 81,
+   "end_line": 81,
    "type": "FUNCTION",
-   "content_hash": "b90c96d16246d7a9"
+   "content_hash": "295debc3a5dace9b"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::long": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::long",
-   "start_line": 80,
-   "end_line": 104,
+   "start_line": 82,
+   "end_line": 106,
    "type": "FUNCTION",
-   "content_hash": "ed567dee200b3dac"
+   "content_hash": "3a7d1118d1a65c4e"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::api_t": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::api_t",
-   "start_line": 105,
-   "end_line": 127,
+   "start_line": 107,
+   "end_line": 129,
    "type": "CLASS",
-   "content_hash": "b2982d98a44be809"
+   "content_hash": "d6bbc5c6a7fe18a3"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::vnc_ctx_t": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::vnc_ctx_t",
-   "start_line": 128,
-   "end_line": 144,
+   "start_line": 130,
+   "end_line": 147,
    "type": "CLASS",
-   "content_hash": "8576ed123cbc92f3"
+   "content_hash": "d1d7cf5dc374061c"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::heap_get": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::heap_get",
-   "start_line": 145,
-   "end_line": 150,
+   "start_line": 148,
+   "end_line": 153,
    "type": "FUNCTION",
-   "content_hash": "c22fa7398d815f69"
+   "content_hash": "8fcf159800109e4c"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::heap_drop": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::heap_drop",
-   "start_line": 151,
-   "end_line": 156,
+   "start_line": 154,
+   "end_line": 159,
    "type": "FUNCTION",
-   "content_hash": "14507a935d94128b"
+   "content_hash": "cbc9c3db24f45b55"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::memzero": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::memzero",
-   "start_line": 157,
-   "end_line": 163,
+   "start_line": 160,
+   "end_line": 166,
    "type": "FUNCTION",
-   "content_hash": "c4835b800b7a97e8"
+   "content_hash": "5ab9000cd3f07ded"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::close_handle": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::close_handle",
-   "start_line": 164,
-   "end_line": 169,
+   "start_line": 167,
+   "end_line": 172,
    "type": "FUNCTION",
-   "content_hash": "91c4008766bd2e83"
+   "content_hash": "c71684c1327a2d90"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rows_differ": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rows_differ",
-   "start_line": 170,
-   "end_line": 179,
+   "start_line": 173,
+   "end_line": 182,
    "type": "FUNCTION",
-   "content_hash": "74c3627c7b21dd63"
+   "content_hash": "a2fc92a95fdfab1a"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::load_module": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::load_module",
-   "start_line": 180,
-   "end_line": 184,
+   "start_line": 183,
+   "end_line": 187,
    "type": "FUNCTION",
-   "content_hash": "b0c3ed992807e53e"
+   "content_hash": "6871511dd5f92bab"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::proc_addr": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::proc_addr",
-   "start_line": 185,
-   "end_line": 191,
+   "start_line": 188,
+   "end_line": 194,
    "type": "FUNCTION",
-   "content_hash": "6f43e8ff3b93875c"
+   "content_hash": "ac9615e5140a86ae"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::fill_api": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::fill_api",
-   "start_line": 192,
-   "end_line": 218,
+   "start_line": 195,
+   "end_line": 221,
    "type": "FUNCTION",
-   "content_hash": "df5947258df34276"
+   "content_hash": "5f66fed0459edc45"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::b64_encode": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::b64_encode",
-   "start_line": 219,
-   "end_line": 249,
+   "start_line": 222,
+   "end_line": 252,
    "type": "FUNCTION",
-   "content_hash": "4c359d92765371a7"
+   "content_hash": "74978c52f49f7a7d"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::emit_b64": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::emit_b64",
-   "start_line": 250,
-   "end_line": 280,
+   "start_line": 253,
+   "end_line": 283,
    "type": "FUNCTION",
-   "content_hash": "a771369d7643b4c0"
+   "content_hash": "c8bdc0ec05b2d8b1"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rle_gray": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rle_gray",
-   "start_line": 281,
-   "end_line": 297,
+   "start_line": 284,
+   "end_line": 300,
    "type": "FUNCTION",
-   "content_hash": "9f5ac724c68fe11b"
+   "content_hash": "1793d7e191880c73"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::append_str": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::append_str",
-   "start_line": 298,
-   "end_line": 303,
+   "start_line": 301,
+   "end_line": 306,
    "type": "FUNCTION",
-   "content_hash": "38f62cce076ad592"
+   "content_hash": "6d5b538ca5c26da0"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::append_int": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::append_int",
-   "start_line": 304,
-   "end_line": 321,
+   "start_line": 307,
+   "end_line": 324,
    "type": "FUNCTION",
-   "content_hash": "ec578b4c27f424c4"
+   "content_hash": "fd341efff76519f7"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::parse_tokens": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::parse_tokens",
-   "start_line": 322,
-   "end_line": 340,
+   "start_line": 325,
+   "end_line": 343,
    "type": "FUNCTION",
-   "content_hash": "5efdc4038c018c51"
+   "content_hash": "1de93f3b8dd6469e"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::token_int": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::token_int",
-   "start_line": 341,
-   "end_line": 357,
+   "start_line": 344,
+   "end_line": 360,
    "type": "FUNCTION",
-   "content_hash": "0a446fe4ca80843a"
+   "content_hash": "c92ce825fbb25881"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::go_snap": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::go_snap",
-   "start_line": 358,
-   "end_line": 505,
+   "start_line": 361,
+   "end_line": 508,
    "type": "FUNCTION",
-   "content_hash": "759d46e0465d00ca"
+   "content_hash": "bc811270769d17e1"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rgb565_capture": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rgb565_capture",
-   "start_line": 506,
-   "end_line": 562,
+   "start_line": 509,
+   "end_line": 565,
    "type": "FUNCTION",
-   "content_hash": "f33677b71cc5b15e"
+   "content_hash": "c62f137a6c231ac8"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::sock_send_all": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::sock_send_all",
-   "start_line": 563,
-   "end_line": 575,
+   "start_line": 566,
+   "end_line": 578,
    "type": "FUNCTION",
-   "content_hash": "32f031ee9e83a7d0"
+   "content_hash": "ef6ba8a7279f1e9f"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::sock_recv_fill": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::sock_recv_fill",
-   "start_line": 576,
-   "end_line": 588,
+   "start_line": 579,
+   "end_line": 591,
    "type": "FUNCTION",
-   "content_hash": "47d8ef2d078e520f"
+   "content_hash": "4628ca840f0f33c6"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::put_u16": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::put_u16",
-   "start_line": 589,
-   "end_line": 594,
+   "start_line": 592,
+   "end_line": 597,
    "type": "FUNCTION",
-   "content_hash": "db873b642f704ef7"
+   "content_hash": "ac8c012e6eecc7aa"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::put_u32": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::put_u32",
-   "start_line": 595,
-   "end_line": 602,
+   "start_line": 598,
+   "end_line": 605,
    "type": "FUNCTION",
-   "content_hash": "6393e25298f9bc38"
+   "content_hash": "3d42e123a7ece83a"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::bitrev8": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::bitrev8",
-   "start_line": 603,
-   "end_line": 610,
+   "start_line": 606,
+   "end_line": 613,
    "type": "FUNCTION",
-   "content_hash": "8ec702526229045b"
+   "content_hash": "ab2a2e02bafc998b"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::make_event_name": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::make_event_name",
-   "start_line": 611,
-   "end_line": 625,
+   "start_line": 614,
+   "end_line": 628,
    "type": "FUNCTION",
-   "content_hash": "3956fc6ddb8efbdd"
+   "content_hash": "7a5b96812616bed3"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::vnc_des_encrypt": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::vnc_des_encrypt",
-   "start_line": 626,
-   "end_line": 671,
+   "start_line": 629,
+   "end_line": 674,
    "type": "FUNCTION",
-   "content_hash": "638b190c2e4283e7"
+   "content_hash": "62f359a648fa7f53"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::random_challenge": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::random_challenge",
-   "start_line": 672,
-   "end_line": 674,
+   "start_line": 675,
+   "end_line": 677,
    "type": "FUNCTION",
-   "content_hash": "cb4fb01e371a31ee"
+   "content_hash": "baf21cd74ace4ffb"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::char": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::char",
-   "start_line": 675,
-   "end_line": 686,
+   "start_line": 678,
+   "end_line": 689,
    "type": "FUNCTION",
-   "content_hash": "d6d465a93937249c"
+   "content_hash": "91dc3e861578b10a"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::gen_password": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::gen_password",
-   "start_line": 687,
-   "end_line": 699,
+   "start_line": 690,
+   "end_line": 702,
    "type": "FUNCTION",
-   "content_hash": "72d9f8e0577ef8d6"
+   "content_hash": "c3db0b032dea9b48"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rfb_handshake": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rfb_handshake",
-   "start_line": 700,
-   "end_line": 774,
+   "start_line": 703,
+   "end_line": 777,
    "type": "FUNCTION",
-   "content_hash": "1b0a8dba8019fff0"
+   "content_hash": "b6e054b1a09d9bf3"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::send_framebuffer_update": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::send_framebuffer_update",
-   "start_line": 775,
-   "end_line": 837,
+   "start_line": 778,
+   "end_line": 840,
    "type": "FUNCTION",
-   "content_hash": "69ff8e2228fb2aba"
+   "content_hash": "66808f93600291d7"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rfb_pointer_event": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rfb_pointer_event",
-   "start_line": 838,
-   "end_line": 867,
+   "start_line": 841,
+   "end_line": 870,
    "type": "FUNCTION",
-   "content_hash": "9676fc8344007dc4"
+   "content_hash": "2ccc680ef5399529"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::rfb_key_event": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::rfb_key_event",
-   "start_line": 868,
-   "end_line": 966,
+   "start_line": 871,
+   "end_line": 969,
    "type": "FUNCTION",
-   "content_hash": "375770f1f9034e70"
+   "content_hash": "9518c0068c301a80"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::serve_client": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::serve_client",
-   "start_line": 967,
-   "end_line": 1059,
+   "start_line": 970,
+   "end_line": 1062,
    "type": "FUNCTION",
-   "content_hash": "477c16c402059168"
+   "content_hash": "74edf6ebf46de481"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::vnc_server_thread": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::vnc_server_thread",
-   "start_line": 1060,
-   "end_line": 1106,
+   "start_line": 1063,
+   "end_line": 1112,
    "type": "FUNCTION",
-   "content_hash": "e48200d25c27ae50"
+   "content_hash": "9bfe9a292c2a0c5d"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::go_serve": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::go_serve",
-   "start_line": 1107,
-   "end_line": 1251,
+   "start_line": 1113,
+   "end_line": 1267,
    "type": "FUNCTION",
-   "content_hash": "5fa26d36e42bfddd"
+   "content_hash": "642294a79ca69dee"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::go_stop": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::go_stop",
-   "start_line": 1252,
-   "end_line": 1274,
+   "start_line": 1268,
+   "end_line": 1290,
    "type": "FUNCTION",
-   "content_hash": "e9830ebe31302ab5"
+   "content_hash": "af9dd9020b3a6820"
   },
   "bof/desktop_vnc/desktop_vnc.c|bof/desktop_vnc/desktop_vnc.c::go": {
    "file_path": "bof/desktop_vnc/desktop_vnc.c",
    "qualified_name": "bof/desktop_vnc/desktop_vnc.c::go",
-   "start_line": 1275,
-   "end_line": 1308,
+   "start_line": 1291,
+   "end_line": 1324,
    "type": "FUNCTION",
-   "content_hash": "b8309fe4d0763092"
+   "content_hash": "7c95e5c97a5b3c15"
   },
   "bof/etw/beacon.h|bof/etw/beacon.h::BEACON_H": {
    "file_path": "bof/etw/beacon.h",
@@ -7464,26 +7648,26 @@
   "gen_beacon.sh|gen_beacon.sh::show_help": {
    "file_path": "gen_beacon.sh",
    "qualified_name": "gen_beacon.sh::show_help",
-   "start_line": 46,
-   "end_line": 235,
+   "start_line": 47,
+   "end_line": 241,
    "type": "FUNCTION",
-   "content_hash": "52f28d9be9090323"
+   "content_hash": "0a7f36f9b7f1419a"
   },
   "gen_beacon.sh|gen_beacon.sh::xor_string": {
    "file_path": "gen_beacon.sh",
    "qualified_name": "gen_beacon.sh::xor_string",
-   "start_line": 236,
-   "end_line": 305,
+   "start_line": 242,
+   "end_line": 319,
    "type": "FUNCTION",
-   "content_hash": "2c3b1dc511b9d63d"
+   "content_hash": "adc7652bb5383adf"
   },
   "gen_beacon.sh|gen_beacon.sh::crc32": {
    "file_path": "gen_beacon.sh",
    "qualified_name": "gen_beacon.sh::crc32",
-   "start_line": 306,
-   "end_line": 411,
+   "start_line": 320,
+   "end_line": 425,
    "type": "FUNCTION",
-   "content_hash": "9107a6f42fc60291"
+   "content_hash": "d718c6aa0348823f"
   },
   "gen_dll_rev.sh|gen_dll_rev.sh::usage": {
    "file_path": "gen_dll_rev.sh",
@@ -9128,194 +9312,194 @@
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::inline": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::inline",
-   "start_line": 52,
-   "end_line": 53,
+   "start_line": 57,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "cf8564b33f87ca69"
+   "content_hash": "d4c88e2f678bfb75"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::u8": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::u8",
-   "start_line": 54,
-   "end_line": 55,
+   "start_line": 59,
+   "end_line": 60,
    "type": "FUNCTION",
-   "content_hash": "f72635f2b9e80331"
+   "content_hash": "1c2d30d2868256c5"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::s32": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::s32",
-   "start_line": 56,
-   "end_line": 56,
+   "start_line": 61,
+   "end_line": 61,
    "type": "FUNCTION",
-   "content_hash": "f7ccc67c8deeeb29"
+   "content_hash": "6658685ccb0056af"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::limb": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::limb",
-   "start_line": 57,
-   "end_line": 67,
+   "start_line": 62,
+   "end_line": 72,
    "type": "FUNCTION",
-   "content_hash": "a33475cc5b062ca5"
+   "content_hash": "906739035f45fe3a"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fsum": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fsum",
-   "start_line": 68,
-   "end_line": 77,
+   "start_line": 73,
+   "end_line": 82,
    "type": "FUNCTION",
-   "content_hash": "e666c7aa10d00af0"
+   "content_hash": "702a7738b5e73e8c"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fdifference": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fdifference",
-   "start_line": 78,
-   "end_line": 85,
+   "start_line": 83,
+   "end_line": 90,
    "type": "FUNCTION",
-   "content_hash": "e1b00010e732971b"
+   "content_hash": "200c92557fbf25e1"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fscalar_product": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fscalar_product",
-   "start_line": 86,
-   "end_line": 98,
+   "start_line": 91,
+   "end_line": 103,
    "type": "FUNCTION",
-   "content_hash": "a3560589214693f5"
+   "content_hash": "a5503642b759170a"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fproduct": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fproduct",
-   "start_line": 99,
-   "end_line": 205,
+   "start_line": 104,
+   "end_line": 210,
    "type": "FUNCTION",
-   "content_hash": "afd58022174d6f2a"
+   "content_hash": "f0eafee02e9c6fe2"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::freduce_degree": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::freduce_degree",
-   "start_line": 206,
-   "end_line": 247,
+   "start_line": 211,
+   "end_line": 252,
    "type": "FUNCTION",
-   "content_hash": "65c405b109839b6b"
+   "content_hash": "10d5f9f7bdee3f0f"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::div_by_2_26": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::div_by_2_26",
-   "start_line": 248,
-   "end_line": 263,
+   "start_line": 253,
+   "end_line": 268,
    "type": "FUNCTION",
-   "content_hash": "1cb0b75730f61187"
+   "content_hash": "e04872a5d301a18d"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::div_by_2_25": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::div_by_2_25",
-   "start_line": 264,
-   "end_line": 278,
+   "start_line": 269,
+   "end_line": 283,
    "type": "FUNCTION",
-   "content_hash": "8ad3222232bfc4dd"
+   "content_hash": "9546a9ce9b38b80c"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::freduce_coefficients": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::freduce_coefficients",
-   "start_line": 279,
-   "end_line": 328,
+   "start_line": 284,
+   "end_line": 333,
    "type": "FUNCTION",
-   "content_hash": "c0513ac9eb0851fd"
+   "content_hash": "6d1fac0dab4d933f"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fmul": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fmul",
-   "start_line": 329,
-   "end_line": 344,
+   "start_line": 334,
+   "end_line": 349,
    "type": "FUNCTION",
-   "content_hash": "68626f5acf6c1137"
+   "content_hash": "be21637c11acaed1"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fsquare_inner": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fsquare_inner",
-   "start_line": 345,
-   "end_line": 410,
+   "start_line": 350,
+   "end_line": 415,
    "type": "FUNCTION",
-   "content_hash": "c03d4e2f3131c080"
+   "content_hash": "de88ec8c88b58bcb"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fsquare": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fsquare",
-   "start_line": 411,
-   "end_line": 424,
+   "start_line": 416,
+   "end_line": 429,
    "type": "FUNCTION",
-   "content_hash": "f2fb32279f32350d"
+   "content_hash": "7a0f9d0e0e943086"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fexpand": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fexpand",
-   "start_line": 425,
-   "end_line": 425,
+   "start_line": 430,
+   "end_line": 430,
    "type": "FUNCTION",
-   "content_hash": "ee6893bbf2f31422"
+   "content_hash": "220633f9487abe81"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::F": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::F",
-   "start_line": 594,
-   "end_line": 624,
+   "start_line": 599,
+   "end_line": 629,
    "type": "FUNCTION",
-   "content_hash": "db9b3e1364962d7b"
+   "content_hash": "fd16f045add92311"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::s32_eq": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::s32_eq",
-   "start_line": 449,
-   "end_line": 460,
+   "start_line": 454,
+   "end_line": 465,
    "type": "FUNCTION",
-   "content_hash": "0a4706478b76908a"
+   "content_hash": "801e55eae65a33cd"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::s32_gte": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::s32_gte",
-   "start_line": 461,
-   "end_line": 471,
+   "start_line": 466,
+   "end_line": 476,
    "type": "FUNCTION",
-   "content_hash": "421b41108d13f422"
+   "content_hash": "99a942e24cfdac6d"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fcontract": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fcontract",
-   "start_line": 472,
-   "end_line": 593,
+   "start_line": 477,
+   "end_line": 598,
    "type": "FUNCTION",
-   "content_hash": "1a4b5ef8c37a88d5"
+   "content_hash": "30d366284d274c63"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::fmonty": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::fmonty",
-   "start_line": 625,
-   "end_line": 709,
+   "start_line": 630,
+   "end_line": 714,
    "type": "FUNCTION",
-   "content_hash": "7e364b5bdc289eaf"
+   "content_hash": "b2cbcaae84f529b4"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::swap_conditional": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::swap_conditional",
-   "start_line": 710,
-   "end_line": 776,
+   "start_line": 715,
+   "end_line": 781,
    "type": "FUNCTION",
-   "content_hash": "0923a7e4ceb9cd15"
+   "content_hash": "c8086c6c93df1075"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::crecip": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::crecip",
-   "start_line": 777,
-   "end_line": 843,
+   "start_line": 782,
+   "end_line": 848,
    "type": "FUNCTION",
-   "content_hash": "35aec17046e54a74"
+   "content_hash": "5a8b905a6ffcc5d0"
   },
   "lb2/curve25519-donna.c|lb2/curve25519-donna.c::curve25519_donna": {
    "file_path": "lb2/curve25519-donna.c",
    "qualified_name": "lb2/curve25519-donna.c::curve25519_donna",
-   "start_line": 844,
-   "end_line": 860,
+   "start_line": 849,
+   "end_line": 865,
    "type": "FUNCTION",
-   "content_hash": "4f7a7a9120d65f5e"
+   "content_hash": "8d917e391e0d2281"
   },
   "lb2/lb2.c|lb2/lb2.c::curve25519_donna": {
    "file_path": "lb2/lb2.c",
@@ -9353,321 +9537,425 @@
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::put_be32",
    "start_line": 26,
-   "end_line": 30,
+   "end_line": 29,
    "type": "FUNCTION",
    "content_hash": "3a4c18e3fe1800b7"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_wipe": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_wipe",
+   "start_line": 30,
+   "end_line": 34,
+   "type": "FUNCTION",
+   "content_hash": "2844f0b92e7f2d33"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_all_zero": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_all_zero",
+   "start_line": 35,
+   "end_line": 39,
+   "type": "FUNCTION",
+   "content_hash": "4c4da42ff5507ce7"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_counter_valid": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_counter_valid",
+   "start_line": 40,
+   "end_line": 44,
+   "type": "FUNCTION",
+   "content_hash": "01be76bc1c7879bf"
   },
   "lb2/lb2.c|lb2/lb2.c::base64_encode": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::base64_encode",
-   "start_line": 31,
-   "end_line": 54,
+   "start_line": 45,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "cf11db5aa9c59aee"
+   "content_hash": "23691aaa4cbfb5d9"
   },
   "lb2/lb2.c|lb2/lb2.c::b64_val": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::b64_val",
-   "start_line": 55,
-   "end_line": 62,
+   "start_line": 69,
+   "end_line": 76,
    "type": "FUNCTION",
-   "content_hash": "f091955f3a58811a"
+   "content_hash": "e67ec1de48a5016e"
   },
   "lb2/lb2.c|lb2/lb2.c::base64_decode": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::base64_decode",
-   "start_line": 63,
-   "end_line": 96,
+   "start_line": 77,
+   "end_line": 110,
    "type": "FUNCTION",
-   "content_hash": "e0ca45f68bc023ea"
+   "content_hash": "e95b1fd99fb76900"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_session_id_valid": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_session_id_valid",
-   "start_line": 97,
-   "end_line": 107,
+   "start_line": 111,
+   "end_line": 121,
    "type": "FUNCTION",
-   "content_hash": "6eb4eff0707db73a"
+   "content_hash": "862666b6e1d867e0"
   },
   "lb2/lb2.c|lb2/lb2.c::json_string_field": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::json_string_field",
-   "start_line": 108,
-   "end_line": 133,
+   "start_line": 122,
+   "end_line": 162,
    "type": "FUNCTION",
-   "content_hash": "6b373b8ff2f7c3d6"
+   "content_hash": "f0fda9322064c466"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_json_field": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_json_field",
-   "start_line": 134,
-   "end_line": 137,
+   "start_line": 163,
+   "end_line": 166,
    "type": "FUNCTION",
-   "content_hash": "3a851b20ead7d075"
+   "content_hash": "d7daeddcc4c8a7bd"
   },
   "lb2/lb2.c|lb2/lb2.c::json_field_equals": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::json_field_equals",
-   "start_line": 138,
-   "end_line": 144,
+   "start_line": 167,
+   "end_line": 173,
    "type": "FUNCTION",
-   "content_hash": "498238da3faa8de6"
+   "content_hash": "9f241992587a61ce"
   },
   "lb2/lb2.c|lb2/lb2.c::ghash_mul": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ghash_mul",
-   "start_line": 145,
-   "end_line": 159,
+   "start_line": 174,
+   "end_line": 188,
    "type": "FUNCTION",
-   "content_hash": "3e597929703d8b47"
+   "content_hash": "7742d94513868fc9"
   },
   "lb2/lb2.c|lb2/lb2.c::ghash_chunk": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ghash_chunk",
-   "start_line": 160,
-   "end_line": 170,
+   "start_line": 189,
+   "end_line": 199,
    "type": "FUNCTION",
-   "content_hash": "d1089d3008afb5b0"
+   "content_hash": "93f01d588fe1e89f"
   },
   "lb2/lb2.c|lb2/lb2.c::aes_block": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::aes_block",
-   "start_line": 171,
-   "end_line": 174,
+   "start_line": 200,
+   "end_line": 203,
    "type": "FUNCTION",
-   "content_hash": "d286183bd5176d71"
+   "content_hash": "96627d55d9e2fd2d"
   },
   "lb2/lb2.c|lb2/lb2.c::aes_gcm_tag": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::aes_gcm_tag",
-   "start_line": 175,
-   "end_line": 192,
+   "start_line": 204,
+   "end_line": 221,
    "type": "FUNCTION",
-   "content_hash": "6c1f611a4d0162d1"
+   "content_hash": "c41353de6e410fad"
   },
   "lb2/lb2.c|lb2/lb2.c::aes_gcm_ctr": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::aes_gcm_ctr",
-   "start_line": 193,
-   "end_line": 208,
+   "start_line": 222,
+   "end_line": 237,
    "type": "FUNCTION",
-   "content_hash": "2fc4cd1602952573"
+   "content_hash": "9aae118893585fee"
   },
   "lb2/lb2.c|lb2/lb2.c::aes_gcm_encrypt": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::aes_gcm_encrypt",
-   "start_line": 209,
-   "end_line": 216,
+   "start_line": 238,
+   "end_line": 245,
    "type": "FUNCTION",
-   "content_hash": "2c873343685b42f1"
+   "content_hash": "04e4df5e828b9477"
   },
   "lb2/lb2.c|lb2/lb2.c::ct_equal": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ct_equal",
-   "start_line": 217,
-   "end_line": 221,
+   "start_line": 246,
+   "end_line": 250,
    "type": "FUNCTION",
-   "content_hash": "54e77e9ac8f587d8"
+   "content_hash": "b9014ea3ecb38697"
   },
   "lb2/lb2.c|lb2/lb2.c::aes_gcm_decrypt": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::aes_gcm_decrypt",
-   "start_line": 222,
-   "end_line": 232,
+   "start_line": 251,
+   "end_line": 261,
    "type": "FUNCTION",
-   "content_hash": "b9e7087f96107126"
+   "content_hash": "64f28d2e13434cd1"
   },
   "lb2/lb2.c|lb2/lb2.c::hmac_sha256": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::hmac_sha256",
-   "start_line": 233,
-   "end_line": 253,
+   "start_line": 262,
+   "end_line": 282,
    "type": "FUNCTION",
-   "content_hash": "ba896a78be4f72e3"
+   "content_hash": "ec537e1718f0d136"
   },
   "lb2/lb2.c|lb2/lb2.c::hkdf_sha256": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::hkdf_sha256",
-   "start_line": 254,
-   "end_line": 285,
+   "start_line": 283,
+   "end_line": 320,
    "type": "FUNCTION",
-   "content_hash": "7d2021fd3c3ea687"
+   "content_hash": "ff7170f553dc2308"
+  },
+  "lb2/lb2.c|lb2/lb2.c::LB2_SERVER_AUTH_DOMAIN_LEN": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::LB2_SERVER_AUTH_DOMAIN_LEN",
+   "start_line": 321,
+   "end_line": 322,
+   "type": "FUNCTION",
+   "content_hash": "fa173f132e5e5df6"
+  },
+  "lb2/lb2.c|lb2/lb2.c::server_auth_transcript": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::server_auth_transcript",
+   "start_line": 323,
+   "end_line": 349,
+   "type": "FUNCTION",
+   "content_hash": "f203dd8469b7e613"
+  },
+  "lb2/lb2.c|lb2/lb2.c::server_auth_tag": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::server_auth_tag",
+   "start_line": 350,
+   "end_line": 366,
+   "type": "FUNCTION",
+   "content_hash": "c35f3666ecf43318"
   },
   "lb2/lb2.c|lb2/lb2.c::derive_session_keys": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::derive_session_keys",
-   "start_line": 286,
-   "end_line": 339,
+   "start_line": 367,
+   "end_line": 420,
    "type": "FUNCTION",
-   "content_hash": "9091459b65924e91"
+   "content_hash": "af4fe075998f94bb"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_replay_init": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_replay_init",
-   "start_line": 340,
-   "end_line": 343,
+   "start_line": 421,
+   "end_line": 424,
    "type": "FUNCTION",
-   "content_hash": "b5131a4e578987f3"
+   "content_hash": "7429a6f895921785"
   },
   "lb2/lb2.c|lb2/lb2.c::replay_accepts": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::replay_accepts",
-   "start_line": 344,
-   "end_line": 349,
+   "start_line": 425,
+   "end_line": 431,
    "type": "FUNCTION",
-   "content_hash": "fcd6c30e10a28ad4"
+   "content_hash": "bd4aa0661dbbfcc4"
   },
   "lb2/lb2.c|lb2/lb2.c::replay_remember": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::replay_remember",
-   "start_line": 350,
-   "end_line": 372,
+   "start_line": 432,
+   "end_line": 454,
    "type": "FUNCTION",
-   "content_hash": "ba114c8810346a49"
+   "content_hash": "58292b6aa4078ac4"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_server_identity_from_private": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_server_identity_from_private",
+   "start_line": 455,
+   "end_line": 469,
+   "type": "FUNCTION",
+   "content_hash": "2d49fe42822700a1"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_server_identity_generate": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_server_identity_generate",
+   "start_line": 470,
+   "end_line": 478,
+   "type": "FUNCTION",
+   "content_hash": "92c96cf331db5796"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_client_init": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_client_init",
-   "start_line": 373,
-   "end_line": 381,
+   "start_line": 479,
+   "end_line": 494,
    "type": "FUNCTION",
-   "content_hash": "296846b8fddfebce"
+   "content_hash": "251f0f9897d7512f"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_client_hello": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_client_hello",
-   "start_line": 382,
-   "end_line": 399,
+   "start_line": 495,
+   "end_line": 512,
    "type": "FUNCTION",
-   "content_hash": "c30bdaabd30e4ebd"
+   "content_hash": "4c96ab2f9d54c609"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_client_finish": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_client_finish",
-   "start_line": 400,
-   "end_line": 422,
+   "start_line": 513,
+   "end_line": 579,
    "type": "FUNCTION",
-   "content_hash": "0cf49190620c4423"
+   "content_hash": "f72dbb62d117ad2e"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_seal": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_seal",
-   "start_line": 423,
-   "end_line": 451,
+   "start_line": 580,
+   "end_line": 608,
    "type": "FUNCTION",
-   "content_hash": "312836f3cb141989"
+   "content_hash": "6b65e17e2af2fb4f"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_open": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_open",
-   "start_line": 452,
-   "end_line": 483,
+   "start_line": 609,
+   "end_line": 641,
    "type": "FUNCTION",
-   "content_hash": "9dba12e7c53db4f0"
+   "content_hash": "49748eb0cf094d36"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_derive_key": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_derive_key",
-   "start_line": 484,
-   "end_line": 489,
+   "start_line": 642,
+   "end_line": 647,
    "type": "FUNCTION",
-   "content_hash": "65f1eb0180c67d9f"
+   "content_hash": "3d4d76036df7dcb1"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_message_key": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_message_key",
-   "start_line": 490,
-   "end_line": 495,
+   "start_line": 648,
+   "end_line": 653,
    "type": "FUNCTION",
-   "content_hash": "4557ba4379f6aefa"
+   "content_hash": "dd4d2bc256690d10"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_next_chain": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_next_chain",
-   "start_line": 496,
-   "end_line": 500,
+   "start_line": 654,
+   "end_line": 658,
    "type": "FUNCTION",
-   "content_hash": "82b70f8fcbd78579"
+   "content_hash": "aa68a5537c43e4f3"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_epoch_chain": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_epoch_chain",
-   "start_line": 501,
-   "end_line": 510,
+   "start_line": 659,
+   "end_line": 668,
    "type": "FUNCTION",
-   "content_hash": "8ae5bac294f78ba2"
+   "content_hash": "390855dffcf3a958"
+  },
+  "lb2/lb2.c|lb2/lb2.c::ratchet_build_aad": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::ratchet_build_aad",
+   "start_line": 669,
+   "end_line": 686,
+   "type": "FUNCTION",
+   "content_hash": "043d7bba3f62e165"
+  },
+  "lb2/lb2.c|lb2/lb2.c::ratchet_wipe": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::ratchet_wipe",
+   "start_line": 687,
+   "end_line": 695,
+   "type": "FUNCTION",
+   "content_hash": "a9dd47a3e82987b2"
+  },
+  "lb2/lb2.c|lb2/lb2.c::ratchet_skipped_compact": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::ratchet_skipped_compact",
+   "start_line": 696,
+   "end_line": 710,
+   "type": "FUNCTION",
+   "content_hash": "f2c1c2d6e2cb8400"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_skipped_add": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_skipped_add",
-   "start_line": 511,
-   "end_line": 528,
+   "start_line": 711,
+   "end_line": 726,
    "type": "FUNCTION",
-   "content_hash": "20ab9ac45e8c3086"
+   "content_hash": "7e60a77defa60fbf"
   },
   "lb2/lb2.c|lb2/lb2.c::ratchet_skipped_take": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::ratchet_skipped_take",
-   "start_line": 529,
-   "end_line": 539,
+   "start_line": 727,
+   "end_line": 741,
    "type": "FUNCTION",
-   "content_hash": "d02b06d89b8e9d07"
+   "content_hash": "c0e78452b066f330"
   },
-  "lb2/lb2.c|lb2/lb2.c::ratchet_recv_key": {
+  "lb2/lb2.c|lb2/lb2.c::ratchet_advance_into": {
    "file_path": "lb2/lb2.c",
-   "qualified_name": "lb2/lb2.c::ratchet_recv_key",
-   "start_line": 540,
-   "end_line": 560,
+   "qualified_name": "lb2/lb2.c::ratchet_advance_into",
+   "start_line": 742,
+   "end_line": 764,
    "type": "FUNCTION",
-   "content_hash": "99aa6d23216c617b"
+   "content_hash": "ad76d43f3c6ab36b"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_for_session": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_ratchet_for_session",
-   "start_line": 561,
-   "end_line": 577,
+   "start_line": 765,
+   "end_line": 785,
    "type": "FUNCTION",
-   "content_hash": "e13325f9d8928cd9"
+   "content_hash": "deb330c7cd4352e8"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_init": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_ratchet_init",
-   "start_line": 578,
-   "end_line": 581,
+   "start_line": 786,
+   "end_line": 789,
    "type": "FUNCTION",
-   "content_hash": "dc1e60adda83d41e"
+   "content_hash": "e45f7c906282c9e8"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_advance": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_ratchet_advance",
-   "start_line": 582,
-   "end_line": 600,
+   "start_line": 790,
+   "end_line": 800,
    "type": "FUNCTION",
-   "content_hash": "d3bb5334868f9eef"
+   "content_hash": "7fdbd50ec6213c06"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_seal": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_ratchet_seal",
-   "start_line": 601,
-   "end_line": 631,
+   "start_line": 801,
+   "end_line": 847,
    "type": "FUNCTION",
-   "content_hash": "b1044196ae77d89c"
+   "content_hash": "a7eacf18a4ce435b"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_open": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_ratchet_open",
-   "start_line": 632,
-   "end_line": 654,
+   "start_line": 848,
+   "end_line": 918,
    "type": "FUNCTION",
-   "content_hash": "a5806857c0097cdd"
+   "content_hash": "188b12fe72880659"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_seal_frame": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_ratchet_seal_frame",
+   "start_line": 919,
+   "end_line": 962,
+   "type": "FUNCTION",
+   "content_hash": "d8a53a1a49ae48c9"
+  },
+  "lb2/lb2.c|lb2/lb2.c::lb2_ratchet_open_frame": {
+   "file_path": "lb2/lb2.c",
+   "qualified_name": "lb2/lb2.c::lb2_ratchet_open_frame",
+   "start_line": 963,
+   "end_line": 991,
+   "type": "FUNCTION",
+   "content_hash": "eedd4f39f5049c67"
   },
   "lb2/lb2.c|lb2/lb2.c::lb2_random_counter": {
    "file_path": "lb2/lb2.c",
    "qualified_name": "lb2/lb2.c::lb2_random_counter",
-   "start_line": 655,
-   "end_line": 660,
+   "start_line": 992,
+   "end_line": 997,
    "type": "FUNCTION",
-   "content_hash": "3720a6eb14c05944"
+   "content_hash": "f44efec0e35f3f76"
   },
   "lb2/lb2.h|lb2/lb2.h::LB2_H": {
    "file_path": "lb2/lb2.h",
@@ -9777,161 +10065,233 @@
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::LB2_RATCHET_MAX_SKIPPED",
    "start_line": 17,
-   "end_line": 18,
+   "end_line": 17,
    "type": "FUNCTION",
    "content_hash": "79b0c7bb10594732"
+  },
+  "lb2/lb2.h|lb2/lb2.h::LB2_RATCHET_ADVANCE_MESSAGES": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::LB2_RATCHET_ADVANCE_MESSAGES",
+   "start_line": 18,
+   "end_line": 18,
+   "type": "FUNCTION",
+   "content_hash": "31242a02eee4086a"
+  },
+  "lb2/lb2.h|lb2/lb2.h::LB2_RATCHET_FRAME_MAGIC": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::LB2_RATCHET_FRAME_MAGIC",
+   "start_line": 19,
+   "end_line": 19,
+   "type": "FUNCTION",
+   "content_hash": "fd02be86882155ca"
+  },
+  "lb2/lb2.h|lb2/lb2.h::LB2_RATCHET_FRAME_VERSION": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::LB2_RATCHET_FRAME_VERSION",
+   "start_line": 20,
+   "end_line": 20,
+   "type": "FUNCTION",
+   "content_hash": "db8e154b2f0c4c12"
+  },
+  "lb2/lb2.h|lb2/lb2.h::LB2_RATCHET_FRAME_HEADER_BYTES": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::LB2_RATCHET_FRAME_HEADER_BYTES",
+   "start_line": 21,
+   "end_line": 22,
+   "type": "FUNCTION",
+   "content_hash": "0c2539e12479f55b"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_session_keys_t": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_session_keys_t",
-   "start_line": 19,
-   "end_line": 24,
+   "start_line": 23,
+   "end_line": 28,
    "type": "CLASS",
-   "content_hash": "3c4126ffe9b1c01e"
+   "content_hash": "aa4ac1abf167d6f7"
+  },
+  "lb2/lb2.h|lb2/lb2.h::lb2_server_identity_t": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::lb2_server_identity_t",
+   "start_line": 29,
+   "end_line": 33,
+   "type": "CLASS",
+   "content_hash": "3e5ba8c80e3c8856"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_client_t": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_client_t",
-   "start_line": 25,
-   "end_line": 35,
+   "start_line": 34,
+   "end_line": 44,
    "type": "CLASS",
-   "content_hash": "fb8bd8a23ca68da1"
+   "content_hash": "9e75603de45ab706"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_replay_t": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_replay_t",
-   "start_line": 36,
-   "end_line": 41,
+   "start_line": 45,
+   "end_line": 50,
    "type": "CLASS",
-   "content_hash": "816aa464041f2ce6"
+   "content_hash": "96531c6780825e12"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_client_init": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_client_init",
-   "start_line": 42,
-   "end_line": 42,
+   "start_line": 51,
+   "end_line": 51,
    "type": "FUNCTION",
-   "content_hash": "91edbc47666d38ff"
+   "content_hash": "b3c6a572ae974d50"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_client_hello": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_client_hello",
-   "start_line": 43,
-   "end_line": 43,
+   "start_line": 52,
+   "end_line": 52,
    "type": "FUNCTION",
-   "content_hash": "061e50f23f81dd71"
+   "content_hash": "0351c1067f1612ed"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_client_finish": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_client_finish",
-   "start_line": 44,
-   "end_line": 44,
+   "start_line": 53,
+   "end_line": 54,
    "type": "FUNCTION",
-   "content_hash": "e8bb2d6442c127bd"
+   "content_hash": "157aa17ce4e7578e"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_seal": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_seal",
-   "start_line": 45,
-   "end_line": 48,
+   "start_line": 55,
+   "end_line": 58,
    "type": "FUNCTION",
-   "content_hash": "d7dc9a37637dc354"
+   "content_hash": "45c58b8b3a293e05"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_open": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_open",
-   "start_line": 49,
-   "end_line": 53,
+   "start_line": 59,
+   "end_line": 63,
    "type": "FUNCTION",
-   "content_hash": "953420ff32b7ad6c"
+   "content_hash": "8babdcd6d8d552b8"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_replay_init": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_replay_init",
-   "start_line": 54,
-   "end_line": 54,
+   "start_line": 64,
+   "end_line": 64,
    "type": "FUNCTION",
-   "content_hash": "80ea4aceefdba1b8"
+   "content_hash": "6cb82ec6826f5540"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_random_counter": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_random_counter",
-   "start_line": 55,
-   "end_line": 55,
+   "start_line": 65,
+   "end_line": 65,
    "type": "FUNCTION",
-   "content_hash": "d8a92dc8efd43eaa"
+   "content_hash": "8ca3e3fee594205d"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_json_field": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_json_field",
-   "start_line": 56,
-   "end_line": 56,
+   "start_line": 66,
+   "end_line": 66,
    "type": "FUNCTION",
-   "content_hash": "2a7384c0ce1fc251"
+   "content_hash": "431d386058217e68"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_session_id_valid": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_session_id_valid",
-   "start_line": 57,
-   "end_line": 58,
+   "start_line": 67,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "1ff7743525287c5c"
+   "content_hash": "6f1cdbae1dee5a96"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_skipped_t": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_skipped_t",
-   "start_line": 59,
-   "end_line": 64,
+   "start_line": 69,
+   "end_line": 74,
    "type": "CLASS",
-   "content_hash": "b6b89e8373cac6c2"
+   "content_hash": "024298edb8d5cfc6"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_t": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_t",
-   "start_line": 65,
-   "end_line": 75,
+   "start_line": 75,
+   "end_line": 86,
    "type": "CLASS",
-   "content_hash": "955d95094c76f20c"
+   "content_hash": "e5fcb0e7b00c9ef0"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_for_session": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_for_session",
-   "start_line": 76,
-   "end_line": 76,
+   "start_line": 87,
+   "end_line": 87,
    "type": "FUNCTION",
-   "content_hash": "f6b7bbef3e439b90"
+   "content_hash": "80cf94338196b156"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_init": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_init",
-   "start_line": 77,
-   "end_line": 77,
+   "start_line": 88,
+   "end_line": 88,
    "type": "FUNCTION",
-   "content_hash": "ef07b4b382af294c"
+   "content_hash": "8af02090c61fa1a3"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_advance": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_advance",
-   "start_line": 78,
-   "end_line": 78,
+   "start_line": 89,
+   "end_line": 89,
    "type": "FUNCTION",
-   "content_hash": "a0f321be0c237558"
+   "content_hash": "08f6993d13b2f4c8"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_seal": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_seal",
-   "start_line": 79,
-   "end_line": 82,
+   "start_line": 90,
+   "end_line": 93,
    "type": "FUNCTION",
-   "content_hash": "b8cc23221a0101ca"
+   "content_hash": "1319416d4d0908f9"
   },
   "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_open": {
    "file_path": "lb2/lb2.h",
    "qualified_name": "lb2/lb2.h::lb2_ratchet_open",
-   "start_line": 83,
-   "end_line": 87,
+   "start_line": 94,
+   "end_line": 97,
    "type": "FUNCTION",
-   "content_hash": "8582b432e1475248"
+   "content_hash": "08678d26b34433dd"
+  },
+  "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_seal_frame": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::lb2_ratchet_seal_frame",
+   "start_line": 98,
+   "end_line": 102,
+   "type": "FUNCTION",
+   "content_hash": "fba8610d8a4fbca1"
+  },
+  "lb2/lb2.h|lb2/lb2.h::lb2_ratchet_open_frame": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::lb2_ratchet_open_frame",
+   "start_line": 103,
+   "end_line": 106,
+   "type": "FUNCTION",
+   "content_hash": "b3bca86433e79ff3"
+  },
+  "lb2/lb2.h|lb2/lb2.h::lb2_server_identity_from_private": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::lb2_server_identity_from_private",
+   "start_line": 107,
+   "end_line": 107,
+   "type": "FUNCTION",
+   "content_hash": "29ab73720f8d16f8"
+  },
+  "lb2/lb2.h|lb2/lb2.h::lb2_server_identity_generate": {
+   "file_path": "lb2/lb2.h",
+   "qualified_name": "lb2/lb2.h::lb2_server_identity_generate",
+   "start_line": 108,
+   "end_line": 109,
+   "type": "FUNCTION",
+   "content_hash": "9aac90235190e648"
   },
   "lb2/mlkem/api.h|lb2/mlkem/api.h::PQCLEAN_MLKEM768_CLEAN_API_H": {
    "file_path": "lb2/mlkem/api.h",
@@ -11233,7 +11593,7 @@
    "file_path": "lb2/randombytes_impl.c",
    "qualified_name": "lb2/randombytes_impl.c::PQCLEAN_randombytes",
    "start_line": 16,
-   "end_line": 46,
+   "end_line": 48,
    "type": "FUNCTION",
    "content_hash": "e7fe738c83984ab9"
   },
@@ -11814,7 +12174,21 @@
       "COFFLoader3.c::COFFRelocation",
       "COFFLoader3.c::COFFHeader",
       "COFFLoader3.c::djb2_hash",
+      "COFFLoader3.c::BOF_MAX_PINS",
+      "COFFLoader3.c::BOF_TRAMPOLINE_SIZE",
+      "COFFLoader3.c::BOF_TRAMPOLINE_PAGE_SIZE",
+      "COFFLoader3.c::BOF_MAX_TRAMPOLINE_PAGES",
+      "COFFLoader3.c::bof_invocation_t",
+      "COFFLoader3.c::bof_pin_entry_t",
+      "COFFLoader3.c::bof_invocation",
+      "COFFLoader3.c::bof_pin_lock",
+      "COFFLoader3.c::bof_pin_unlock",
+      "COFFLoader3.c::bof_free_resources",
+      "COFFLoader3.c::bof_pages_protect",
+      "COFFLoader3.c::bof_find_pin_locked",
       "COFFLoader3.c::BofPinSections",
+      "COFFLoader3.c::BofUnpinSections",
+      "COFFLoader3.c::BofFreeSectionsAndExitThread",
       "COFFLoader3.c::SymbolHash",
       "COFFLoader3.c::create_trampoline",
       "COFFLoader3.c::handle_relocation",
@@ -12879,7 +13253,21 @@
         "COFFLoader3.c::COFFRelocation",
         "COFFLoader3.c::COFFHeader",
         "COFFLoader3.c::djb2_hash",
+        "COFFLoader3.c::BOF_MAX_PINS",
+        "COFFLoader3.c::BOF_TRAMPOLINE_SIZE",
+        "COFFLoader3.c::BOF_TRAMPOLINE_PAGE_SIZE",
+        "COFFLoader3.c::BOF_MAX_TRAMPOLINE_PAGES",
+        "COFFLoader3.c::bof_invocation_t",
+        "COFFLoader3.c::bof_pin_entry_t",
+        "COFFLoader3.c::bof_invocation",
+        "COFFLoader3.c::bof_pin_lock",
+        "COFFLoader3.c::bof_pin_unlock",
+        "COFFLoader3.c::bof_free_resources",
+        "COFFLoader3.c::bof_pages_protect",
+        "COFFLoader3.c::bof_find_pin_locked",
         "COFFLoader3.c::BofPinSections",
+        "COFFLoader3.c::BofUnpinSections",
+        "COFFLoader3.c::BofFreeSectionsAndExitThread",
         "COFFLoader3.c::SymbolHash",
         "COFFLoader3.c::create_trampoline",
         "COFFLoader3.c::handle_relocation",
@@ -12903,7 +13291,7 @@
      "components": [],
      "components_relations": [],
      "layer": "utility",
-     "symbol_count": 264,
+     "symbol_count": 278,
      "top_symbols": [
       {
        "n": "BEACON_H",
@@ -12918,7 +13306,7 @@
        "k": "macro"
       }
      ],
-     "top_symbols_more": 261
+     "top_symbols_more": 275
     }
    ],
    "components_relations": [
@@ -12937,7 +13325,7 @@
     }
    ],
    "layer": "testing",
-   "symbol_count": 471,
+   "symbol_count": 485,
    "top_symbols": [
     {
      "n": "BEACON_H",
@@ -12952,7 +13340,7 @@
      "k": "macro"
     }
    ],
-   "top_symbols_more": 359,
+   "top_symbols_more": 373,
    "hub": true
   },
   {
@@ -13329,7 +13717,10 @@
     {
      "file_path": "COFFLoader.h",
      "methods": [
-      "COFFLoader.h::COFFLOADER_H"
+      "COFFLoader.h::COFFLOADER_H",
+      "COFFLoader.h::BofPinSections",
+      "COFFLoader.h::BofUnpinSections",
+      "COFFLoader.h::BofFreeSectionsAndExitThread"
      ]
     },
     {
@@ -13438,6 +13829,7 @@
       "beacon.c::MAX_RESPONSE_SIZE",
       "beacon.c::MAX_DOWNLOAD_SIZE",
       "beacon.c::C2_URL",
+      "beacon.c::LB2_SERVER_PUBKEY_HEX",
       "beacon.c::MALEABLE",
       "beacon.c::CLIENT_ID",
       "beacon.c::LCLIENT_ID",
@@ -13610,6 +14002,9 @@
       "beacon.c::retry_http_request",
       "beacon.c::exec_cmd",
       "beacon.c::lb2_http_resp_t",
+      "beacon.c::lb2_hex_nibble",
+      "beacon.c::lb2_parse_pinned_pubkey",
+      "beacon.c::lb2_reset_session",
       "beacon.c::lb2_http_request",
       "beacon.c::lb2_ensure_session",
       "beacon.c::lb2_get_remote_command",
@@ -13909,6 +14304,9 @@
       "lb2/lb2.c::get_be64",
       "lb2/lb2.c::get_be32",
       "lb2/lb2.c::put_be32",
+      "lb2/lb2.c::lb2_wipe",
+      "lb2/lb2.c::lb2_all_zero",
+      "lb2/lb2.c::lb2_counter_valid",
       "lb2/lb2.c::base64_encode",
       "lb2/lb2.c::b64_val",
       "lb2/lb2.c::base64_decode",
@@ -13926,10 +14324,15 @@
       "lb2/lb2.c::aes_gcm_decrypt",
       "lb2/lb2.c::hmac_sha256",
       "lb2/lb2.c::hkdf_sha256",
+      "lb2/lb2.c::LB2_SERVER_AUTH_DOMAIN_LEN",
+      "lb2/lb2.c::server_auth_transcript",
+      "lb2/lb2.c::server_auth_tag",
       "lb2/lb2.c::derive_session_keys",
       "lb2/lb2.c::lb2_replay_init",
       "lb2/lb2.c::replay_accepts",
       "lb2/lb2.c::replay_remember",
+      "lb2/lb2.c::lb2_server_identity_from_private",
+      "lb2/lb2.c::lb2_server_identity_generate",
       "lb2/lb2.c::lb2_client_init",
       "lb2/lb2.c::lb2_client_hello",
       "lb2/lb2.c::lb2_client_finish",
@@ -13939,14 +14342,19 @@
       "lb2/lb2.c::ratchet_message_key",
       "lb2/lb2.c::ratchet_next_chain",
       "lb2/lb2.c::ratchet_epoch_chain",
+      "lb2/lb2.c::ratchet_build_aad",
+      "lb2/lb2.c::ratchet_wipe",
+      "lb2/lb2.c::ratchet_skipped_compact",
       "lb2/lb2.c::ratchet_skipped_add",
       "lb2/lb2.c::ratchet_skipped_take",
-      "lb2/lb2.c::ratchet_recv_key",
+      "lb2/lb2.c::ratchet_advance_into",
       "lb2/lb2.c::lb2_ratchet_for_session",
       "lb2/lb2.c::lb2_ratchet_init",
       "lb2/lb2.c::lb2_ratchet_advance",
       "lb2/lb2.c::lb2_ratchet_seal",
       "lb2/lb2.c::lb2_ratchet_open",
+      "lb2/lb2.c::lb2_ratchet_seal_frame",
+      "lb2/lb2.c::lb2_ratchet_open_frame",
       "lb2/lb2.c::lb2_random_counter"
      ]
     },
@@ -13967,7 +14375,12 @@
       "lb2/lb2.h::LB2_REPLAY_WINDOW",
       "lb2/lb2.h::LB2_MAX_FRAME",
       "lb2/lb2.h::LB2_RATCHET_MAX_SKIPPED",
+      "lb2/lb2.h::LB2_RATCHET_ADVANCE_MESSAGES",
+      "lb2/lb2.h::LB2_RATCHET_FRAME_MAGIC",
+      "lb2/lb2.h::LB2_RATCHET_FRAME_VERSION",
+      "lb2/lb2.h::LB2_RATCHET_FRAME_HEADER_BYTES",
       "lb2/lb2.h::lb2_session_keys_t",
+      "lb2/lb2.h::lb2_server_identity_t",
       "lb2/lb2.h::lb2_client_t",
       "lb2/lb2.h::lb2_replay_t",
       "lb2/lb2.h::lb2_client_init",
@@ -13985,7 +14398,11 @@
       "lb2/lb2.h::lb2_ratchet_init",
       "lb2/lb2.h::lb2_ratchet_advance",
       "lb2/lb2.h::lb2_ratchet_seal",
-      "lb2/lb2.h::lb2_ratchet_open"
+      "lb2/lb2.h::lb2_ratchet_open",
+      "lb2/lb2.h::lb2_ratchet_seal_frame",
+      "lb2/lb2.h::lb2_ratchet_open_frame",
+      "lb2/lb2.h::lb2_server_identity_from_private",
+      "lb2/lb2.h::lb2_server_identity_generate"
      ]
     },
     {
@@ -14173,6 +14590,9 @@
         "lb2/lb2.c::get_be64",
         "lb2/lb2.c::get_be32",
         "lb2/lb2.c::put_be32",
+        "lb2/lb2.c::lb2_wipe",
+        "lb2/lb2.c::lb2_all_zero",
+        "lb2/lb2.c::lb2_counter_valid",
         "lb2/lb2.c::base64_encode",
         "lb2/lb2.c::b64_val",
         "lb2/lb2.c::base64_decode",
@@ -14190,10 +14610,15 @@
         "lb2/lb2.c::aes_gcm_decrypt",
         "lb2/lb2.c::hmac_sha256",
         "lb2/lb2.c::hkdf_sha256",
+        "lb2/lb2.c::LB2_SERVER_AUTH_DOMAIN_LEN",
+        "lb2/lb2.c::server_auth_transcript",
+        "lb2/lb2.c::server_auth_tag",
         "lb2/lb2.c::derive_session_keys",
         "lb2/lb2.c::lb2_replay_init",
         "lb2/lb2.c::replay_accepts",
         "lb2/lb2.c::replay_remember",
+        "lb2/lb2.c::lb2_server_identity_from_private",
+        "lb2/lb2.c::lb2_server_identity_generate",
         "lb2/lb2.c::lb2_client_init",
         "lb2/lb2.c::lb2_client_hello",
         "lb2/lb2.c::lb2_client_finish",
@@ -14203,14 +14628,19 @@
         "lb2/lb2.c::ratchet_message_key",
         "lb2/lb2.c::ratchet_next_chain",
         "lb2/lb2.c::ratchet_epoch_chain",
+        "lb2/lb2.c::ratchet_build_aad",
+        "lb2/lb2.c::ratchet_wipe",
+        "lb2/lb2.c::ratchet_skipped_compact",
         "lb2/lb2.c::ratchet_skipped_add",
         "lb2/lb2.c::ratchet_skipped_take",
-        "lb2/lb2.c::ratchet_recv_key",
+        "lb2/lb2.c::ratchet_advance_into",
         "lb2/lb2.c::lb2_ratchet_for_session",
         "lb2/lb2.c::lb2_ratchet_init",
         "lb2/lb2.c::lb2_ratchet_advance",
         "lb2/lb2.c::lb2_ratchet_seal",
         "lb2/lb2.c::lb2_ratchet_open",
+        "lb2/lb2.c::lb2_ratchet_seal_frame",
+        "lb2/lb2.c::lb2_ratchet_open_frame",
         "lb2/lb2.c::lb2_random_counter"
        ]
       },
@@ -14231,7 +14661,12 @@
         "lb2/lb2.h::LB2_REPLAY_WINDOW",
         "lb2/lb2.h::LB2_MAX_FRAME",
         "lb2/lb2.h::LB2_RATCHET_MAX_SKIPPED",
+        "lb2/lb2.h::LB2_RATCHET_ADVANCE_MESSAGES",
+        "lb2/lb2.h::LB2_RATCHET_FRAME_MAGIC",
+        "lb2/lb2.h::LB2_RATCHET_FRAME_VERSION",
+        "lb2/lb2.h::LB2_RATCHET_FRAME_HEADER_BYTES",
         "lb2/lb2.h::lb2_session_keys_t",
+        "lb2/lb2.h::lb2_server_identity_t",
         "lb2/lb2.h::lb2_client_t",
         "lb2/lb2.h::lb2_replay_t",
         "lb2/lb2.h::lb2_client_init",
@@ -14249,7 +14684,11 @@
         "lb2/lb2.h::lb2_ratchet_init",
         "lb2/lb2.h::lb2_ratchet_advance",
         "lb2/lb2.h::lb2_ratchet_seal",
-        "lb2/lb2.h::lb2_ratchet_open"
+        "lb2/lb2.h::lb2_ratchet_open",
+        "lb2/lb2.h::lb2_ratchet_seal_frame",
+        "lb2/lb2.h::lb2_ratchet_open_frame",
+        "lb2/lb2.h::lb2_server_identity_from_private",
+        "lb2/lb2.h::lb2_server_identity_generate"
        ]
       },
       {
@@ -14278,7 +14717,7 @@
      "components": [],
      "components_relations": [],
      "layer": "utility",
-     "symbol_count": 170,
+     "symbol_count": 192,
      "top_symbols": [
       {
        "n": "PQCLEAN_RANDOMBYTES_H",
@@ -14293,7 +14732,7 @@
        "k": "function"
       }
      ],
-     "top_symbols_more": 128
+     "top_symbols_more": 146
     },
     {
      "name": "root",
@@ -14353,7 +14792,10 @@
       {
        "file_path": "COFFLoader.h",
        "methods": [
-        "COFFLoader.h::COFFLOADER_H"
+        "COFFLoader.h::COFFLOADER_H",
+        "COFFLoader.h::BofPinSections",
+        "COFFLoader.h::BofUnpinSections",
+        "COFFLoader.h::BofFreeSectionsAndExitThread"
        ]
       },
       {
@@ -14462,6 +14904,7 @@
         "beacon.c::MAX_RESPONSE_SIZE",
         "beacon.c::MAX_DOWNLOAD_SIZE",
         "beacon.c::C2_URL",
+        "beacon.c::LB2_SERVER_PUBKEY_HEX",
         "beacon.c::MALEABLE",
         "beacon.c::CLIENT_ID",
         "beacon.c::LCLIENT_ID",
@@ -14634,6 +15077,9 @@
         "beacon.c::retry_http_request",
         "beacon.c::exec_cmd",
         "beacon.c::lb2_http_resp_t",
+        "beacon.c::lb2_hex_nibble",
+        "beacon.c::lb2_parse_pinned_pubkey",
+        "beacon.c::lb2_reset_session",
         "beacon.c::lb2_http_request",
         "beacon.c::lb2_ensure_session",
         "beacon.c::lb2_get_remote_command",
@@ -14833,7 +15279,7 @@
      "components": [],
      "components_relations": [],
      "layer": "utility",
-     "symbol_count": 447,
+     "symbol_count": 454,
      "top_symbols": [
       {
        "n": "_AES_H_",
@@ -14848,7 +15294,7 @@
        "k": "macro"
       }
      ],
-     "top_symbols_more": 334
+     "top_symbols_more": 341
     }
    ],
    "components_relations": [
@@ -14865,7 +15311,7 @@
        "target": "aes.h|aes.h::AES_ECB_encrypt",
        "call_sites": [
         {
-         "line": 173,
+         "line": 202,
          "column": 4
         }
        ],
@@ -14876,7 +15322,7 @@
        "target": "aes.h|aes.h::AES_init_ctx",
        "call_sites": [
         {
-         "line": 179,
+         "line": 208,
          "column": 4
         }
        ],
@@ -14887,7 +15333,7 @@
        "target": "aes.h|aes.h::AES_init_ctx",
        "call_sites": [
         {
-         "line": 196,
+         "line": 225,
          "column": 4
         }
        ],
@@ -14903,7 +15349,7 @@
        "target": "aes.h|aes.h::AES_ECB_encrypt",
        "call_sites": [
         {
-         "line": 173,
+         "line": 202,
          "column": 4
         }
        ],
@@ -14914,7 +15360,7 @@
        "target": "aes.h|aes.h::AES_init_ctx",
        "call_sites": [
         {
-         "line": 179,
+         "line": 208,
          "column": 4
         }
        ],
@@ -14925,7 +15371,7 @@
        "target": "aes.h|aes.h::AES_init_ctx",
        "call_sites": [
         {
-         "line": 196,
+         "line": 225,
          "column": 4
         }
        ],
@@ -14948,7 +15394,7 @@
     }
    ],
    "layer": "utility",
-   "symbol_count": 617,
+   "symbol_count": 646,
    "top_symbols": [
     {
      "n": "PQCLEAN_RANDOMBYTES_H",
@@ -14963,7 +15409,7 @@
      "k": "function"
     }
    ],
-   "top_symbols_more": 463,
+   "top_symbols_more": 488,
    "hub": false
   },
   {
@@ -16160,7 +16606,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtCreateFileUnhooked",
      "call_sites": [
       {
-       "line": 764,
+       "line": 765,
        "column": 22
       }
      ],
@@ -16171,7 +16617,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtWriteVirtualMemoryUnhooked",
      "call_sites": [
       {
-       "line": 817,
+       "line": 818,
        "column": 22
       }
      ],
@@ -16182,7 +16628,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ZERO",
      "call_sites": [
       {
-       "line": 2408,
+       "line": 2411,
        "column": 12
       }
      ],
@@ -16193,7 +16639,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_SET",
      "call_sites": [
       {
-       "line": 2409,
+       "line": 2412,
        "column": 12
       }
      ],
@@ -16204,7 +16650,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ISSET",
      "call_sites": [
       {
-       "line": 2411,
+       "line": 2414,
        "column": 65
       }
      ],
@@ -16231,7 +16677,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtCreateFileUnhooked",
      "call_sites": [
       {
-       "line": 764,
+       "line": 765,
        "column": 22
       }
      ],
@@ -16242,7 +16688,7 @@
      "target": "COFFLoader3.c|COFFLoader3.c::g_pNtWriteVirtualMemoryUnhooked",
      "call_sites": [
       {
-       "line": 817,
+       "line": 818,
        "column": 22
       }
      ],
@@ -16253,7 +16699,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ZERO",
      "call_sites": [
       {
-       "line": 2408,
+       "line": 2411,
        "column": 12
       }
      ],
@@ -16264,7 +16710,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_SET",
      "call_sites": [
       {
-       "line": 2409,
+       "line": 2412,
        "column": 12
       }
      ],
@@ -16275,7 +16721,7 @@
      "target": "bof/test/sock5.c|bof/test/sock5.c::FD_ISSET",
      "call_sites": [
       {
-       "line": 2411,
+       "line": 2414,
        "column": 65
       }
      ],

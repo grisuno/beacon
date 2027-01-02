@@ -56,7 +56,7 @@ This community groups 4 file(s) rooted at `lb2/common` with dominant language c 
 ## Connections
 
 - [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: lb2/mlkem/indcpa.c imports lb2/mlkem/symmetric.h.
-- [INFERRED] shares_context community 2 <-> 3 (strength 0.5): Inferred shared context (language h and layer utility) with no import path between community 2 (root) and community 3 (lb2/common).
+- [INFERRED] shares_context community 2 <-> 3 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (root) and community 3 (lb2/common).
 - [INFERRED] shares_context community 3 <-> 4 (strength 0.5): Inferred shared context (layer utility) with no import path between community 3 (lb2/common) and community 4 (orphans).
 - [INFERRED] bridges community 0 <-> 3 (strength 0.4): Inferred cross-community bridge: bof/blister_loader/beacon.h reaches lb2/common/fips202.c in 10 hops.
 - [INFERRED] bridges community 0 <-> 3 (strength 0.4): Inferred cross-community bridge: bof/calc/beacon.h reaches lb2/common/fips202.c in 10 hops.
